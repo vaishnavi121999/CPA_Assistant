@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-06-21",
+  "corporation": {
+    "name": "Seaborne Charters Inc",
+    "ein": "99-6431983",
+    "address": "286 Carlson Ports Suite 627",
+    "city": "East Kevinburgh",
+    "state": "MD",
+    "zip": "83797",
+    "date_incorporated": "2012-02-01",
+    "s_election_effective": "2015-09-16",
+    "business_activity_code": "561320",
+    "total_assets": 2640306,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 14071576,
+    "returns_and_allowances": 281431,
+    "cost_of_goods_sold": 6245651,
+    "gross_profit": 7825925
+  },
+  "deductions": {
+    "compensation_of_officers": 1561412,
+    "salaries_and_wages": 2602354,
+    "repairs_and_maintenance": 312282,
+    "rents": 832753,
+    "taxes_and_licenses": 416376,
+    "interest": 208188,
+    "depreciation": 520470,
+    "advertising": 312282,
+    "other_deductions": 3643296
+  },
+  "ordinary_business_income": 3662157,
+  "separately_stated_items": {
+    "interest_income": 13706,
+    "dividends": 6072,
+    "net_long_term_capital_gain": 44421,
+    "section_179_deduction": 278754,
+    "charitable_contributions": 18077
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Seaborne Charters Inc",
+        "ein": "99-6431983"
+      },
+      "shareholder": {
+        "name": "Brittany Powers",
+        "ssn": "980-44-2623",
+        "ownership_pct": 0.4473,
+        "shares_held": 447,
+        "address": "877 Kelly Parks, Wagnerside, MA 71349"
+      },
+      "box_1_ordinary_business_income_loss": 1638082.83,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6130.69,
+      "box_5a_ordinary_dividends": 2716.01,
+      "box_5b_qualified_dividends": 2444.41,
+      "box_8a_net_long_term_capital_gain": 19869.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 124686.66,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 8085.84
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 584419.12
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1638082.83,
+          "w2_wages": 1164033.28,
+          "uba_of_qualified_property": 1862453.25
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Seaborne Charters Inc",
+        "ein": "99-6431983"
+      },
+      "shareholder": {
+        "name": "Tiffany Johnson",
+        "ssn": "916-31-6210",
+        "ownership_pct": 0.5527,
+        "shares_held": 553,
+        "address": "67567 Johnson Fall Suite 276, West Jennifer, NM 14837"
+      },
+      "box_1_ordinary_business_income_loss": 2024074.17,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 7575.31,
+      "box_5a_ordinary_dividends": 3355.99,
+      "box_5b_qualified_dividends": 3020.39,
+      "box_8a_net_long_term_capital_gain": 24551.49,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 154067.34,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 9991.16
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1031828.5
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2024074.17,
+          "w2_wages": 1438321.47,
+          "uba_of_qualified_property": 2301314.35
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0070",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "client_id": "C0114",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "986-80-5764",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "77286",
+      "box_1_nonemployee_compensation": 32874.91,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 32874.91,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "986-80-5764",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "98954",
+      "box_1_nonemployee_compensation": 58382.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 58382.21,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "986-80-5764",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "17956",
+      "box_1_nonemployee_compensation": 19704.6,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 19704.6,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 110961.72
+}

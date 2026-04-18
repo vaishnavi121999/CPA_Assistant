@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "524252-59",
+  "employer": {
+    "name": "Four Paws Animal Hospital LLC",
+    "ein": "99-3684131",
+    "address": "99488 Diamond Motorway",
+    "city": "North Richardton",
+    "state": "NM",
+    "zip": "45177"
+  },
+  "employee": {
+    "name": "Vernon Stewart",
+    "ssn": "914-84-4111",
+    "address": "99488 Diamond Motorway",
+    "city": "North Richardton",
+    "state": "NM",
+    "zip": "45177"
+  },
+  "box_1_wages_tips_other_comp": 81672,
+  "box_2_federal_income_tax_withheld": 16786.87,
+  "box_3_social_security_wages": 81672,
+  "box_4_social_security_tax_withheld": 5063.66,
+  "box_5_medicare_wages_tips": 81672,
+  "box_6_medicare_tax_withheld": 1184.24,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12500
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NM",
+  "box_15_state_employer_id": "56059101",
+  "box_16_state_wages": 81672,
+  "box_17_state_income_tax": 7338.08,
+  "_meta": {
+    "client_id": "C0104",
+    "source": "synthetic"
+  }
+}

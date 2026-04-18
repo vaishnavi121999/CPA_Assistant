@@ -1,0 +1,91 @@
+{
+  "client_id": "C0049",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-3990511",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 5634.81,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-3990511",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 1549.19,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-3990511",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 836.92,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 442.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    }
+  ]
+}

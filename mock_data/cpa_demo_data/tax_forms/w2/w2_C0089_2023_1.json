@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "718372-39",
+  "employer": {
+    "name": "Velocity Athletics Group",
+    "ein": "99-3144023",
+    "address": "06987 Brian Alley",
+    "city": "Donnaport",
+    "state": "UT",
+    "zip": "56548"
+  },
+  "employee": {
+    "name": "Jamie Lee",
+    "ssn": "980-17-7342",
+    "address": "06987 Brian Alley",
+    "city": "Donnaport",
+    "state": "UT",
+    "zip": "56548"
+  },
+  "box_1_wages_tips_other_comp": 97467,
+  "box_2_federal_income_tax_withheld": 20157.55,
+  "box_3_social_security_wages": 97467,
+  "box_4_social_security_tax_withheld": 6042.95,
+  "box_5_medicare_wages_tips": 97467,
+  "box_6_medicare_tax_withheld": 1413.27,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17565
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "UT",
+  "box_15_state_employer_id": "80139805",
+  "box_16_state_wages": 97467,
+  "box_17_state_income_tax": 7650.26,
+  "_meta": {
+    "client_id": "C0089",
+    "source": "synthetic"
+  }
+}

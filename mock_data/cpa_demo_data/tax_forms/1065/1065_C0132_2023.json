@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-07-16",
+  "partnership": {
+    "name": "Cornerstone Insurance Brokers",
+    "ein": "99-8899184",
+    "address": "03718 Thomas Springs Suite 520",
+    "city": "Port Jenniferfurt",
+    "state": "AL",
+    "zip": "98113",
+    "date_business_started": "2001-06-01",
+    "business_activity_code": "541330",
+    "total_assets": 7458387,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 10320825,
+    "returns_and_allowances": 154812,
+    "cost_of_goods_sold": 4994503,
+    "gross_profit": 5326322
+  },
+  "deductions": {
+    "salaries_and_wages": 1997801,
+    "guaranteed_payments_to_partners": 90868,
+    "repairs_and_maintenance": 272427,
+    "rent": 817282,
+    "taxes_and_licenses": 363236,
+    "interest": 227022,
+    "depreciation": 454045,
+    "other_deductions": 3632366
+  },
+  "ordinary_business_income": 1239910,
+  "separately_stated_items": {
+    "interest_income": 4201,
+    "dividends": 4315,
+    "net_long_term_capital_gain": 17533,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 70964,
+    "charitable_contributions": 8248
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cornerstone Insurance Brokers",
+        "ein": "99-8899184"
+      },
+      "partner": {
+        "name": "John James",
+        "tin": "973-55-4609",
+        "partner_type": "individual",
+        "address": "99974 Laura Falls, Washingtonchester, ME 75398",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3152,
+        "loss_sharing_pct": 0.3152,
+        "capital_ownership_pct": 0.3152
+      },
+      "box_1_ordinary_business_income_loss": 390819.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 90868,
+      "box_5_interest_income": 1324.16,
+      "box_6a_ordinary_dividends": 1360.09,
+      "box_6b_qualified_dividends": 1224.08,
+      "box_9a_net_long_term_capital_gain_loss": 5526.4,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 22367.85,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2599.77
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 419461.23
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 302995
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 390819.63,
+          "w2_wages": 629706.97
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 482082,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 390819.63,
+        "withdrawals_and_distributions": -302995,
+        "ending_capital": 569906
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cornerstone Insurance Brokers",
+        "ein": "99-8899184"
+      },
+      "partner": {
+        "name": "Garcia Inc",
+        "tin": "99-7156124",
+        "partner_type": "entity",
+        "address": "0688 Brown Villages, Port Karenville, HI 79026",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.6848,
+        "loss_sharing_pct": 0.6848,
+        "capital_ownership_pct": 0.6848
+      },
+      "box_1_ordinary_business_income_loss": 849090.37,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2876.84,
+      "box_6a_ordinary_dividends": 2954.91,
+      "box_6b_qualified_dividends": 2659.42,
+      "box_9a_net_long_term_capital_gain_loss": 12006.6,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 48596.15,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 5648.23
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 0.0
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 341145
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 849090.37,
+          "w2_wages": 1368094.33
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 264912,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 849090.37,
+        "withdrawals_and_distributions": -341145,
+        "ending_capital": 772857
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0132",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "629979-27",
+  "employer": {
+    "name": "Emerald Coast Hospitality LLC",
+    "ein": "99-9310235",
+    "address": "7868 Morrow Gateway",
+    "city": "Port Adam",
+    "state": "DC",
+    "zip": "60876"
+  },
+  "employee": {
+    "name": "Victoria Long",
+    "ssn": "991-60-2226",
+    "address": "7868 Morrow Gateway",
+    "city": "Port Adam",
+    "state": "DC",
+    "zip": "60876"
+  },
+  "box_1_wages_tips_other_comp": 183280,
+  "box_2_federal_income_tax_withheld": 38504.32,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 183280,
+  "box_6_medicare_tax_withheld": 2657.56,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 6782
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "DC",
+  "box_15_state_employer_id": "89442904",
+  "box_16_state_wages": 183280,
+  "box_17_state_income_tax": 9594.62,
+  "_meta": {
+    "client_id": "C0056",
+    "source": "synthetic"
+  }
+}

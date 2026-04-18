@@ -1,0 +1,153 @@
+{
+  "client_id": "C0002",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Marie Parker",
+        "tin": "99-7473923",
+        "address": "718 David Mountains",
+        "city": "New Stacey",
+        "state": "AR",
+        "zip": "72564"
+      },
+      "account_number": "13238",
+      "box_1_nonemployee_compensation": 58332.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 58332.09,
+      "_meta": {
+        "client_id": "C0002"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Marie Parker",
+        "tin": "99-7473923",
+        "address": "718 David Mountains",
+        "city": "New Stacey",
+        "state": "AR",
+        "zip": "72564"
+      },
+      "account_number": "59146",
+      "box_1_nonemployee_compensation": 66035.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 66035.56,
+      "_meta": {
+        "client_id": "C0002"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Marie Parker",
+        "tin": "99-7473923",
+        "address": "718 David Mountains",
+        "city": "New Stacey",
+        "state": "AR",
+        "zip": "72564"
+      },
+      "account_number": "68400",
+      "box_1_nonemployee_compensation": 64521.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 64521.11,
+      "_meta": {
+        "client_id": "C0002"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Marie Parker",
+        "tin": "99-7473923",
+        "address": "718 David Mountains",
+        "city": "New Stacey",
+        "state": "AR",
+        "zip": "72564"
+      },
+      "account_number": "95397",
+      "box_1_nonemployee_compensation": 4942.36,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 4942.36,
+      "_meta": {
+        "client_id": "C0002"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Marie Parker",
+        "tin": "99-7473923",
+        "address": "718 David Mountains",
+        "city": "New Stacey",
+        "state": "AR",
+        "zip": "72564"
+      },
+      "account_number": "20793",
+      "box_1_nonemployee_compensation": 26644.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 26644.55,
+      "_meta": {
+        "client_id": "C0002"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 220475.67
+}

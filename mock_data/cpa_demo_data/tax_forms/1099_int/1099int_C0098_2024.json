@@ -1,0 +1,119 @@
+{
+  "client_id": "C0098",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Tammy Reyes",
+        "tin": "99-2895176",
+        "address": "8300 Jeremy Wells",
+        "city": "Lake Nathan",
+        "state": "AZ",
+        "zip": "45635"
+      },
+      "box_1_interest_income": 5819.14,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0098"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Tammy Reyes",
+        "tin": "99-2895176",
+        "address": "8300 Jeremy Wells",
+        "city": "Lake Nathan",
+        "state": "AZ",
+        "zip": "45635"
+      },
+      "box_1_interest_income": 3117.33,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0098"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Tammy Reyes",
+        "tin": "99-2895176",
+        "address": "8300 Jeremy Wells",
+        "city": "Lake Nathan",
+        "state": "AZ",
+        "zip": "45635"
+      },
+      "box_1_interest_income": 5503.61,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1478.9,
+      "_meta": {
+        "client_id": "C0098"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Tammy Reyes",
+        "tin": "99-2895176",
+        "address": "8300 Jeremy Wells",
+        "city": "Lake Nathan",
+        "state": "AZ",
+        "zip": "45635"
+      },
+      "box_1_interest_income": 5886.27,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1105.46,
+      "_meta": {
+        "client_id": "C0098"
+      }
+    }
+  ]
+}

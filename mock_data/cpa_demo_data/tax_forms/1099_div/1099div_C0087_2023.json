@@ -1,0 +1,97 @@
+{
+  "client_id": "C0087",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Tiffany Myers",
+        "tin": "992-12-5776",
+        "address": "917 Mark Club",
+        "city": "New Lucas",
+        "state": "AZ",
+        "zip": "31695"
+      },
+      "box_1a_total_ordinary_dividends": 8981.69,
+      "box_1b_qualified_dividends": 7307.4,
+      "box_2a_total_capital_gain_distribution": 2525.72,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 449.08,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Tiffany Myers",
+        "tin": "992-12-5776",
+        "address": "917 Mark Club",
+        "city": "New Lucas",
+        "state": "AZ",
+        "zip": "31695"
+      },
+      "box_1a_total_ordinary_dividends": 13494.57,
+      "box_1b_qualified_dividends": 8608.49,
+      "box_2a_total_capital_gain_distribution": 2367.8,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 674.73,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Tiffany Myers",
+        "tin": "992-12-5776",
+        "address": "917 Mark Club",
+        "city": "New Lucas",
+        "state": "AZ",
+        "zip": "31695"
+      },
+      "box_1a_total_ordinary_dividends": 11592.3,
+      "box_1b_qualified_dividends": 6042.99,
+      "box_2a_total_capital_gain_distribution": 1059.36,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 579.62,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    }
+  ]
+}

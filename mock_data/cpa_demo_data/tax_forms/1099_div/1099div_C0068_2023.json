@@ -1,0 +1,127 @@
+{
+  "client_id": "C0068",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-94-8211",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1a_total_ordinary_dividends": 3658.19,
+      "box_1b_qualified_dividends": 2954.28,
+      "box_2a_total_capital_gain_distribution": 1170.21,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 182.91,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-94-8211",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1a_total_ordinary_dividends": 375.57,
+      "box_1b_qualified_dividends": 344.49,
+      "box_2a_total_capital_gain_distribution": 1346.46,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 18.78,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-94-8211",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1a_total_ordinary_dividends": 1640.99,
+      "box_1b_qualified_dividends": 1212.83,
+      "box_2a_total_capital_gain_distribution": 1061.48,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 82.05,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-94-8211",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1a_total_ordinary_dividends": 5157.52,
+      "box_1b_qualified_dividends": 3198.64,
+      "box_2a_total_capital_gain_distribution": 294.83,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 257.88,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    }
+  ]
+}

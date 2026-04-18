@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "856211-87",
+  "employer": {
+    "name": "Juniper Tech Ventures",
+    "ein": "99-3123709",
+    "address": "4739 Benson Overpass",
+    "city": "South April",
+    "state": "AK",
+    "zip": "26738"
+  },
+  "employee": {
+    "name": "Joshua Horne",
+    "ssn": "946-98-1439",
+    "address": "4739 Benson Overpass",
+    "city": "South April",
+    "state": "AK",
+    "zip": "26738"
+  },
+  "box_1_wages_tips_other_comp": 459822,
+  "box_2_federal_income_tax_withheld": 77110.66,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 459822,
+  "box_6_medicare_tax_withheld": 6667.42,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 22133
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AK",
+  "box_15_state_employer_id": "98369672",
+  "box_16_state_wages": 459822,
+  "box_17_state_income_tax": 16119.02,
+  "_meta": {
+    "client_id": "C0043",
+    "source": "synthetic"
+  }
+}

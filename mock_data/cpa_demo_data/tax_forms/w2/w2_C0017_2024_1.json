@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "295440-91",
+  "employer": {
+    "name": "Vanguard Tactical Services Inc",
+    "ein": "99-4426900",
+    "address": "351 James Streets",
+    "city": "Kristopherbury",
+    "state": "NH",
+    "zip": "63965"
+  },
+  "employee": {
+    "name": "Andrea Bell",
+    "ssn": "994-65-7481",
+    "address": "351 James Streets",
+    "city": "Kristopherbury",
+    "state": "NH",
+    "zip": "63965"
+  },
+  "box_1_wages_tips_other_comp": 221761,
+  "box_2_federal_income_tax_withheld": 40501.75,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 221761,
+  "box_6_medicare_tax_withheld": 3215.53,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17272
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NH",
+  "box_15_state_employer_id": "13918120",
+  "box_16_state_wages": 221761,
+  "box_17_state_income_tax": 12800.77,
+  "_meta": {
+    "client_id": "C0017",
+    "source": "synthetic"
+  }
+}

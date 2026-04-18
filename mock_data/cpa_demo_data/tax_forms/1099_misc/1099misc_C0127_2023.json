@@ -1,0 +1,36 @@
+{
+  "client_id": "C0127",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "client_id": "C0093",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Eric Hunter",
+        "tin": "971-54-6104",
+        "address": "07053 Richardson Mountain",
+        "city": "East Jamesborough",
+        "state": "FM",
+        "zip": "66708"
+      },
+      "box_1a_total_ordinary_dividends": 2127.23,
+      "box_1b_qualified_dividends": 1138.86,
+      "box_2a_total_capital_gain_distribution": 2072.45,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 106.36,
+      "box_7_foreign_tax_paid": 232.41,
+      "_meta": {
+        "client_id": "C0093"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Eric Hunter",
+        "tin": "971-54-6104",
+        "address": "07053 Richardson Mountain",
+        "city": "East Jamesborough",
+        "state": "FM",
+        "zip": "66708"
+      },
+      "box_1a_total_ordinary_dividends": 829.25,
+      "box_1b_qualified_dividends": 454.86,
+      "box_2a_total_capital_gain_distribution": 2379.17,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 41.46,
+      "box_7_foreign_tax_paid": 35.68,
+      "_meta": {
+        "client_id": "C0093"
+      }
+    }
+  ]
+}

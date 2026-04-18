@@ -1,0 +1,95 @@
+{
+  "client_id": "C0020",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "974-47-6570",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "80504",
+      "box_1_nonemployee_compensation": 76601.68,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 76601.68,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "974-47-6570",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "68034",
+      "box_1_nonemployee_compensation": 21136.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 21136.11,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "974-47-6570",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "41886",
+      "box_1_nonemployee_compensation": 45708.74,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 45708.74,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 143446.53
+}

@@ -1,0 +1,95 @@
+{
+  "client_id": "C0106",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Caroline Andrade",
+        "tin": "99-8686718",
+        "address": "5472 Robert Squares Suite 858",
+        "city": "Barnesbury",
+        "state": "NY",
+        "zip": "83414"
+      },
+      "account_number": "52368",
+      "box_1_nonemployee_compensation": 38307.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 38307.21,
+      "_meta": {
+        "client_id": "C0106"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Caroline Andrade",
+        "tin": "99-8686718",
+        "address": "5472 Robert Squares Suite 858",
+        "city": "Barnesbury",
+        "state": "NY",
+        "zip": "83414"
+      },
+      "account_number": "60265",
+      "box_1_nonemployee_compensation": 55417.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 55417.92,
+      "_meta": {
+        "client_id": "C0106"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Caroline Andrade",
+        "tin": "99-8686718",
+        "address": "5472 Robert Squares Suite 858",
+        "city": "Barnesbury",
+        "state": "NY",
+        "zip": "83414"
+      },
+      "account_number": "43584",
+      "box_1_nonemployee_compensation": 59284.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 59284.17,
+      "_meta": {
+        "client_id": "C0106"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 153009.3
+}

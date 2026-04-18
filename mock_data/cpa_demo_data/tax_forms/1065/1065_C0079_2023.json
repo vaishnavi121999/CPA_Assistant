@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-08-18",
+  "partnership": {
+    "name": "Copperfield Publishing House",
+    "ein": "99-6791039",
+    "address": "7850 Villarreal Expressway",
+    "city": "West Jennifershire",
+    "state": "KY",
+    "zip": "48694",
+    "date_business_started": "2018-02-03",
+    "business_activity_code": "541330",
+    "total_assets": 1121449,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 17241212,
+    "returns_and_allowances": 258618,
+    "cost_of_goods_sold": 8470520,
+    "gross_profit": 8770692
+  },
+  "deductions": {
+    "salaries_and_wages": 3388208,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 462028,
+    "rent": 1386085,
+    "taxes_and_licenses": 616037,
+    "interest": 385023,
+    "depreciation": 770047,
+    "other_deductions": 6160378
+  },
+  "ordinary_business_income": 1840265,
+  "separately_stated_items": {
+    "interest_income": 2610,
+    "dividends": 3820,
+    "net_long_term_capital_gain": 9845,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 75964,
+    "charitable_contributions": 10220
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Anthony Roman",
+        "tin": "921-34-7189",
+        "partner_type": "individual",
+        "address": "50997 Dixon Streets Apt. 890, North Christina, MH 16761",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1822,
+        "loss_sharing_pct": 0.1822,
+        "capital_ownership_pct": 0.1822
+      },
+      "box_1_ordinary_business_income_loss": 335296.28,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 475.54,
+      "box_6a_ordinary_dividends": 696.0,
+      "box_6b_qualified_dividends": 626.4,
+      "box_9a_net_long_term_capital_gain_loss": 1793.76,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 13840.64,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1862.08
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 335296.28
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 148915
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 335296.28,
+          "w2_wages": 617331.56
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 95252,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 335296.28,
+        "withdrawals_and_distributions": -148915,
+        "ending_capital": 281633
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Oscar Todd",
+        "tin": "945-90-9927",
+        "partner_type": "individual",
+        "address": "25743 Nicholas Row, East Sandramouth, WA 43583",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0392,
+        "loss_sharing_pct": 0.0392,
+        "capital_ownership_pct": 0.0392
+      },
+      "box_1_ordinary_business_income_loss": 72138.39,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 102.31,
+      "box_6a_ordinary_dividends": 149.74,
+      "box_6b_qualified_dividends": 134.77,
+      "box_9a_net_long_term_capital_gain_loss": 385.92,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2977.79,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 400.62
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 72138.39
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 38011
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 72138.39,
+          "w2_wages": 132817.77
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 429317,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 72138.39,
+        "withdrawals_and_distributions": -38011,
+        "ending_capital": 463444
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Ramirez Ltd",
+        "tin": "977-32-5346",
+        "partner_type": "individual",
+        "address": "640 Melanie Isle, Johnside, AR 87664",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1376,
+        "loss_sharing_pct": 0.1376,
+        "capital_ownership_pct": 0.1376
+      },
+      "box_1_ordinary_business_income_loss": 253220.46,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 359.14,
+      "box_6a_ordinary_dividends": 525.63,
+      "box_6b_qualified_dividends": 473.07,
+      "box_9a_net_long_term_capital_gain_loss": 1354.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 10452.65,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1406.27
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 253220.46
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 151055
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 253220.46,
+          "w2_wages": 466217.47
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 123941,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 253220.46,
+        "withdrawals_and_distributions": -151055,
+        "ending_capital": 226106
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Rebecca Horton MD",
+        "tin": "952-60-7836",
+        "partner_type": "individual",
+        "address": "527 Calvin Overpass Apt. 302, East Christopher, OR 72439",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0676,
+        "loss_sharing_pct": 0.0676,
+        "capital_ownership_pct": 0.0676
+      },
+      "box_1_ordinary_business_income_loss": 124401.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 176.44,
+      "box_6a_ordinary_dividends": 258.23,
+      "box_6b_qualified_dividends": 232.41,
+      "box_9a_net_long_term_capital_gain_loss": 665.52,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 5135.17,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 690.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 124401.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 37637
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 124401.91,
+          "w2_wages": 229042.88
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 37888,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 124401.91,
+        "withdrawals_and_distributions": -37637,
+        "ending_capital": 124652
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Tara Young",
+        "tin": "915-84-9520",
+        "partner_type": "individual",
+        "address": "7423 Roger Rest, West Justin, NV 83810",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2049,
+        "loss_sharing_pct": 0.2049,
+        "capital_ownership_pct": 0.2049
+      },
+      "box_1_ordinary_business_income_loss": 377070.3,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 534.79,
+      "box_6a_ordinary_dividends": 782.72,
+      "box_6b_qualified_dividends": 704.45,
+      "box_9a_net_long_term_capital_gain_loss": 2017.24,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15565.02,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2094.08
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 377070.3
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 113242
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 377070.3,
+          "w2_wages": 694243.89
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 194683,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 377070.3,
+        "withdrawals_and_distributions": -113242,
+        "ending_capital": 458511
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Scott Olson",
+        "tin": "988-25-8101",
+        "partner_type": "individual",
+        "address": "6277 Wagner Street Suite 270, Simmonsland, WV 39852",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2691,
+        "loss_sharing_pct": 0.2691,
+        "capital_ownership_pct": 0.2691
+      },
+      "box_1_ordinary_business_income_loss": 495215.31,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 702.35,
+      "box_6a_ordinary_dividends": 1027.96,
+      "box_6b_qualified_dividends": 925.17,
+      "box_9a_net_long_term_capital_gain_loss": 2649.29,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 20441.91,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2750.2
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 495215.31
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 343001
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 495215.31,
+          "w2_wages": 911766.86
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 141823,
+        "capital_contributed": 18564,
+        "current_year_net_income_loss": 495215.31,
+        "withdrawals_and_distributions": -343001,
+        "ending_capital": 312601
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copperfield Publishing House",
+        "ein": "99-6791039"
+      },
+      "partner": {
+        "name": "Brittany Barber",
+        "tin": "954-46-2805",
+        "partner_type": "individual",
+        "address": "7474 Hart Orchard Apt. 527, East Sabrina, AL 02183",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0994,
+        "loss_sharing_pct": 0.0994,
+        "capital_ownership_pct": 0.0994
+      },
+      "box_1_ordinary_business_income_loss": 182922.34,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 259.43,
+      "box_6a_ordinary_dividends": 379.71,
+      "box_6b_qualified_dividends": 341.74,
+      "box_9a_net_long_term_capital_gain_loss": 978.59,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7550.82,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1015.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 182922.34
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 125199
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 182922.34,
+          "w2_wages": 336787.91
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 273189,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 182922.34,
+        "withdrawals_and_distributions": -125199,
+        "ending_capital": 330912
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0079",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,80 @@
+[     415ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:24650
+[ 1769551ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[ 1769786ms] [LOG] [Fast Refresh] done in 236ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[ 1770427ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:24650
+[21735113ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21736026ms] [LOG] [Fast Refresh] done in 926ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21739671ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21739731ms] [LOG] [Fast Refresh] done in 59ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21745543ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21745710ms] [LOG] [Fast Refresh] done in 167ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21753604ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21753878ms] [LOG] [Fast Refresh] done in 274ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21758016ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21758161ms] [LOG] [Fast Refresh] done in 145ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21767737ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21767917ms] [LOG] [Fast Refresh] done in 179ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21807920ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21808150ms] [LOG] [Fast Refresh] done in 230ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21841901ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21842260ms] [LOG] [Fast Refresh] done in 360ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21857264ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21857440ms] [LOG] [Fast Refresh] done in 176ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21857536ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:240
+[21857784ms] [LOG] [Fast Refresh] done in 248ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:67
+[21858296ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/intake?_rsc=4ywml:0
+[21858525ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/intake?_rsc=4ywml:0
+[21858748ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/intake?_rsc=4ywml:0
+[21859135ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3001/intake:0
+[21859383ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom-client.development.js:24594
+[21859433ms] Error: Cannot find module './767.js'
+Require stack:
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/webpack-runtime.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/pages/_document.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/require.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/load-components.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/build/utils.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/build/swc/options.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/build/swc/index.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/config.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/next.js
+- /Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1212:15)
+    at <unknown> (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/require-hook.js:55:36)
+    at Module._load (node:internal/modules/cjs/loader:1043:27)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at mod.require (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at __webpack_require__.f.require (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/webpack-runtime.js:198:28)
+    at <unknown> (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/webpack-runtime.js:111:40)
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/webpack-runtime.js:162:22)
+    at <unknown> (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/app/intake/page.js:1:10681)
+    at Object.<anonymous> (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/.next/server/app/intake/page.js:1:10722)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at mod.require (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/require.js:103:84)
+    at loadComponentsImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/load-components.js:107:57)
+    at async DevServer.findPageComponentsImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/next-server.js:745:36)
+    at async DevServer.findPageComponents (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/dev/next-dev-server.js:610:20)
+    at async DevServer.renderPageComponent (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/base-server.js:2237:24)
+    at async DevServer.renderToResponseImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/base-server.js:2288:32)
+    at async DevServer.pipeImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/base-server.js:959:25)
+    at async NextNodeServer.handleCatchallRenderRequest (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/next-server.js:281:17)
+    at async DevServer.handleRequestImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/base-server.js:853:17)
+    at async (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/dev/next-dev-server.js:371:20)
+    at async Span.traceAsyncFn (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/trace/trace.js:153:20)
+    at async DevServer.handleRequest (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/dev/next-dev-server.js:368:24)
+    at async invokeRender (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/lib/router-server.js:230:21)
+    at async handleRequest (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/lib/router-server.js:408:24)
+    at async requestHandlerImpl (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/lib/router-server.js:432:13)
+    at async Server.requestListener (file:///Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/frontend/node_modules/next/dist/server/lib/start-server.js:146:13)
+[21859425ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:41

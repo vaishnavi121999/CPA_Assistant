@@ -1,0 +1,91 @@
+{
+  "client_id": "C0001",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-7007679",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "box_1_interest_income": 1908.68,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 81.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-7007679",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "box_1_interest_income": 4639.03,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-7007679",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "box_1_interest_income": 5655.18,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0059",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1a_total_ordinary_dividends": 3681.57,
+      "box_1b_qualified_dividends": 3004.16,
+      "box_2a_total_capital_gain_distribution": 1182.8,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 184.08,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1a_total_ordinary_dividends": 6640.81,
+      "box_1b_qualified_dividends": 3951.6,
+      "box_2a_total_capital_gain_distribution": 520.23,
+      "box_3_nondividend_distributions": 277.71,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 332.04,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1a_total_ordinary_dividends": 12631.45,
+      "box_1b_qualified_dividends": 7192.6,
+      "box_2a_total_capital_gain_distribution": 2992.37,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 631.57,
+      "box_7_foreign_tax_paid": 21.52,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    }
+  ]
+}

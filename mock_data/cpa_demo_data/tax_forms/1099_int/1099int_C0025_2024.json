@@ -1,0 +1,91 @@
+{
+  "client_id": "C0025",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1_interest_income": 7304.34,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 118.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 430.93,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1_interest_income": 4076.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1_interest_income": 2245.05,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    }
+  ]
+}

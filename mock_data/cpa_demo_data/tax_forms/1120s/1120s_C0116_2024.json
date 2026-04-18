@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-08-29",
+  "corporation": {
+    "name": "Silver Oak Vineyards LLC",
+    "ein": "99-8229768",
+    "address": "5779 Warren Dam Suite 231",
+    "city": "New Johnbury",
+    "state": "MP",
+    "zip": "67942",
+    "date_incorporated": "2019-02-11",
+    "s_election_effective": "2009-11-18",
+    "business_activity_code": "561320",
+    "total_assets": 3111230,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 24089321,
+    "returns_and_allowances": 481786,
+    "cost_of_goods_sold": 11332134,
+    "gross_profit": 12757187
+  },
+  "deductions": {
+    "compensation_of_officers": 2833033,
+    "salaries_and_wages": 4721722,
+    "repairs_and_maintenance": 566606,
+    "rents": 1510951,
+    "taxes_and_licenses": 755475,
+    "interest": 377737,
+    "depreciation": 944344,
+    "advertising": 566606,
+    "other_deductions": 6610411
+  },
+  "ordinary_business_income": 5202431,
+  "separately_stated_items": {
+    "interest_income": 11212,
+    "dividends": 2108,
+    "net_long_term_capital_gain": 41040,
+    "section_179_deduction": 332558,
+    "charitable_contributions": 19803
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Silver Oak Vineyards LLC",
+        "ein": "99-8229768"
+      },
+      "shareholder": {
+        "name": "Michael Valdez",
+        "ssn": "936-78-2903",
+        "ownership_pct": 0.12,
+        "shares_held": 120,
+        "address": "0189 Davis Glens Apt. 361, Port Jaredfurt, WI 53243"
+      },
+      "box_1_ordinary_business_income_loss": 624291.72,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1345.44,
+      "box_5a_ordinary_dividends": 252.96,
+      "box_5b_qualified_dividends": 227.66,
+      "box_8a_net_long_term_capital_gain": 4924.8,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 39906.96,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2376.36
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 206345.07
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 624291.72,
+          "w2_wages": 566606.7,
+          "uba_of_qualified_property": 906570.72
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Silver Oak Vineyards LLC",
+        "ein": "99-8229768"
+      },
+      "shareholder": {
+        "name": "Paul Valdez",
+        "ssn": "910-93-6692",
+        "ownership_pct": 0.0574,
+        "shares_held": 57,
+        "address": "7649 Michael Court, Williamfort, NV 51368"
+      },
+      "box_1_ordinary_business_income_loss": 298619.54,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 643.57,
+      "box_5a_ordinary_dividends": 121.0,
+      "box_5b_qualified_dividends": 108.9,
+      "box_8a_net_long_term_capital_gain": 2355.7,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 19088.83,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1136.69
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 146355.89
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 298619.54,
+          "w2_wages": 271026.87,
+          "uba_of_qualified_property": 433642.99
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Silver Oak Vineyards LLC",
+        "ein": "99-8229768"
+      },
+      "shareholder": {
+        "name": "Justin Henderson",
+        "ssn": "990-87-7047",
+        "ownership_pct": 0.3772,
+        "shares_held": 377,
+        "address": "9266 Billy Junctions Suite 327, West Taylorland, PW 63102"
+      },
+      "box_1_ordinary_business_income_loss": 1962356.97,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4229.17,
+      "box_5a_ordinary_dividends": 795.14,
+      "box_5b_qualified_dividends": 715.62,
+      "box_8a_net_long_term_capital_gain": 15480.29,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 125440.88,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7469.69
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 259783.53
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1962356.97,
+          "w2_wages": 1781033.73,
+          "uba_of_qualified_property": 2849653.96
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Silver Oak Vineyards LLC",
+        "ein": "99-8229768"
+      },
+      "shareholder": {
+        "name": "William Sutton",
+        "ssn": "951-20-9999",
+        "ownership_pct": 0.0222,
+        "shares_held": 22,
+        "address": "86490 Samantha Passage Apt. 866, South Donnashire, GU 33712"
+      },
+      "box_1_ordinary_business_income_loss": 115493.97,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 248.91,
+      "box_5a_ordinary_dividends": 46.8,
+      "box_5b_qualified_dividends": 42.12,
+      "box_8a_net_long_term_capital_gain": 911.09,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7382.79,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 439.63
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 18626.42
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 115493.97,
+          "w2_wages": 104822.24,
+          "uba_of_qualified_property": 167715.58
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Silver Oak Vineyards LLC",
+        "ein": "99-8229768"
+      },
+      "shareholder": {
+        "name": "Kevin Mack",
+        "ssn": "943-27-7690",
+        "ownership_pct": 0.4232,
+        "shares_held": 423,
+        "address": "72260 Robert Squares, Leemouth, WV 88353"
+      },
+      "box_1_ordinary_business_income_loss": 2201668.8,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4744.92,
+      "box_5a_ordinary_dividends": 892.11,
+      "box_5b_qualified_dividends": 802.9,
+      "box_8a_net_long_term_capital_gain": 17368.13,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 140738.55,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 8380.63
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 768378.62
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2201668.8,
+          "w2_wages": 1998232.96,
+          "uba_of_qualified_property": 3197172.74
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0116",
+    "source": "synthetic"
+  }
+}

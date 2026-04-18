@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "284084-72",
+  "employer": {
+    "name": "Seaborne Charters Inc",
+    "ein": "99-6431983",
+    "address": "286 Carlson Ports Suite 627",
+    "city": "East Kevinburgh",
+    "state": "MD",
+    "zip": "83797"
+  },
+  "employee": {
+    "name": "Brittany Powers",
+    "ssn": "914-21-1920",
+    "address": "286 Carlson Ports Suite 627",
+    "city": "East Kevinburgh",
+    "state": "MD",
+    "zip": "83797"
+  },
+  "box_1_wages_tips_other_comp": 124344,
+  "box_2_federal_income_tax_withheld": 27811.98,
+  "box_3_social_security_wages": 124344,
+  "box_4_social_security_tax_withheld": 7709.33,
+  "box_5_medicare_wages_tips": 124344,
+  "box_6_medicare_tax_withheld": 1802.99,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 20129
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MD",
+  "box_15_state_employer_id": "41222178",
+  "box_16_state_wages": 124344,
+  "box_17_state_income_tax": 9776.43,
+  "_meta": {
+    "client_id": "C0070",
+    "source": "synthetic"
+  }
+}

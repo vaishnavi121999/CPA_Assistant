@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "420349-99",
+  "employer": {
+    "name": "Harbor Point Realty LLC",
+    "ein": "99-3566765",
+    "address": "0758 Jennifer Path",
+    "city": "Burchborough",
+    "state": "NC",
+    "zip": "16842"
+  },
+  "employee": {
+    "name": "Juan Reyes",
+    "ssn": "939-64-2494",
+    "address": "0758 Jennifer Path",
+    "city": "Burchborough",
+    "state": "NC",
+    "zip": "16842"
+  },
+  "box_1_wages_tips_other_comp": 886385,
+  "box_2_federal_income_tax_withheld": 156042.35,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 886385,
+  "box_6_medicare_tax_withheld": 12852.58,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 9423
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3562
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NC",
+  "box_15_state_employer_id": "22775337",
+  "box_16_state_wages": 886385,
+  "box_17_state_income_tax": 30974.93,
+  "_meta": {
+    "client_id": "C0038",
+    "source": "synthetic"
+  }
+}

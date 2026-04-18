@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-08-08",
+  "partnership": {
+    "name": "Compass Pediatric Therapy LLC",
+    "ein": "99-2642635",
+    "address": "70805 Debra Tunnel Apt. 033",
+    "city": "Ramirezchester",
+    "state": "WV",
+    "zip": "03172",
+    "date_business_started": "2006-05-19",
+    "business_activity_code": "722410",
+    "total_assets": 1637207,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 15156038,
+    "returns_and_allowances": 227340,
+    "cost_of_goods_sold": 6348388,
+    "gross_profit": 8807650
+  },
+  "deductions": {
+    "salaries_and_wages": 2539355,
+    "guaranteed_payments_to_partners": 175102,
+    "repairs_and_maintenance": 346275,
+    "rent": 1038827,
+    "taxes_and_licenses": 461700,
+    "interest": 288563,
+    "depreciation": 577126,
+    "other_deductions": 4617009
+  },
+  "ordinary_business_income": 3613514,
+  "separately_stated_items": {
+    "interest_income": 9544,
+    "dividends": 3187,
+    "net_long_term_capital_gain": 650,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 313067,
+    "charitable_contributions": 3253
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Compass Pediatric Therapy LLC",
+        "ein": "99-2642635"
+      },
+      "partner": {
+        "name": "Jason Murphy",
+        "tin": "970-37-1886",
+        "partner_type": "individual",
+        "address": "547 Sanchez Islands Suite 379, Allenberg, SD 00769",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.5419,
+        "loss_sharing_pct": 0.5419,
+        "capital_ownership_pct": 0.5419
+      },
+      "box_1_ordinary_business_income_loss": 1958163.24,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 175102,
+      "box_5_interest_income": 5171.89,
+      "box_6a_ordinary_dividends": 1727.04,
+      "box_6b_qualified_dividends": 1554.33,
+      "box_9a_net_long_term_capital_gain_loss": 352.24,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 169651.01,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1762.8
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 2053051.01
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 904409
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1958163.24,
+          "w2_wages": 1376076.63
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 313295,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1958163.24,
+        "withdrawals_and_distributions": -904409,
+        "ending_capital": 1367049
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Compass Pediatric Therapy LLC",
+        "ein": "99-2642635"
+      },
+      "partner": {
+        "name": "Alvarez, Valenzuela and Chambers",
+        "tin": "997-64-5421",
+        "partner_type": "individual",
+        "address": "768 Kristin Run Apt. 807, West Teresafurt, GU 79316",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2092,
+        "loss_sharing_pct": 0.2092,
+        "capital_ownership_pct": 0.2092
+      },
+      "box_1_ordinary_business_income_loss": 755947.13,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1996.6,
+      "box_6a_ordinary_dividends": 666.72,
+      "box_6b_qualified_dividends": 600.05,
+      "box_9a_net_long_term_capital_gain_loss": 135.98,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 65493.62,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 680.53
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 755947.13
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 507556
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 755947.13,
+          "w2_wages": 531233.12
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 441753,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 755947.13,
+        "withdrawals_and_distributions": -507556,
+        "ending_capital": 690144
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Compass Pediatric Therapy LLC",
+        "ein": "99-2642635"
+      },
+      "partner": {
+        "name": "Christopher Tate",
+        "tin": "920-28-2134",
+        "partner_type": "individual",
+        "address": "75370 Julia Trace, Erinstad, ID 12293",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2489,
+        "loss_sharing_pct": 0.2489,
+        "capital_ownership_pct": 0.2489
+      },
+      "box_1_ordinary_business_income_loss": 899403.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2375.5,
+      "box_6a_ordinary_dividends": 793.24,
+      "box_6b_qualified_dividends": 713.92,
+      "box_9a_net_long_term_capital_gain_loss": 161.78,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 77922.38,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 809.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 899403.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 276200
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 899403.63,
+          "w2_wages": 632045.53
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 396253,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 899403.63,
+        "withdrawals_and_distributions": -276200,
+        "ending_capital": 1019456
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0014",
+    "source": "synthetic"
+  }
+}

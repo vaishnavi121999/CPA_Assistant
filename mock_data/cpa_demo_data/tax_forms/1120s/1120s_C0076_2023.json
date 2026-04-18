@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-07-24",
+  "corporation": {
+    "name": "Northfield Media Holdings Inc",
+    "ein": "99-2927455",
+    "address": "731 Donald Crossing Suite 565",
+    "city": "Jenniferberg",
+    "state": "NV",
+    "zip": "18828",
+    "date_incorporated": "2019-01-08",
+    "s_election_effective": "2018-12-10",
+    "business_activity_code": "238210",
+    "total_assets": 7245583,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 2188804,
+    "returns_and_allowances": 43776,
+    "cost_of_goods_sold": 1189559,
+    "gross_profit": 999245
+  },
+  "deductions": {
+    "compensation_of_officers": 297389,
+    "salaries_and_wages": 495649,
+    "repairs_and_maintenance": 59477,
+    "rents": 158607,
+    "taxes_and_licenses": 79303,
+    "interest": 39651,
+    "depreciation": 99129,
+    "advertising": 59477,
+    "other_deductions": 693909
+  },
+  "ordinary_business_income": 206205,
+  "separately_stated_items": {
+    "interest_income": 10621,
+    "dividends": 6949,
+    "net_long_term_capital_gain": 31999,
+    "section_179_deduction": 1884,
+    "charitable_contributions": 11657
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Northfield Media Holdings Inc",
+        "ein": "99-2927455"
+      },
+      "shareholder": {
+        "name": "Alan Santos",
+        "ssn": "941-79-2931",
+        "ownership_pct": 0.192,
+        "shares_held": 192,
+        "address": "9878 Nicole Road Apt. 973, Adamsside, AS 81034"
+      },
+      "box_1_ordinary_business_income_loss": 39591.36,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2039.23,
+      "box_5a_ordinary_dividends": 1334.21,
+      "box_5b_qualified_dividends": 1200.79,
+      "box_8a_net_long_term_capital_gain": 6143.81,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 361.73,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2238.14
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 139.94
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 39591.36,
+          "w2_wages": 95164.75,
+          "uba_of_qualified_property": 152263.6
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Northfield Media Holdings Inc",
+        "ein": "99-2927455"
+      },
+      "shareholder": {
+        "name": "Susan Michael",
+        "ssn": "947-48-8915",
+        "ownership_pct": 0.1721,
+        "shares_held": 172,
+        "address": "357 John Summit, Meganchester, MD 08945"
+      },
+      "box_1_ordinary_business_income_loss": 35487.88,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1827.87,
+      "box_5a_ordinary_dividends": 1195.92,
+      "box_5b_qualified_dividends": 1076.33,
+      "box_8a_net_long_term_capital_gain": 5507.03,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 324.24,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2006.17
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 9802.19
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 35487.88,
+          "w2_wages": 85301.32,
+          "uba_of_qualified_property": 136482.12
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Northfield Media Holdings Inc",
+        "ein": "99-2927455"
+      },
+      "shareholder": {
+        "name": "Sarah Adams",
+        "ssn": "947-43-4490",
+        "ownership_pct": 0.1695,
+        "shares_held": 170,
+        "address": "249 Richard Crescent Apt. 303, Stevenside, NE 55815"
+      },
+      "box_1_ordinary_business_income_loss": 34951.75,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1800.26,
+      "box_5a_ordinary_dividends": 1177.86,
+      "box_5b_qualified_dividends": 1060.07,
+      "box_8a_net_long_term_capital_gain": 5423.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 319.34,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1975.86
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 6256.73
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 34951.75,
+          "w2_wages": 84012.63,
+          "uba_of_qualified_property": 134420.21
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Northfield Media Holdings Inc",
+        "ein": "99-2927455"
+      },
+      "shareholder": {
+        "name": "Amanda Moore",
+        "ssn": "910-90-7449",
+        "ownership_pct": 0.0514,
+        "shares_held": 51,
+        "address": "44820 Casey Centers, West Carolynland, MH 53848"
+      },
+      "box_1_ordinary_business_income_loss": 10598.94,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 545.92,
+      "box_5a_ordinary_dividends": 357.18,
+      "box_5b_qualified_dividends": 321.46,
+      "box_8a_net_long_term_capital_gain": 1644.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 96.84,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 599.17
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 681.5
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 10598.94,
+          "w2_wages": 25476.4,
+          "uba_of_qualified_property": 40762.24
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Northfield Media Holdings Inc",
+        "ein": "99-2927455"
+      },
+      "shareholder": {
+        "name": "Megan Blackwell",
+        "ssn": "937-49-9446",
+        "ownership_pct": 0.415,
+        "shares_held": 415,
+        "address": "231 Alejandra Village Suite 713, Port Lindsaymouth, MP 77089"
+      },
+      "box_1_ordinary_business_income_loss": 85575.07,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4407.72,
+      "box_5a_ordinary_dividends": 2883.84,
+      "box_5b_qualified_dividends": 2595.45,
+      "box_8a_net_long_term_capital_gain": 13279.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 781.86,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4837.65
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 17956.48
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 85575.07,
+          "w2_wages": 205694.65,
+          "uba_of_qualified_property": 329111.43
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0076",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "client_id": "C0010",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "923-32-2343",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1_interest_income": 7581.46,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 880.25,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "923-32-2343",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1_interest_income": 7588.29,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "923-32-2343",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1_interest_income": 4941.71,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 73.31,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    }
+  ]
+}

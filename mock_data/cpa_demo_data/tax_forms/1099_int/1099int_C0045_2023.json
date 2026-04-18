@@ -1,0 +1,91 @@
+{
+  "client_id": "C0045",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Renee Brown",
+        "tin": "99-1139824",
+        "address": "358 Singleton Glen Apt. 842",
+        "city": "West Fred",
+        "state": "DE",
+        "zip": "82423"
+      },
+      "box_1_interest_income": 7353.19,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1040.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0045"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Renee Brown",
+        "tin": "99-1139824",
+        "address": "358 Singleton Glen Apt. 842",
+        "city": "West Fred",
+        "state": "DE",
+        "zip": "82423"
+      },
+      "box_1_interest_income": 8329.25,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0045"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Renee Brown",
+        "tin": "99-1139824",
+        "address": "358 Singleton Glen Apt. 842",
+        "city": "West Fred",
+        "state": "DE",
+        "zip": "82423"
+      },
+      "box_1_interest_income": 4145.4,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 397.75,
+      "_meta": {
+        "client_id": "C0045"
+      }
+    }
+  ]
+}

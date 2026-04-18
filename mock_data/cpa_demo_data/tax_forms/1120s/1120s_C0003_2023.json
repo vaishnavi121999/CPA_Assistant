@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-09-13",
+  "corporation": {
+    "name": "Beacon Hill Legal Services PC",
+    "ein": "99-7377459",
+    "address": "10518 Joshua Oval",
+    "city": "North Chad",
+    "state": "IN",
+    "zip": "28581",
+    "date_incorporated": "2019-02-02",
+    "s_election_effective": "2016-11-27",
+    "business_activity_code": "722511",
+    "total_assets": 2752626,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 13608008,
+    "returns_and_allowances": 272160,
+    "cost_of_goods_sold": 6082491,
+    "gross_profit": 7525517
+  },
+  "deductions": {
+    "compensation_of_officers": 1520622,
+    "salaries_and_wages": 2534371,
+    "repairs_and_maintenance": 304124,
+    "rents": 810998,
+    "taxes_and_licenses": 405499,
+    "interest": 202749,
+    "depreciation": 506874,
+    "advertising": 304124,
+    "other_deductions": 3548120
+  },
+  "ordinary_business_income": 3470522,
+  "separately_stated_items": {
+    "interest_income": 1121,
+    "dividends": 1950,
+    "net_long_term_capital_gain": 47533,
+    "section_179_deduction": 313563,
+    "charitable_contributions": 14540
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Beacon Hill Legal Services PC",
+        "ein": "99-7377459"
+      },
+      "shareholder": {
+        "name": "Matthew Chapman",
+        "ssn": "947-35-3484",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "5442 Heather Ranch Suite 940, Laneshire, AR 86526"
+      },
+      "box_1_ordinary_business_income_loss": 3470522.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1121.0,
+      "box_5a_ordinary_dividends": 1950.0,
+      "box_5b_qualified_dividends": 1755.0,
+      "box_8a_net_long_term_capital_gain": 47533.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 313563.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 14540.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1539361.77
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 3470522.0,
+          "w2_wages": 2534371.5,
+          "uba_of_qualified_property": 4054994.4
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0003",
+    "source": "synthetic"
+  }
+}

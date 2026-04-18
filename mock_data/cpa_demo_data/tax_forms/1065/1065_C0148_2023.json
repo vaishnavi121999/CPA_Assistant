@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-06-07",
+  "partnership": {
+    "name": "Copper Canyon Mining LLC",
+    "ein": "99-2615878",
+    "address": "22050 Melissa Shores",
+    "city": "Christineside",
+    "state": "OH",
+    "zip": "76272",
+    "date_business_started": "2005-03-20",
+    "business_activity_code": "541512",
+    "total_assets": 6556829,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 12044494,
+    "returns_and_allowances": 180667,
+    "cost_of_goods_sold": 5936759,
+    "gross_profit": 6107735
+  },
+  "deductions": {
+    "salaries_and_wages": 2374703,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 323823,
+    "rent": 971469,
+    "taxes_and_licenses": 431764,
+    "interest": 269852,
+    "depreciation": 539705,
+    "other_deductions": 4317643
+  },
+  "ordinary_business_income": 1250386,
+  "separately_stated_items": {
+    "interest_income": 6406,
+    "dividends": 4773,
+    "net_long_term_capital_gain": 2136,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 19670,
+    "charitable_contributions": 6243
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copper Canyon Mining LLC",
+        "ein": "99-2615878"
+      },
+      "partner": {
+        "name": "Carol Sanchez",
+        "tin": "985-13-2740",
+        "partner_type": "individual",
+        "address": "8277 Richard Ridges, Port Julie, VT 56203",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0458,
+        "loss_sharing_pct": 0.0458,
+        "capital_ownership_pct": 0.0458
+      },
+      "box_1_ordinary_business_income_loss": 57267.68,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 293.39,
+      "box_6a_ordinary_dividends": 218.6,
+      "box_6b_qualified_dividends": 196.74,
+      "box_9a_net_long_term_capital_gain_loss": 97.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 900.89,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 285.93
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 57267.68
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 44629
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 57267.68,
+          "w2_wages": 108761.43
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 350374,
+        "capital_contributed": 5066,
+        "current_year_net_income_loss": 57267.68,
+        "withdrawals_and_distributions": -44629,
+        "ending_capital": 368078
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Copper Canyon Mining LLC",
+        "ein": "99-2615878"
+      },
+      "partner": {
+        "name": "Nicole Sanchez",
+        "tin": "950-75-9326",
+        "partner_type": "individual",
+        "address": "728 Gregory Lakes, New Michael, AR 55908",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.9542,
+        "loss_sharing_pct": 0.9542,
+        "capital_ownership_pct": 0.9542
+      },
+      "box_1_ordinary_business_income_loss": 1193118.32,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 6112.61,
+      "box_6a_ordinary_dividends": 4554.4,
+      "box_6b_qualified_dividends": 4098.96,
+      "box_9a_net_long_term_capital_gain_loss": 2038.17,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 18769.11,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 5957.07
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1193118.32
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 953189
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1193118.32,
+          "w2_wages": 2265942.33
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 127745,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1193118.32,
+        "withdrawals_and_distributions": -953189,
+        "ending_capital": 367674
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0148",
+    "source": "synthetic"
+  }
+}

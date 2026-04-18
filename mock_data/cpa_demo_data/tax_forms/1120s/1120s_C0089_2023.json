@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-06",
+  "corporation": {
+    "name": "Velocity Athletics Group",
+    "ein": "99-3144023",
+    "address": "06987 Brian Alley",
+    "city": "Donnaport",
+    "state": "UT",
+    "zip": "56548",
+    "date_incorporated": "2005-08-31",
+    "s_election_effective": "2013-05-04",
+    "business_activity_code": "541990",
+    "total_assets": 8927765,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 10433453,
+    "returns_and_allowances": 208669,
+    "cost_of_goods_sold": 5437999,
+    "gross_profit": 4995454
+  },
+  "deductions": {
+    "compensation_of_officers": 1359499,
+    "salaries_and_wages": 2265833,
+    "repairs_and_maintenance": 271899,
+    "rents": 725066,
+    "taxes_and_licenses": 362533,
+    "interest": 181266,
+    "depreciation": 453166,
+    "advertising": 271899,
+    "other_deductions": 3172166
+  },
+  "ordinary_business_income": 1370121,
+  "separately_stated_items": {
+    "interest_income": 14658,
+    "dividends": 2158,
+    "net_long_term_capital_gain": 45937,
+    "section_179_deduction": 64842,
+    "charitable_contributions": 14062
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Velocity Athletics Group",
+        "ein": "99-3144023"
+      },
+      "shareholder": {
+        "name": "Jamie Lee",
+        "ssn": "975-33-5087",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "657 Russo Dale, Glennshire, GU 43437"
+      },
+      "box_1_ordinary_business_income_loss": 1370121.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 14658.0,
+      "box_5a_ordinary_dividends": 2158.0,
+      "box_5b_qualified_dividends": 1942.2,
+      "box_8a_net_long_term_capital_gain": 45937.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 64842.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 14062.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 163109.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1370121.0,
+          "w2_wages": 2265833.0,
+          "uba_of_qualified_property": 3625332.8
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0089",
+    "source": "synthetic"
+  }
+}

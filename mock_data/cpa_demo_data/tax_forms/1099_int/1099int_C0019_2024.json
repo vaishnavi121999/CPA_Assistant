@@ -1,0 +1,35 @@
+{
+  "client_id": "C0019",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Kenneth Chapman",
+        "tin": "99-7035435",
+        "address": "34123 Andrea Estate",
+        "city": "Ashleyton",
+        "state": "NE",
+        "zip": "00851"
+      },
+      "box_1_interest_income": 783.82,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 479.32,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0019"
+      }
+    }
+  ]
+}

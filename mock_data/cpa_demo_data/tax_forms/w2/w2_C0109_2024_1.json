@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "266131-72",
+  "employer": {
+    "name": "Pinnacle Technologies Inc",
+    "ein": "99-3586094",
+    "address": "962 Michelle Terrace",
+    "city": "Janetmouth",
+    "state": "VT",
+    "zip": "04646"
+  },
+  "employee": {
+    "name": "Amanda Mcfarland",
+    "ssn": "921-26-8105",
+    "address": "58328 Kristie Estate Suite 886",
+    "city": "Tracyshire",
+    "state": "SC",
+    "zip": "12552"
+  },
+  "box_1_wages_tips_other_comp": 121235,
+  "box_2_federal_income_tax_withheld": 22453.37,
+  "box_3_social_security_wages": 121235,
+  "box_4_social_security_tax_withheld": 7516.57,
+  "box_5_medicare_wages_tips": 121235,
+  "box_6_medicare_tax_withheld": 1757.91,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 9524
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 18185.25
+    }
+  ],
+  "box_15_state": "SC",
+  "box_15_state_employer_id": "95025258",
+  "box_16_state_wages": 121235,
+  "box_17_state_income_tax": 5160.12,
+  "_meta": {
+    "client_id": "C0109",
+    "source": "synthetic"
+  }
+}

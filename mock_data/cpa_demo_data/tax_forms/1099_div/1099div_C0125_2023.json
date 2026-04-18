@@ -1,0 +1,37 @@
+{
+  "client_id": "C0125",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "991-64-8210",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1a_total_ordinary_dividends": 2468.91,
+      "box_1b_qualified_dividends": 1647.16,
+      "box_2a_total_capital_gain_distribution": 2973.06,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 123.45,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    }
+  ]
+}

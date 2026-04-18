@@ -1,0 +1,91 @@
+{
+  "client_id": "C0069",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Jesse Sullivan",
+        "tin": "99-2007616",
+        "address": "93796 Smith Forest Apt. 419",
+        "city": "Lake Diane",
+        "state": "HI",
+        "zip": "13837"
+      },
+      "box_1_interest_income": 3772.86,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0069"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Jesse Sullivan",
+        "tin": "99-2007616",
+        "address": "93796 Smith Forest Apt. 419",
+        "city": "Lake Diane",
+        "state": "HI",
+        "zip": "13837"
+      },
+      "box_1_interest_income": 3367.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1081.26,
+      "_meta": {
+        "client_id": "C0069"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Jesse Sullivan",
+        "tin": "99-2007616",
+        "address": "93796 Smith Forest Apt. 419",
+        "city": "Lake Diane",
+        "state": "HI",
+        "zip": "13837"
+      },
+      "box_1_interest_income": 1895.37,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0069"
+      }
+    }
+  ]
+}

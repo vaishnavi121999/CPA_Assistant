@@ -1,0 +1,91 @@
+{
+  "client_id": "C0059",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1_interest_income": 4974.04,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1_interest_income": 7253.67,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1081.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1_interest_income": 5993.34,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    }
+  ]
+}

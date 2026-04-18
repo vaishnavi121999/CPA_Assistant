@@ -1,0 +1,119 @@
+{
+  "client_id": "C0096",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "944-91-9728",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1_interest_income": 6189.9,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 240.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "944-91-9728",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1_interest_income": 1321.49,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "944-91-9728",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1_interest_income": 3516.7,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "944-91-9728",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1_interest_income": 7198.42,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 344.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1373.71,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    }
+  ]
+}

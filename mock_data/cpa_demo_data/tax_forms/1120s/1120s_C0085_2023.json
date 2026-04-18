@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-25",
+  "corporation": {
+    "name": "Birchwood Capital Partners LLC",
+    "ein": "99-8746753",
+    "address": "2239 Drake Square Suite 905",
+    "city": "Port Wendybury",
+    "state": "WY",
+    "zip": "74904",
+    "date_incorporated": "2020-05-13",
+    "s_election_effective": "2020-11-15",
+    "business_activity_code": "238210",
+    "total_assets": 7119383,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 6430258,
+    "returns_and_allowances": 128605,
+    "cost_of_goods_sold": 2819432,
+    "gross_profit": 3610826
+  },
+  "deductions": {
+    "compensation_of_officers": 704858,
+    "salaries_and_wages": 1174763,
+    "repairs_and_maintenance": 140971,
+    "rents": 375924,
+    "taxes_and_licenses": 187962,
+    "interest": 93981,
+    "depreciation": 234952,
+    "advertising": 140971,
+    "other_deductions": 1644668
+  },
+  "ordinary_business_income": 1731204,
+  "separately_stated_items": {
+    "interest_income": 12740,
+    "dividends": 3555,
+    "net_long_term_capital_gain": 380,
+    "section_179_deduction": 94171,
+    "charitable_contributions": 6503
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Birchwood Capital Partners LLC",
+        "ein": "99-8746753"
+      },
+      "shareholder": {
+        "name": "John Ferguson",
+        "ssn": "933-78-5415",
+        "ownership_pct": 0.5066,
+        "shares_held": 507,
+        "address": "7649 Tracy Landing, West Amyfort, TX 32790"
+      },
+      "box_1_ordinary_business_income_loss": 877027.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6454.08,
+      "box_5a_ordinary_dividends": 1800.96,
+      "box_5b_qualified_dividends": 1620.87,
+      "box_8a_net_long_term_capital_gain": 192.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 47707.03,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3294.42
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 58234.12
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 877027.95,
+          "w2_wages": 595135.19,
+          "uba_of_qualified_property": 952216.3
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Birchwood Capital Partners LLC",
+        "ein": "99-8746753"
+      },
+      "shareholder": {
+        "name": "Sherry Giles",
+        "ssn": "923-66-8198",
+        "ownership_pct": 0.4934,
+        "shares_held": 493,
+        "address": "5409 Mckenzie Shore Apt. 348, Parkerstad, MH 90317"
+      },
+      "box_1_ordinary_business_income_loss": 854176.05,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6285.92,
+      "box_5a_ordinary_dividends": 1754.04,
+      "box_5b_qualified_dividends": 1578.63,
+      "box_8a_net_long_term_capital_gain": 187.49,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 46463.97,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3208.58
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 146012.73
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 854176.05,
+          "w2_wages": 579628.31,
+          "uba_of_qualified_property": 927405.3
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0085",
+    "source": "synthetic"
+  }
+}

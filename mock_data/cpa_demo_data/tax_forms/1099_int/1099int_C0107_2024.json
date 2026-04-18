@@ -1,0 +1,119 @@
+{
+  "client_id": "C0107",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "943-76-6128",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1_interest_income": 2716.34,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "943-76-6128",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1_interest_income": 4745.45,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "943-76-6128",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1_interest_income": 499.73,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 275.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 520.45,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "943-76-6128",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1_interest_income": 3737.83,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-07",
+  "corporation": {
+    "name": "Parkside Residential LLC",
+    "ein": "99-5107245",
+    "address": "33872 White Mountain",
+    "city": "North Richardmouth",
+    "state": "SD",
+    "zip": "33243",
+    "date_incorporated": "2022-12-11",
+    "s_election_effective": "2022-09-27",
+    "business_activity_code": "238210",
+    "total_assets": 3926243,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 7158764,
+    "returns_and_allowances": 143175,
+    "cost_of_goods_sold": 3424692,
+    "gross_profit": 3734072
+  },
+  "deductions": {
+    "compensation_of_officers": 856173,
+    "salaries_and_wages": 1426955,
+    "repairs_and_maintenance": 171234,
+    "rents": 456625,
+    "taxes_and_licenses": 228312,
+    "interest": 114156,
+    "depreciation": 285391,
+    "advertising": 171234,
+    "other_deductions": 1997737
+  },
+  "ordinary_business_income": 1450943,
+  "separately_stated_items": {
+    "interest_income": 599,
+    "dividends": 529,
+    "net_long_term_capital_gain": 32220,
+    "section_179_deduction": 18346,
+    "charitable_contributions": 6306
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Parkside Residential LLC",
+        "ein": "99-5107245"
+      },
+      "shareholder": {
+        "name": "Brian Valdez",
+        "ssn": "953-41-4372",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "2944 Smith Creek Apt. 927, Lindseyview, WY 92352"
+      },
+      "box_1_ordinary_business_income_loss": 1450943.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 599.0,
+      "box_5a_ordinary_dividends": 529.0,
+      "box_5b_qualified_dividends": 476.1,
+      "box_8a_net_long_term_capital_gain": 32220.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 18346.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6306.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 45362.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1450943.0,
+          "w2_wages": 1426955.25,
+          "uba_of_qualified_property": 2283128.4
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0004",
+    "source": "synthetic"
+  }
+}

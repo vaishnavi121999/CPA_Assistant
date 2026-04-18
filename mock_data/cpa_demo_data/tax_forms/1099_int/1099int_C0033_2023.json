@@ -1,0 +1,35 @@
+{
+  "client_id": "C0033",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Julie Thompson",
+        "tin": "916-95-4568",
+        "address": "60607 Michelle Ports Suite 966",
+        "city": "New Angelica",
+        "state": "MS",
+        "zip": "38448"
+      },
+      "box_1_interest_income": 5398.08,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 552.2,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    }
+  ]
+}

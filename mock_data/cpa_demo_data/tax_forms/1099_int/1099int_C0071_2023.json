@@ -1,0 +1,91 @@
+{
+  "client_id": "C0071",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "James Cruz",
+        "tin": "99-9087731",
+        "address": "772 Ariana Underpass Apt. 404",
+        "city": "Ortizfort",
+        "state": "OH",
+        "zip": "29971"
+      },
+      "box_1_interest_income": 5811.51,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0071"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "James Cruz",
+        "tin": "99-9087731",
+        "address": "772 Ariana Underpass Apt. 404",
+        "city": "Ortizfort",
+        "state": "OH",
+        "zip": "29971"
+      },
+      "box_1_interest_income": 3137.25,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0071"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "James Cruz",
+        "tin": "99-9087731",
+        "address": "772 Ariana Underpass Apt. 404",
+        "city": "Ortizfort",
+        "state": "OH",
+        "zip": "29971"
+      },
+      "box_1_interest_income": 6475.83,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 243.74,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0071"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "315535-34",
+  "employer": {
+    "name": "Heritage Manufacturing Co",
+    "ein": "99-2425760",
+    "address": "965 Newman Circle",
+    "city": "East Lisashire",
+    "state": "MH",
+    "zip": "99458"
+  },
+  "employee": {
+    "name": "Karen Miller",
+    "ssn": "962-99-9849",
+    "address": "5787 Durham Parkway",
+    "city": "Lake Virginia",
+    "state": "SD",
+    "zip": "42654"
+  },
+  "box_1_wages_tips_other_comp": 291346,
+  "box_2_federal_income_tax_withheld": 45595.57,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 291346,
+  "box_6_medicare_tax_withheld": 4224.52,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 9147
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2356
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 43701.9
+    }
+  ],
+  "box_15_state": "SD",
+  "box_15_state_employer_id": "45603234",
+  "box_16_state_wages": 291346,
+  "box_17_state_income_tax": 24293.94,
+  "_meta": {
+    "client_id": "C0084",
+    "source": "synthetic"
+  }
+}

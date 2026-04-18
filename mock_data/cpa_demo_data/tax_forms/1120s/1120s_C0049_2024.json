@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-22",
+  "corporation": {
+    "name": "Jade Valley Exploration LLC",
+    "ein": "99-4840714",
+    "address": "887 Wells Brook Suite 516",
+    "city": "Franciscoport",
+    "state": "RI",
+    "zip": "77008",
+    "date_incorporated": "2012-02-12",
+    "s_election_effective": "2017-12-26",
+    "business_activity_code": "541990",
+    "total_assets": 8279155,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 4986351,
+    "returns_and_allowances": 99727,
+    "cost_of_goods_sold": 2252797,
+    "gross_profit": 2733554
+  },
+  "deductions": {
+    "compensation_of_officers": 563199,
+    "salaries_and_wages": 938665,
+    "repairs_and_maintenance": 112639,
+    "rents": 300373,
+    "taxes_and_licenses": 150186,
+    "interest": 75093,
+    "depreciation": 187733,
+    "advertising": 112639,
+    "other_deductions": 1314132
+  },
+  "ordinary_business_income": 1231688,
+  "separately_stated_items": {
+    "interest_income": 8505,
+    "dividends": 2479,
+    "net_long_term_capital_gain": 45087,
+    "section_179_deduction": 78139,
+    "charitable_contributions": 5652
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Jade Valley Exploration LLC",
+        "ein": "99-4840714"
+      },
+      "shareholder": {
+        "name": "Zachary Murphy",
+        "ssn": "928-58-7997",
+        "ownership_pct": 0.2567,
+        "shares_held": 257,
+        "address": "0455 Madden Well Apt. 376, Robertschester, VA 54790"
+      },
+      "box_1_ordinary_business_income_loss": 316174.31,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2183.23,
+      "box_5a_ordinary_dividends": 636.36,
+      "box_5b_qualified_dividends": 572.72,
+      "box_8a_net_long_term_capital_gain": 11573.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 20058.28,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1450.87
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 123838.58
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 316174.31,
+          "w2_wages": 240955.5,
+          "uba_of_qualified_property": 385528.8
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Jade Valley Exploration LLC",
+        "ein": "99-4840714"
+      },
+      "shareholder": {
+        "name": "Kevin Miller",
+        "ssn": "996-31-1922",
+        "ownership_pct": 0.3025,
+        "shares_held": 302,
+        "address": "7851 Davis Lodge, Robertside, NH 93594"
+      },
+      "box_1_ordinary_business_income_loss": 372585.62,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2572.76,
+      "box_5a_ordinary_dividends": 749.9,
+      "box_5b_qualified_dividends": 674.91,
+      "box_8a_net_long_term_capital_gain": 13638.82,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 23637.05,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1709.73
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 83914.85
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 372585.62,
+          "w2_wages": 283946.39,
+          "uba_of_qualified_property": 454314.22
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Jade Valley Exploration LLC",
+        "ein": "99-4840714"
+      },
+      "shareholder": {
+        "name": "Suzanne Gonzalez",
+        "ssn": "922-55-8763",
+        "ownership_pct": 0.4408,
+        "shares_held": 441,
+        "address": "8704 Snyder Streets Suite 300, West Kevin, SC 83936"
+      },
+      "box_1_ordinary_business_income_loss": 542928.07,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3749.0,
+      "box_5a_ordinary_dividends": 1092.74,
+      "box_5b_qualified_dividends": 983.47,
+      "box_8a_net_long_term_capital_gain": 19874.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 34443.67,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2491.4
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 225356.91
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 542928.07,
+          "w2_wages": 413763.86,
+          "uba_of_qualified_property": 662022.18
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0049",
+    "source": "synthetic"
+  }
+}

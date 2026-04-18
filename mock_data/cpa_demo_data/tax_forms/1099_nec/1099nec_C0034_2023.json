@@ -1,0 +1,153 @@
+{
+  "client_id": "C0034",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "934-12-7189",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "15175",
+      "box_1_nonemployee_compensation": 21179.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 21179.65,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "934-12-7189",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "83272",
+      "box_1_nonemployee_compensation": 56970.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 56970.14,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "934-12-7189",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "74237",
+      "box_1_nonemployee_compensation": 44104.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 44104.63,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "934-12-7189",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "81253",
+      "box_1_nonemployee_compensation": 45986.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 45986.09,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "934-12-7189",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "71393",
+      "box_1_nonemployee_compensation": 26908.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 26908.95,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 195149.46
+}

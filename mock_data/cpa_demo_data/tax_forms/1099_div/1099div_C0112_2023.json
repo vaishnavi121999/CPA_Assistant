@@ -1,0 +1,97 @@
+{
+  "client_id": "C0112",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "977-20-5762",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 8866.4,
+      "box_1b_qualified_dividends": 7500.01,
+      "box_2a_total_capital_gain_distribution": 48.81,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 443.32,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "977-20-5762",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 12675.07,
+      "box_1b_qualified_dividends": 6595.68,
+      "box_2a_total_capital_gain_distribution": 1248.75,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 633.75,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "977-20-5762",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 11408.84,
+      "box_1b_qualified_dividends": 8014.44,
+      "box_2a_total_capital_gain_distribution": 2423.5,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 570.44,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    }
+  ]
+}

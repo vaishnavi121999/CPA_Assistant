@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "467506-42",
+  "employer": {
+    "name": "Northfield Media Holdings Inc",
+    "ein": "99-2927455",
+    "address": "731 Donald Crossing Suite 565",
+    "city": "Jenniferberg",
+    "state": "NV",
+    "zip": "18828"
+  },
+  "employee": {
+    "name": "Alan Santos",
+    "ssn": "923-10-1788",
+    "address": "731 Donald Crossing Suite 565",
+    "city": "Jenniferberg",
+    "state": "NV",
+    "zip": "18828"
+  },
+  "box_1_wages_tips_other_comp": 163014,
+  "box_2_federal_income_tax_withheld": 30102.65,
+  "box_3_social_security_wages": 163014,
+  "box_4_social_security_tax_withheld": 10106.87,
+  "box_5_medicare_wages_tips": 163014,
+  "box_6_medicare_tax_withheld": 2363.7,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12176
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NV",
+  "box_15_state_employer_id": "61799600",
+  "box_16_state_wages": 163014,
+  "box_17_state_income_tax": 7484.42,
+  "_meta": {
+    "client_id": "C0076",
+    "source": "synthetic"
+  }
+}

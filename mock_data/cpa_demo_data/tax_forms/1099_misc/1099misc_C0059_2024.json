@@ -1,0 +1,65 @@
+{
+  "client_id": "C0059",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 2489.69,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Emily Robinson",
+        "tin": "996-48-8122",
+        "address": "17393 Herman Plaza",
+        "city": "Kevintown",
+        "state": "IL",
+        "zip": "42655"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0059"
+      }
+    }
+  ]
+}

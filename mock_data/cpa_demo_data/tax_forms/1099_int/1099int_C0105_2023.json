@@ -1,0 +1,63 @@
+{
+  "client_id": "C0105",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Frank Taylor",
+        "tin": "99-9290445",
+        "address": "63735 Katherine Cape",
+        "city": "Rodriguezborough",
+        "state": "VT",
+        "zip": "83501"
+      },
+      "box_1_interest_income": 8044.14,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Frank Taylor",
+        "tin": "99-9290445",
+        "address": "63735 Katherine Cape",
+        "city": "Rodriguezborough",
+        "state": "VT",
+        "zip": "83501"
+      },
+      "box_1_interest_income": 3278.52,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 431.13,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    }
+  ]
+}

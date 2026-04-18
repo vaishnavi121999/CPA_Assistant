@@ -1,0 +1,211 @@
+{
+  "client_id": "C0114",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "45107",
+      "box_1_nonemployee_compensation": 44930.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 44930.57,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "25327",
+      "box_1_nonemployee_compensation": 71297.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 71297.54,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "94696",
+      "box_1_nonemployee_compensation": 50381.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 50381.69,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "67177",
+      "box_1_nonemployee_compensation": 36693.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 36693.54,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "35192",
+      "box_1_nonemployee_compensation": 14164.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 14164.67,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "40422",
+      "box_1_nonemployee_compensation": 28492.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 28492.02,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Michele Taylor",
+        "tin": "977-12-7914",
+        "address": "108 Lisa Prairie",
+        "city": "West Jessica",
+        "state": "ND",
+        "zip": "53602"
+      },
+      "account_number": "99780",
+      "box_1_nonemployee_compensation": 18746.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 18746.63,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 264706.66
+}

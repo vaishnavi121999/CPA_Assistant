@@ -1,0 +1,124 @@
+{
+  "client_id": "C0053",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-9963616",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "34560",
+      "box_1_nonemployee_compensation": 49046.59,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 49046.59,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-9963616",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "50407",
+      "box_1_nonemployee_compensation": 10672.3,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 10672.3,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-9963616",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "45585",
+      "box_1_nonemployee_compensation": 57222.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 57222.44,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-9963616",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "41148",
+      "box_1_nonemployee_compensation": 8313.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 8313.63,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 125254.96
+}

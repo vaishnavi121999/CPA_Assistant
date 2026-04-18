@@ -1,0 +1,153 @@
+{
+  "client_id": "C0119",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-2429986",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "64396",
+      "box_1_nonemployee_compensation": 57643.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 57643.18,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-2429986",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "42171",
+      "box_1_nonemployee_compensation": 50911.07,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 50911.07,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-2429986",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "79422",
+      "box_1_nonemployee_compensation": 60626.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 60626.69,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-2429986",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "28087",
+      "box_1_nonemployee_compensation": 63296.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 63296.44,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-2429986",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "63648",
+      "box_1_nonemployee_compensation": 33952.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 33952.64,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 266430.02
+}

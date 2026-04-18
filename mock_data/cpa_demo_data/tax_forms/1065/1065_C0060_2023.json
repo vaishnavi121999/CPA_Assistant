@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-27",
+  "partnership": {
+    "name": "Ironside Welding Services Inc",
+    "ein": "99-5283671",
+    "address": "69378 Scott View Suite 772",
+    "city": "Phillipsborough",
+    "state": "OR",
+    "zip": "96546",
+    "date_business_started": "2003-03-24",
+    "business_activity_code": "722410",
+    "total_assets": 1263142,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 1491709,
+    "returns_and_allowances": 22375,
+    "cost_of_goods_sold": 659034,
+    "gross_profit": 832675
+  },
+  "deductions": {
+    "salaries_and_wages": 263613,
+    "guaranteed_payments_to_partners": 85862,
+    "repairs_and_maintenance": 35947,
+    "rent": 107841,
+    "taxes_and_licenses": 47929,
+    "interest": 29956,
+    "depreciation": 59912,
+    "other_deductions": 479297
+  },
+  "ordinary_business_income": 293465,
+  "separately_stated_items": {
+    "interest_income": 8686,
+    "dividends": 4192,
+    "net_long_term_capital_gain": 9984,
+    "net_rental_real_estate_income": 11956,
+    "section_179_deduction": 3761,
+    "charitable_contributions": 14722
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Allen Tran",
+        "tin": "936-60-2649",
+        "partner_type": "individual",
+        "address": "0730 Heather Mountain, East Timothy, WI 43953",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0482,
+        "loss_sharing_pct": 0.0482,
+        "capital_ownership_pct": 0.0482
+      },
+      "box_1_ordinary_business_income_loss": 14145.01,
+      "box_2_net_rental_real_estate_income_loss": 576.28,
+      "box_4_guaranteed_payments_for_services": 85862,
+      "box_5_interest_income": 418.67,
+      "box_6a_ordinary_dividends": 202.05,
+      "box_6b_qualified_dividends": 181.85,
+      "box_9a_net_long_term_capital_gain_loss": 481.23,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 181.28,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 709.6
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 18283.56
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 9390
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 14145.01,
+          "w2_wages": 12706.18
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 82647,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 14145.01,
+        "withdrawals_and_distributions": -9390,
+        "ending_capital": 87402
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Bennett, Ross and Mckenzie",
+        "tin": "962-19-8971",
+        "partner_type": "individual",
+        "address": "0150 Douglas Mill, Lake Brenda, WV 47675",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0558,
+        "loss_sharing_pct": 0.0558,
+        "capital_ownership_pct": 0.0558
+      },
+      "box_1_ordinary_business_income_loss": 16375.35,
+      "box_2_net_rental_real_estate_income_loss": 667.14,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 484.68,
+      "box_6a_ordinary_dividends": 233.91,
+      "box_6b_qualified_dividends": 210.52,
+      "box_9a_net_long_term_capital_gain_loss": 557.11,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 209.86,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 821.49
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 16375.35
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 8855
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 16375.35,
+          "w2_wages": 14709.64
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 76364,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 16375.35,
+        "withdrawals_and_distributions": -8855,
+        "ending_capital": 83884
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Allen Gonzalez",
+        "tin": "997-63-7148",
+        "partner_type": "individual",
+        "address": "42583 James Fall, Reneetown, MP 89296",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1031,
+        "loss_sharing_pct": 0.1031,
+        "capital_ownership_pct": 0.1031
+      },
+      "box_1_ordinary_business_income_loss": 30256.24,
+      "box_2_net_rental_real_estate_income_loss": 1232.66,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 895.53,
+      "box_6a_ordinary_dividends": 432.2,
+      "box_6b_qualified_dividends": 388.98,
+      "box_9a_net_long_term_capital_gain_loss": 1029.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 387.76,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1517.84
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 30256.24
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 17419
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 30256.24,
+          "w2_wages": 27178.57
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 58218,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 30256.24,
+        "withdrawals_and_distributions": -17419,
+        "ending_capital": 71055
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Matthew Dyer",
+        "tin": "967-30-3945",
+        "partner_type": "individual",
+        "address": "47355 Shelley Union Suite 112, Port Jake, ND 50071",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0711,
+        "loss_sharing_pct": 0.0711,
+        "capital_ownership_pct": 0.0711
+      },
+      "box_1_ordinary_business_income_loss": 20865.36,
+      "box_2_net_rental_real_estate_income_loss": 850.07,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 617.57,
+      "box_6a_ordinary_dividends": 298.05,
+      "box_6b_qualified_dividends": 268.25,
+      "box_9a_net_long_term_capital_gain_loss": 709.86,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 267.41,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1046.73
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 20865.36
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 14699
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 20865.36,
+          "w2_wages": 18742.93
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 164308,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 20865.36,
+        "withdrawals_and_distributions": -14699,
+        "ending_capital": 170474
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Emily Jordan",
+        "tin": "932-94-1515",
+        "partner_type": "individual",
+        "address": "99384 Mark Center, Moniquehaven, OR 64593",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0304,
+        "loss_sharing_pct": 0.0304,
+        "capital_ownership_pct": 0.0304
+      },
+      "box_1_ordinary_business_income_loss": 8921.34,
+      "box_2_net_rental_real_estate_income_loss": 363.46,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 264.05,
+      "box_6a_ordinary_dividends": 127.44,
+      "box_6b_qualified_dividends": 114.69,
+      "box_9a_net_long_term_capital_gain_loss": 303.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 114.33,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 447.55
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 8921.34
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 4460
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 8921.34,
+          "w2_wages": 8013.86
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 238622,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 8921.34,
+        "withdrawals_and_distributions": -4460,
+        "ending_capital": 243083
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Acosta Group",
+        "tin": "954-71-9953",
+        "partner_type": "individual",
+        "address": "86857 White Station, Aliciafort, VT 65354",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3323,
+        "loss_sharing_pct": 0.3323,
+        "capital_ownership_pct": 0.3323
+      },
+      "box_1_ordinary_business_income_loss": 97518.42,
+      "box_2_net_rental_real_estate_income_loss": 3972.98,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2886.36,
+      "box_6a_ordinary_dividends": 1393.0,
+      "box_6b_qualified_dividends": 1253.7,
+      "box_9a_net_long_term_capital_gain_loss": 3317.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1249.78,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4892.12
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 97518.42
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 38903
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 97518.42,
+          "w2_wages": 87598.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 111216,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 97518.42,
+        "withdrawals_and_distributions": -38903,
+        "ending_capital": 169831
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Ironside Welding Services Inc",
+        "ein": "99-5283671"
+      },
+      "partner": {
+        "name": "Kevin Little",
+        "tin": "942-25-4159",
+        "partner_type": "individual",
+        "address": "33736 Kevin Lane, Port Neil, OH 11610",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3591,
+        "loss_sharing_pct": 0.3591,
+        "capital_ownership_pct": 0.3591
+      },
+      "box_1_ordinary_business_income_loss": 105383.28,
+      "box_2_net_rental_real_estate_income_loss": 4293.4,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3119.14,
+      "box_6a_ordinary_dividends": 1505.35,
+      "box_6b_qualified_dividends": 1354.81,
+      "box_9a_net_long_term_capital_gain_loss": 3585.25,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1350.58,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 5286.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 105383.28
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 46425
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 105383.28,
+          "w2_wages": 94663.67
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 453566,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 105383.28,
+        "withdrawals_and_distributions": -46425,
+        "ending_capital": 512524
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0060",
+    "source": "synthetic"
+  }
+}

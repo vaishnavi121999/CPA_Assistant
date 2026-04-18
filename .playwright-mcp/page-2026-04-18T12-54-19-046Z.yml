@@ -1,0 +1,38 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]: CPA Assistant
+    - link "Intake" [ref=e4] [cursor=pointer]:
+      - /url: /intake
+    - link "Dependencies" [ref=e5] [cursor=pointer]:
+      - /url: /dependencies
+    - link "Reports" [ref=e6] [cursor=pointer]:
+      - /url: /reports
+  - main [ref=e7]:
+    - heading "CPA Assistant" [level=1] [ref=e8]
+    - paragraph [ref=e9]: Sign in to your account
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Email
+        - textbox "Email" [ref=e13]:
+          - /placeholder: partner@johnsonsmithcpas.com
+          - text: partner@johnsonsmithcpas.com
+      - generic [ref=e14]:
+        - generic [ref=e15]: Password
+        - textbox "Password" [ref=e16]:
+          - /placeholder: Partner123!
+          - text: Partner123!
+      - button "Sign in" [ref=e17] [cursor=pointer]
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: "Sample credentials:"
+      - list [ref=e20]:
+        - listitem [ref=e21]: partner@johnsonsmithcpas.com / Partner123!
+        - listitem [ref=e22]: senior@johnsonsmithcpas.com / Senior123!
+        - listitem [ref=e23]: staff@johnsonsmithcpas.com / Staff123!
+  - status [ref=e25]:
+    - generic [ref=e26]:
+      - img [ref=e28]
+      - generic [ref=e30]:
+        - text: Static route
+        - button "Hide static indicator" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+  - alert [ref=e24]

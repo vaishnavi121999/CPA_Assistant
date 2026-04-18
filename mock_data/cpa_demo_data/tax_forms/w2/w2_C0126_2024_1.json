@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "861949-41",
+  "employer": {
+    "name": "Sterling & Main Capital LLC",
+    "ein": "99-8017921",
+    "address": "161 Hawkins Cliffs",
+    "city": "Amandafurt",
+    "state": "OR",
+    "zip": "54691"
+  },
+  "employee": {
+    "name": "Nancy Kennedy",
+    "ssn": "971-54-7305",
+    "address": "906 Hannah Circle Apt. 471",
+    "city": "Kristenport",
+    "state": "DC",
+    "zip": "59464"
+  },
+  "box_1_wages_tips_other_comp": 256078,
+  "box_2_federal_income_tax_withheld": 49246.44,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 256078,
+  "box_6_medicare_tax_withheld": 3713.13,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 7120
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 38411.7
+    }
+  ],
+  "box_15_state": "DC",
+  "box_15_state_employer_id": "29952062",
+  "box_16_state_wages": 256078,
+  "box_17_state_income_tax": 18446.53,
+  "_meta": {
+    "client_id": "C0126",
+    "source": "synthetic"
+  }
+}

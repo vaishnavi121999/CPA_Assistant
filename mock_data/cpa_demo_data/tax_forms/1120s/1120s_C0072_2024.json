@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-14",
+  "corporation": {
+    "name": "Lakeview Marina Partners",
+    "ein": "99-3488628",
+    "address": "4517 Kimberly Freeway",
+    "city": "West Nancy",
+    "state": "MP",
+    "zip": "28010",
+    "date_incorporated": "2009-11-18",
+    "s_election_effective": "2016-01-10",
+    "business_activity_code": "541511",
+    "total_assets": 2788888,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 6540277,
+    "returns_and_allowances": 130805,
+    "cost_of_goods_sold": 3243596,
+    "gross_profit": 3296681
+  },
+  "deductions": {
+    "compensation_of_officers": 810899,
+    "salaries_and_wages": 1351498,
+    "repairs_and_maintenance": 162179,
+    "rents": 432479,
+    "taxes_and_licenses": 216239,
+    "interest": 108119,
+    "depreciation": 270299,
+    "advertising": 162179,
+    "other_deductions": 1892097
+  },
+  "ordinary_business_income": 1134283,
+  "separately_stated_items": {
+    "interest_income": 1885,
+    "dividends": 6090,
+    "net_long_term_capital_gain": 18733,
+    "section_179_deduction": 72634,
+    "charitable_contributions": 16149
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Lakeview Marina Partners",
+        "ein": "99-3488628"
+      },
+      "shareholder": {
+        "name": "Veronica Garcia",
+        "ssn": "933-66-6799",
+        "ownership_pct": 0.1593,
+        "shares_held": 159,
+        "address": "064 Garza Lane, Katieport, MD 08551"
+      },
+      "box_1_ordinary_business_income_loss": 180691.28,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 300.28,
+      "box_5a_ordinary_dividends": 970.14,
+      "box_5b_qualified_dividends": 873.12,
+      "box_8a_net_long_term_capital_gain": 2984.17,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 11570.6,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2572.54
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 87636.74
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 180691.28,
+          "w2_wages": 215293.71,
+          "uba_of_qualified_property": 344469.94
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Lakeview Marina Partners",
+        "ein": "99-3488628"
+      },
+      "shareholder": {
+        "name": "Andrew Hood",
+        "ssn": "969-74-5699",
+        "ownership_pct": 0.389,
+        "shares_held": 389,
+        "address": "905 Davis Key Suite 650, East Jimmy, ME 78165"
+      },
+      "box_1_ordinary_business_income_loss": 441236.09,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 733.26,
+      "box_5a_ordinary_dividends": 2369.01,
+      "box_5b_qualified_dividends": 2132.11,
+      "box_8a_net_long_term_capital_gain": 7287.14,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 28254.63,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6281.96
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 2831.33
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 441236.09,
+          "w2_wages": 525732.92,
+          "uba_of_qualified_property": 841172.67
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Lakeview Marina Partners",
+        "ein": "99-3488628"
+      },
+      "shareholder": {
+        "name": "Michael Melton",
+        "ssn": "945-64-9529",
+        "ownership_pct": 0.4517,
+        "shares_held": 452,
+        "address": "2085 Steven Way, Bradleychester, KY 03175"
+      },
+      "box_1_ordinary_business_income_loss": 512355.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 851.45,
+      "box_5a_ordinary_dividends": 2750.85,
+      "box_5b_qualified_dividends": 2475.77,
+      "box_8a_net_long_term_capital_gain": 8461.7,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32808.78,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7294.5
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 291549.83
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 512355.63,
+          "w2_wages": 610471.87,
+          "uba_of_qualified_property": 976755.0
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0072",
+    "source": "synthetic"
+  }
+}

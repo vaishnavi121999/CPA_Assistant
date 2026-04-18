@@ -1,0 +1,119 @@
+{
+  "client_id": "C0095",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "982-96-9037",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1_interest_income": 4801.06,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 66.88,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "982-96-9037",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1_interest_income": 8253.86,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "982-96-9037",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1_interest_income": 2758.08,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 54.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "982-96-9037",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1_interest_income": 6890.73,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    }
+  ]
+}

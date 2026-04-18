@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "552825-33",
+  "employer": {
+    "name": "Beacon Hill Legal Services PC",
+    "ein": "99-7377459",
+    "address": "10518 Joshua Oval",
+    "city": "North Chad",
+    "state": "IN",
+    "zip": "28581"
+  },
+  "employee": {
+    "name": "Matthew Chapman",
+    "ssn": "997-84-7227",
+    "address": "10518 Joshua Oval",
+    "city": "North Chad",
+    "state": "IN",
+    "zip": "28581"
+  },
+  "box_1_wages_tips_other_comp": 146651,
+  "box_2_federal_income_tax_withheld": 32021.95,
+  "box_3_social_security_wages": 146651,
+  "box_4_social_security_tax_withheld": 9092.36,
+  "box_5_medicare_wages_tips": 146651,
+  "box_6_medicare_tax_withheld": 2126.44,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 11475
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2537
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "IN",
+  "box_15_state_employer_id": "21501669",
+  "box_16_state_wages": 146651,
+  "box_17_state_income_tax": 8363.95,
+  "_meta": {
+    "client_id": "C0003",
+    "source": "synthetic"
+  }
+}

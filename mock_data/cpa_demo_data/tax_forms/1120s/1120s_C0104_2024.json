@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-26",
+  "corporation": {
+    "name": "Four Paws Animal Hospital LLC",
+    "ein": "99-3684131",
+    "address": "99488 Diamond Motorway",
+    "city": "North Richardton",
+    "state": "NM",
+    "zip": "45177",
+    "date_incorporated": "2020-04-14",
+    "s_election_effective": "2019-12-02",
+    "business_activity_code": "541990",
+    "total_assets": 2985367,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 11180755,
+    "returns_and_allowances": 223615,
+    "cost_of_goods_sold": 5954050,
+    "gross_profit": 5226705
+  },
+  "deductions": {
+    "compensation_of_officers": 1488512,
+    "salaries_and_wages": 2480854,
+    "repairs_and_maintenance": 297702,
+    "rents": 793873,
+    "taxes_and_licenses": 396936,
+    "interest": 198468,
+    "depreciation": 496170,
+    "advertising": 297702,
+    "other_deductions": 3473195
+  },
+  "ordinary_business_income": 1257338,
+  "separately_stated_items": {
+    "interest_income": 5355,
+    "dividends": 5802,
+    "net_long_term_capital_gain": 17597,
+    "section_179_deduction": 72371,
+    "charitable_contributions": 3902
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Four Paws Animal Hospital LLC",
+        "ein": "99-3684131"
+      },
+      "shareholder": {
+        "name": "Vernon Stewart",
+        "ssn": "919-31-8172",
+        "ownership_pct": 0.2036,
+        "shares_held": 204,
+        "address": "8777 Meghan Way Apt. 151, Port Justin, MP 22559"
+      },
+      "box_1_ordinary_business_income_loss": 255994.02,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1090.28,
+      "box_5a_ordinary_dividends": 1181.29,
+      "box_5b_qualified_dividends": 1063.16,
+      "box_8a_net_long_term_capital_gain": 3582.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 14734.74,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 794.45
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 26281.74
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 255994.02,
+          "w2_wages": 505101.93,
+          "uba_of_qualified_property": 808163.08
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Four Paws Animal Hospital LLC",
+        "ein": "99-3684131"
+      },
+      "shareholder": {
+        "name": "Samantha Elliott",
+        "ssn": "975-59-7393",
+        "ownership_pct": 0.3507,
+        "shares_held": 351,
+        "address": "089 Robert Club, Port Tyler, CT 43578"
+      },
+      "box_1_ordinary_business_income_loss": 440948.44,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1878.0,
+      "box_5a_ordinary_dividends": 2034.76,
+      "box_5b_qualified_dividends": 1831.29,
+      "box_8a_net_long_term_capital_gain": 6171.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 25380.51,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1368.43
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 12067.65
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 440948.44,
+          "w2_wages": 870035.59,
+          "uba_of_qualified_property": 1392056.94
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Four Paws Animal Hospital LLC",
+        "ein": "99-3684131"
+      },
+      "shareholder": {
+        "name": "Michael Becker",
+        "ssn": "961-87-5448",
+        "ownership_pct": 0.4457,
+        "shares_held": 446,
+        "address": "9152 Christopher Village Suite 749, West Taramouth, MD 96386"
+      },
+      "box_1_ordinary_business_income_loss": 560395.55,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2386.72,
+      "box_5a_ordinary_dividends": 2585.95,
+      "box_5b_qualified_dividends": 2327.36,
+      "box_8a_net_long_term_capital_gain": 7842.98,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32255.75,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1739.12
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 80097.37
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 560395.55,
+          "w2_wages": 1105716.74,
+          "uba_of_qualified_property": 1769146.78
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0104",
+    "source": "synthetic"
+  }
+}

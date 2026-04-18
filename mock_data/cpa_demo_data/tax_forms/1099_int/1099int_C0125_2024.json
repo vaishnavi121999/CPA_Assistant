@@ -1,0 +1,35 @@
+{
+  "client_id": "C0125",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "928-85-7910",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 7562.53,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 982.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-11",
+  "partnership": {
+    "name": "Vintage Vault Holdings",
+    "ein": "99-9517485",
+    "address": "2045 Rachel Fords",
+    "city": "Port Mikeside",
+    "state": "FL",
+    "zip": "89900",
+    "date_business_started": "2014-05-30",
+    "business_activity_code": "236220",
+    "total_assets": 3038890,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 5961332,
+    "returns_and_allowances": 89419,
+    "cost_of_goods_sold": 2637938,
+    "gross_profit": 3323394
+  },
+  "deductions": {
+    "salaries_and_wages": 1055175,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 143887,
+    "rent": 431662,
+    "taxes_and_licenses": 191850,
+    "interest": 119906,
+    "depreciation": 239812,
+    "other_deductions": 1918500
+  },
+  "ordinary_business_income": 1165080,
+  "separately_stated_items": {
+    "interest_income": 1270,
+    "dividends": 1735,
+    "net_long_term_capital_gain": 39132,
+    "net_rental_real_estate_income": 29808,
+    "section_179_deduction": 40516,
+    "charitable_contributions": 3075
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Vintage Vault Holdings",
+        "ein": "99-9517485"
+      },
+      "partner": {
+        "name": "Sierra Vazquez",
+        "tin": "957-92-7950",
+        "partner_type": "individual",
+        "address": "3270 Amy Cliff Apt. 679, Arielmouth, WY 49955",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3928,
+        "loss_sharing_pct": 0.3928,
+        "capital_ownership_pct": 0.3928
+      },
+      "box_1_ordinary_business_income_loss": 457643.42,
+      "box_2_net_rental_real_estate_income_loss": 11708.58,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 498.86,
+      "box_6a_ordinary_dividends": 681.51,
+      "box_6b_qualified_dividends": 613.36,
+      "box_9a_net_long_term_capital_gain_loss": 15371.05,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15914.68,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1207.86
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 457643.42
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 192286
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 457643.42,
+          "w2_wages": 414472.91
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 344699,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 457643.42,
+        "withdrawals_and_distributions": -192286,
+        "ending_capital": 610056
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Vintage Vault Holdings",
+        "ein": "99-9517485"
+      },
+      "partner": {
+        "name": "Nathan Obrien",
+        "tin": "923-19-6942",
+        "partner_type": "individual",
+        "address": "777 Michelle Islands, Port Colleenchester, MS 31017",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.5063,
+        "loss_sharing_pct": 0.5063,
+        "capital_ownership_pct": 0.5063
+      },
+      "box_1_ordinary_business_income_loss": 589880.0,
+      "box_2_net_rental_real_estate_income_loss": 15091.79,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 643.0,
+      "box_6a_ordinary_dividends": 878.43,
+      "box_6b_qualified_dividends": 790.59,
+      "box_9a_net_long_term_capital_gain_loss": 19812.53,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 20513.25,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1556.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 589880.0
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 343545
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 589880.0,
+          "w2_wages": 534235.33
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 54585,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 589880.0,
+        "withdrawals_and_distributions": -343545,
+        "ending_capital": 300920
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Vintage Vault Holdings",
+        "ein": "99-9517485"
+      },
+      "partner": {
+        "name": "Morgan-Williams",
+        "tin": "952-13-4924",
+        "partner_type": "individual",
+        "address": "412 Ashley Underpass Suite 818, East Stephanieside, OK 99803",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1009,
+        "loss_sharing_pct": 0.1009,
+        "capital_ownership_pct": 0.1009
+      },
+      "box_1_ordinary_business_income_loss": 117556.57,
+      "box_2_net_rental_real_estate_income_loss": 3007.63,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 128.14,
+      "box_6a_ordinary_dividends": 175.06,
+      "box_6b_qualified_dividends": 157.56,
+      "box_9a_net_long_term_capital_gain_loss": 3948.42,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4088.06,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 310.27
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 117556.57
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 63704
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 117556.57,
+          "w2_wages": 106467.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 305561,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 117556.57,
+        "withdrawals_and_distributions": -63704,
+        "ending_capital": 359413
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0008",
+    "source": "synthetic"
+  }
+}

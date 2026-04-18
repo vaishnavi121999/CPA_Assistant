@@ -1,0 +1,211 @@
+{
+  "client_id": "C0145",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "70476",
+      "box_1_nonemployee_compensation": 60973.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 60973.27,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "51035",
+      "box_1_nonemployee_compensation": 63665.32,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 63665.32,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "64747",
+      "box_1_nonemployee_compensation": 35160.25,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 35160.25,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "83196",
+      "box_1_nonemployee_compensation": 35936.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 35936.44,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "85695",
+      "box_1_nonemployee_compensation": 30913.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 30913.96,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "11268",
+      "box_1_nonemployee_compensation": 25487.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 25487.4,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Vanessa Todd",
+        "tin": "970-39-9451",
+        "address": "573 Sullivan Canyon Suite 569",
+        "city": "South Michelle",
+        "state": "CA",
+        "zip": "97817"
+      },
+      "account_number": "56486",
+      "box_1_nonemployee_compensation": 65116.51,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 65116.51,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 317253.15
+}

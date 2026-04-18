@@ -1,0 +1,91 @@
+{
+  "client_id": "C0068",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-96-4193",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1_interest_income": 2697.13,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 10.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 822.5,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-96-4193",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1_interest_income": 928.02,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 566.59,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Brianna Mason",
+        "tin": "940-96-4193",
+        "address": "25457 Adriana Keys",
+        "city": "South Danchester",
+        "state": "MI",
+        "zip": "62912"
+      },
+      "box_1_interest_income": 337.65,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1188.28,
+      "_meta": {
+        "client_id": "C0068"
+      }
+    }
+  ]
+}

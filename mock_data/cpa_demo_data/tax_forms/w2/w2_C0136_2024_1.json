@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "244892-62",
+  "employer": {
+    "name": "Providence Capital Group",
+    "ein": "99-2990334",
+    "address": "38633 Ashley Fall",
+    "city": "Christianborough",
+    "state": "CA",
+    "zip": "73694"
+  },
+  "employee": {
+    "name": "Joseph Williams",
+    "ssn": "987-99-9393",
+    "address": "38633 Ashley Fall",
+    "city": "Christianborough",
+    "state": "CA",
+    "zip": "73694"
+  },
+  "box_1_wages_tips_other_comp": 179299,
+  "box_2_federal_income_tax_withheld": 42379.0,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 179299,
+  "box_6_medicare_tax_withheld": 2599.84,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18838
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "CA",
+  "box_15_state_employer_id": "50119441",
+  "box_16_state_wages": 179299,
+  "box_17_state_income_tax": 15819.46,
+  "_meta": {
+    "client_id": "C0136",
+    "source": "synthetic"
+  }
+}

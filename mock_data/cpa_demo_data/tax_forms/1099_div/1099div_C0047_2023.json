@@ -1,0 +1,157 @@
+{
+  "client_id": "C0047",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1a_total_ordinary_dividends": 6564.95,
+      "box_1b_qualified_dividends": 5967.87,
+      "box_2a_total_capital_gain_distribution": 2310.15,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 328.25,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1a_total_ordinary_dividends": 4898.94,
+      "box_1b_qualified_dividends": 3678.14,
+      "box_2a_total_capital_gain_distribution": 2845.8,
+      "box_3_nondividend_distributions": 158.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 244.95,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1a_total_ordinary_dividends": 11528.44,
+      "box_1b_qualified_dividends": 10330.17,
+      "box_2a_total_capital_gain_distribution": 1242.12,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 576.42,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1a_total_ordinary_dividends": 2448.96,
+      "box_1b_qualified_dividends": 1431.59,
+      "box_2a_total_capital_gain_distribution": 394.64,
+      "box_3_nondividend_distributions": 492.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 122.45,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1a_total_ordinary_dividends": 8592.24,
+      "box_1b_qualified_dividends": 5188.94,
+      "box_2a_total_capital_gain_distribution": 696.55,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 429.61,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    }
+  ]
+}

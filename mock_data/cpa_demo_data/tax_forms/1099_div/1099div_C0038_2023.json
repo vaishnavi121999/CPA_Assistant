@@ -1,0 +1,67 @@
+{
+  "client_id": "C0038",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Juan Reyes",
+        "tin": "99-8165129",
+        "address": "0758 Jennifer Path",
+        "city": "Burchborough",
+        "state": "NC",
+        "zip": "16842"
+      },
+      "box_1a_total_ordinary_dividends": 6143.05,
+      "box_1b_qualified_dividends": 4004.54,
+      "box_2a_total_capital_gain_distribution": 474.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 307.15,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0038"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Juan Reyes",
+        "tin": "99-8165129",
+        "address": "0758 Jennifer Path",
+        "city": "Burchborough",
+        "state": "NC",
+        "zip": "16842"
+      },
+      "box_1a_total_ordinary_dividends": 13556.78,
+      "box_1b_qualified_dividends": 10134.19,
+      "box_2a_total_capital_gain_distribution": 2990.55,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 677.84,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0038"
+      }
+    }
+  ]
+}

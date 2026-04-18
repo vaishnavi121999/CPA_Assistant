@@ -1,0 +1,37 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Monica Gallagher",
+        "tin": "959-75-3619",
+        "address": "8784 David Court",
+        "city": "West Angela",
+        "state": "OK",
+        "zip": "52130"
+      },
+      "box_1a_total_ordinary_dividends": 11527.86,
+      "box_1b_qualified_dividends": 5827.26,
+      "box_2a_total_capital_gain_distribution": 1492.88,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 576.39,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "356430-15",
+  "employer": {
+    "name": "Northwind Logistics Corp",
+    "ein": "99-7324856",
+    "address": "078 James Orchard Suite 521",
+    "city": "East Jenny",
+    "state": "NH",
+    "zip": "51302"
+  },
+  "employee": {
+    "name": "Monica Gallagher",
+    "ssn": "970-56-7274",
+    "address": "8784 David Court",
+    "city": "West Angela",
+    "state": "OK",
+    "zip": "52130"
+  },
+  "box_1_wages_tips_other_comp": 395895,
+  "box_2_federal_income_tax_withheld": 82113.39,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 395895,
+  "box_6_medicare_tax_withheld": 5740.48,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 20673
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1050
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "OK",
+  "box_15_state_employer_id": "30144023",
+  "box_16_state_wages": 395895,
+  "box_17_state_income_tax": 14616.45,
+  "_meta": {
+    "client_id": "C0048",
+    "source": "synthetic"
+  }
+}

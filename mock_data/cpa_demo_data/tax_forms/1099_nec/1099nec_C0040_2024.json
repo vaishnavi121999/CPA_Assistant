@@ -1,0 +1,95 @@
+{
+  "client_id": "C0040",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-3595683",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "30461",
+      "box_1_nonemployee_compensation": 37639.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 37639.03,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-3595683",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "86304",
+      "box_1_nonemployee_compensation": 22301.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 22301.57,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-3595683",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "49361",
+      "box_1_nonemployee_compensation": 19790.04,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 19790.04,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 79730.64
+}

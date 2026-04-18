@@ -1,0 +1,65 @@
+{
+  "client_id": "C0047",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_rents": 59824.47,
+      "box_2_royalties": 7996.06,
+      "box_3_other_income": 4149.47,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    }
+  ]
+}

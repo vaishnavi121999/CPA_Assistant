@@ -1,0 +1,63 @@
+{
+  "client_id": "C0047",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 5563.39,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "952-67-9883",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 7338.87,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    }
+  ]
+}

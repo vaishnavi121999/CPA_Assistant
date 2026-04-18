@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "255851-14",
+  "employer": {
+    "name": "Bluewater Holdings LLC",
+    "ein": "99-8534089",
+    "address": "34485 Lambert Groves Apt. 241",
+    "city": "New Anitaville",
+    "state": "IL",
+    "zip": "71611"
+  },
+  "employee": {
+    "name": "Angelica Montgomery",
+    "ssn": "988-89-5026",
+    "address": "5110 Wallace Trace Suite 121",
+    "city": "Ericberg",
+    "state": "CO",
+    "zip": "25062"
+  },
+  "box_1_wages_tips_other_comp": 212784,
+  "box_2_federal_income_tax_withheld": 34358.58,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 212784,
+  "box_6_medicare_tax_withheld": 3085.37,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 13170
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 31917.6
+    }
+  ],
+  "box_15_state": "CO",
+  "box_15_state_employer_id": "96876236",
+  "box_16_state_wages": 212784,
+  "box_17_state_income_tax": 8772.89,
+  "_meta": {
+    "client_id": "C0064",
+    "source": "synthetic"
+  }
+}

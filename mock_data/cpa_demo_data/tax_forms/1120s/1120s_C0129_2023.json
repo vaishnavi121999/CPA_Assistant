@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-04-14",
+  "corporation": {
+    "name": "Fairway Benefits Group",
+    "ein": "99-4240708",
+    "address": "979 Mills Route",
+    "city": "Amyberg",
+    "state": "VI",
+    "zip": "70465",
+    "date_incorporated": "2013-08-28",
+    "s_election_effective": "2014-07-24",
+    "business_activity_code": "722511",
+    "total_assets": 5312480,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 18164515,
+    "returns_and_allowances": 363290,
+    "cost_of_goods_sold": 9754567,
+    "gross_profit": 8409948
+  },
+  "deductions": {
+    "compensation_of_officers": 2438641,
+    "salaries_and_wages": 4064403,
+    "repairs_and_maintenance": 487728,
+    "rents": 1300609,
+    "taxes_and_licenses": 650304,
+    "interest": 325152,
+    "depreciation": 812880,
+    "advertising": 487728,
+    "other_deductions": 5690164
+  },
+  "ordinary_business_income": 1906902,
+  "separately_stated_items": {
+    "interest_income": 7304,
+    "dividends": 1161,
+    "net_long_term_capital_gain": 79,
+    "section_179_deduction": 58802,
+    "charitable_contributions": 786
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Fairway Benefits Group",
+        "ein": "99-4240708"
+      },
+      "shareholder": {
+        "name": "Mark Alvarez",
+        "ssn": "912-15-2684",
+        "ownership_pct": 0.3298,
+        "shares_held": 330,
+        "address": "665 Marsh Vista Apt. 934, Lake Timothyburgh, ID 20989"
+      },
+      "box_1_ordinary_business_income_loss": 628896.28,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2408.86,
+      "box_5a_ordinary_dividends": 382.9,
+      "box_5b_qualified_dividends": 344.61,
+      "box_8a_net_long_term_capital_gain": 26.05,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 19392.9,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 259.22
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 85533.09
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 628896.28,
+          "w2_wages": 1340440.19,
+          "uba_of_qualified_property": 2144704.31
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Fairway Benefits Group",
+        "ein": "99-4240708"
+      },
+      "shareholder": {
+        "name": "Ashlee Perry",
+        "ssn": "979-47-2680",
+        "ownership_pct": 0.6702,
+        "shares_held": 670,
+        "address": "3380 Michael Green Suite 228, Port Brycechester, DE 81446"
+      },
+      "box_1_ordinary_business_income_loss": 1278005.72,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4895.14,
+      "box_5a_ordinary_dividends": 778.1,
+      "box_5b_qualified_dividends": 700.29,
+      "box_8a_net_long_term_capital_gain": 52.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 39409.1,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 526.78
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 295513.05
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1278005.72,
+          "w2_wages": 2723963.06,
+          "uba_of_qualified_property": 4358340.89
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0129",
+    "source": "synthetic"
+  }
+}

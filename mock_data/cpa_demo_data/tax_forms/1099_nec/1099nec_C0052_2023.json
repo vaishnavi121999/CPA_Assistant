@@ -1,0 +1,95 @@
+{
+  "client_id": "C0052",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "952-54-4478",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "43347",
+      "box_1_nonemployee_compensation": 55666.34,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 55666.34,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "952-54-4478",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "76412",
+      "box_1_nonemployee_compensation": 25660.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 25660.15,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "952-54-4478",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "10803",
+      "box_1_nonemployee_compensation": 26928.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 26928.02,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 108254.51
+}

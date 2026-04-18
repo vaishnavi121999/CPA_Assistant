@@ -1,0 +1,202 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]: CPA Assistant
+    - link "Intake" [ref=e4] [cursor=pointer]:
+      - /url: /intake
+    - link "Dependencies" [ref=e5] [cursor=pointer]:
+      - /url: /dependencies
+    - link "Reports" [ref=e6] [cursor=pointer]:
+      - /url: /reports
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - heading "Reports" [level=1] [ref=e11]
+      - paragraph [ref=e12]: Generate and review AI-drafted client reports. All reports require accountant approval before finalization.
+    - generic [ref=e13]:
+      - heading "Generate Report with AI" [level=2] [ref=e14]
+      - paragraph [ref=e15]: The report agent analyzes available extracted fields for this client and produces a structured markdown summary for accountant review.
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Client
+          - combobox [ref=e19]:
+            - option "— Select client —"
+            - option "c0001 (business)"
+            - option "c0002 (business)"
+            - option "c0003 (business)"
+            - option "c0004 (business)"
+            - option "c0005 (business)"
+            - option "c0006 (business)"
+            - option "c0007 (business)"
+            - option "c0008 (business)"
+            - option "c0009 (business)"
+            - option "c0010 (individual)"
+            - option "c0011 (business)"
+            - option "c0012 (business)"
+            - option "c0013 (business)"
+            - option "c0014 (business)"
+            - option "c0015 (business)"
+            - option "c0016 (individual)"
+            - option "c0017 (business)"
+            - option "c0018 (individual)"
+            - option "c0019 (business)"
+            - option "c0020 (individual)"
+            - option "c0021 (business)"
+            - option "c0022 (business)"
+            - option "c0023 (individual)"
+            - option "c0024 (business)"
+            - option "c0025 (individual)"
+            - option "c0026 (business)"
+            - option "c0027 (business)"
+            - option "c0028 (business)"
+            - option "c0029 (business)"
+            - option "c0030 (business)"
+            - option "c0031 (individual)"
+            - option "c0032 (business)"
+            - option "c0033 (individual)"
+            - option "c0034 (individual)"
+            - option "c0035 (business)"
+            - option "c0036 (business)"
+            - option "c0037 (business)"
+            - option "c0038 (business)"
+            - option "c0039 (business)"
+            - option "c0040 (business)"
+            - option "c0041 (individual)"
+            - option "c0042 (business)"
+            - option "c0043 (business)"
+            - option "c0044 (business)"
+            - option "c0045 (business)" [selected]
+            - option "c0046 (business)"
+            - option "c0047 (individual)"
+            - option "c0048 (individual)"
+            - option "c0049 (business)"
+            - option "c0050 (individual)"
+            - option "c0051 (business)"
+            - option "c0052 (individual)"
+            - option "c0053 (business)"
+            - option "c0054 (business)"
+            - option "c0055 (business)"
+            - option "c0056 (business)"
+            - option "c0057 (individual)"
+            - option "c0058 (business)"
+            - option "c0059 (individual)"
+            - option "c0060 (business)"
+            - option "c0061 (business)"
+            - option "c0062 (individual)"
+            - option "c0063 (business)"
+            - option "c0064 (individual)"
+            - option "c0065 (business)"
+            - option "c0066 (business)"
+            - option "c0067 (business)"
+            - option "c0068 (individual)"
+            - option "c0069 (business)"
+            - option "c0070 (business)"
+            - option "c0071 (business)"
+            - option "c0072 (business)"
+            - option "c0073 (business)"
+            - option "c0074 (business)"
+            - option "c0075 (business)"
+            - option "c0076 (business)"
+            - option "c0077 (individual)"
+            - option "c0078 (business)"
+            - option "c0079 (business)"
+            - option "c0080 (individual)"
+            - option "c0081 (business)"
+            - option "c0082 (business)"
+            - option "c0083 (business)"
+            - option "c0084 (individual)"
+            - option "c0085 (business)"
+            - option "c0086 (business)"
+            - option "c0087 (individual)"
+            - option "c0088 (business)"
+            - option "c0089 (business)"
+            - option "c0090 (individual)"
+            - option "c0091 (individual)"
+            - option "c0092 (business)"
+            - option "c0093 (individual)"
+            - option "c0094 (individual)"
+            - option "c0095 (individual)"
+            - option "c0096 (individual)"
+            - option "c0097 (business)"
+            - option "c0098 (business)"
+            - option "c0099 (business)"
+            - option "c0100 (business)"
+            - option "c0101 (individual)"
+            - option "c0102 (business)"
+            - option "c0103 (business)"
+            - option "c0104 (business)"
+            - option "c0105 (business)"
+            - option "c0106 (business)"
+            - option "c0107 (individual)"
+            - option "c0108 (business)"
+            - option "c0109 (individual)"
+            - option "c0110 (business)"
+            - option "c0111 (individual)"
+            - option "c0112 (individual)"
+            - option "c0113 (business)"
+            - option "c0114 (individual)"
+            - option "c0115 (business)"
+            - option "c0116 (business)"
+            - option "c0117 (business)"
+            - option "c0118 (business)"
+            - option "c0119 (business)"
+            - option "c0120 (business)"
+            - option "c0121 (business)"
+            - option "c0122 (individual)"
+            - option "c0123 (individual)"
+            - option "c0124 (business)"
+            - option "c0125 (individual)"
+            - option "c0126 (individual)"
+            - option "c0127 (individual)"
+            - option "c0128 (individual)"
+            - option "c0129 (business)"
+            - option "c0130 (individual)"
+            - option "c0131 (business)"
+            - option "c0132 (business)"
+            - option "c0133 (business)"
+            - option "c0134 (business)"
+            - option "c0135 (business)"
+            - option "c0136 (business)"
+            - option "c0137 (business)"
+            - option "c0138 (individual)"
+            - option "c0139 (business)"
+            - option "c0140 (business)"
+            - option "c0141 (individual)"
+            - option "c0142 (business)"
+            - option "c0143 (individual)"
+            - option "c0144 (individual)"
+            - option "c0145 (individual)"
+            - option "c0146 (individual)"
+            - option "c0147 (individual)"
+            - option "c0148 (business)"
+            - option "c0149 (individual)"
+            - option "c0150 (individual)"
+        - generic [ref=e20]:
+          - generic [ref=e21]: Tax Year
+          - spinbutton [ref=e22]: "2024"
+        - generic [ref=e23]:
+          - generic [ref=e24]: Template
+          - combobox [ref=e25]:
+            - option "Tax Summary" [selected]
+            - option "Engagement Letter"
+            - option "Missing Items"
+        - button "Generate Report" [ref=e39] [cursor=pointer]
+      - generic [ref=e40]: Report generated — 4544 characters. Scroll down to review and finalize.
+    - generic [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - heading "Tax Summary" [level=2] [ref=e47]
+            - generic [ref=e48]: Draft — Pending Review
+          - paragraph [ref=e49]: "Client: c0045"
+          - paragraph [ref=e50]: "Created: 4/18/2026"
+        - generic [ref=e51]:
+          - button "Hide" [ref=e52] [cursor=pointer]
+          - button "Finalize" [ref=e53] [cursor=pointer]
+      - generic [ref=e55]: "# 2024 Tax Summary Report - Delaware Resident Business **Tax Year:** 2024 ## Executive Summary This report summarizes the 2024 tax position for a Delaware-based business with reported W-2 wages of $871,652.00. The business structure and complete financial picture require further clarification from the client to finalize tax planning and filing strategies. Several data points are incomplete and marked for accountant review below. ## Client Information **Client Type:** Business (Delaware Resident) **Tax Year:** 2024 **Jurisdiction:** Delaware Note: Specific business structure (S-Corp, C-Corp, LLC, Sole Proprietorship, Partnership) has not been identified and requires clarification for appropriate tax filing. ## Income Summary **W-2 Wages:** $871,652.00 This figure represents wages reported on W-2 forms. Additional income sources have not been provided, including: - Business net income/loss - Capital gains or losses - Dividend income - Interest income - Rental or other passive income - Self-employment income ## Tax Considerations for Delaware Residents Delaware offers certain tax advantages for business entities: - **Favorable Corporate Franchise Tax:** Delaware has competitive corporate franchise tax rates - **No Sales Tax on Services:** Delaware does not impose sales tax on service businesses - **Privacy Benefits:** Delaware allows for privacy in business ownership structure However, the specific tax implications depend on the business entity type and whether the client is subject to Delaware corporate income tax or if alternative structures apply. ## Incomplete Information Flagged for Review The following critical information is missing and must be obtained from the client: 1. **Business Entity Structure:** Sole proprietorship, partnership, S-corporation, C-corporation, or LLC 2. **Complete Income Sources:** All business revenue, investment income, and other income streams 3. **Business Expenses:** Cost of goods sold, operating expenses, depreciation, and deductions 4. **Estimated Tax Payments:** Any quarterly estimated tax payments made in 2024 5. **Tax Credits:** Eligibility for research credits, work opportunity credits, or other business credits 6. **State Tax Obligations:** Delaware state income tax filing requirements and any other state tax exposure 7. **Federal Tax Obligations:** Estimated federal income tax liability and filing requirements 8. **Year-End Adjustments:** Accruals, reserves, and any unusual or non-recurring items ## Next Steps and Recommendations To complete this tax summary and develop a comprehensive tax strategy, the following steps are required: 1. **Gather Complete Financial Records:** Obtain P&L statements, balance sheets, and all income documentation 2. **Clarify Business Structure:** Confirm entity type and provide organizational documents 3. **Review Tax Positions:** Discuss any uncertain or aggressive tax positions taken in prior years 4. **Optimize Tax Strategy:** Once complete information is available, evaluate opportunities for deductions, credits, and structuring decisions 5. **Plan for 2025:** Implement strategies to minimize 2025 tax liability based on current year results ## Accountant Action Items - Obtain confirmation of business entity structure (S-Corp, C-Corp, LLC, Sole Proprietorship, or Partnership) - Request complete 2024 P&L statement and balance sheet - Verify total business income and all other income sources beyond W-2 wages of $871,652.00 - Collect documentation of all business expenses, depreciation schedules, and claimed deductions - Confirm whether estimated tax payments were made in 2024 and obtain payment records - Identify any applicable tax credits (R&D, work opportunity, other business credits) - Clarify Delaware state tax filing obligations and determine if federal tax return required - Obtain copies of prior year tax returns for context and consistency review - Schedule follow-up meeting once all financial data is provided for final tax planning --- ***DRAFT FOR ACCOUNTANT REVIEW ONLY** - This report is preliminary and based on incomplete information. It is intended solely for internal review by members of the accounting firm and should not be distributed to the client until all data gaps are resolved and the report is finalized. All calculations and recommendations are subject to change pending receipt of complete financial documentation. This is not tax advice and should not be relied upon for any tax filing or decision-making until a full review is completed by the responsible CPA.*"
+  - status [ref=e28]:
+    - generic [ref=e29]:
+      - img [ref=e31]
+      - generic [ref=e33]:
+        - text: Static route
+        - button "Hide static indicator" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+  - alert [ref=e8]

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "497108-54",
+  "employer": {
+    "name": "Fieldstone Investment Group",
+    "ein": "99-7718433",
+    "address": "2135 Palmer Springs",
+    "city": "Margaretton",
+    "state": "AS",
+    "zip": "39670"
+  },
+  "employee": {
+    "name": "Melissa Davis",
+    "ssn": "979-58-2661",
+    "address": "2135 Palmer Springs",
+    "city": "Margaretton",
+    "state": "AS",
+    "zip": "39670"
+  },
+  "box_1_wages_tips_other_comp": 659507,
+  "box_2_federal_income_tax_withheld": 140645.44,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 659507,
+  "box_6_medicare_tax_withheld": 9562.85,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17566
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AS",
+  "box_15_state_employer_id": "74355957",
+  "box_16_state_wages": 659507,
+  "box_17_state_income_tax": 58132.98,
+  "_meta": {
+    "client_id": "C0082",
+    "source": "synthetic"
+  }
+}

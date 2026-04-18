@@ -1,0 +1,67 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Monica Gallagher",
+        "tin": "967-21-9202",
+        "address": "8784 David Court",
+        "city": "West Angela",
+        "state": "OK",
+        "zip": "52130"
+      },
+      "box_1a_total_ordinary_dividends": 6320.68,
+      "box_1b_qualified_dividends": 4442.8,
+      "box_2a_total_capital_gain_distribution": 536.64,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 316.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Monica Gallagher",
+        "tin": "967-21-9202",
+        "address": "8784 David Court",
+        "city": "West Angela",
+        "state": "OK",
+        "zip": "52130"
+      },
+      "box_1a_total_ordinary_dividends": 13261.72,
+      "box_1b_qualified_dividends": 7169.03,
+      "box_2a_total_capital_gain_distribution": 972.22,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 663.09,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ]
+}

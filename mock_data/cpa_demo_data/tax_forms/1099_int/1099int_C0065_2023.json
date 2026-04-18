@@ -1,0 +1,91 @@
+{
+  "client_id": "C0065",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Paul Miller",
+        "tin": "99-5661529",
+        "address": "24447 Bryan Mews Suite 647",
+        "city": "New Adriana",
+        "state": "MH",
+        "zip": "10583"
+      },
+      "box_1_interest_income": 7298.9,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 133.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1183.54,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Paul Miller",
+        "tin": "99-5661529",
+        "address": "24447 Bryan Mews Suite 647",
+        "city": "New Adriana",
+        "state": "MH",
+        "zip": "10583"
+      },
+      "box_1_interest_income": 5619.87,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1565.06,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Paul Miller",
+        "tin": "99-5661529",
+        "address": "24447 Bryan Mews Suite 647",
+        "city": "New Adriana",
+        "state": "MH",
+        "zip": "10583"
+      },
+      "box_1_interest_income": 4147.56,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    }
+  ]
+}

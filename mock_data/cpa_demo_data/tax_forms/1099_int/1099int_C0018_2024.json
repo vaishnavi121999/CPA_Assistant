@@ -1,0 +1,91 @@
+{
+  "client_id": "C0018",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Melissa Martinez",
+        "tin": "918-43-4633",
+        "address": "2047 Lynn Locks Suite 190",
+        "city": "New Justinfort",
+        "state": "VI",
+        "zip": "20388"
+      },
+      "box_1_interest_income": 5196.29,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Melissa Martinez",
+        "tin": "918-43-4633",
+        "address": "2047 Lynn Locks Suite 190",
+        "city": "New Justinfort",
+        "state": "VI",
+        "zip": "20388"
+      },
+      "box_1_interest_income": 5238.01,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Melissa Martinez",
+        "tin": "918-43-4633",
+        "address": "2047 Lynn Locks Suite 190",
+        "city": "New Justinfort",
+        "state": "VI",
+        "zip": "20388"
+      },
+      "box_1_interest_income": 535.56,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 988.74,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    }
+  ]
+}

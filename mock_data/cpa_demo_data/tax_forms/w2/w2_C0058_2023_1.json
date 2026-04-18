@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "993892-25",
+  "employer": {
+    "name": "Sapphire Hotels Group",
+    "ein": "99-5821419",
+    "address": "270 Faulkner Point Apt. 634",
+    "city": "Allenbury",
+    "state": "ND",
+    "zip": "27152"
+  },
+  "employee": {
+    "name": "Kevin White",
+    "ssn": "921-30-5984",
+    "address": "270 Faulkner Point Apt. 634",
+    "city": "Allenbury",
+    "state": "ND",
+    "zip": "27152"
+  },
+  "box_1_wages_tips_other_comp": 168922,
+  "box_2_federal_income_tax_withheld": 39943.88,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 168922,
+  "box_6_medicare_tax_withheld": 2449.37,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 14102
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ND",
+  "box_15_state_employer_id": "90973889",
+  "box_16_state_wages": 168922,
+  "box_17_state_income_tax": 7172.12,
+  "_meta": {
+    "client_id": "C0058",
+    "source": "synthetic"
+  }
+}

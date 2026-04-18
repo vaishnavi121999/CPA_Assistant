@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-04",
+  "corporation": {
+    "name": "Clover Hollow Meats Inc",
+    "ein": "99-2940214",
+    "address": "50455 Thomas Pines",
+    "city": "South Garrettport",
+    "state": "CT",
+    "zip": "54509",
+    "date_incorporated": "2015-05-01",
+    "s_election_effective": "2016-09-08",
+    "business_activity_code": "561320",
+    "total_assets": 3653025,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 18804966,
+    "returns_and_allowances": 376099,
+    "cost_of_goods_sold": 8591795,
+    "gross_profit": 10213171
+  },
+  "deductions": {
+    "compensation_of_officers": 2147948,
+    "salaries_and_wages": 3579914,
+    "repairs_and_maintenance": 429589,
+    "rents": 1145572,
+    "taxes_and_licenses": 572786,
+    "interest": 286393,
+    "depreciation": 715982,
+    "advertising": 429589,
+    "other_deductions": 5011880
+  },
+  "ordinary_business_income": 4485307,
+  "separately_stated_items": {
+    "interest_income": 11956,
+    "dividends": 6155,
+    "net_long_term_capital_gain": 16288,
+    "section_179_deduction": 193163,
+    "charitable_contributions": 14808
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Julie Hamilton",
+        "ssn": "952-22-1050",
+        "ownership_pct": 0.478,
+        "shares_held": 478,
+        "address": "07811 Jennifer Ramp, Robertmouth, IN 14936"
+      },
+      "box_1_ordinary_business_income_loss": 2143976.75,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 5714.97,
+      "box_5a_ordinary_dividends": 2942.09,
+      "box_5b_qualified_dividends": 2647.88,
+      "box_8a_net_long_term_capital_gain": 7785.66,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 92331.91,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7078.22
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 795438.99
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2143976.75,
+          "w2_wages": 1711199.25,
+          "uba_of_qualified_property": 2737918.8
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Brent Rojas",
+        "ssn": "968-99-7583",
+        "ownership_pct": 0.0723,
+        "shares_held": 72,
+        "address": "3179 Brown Mews, East Sarah, NH 23839"
+      },
+      "box_1_ordinary_business_income_loss": 324287.7,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 864.42,
+      "box_5a_ordinary_dividends": 445.01,
+      "box_5b_qualified_dividends": 400.51,
+      "box_8a_net_long_term_capital_gain": 1177.62,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 13965.68,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1070.62
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 128199.25
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 324287.7,
+          "w2_wages": 258827.84,
+          "uba_of_qualified_property": 414124.54
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Chad Cortez",
+        "ssn": "927-13-3013",
+        "ownership_pct": 0.4497,
+        "shares_held": 450,
+        "address": "3520 Juan Creek Suite 762, Jeffreyport, PA 21051"
+      },
+      "box_1_ordinary_business_income_loss": 2017042.56,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 5376.61,
+      "box_5a_ordinary_dividends": 2767.9,
+      "box_5b_qualified_dividends": 2491.11,
+      "box_8a_net_long_term_capital_gain": 7324.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 86865.4,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6659.16
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 575098.48
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2017042.56,
+          "w2_wages": 1609887.66,
+          "uba_of_qualified_property": 2575820.26
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0024",
+    "source": "synthetic"
+  }
+}

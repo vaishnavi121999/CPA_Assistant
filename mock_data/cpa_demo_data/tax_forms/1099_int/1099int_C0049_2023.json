@@ -1,0 +1,119 @@
+{
+  "client_id": "C0049",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-9278999",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 3515.78,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 720.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1094.68,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-9278999",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 5361.97,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 369.68,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-9278999",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 5570.19,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1024.6,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Zachary Murphy",
+        "tin": "99-9278999",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Franciscoport",
+        "state": "RI",
+        "zip": "77008"
+      },
+      "box_1_interest_income": 2571.83,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 833.91,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    }
+  ]
+}

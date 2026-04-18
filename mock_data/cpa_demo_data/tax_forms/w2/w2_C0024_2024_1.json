@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "110048-72",
+  "employer": {
+    "name": "Clover Hollow Meats Inc",
+    "ein": "99-2940214",
+    "address": "50455 Thomas Pines",
+    "city": "South Garrettport",
+    "state": "CT",
+    "zip": "54509"
+  },
+  "employee": {
+    "name": "Julie Hamilton",
+    "ssn": "927-34-7290",
+    "address": "50455 Thomas Pines",
+    "city": "South Garrettport",
+    "state": "CT",
+    "zip": "54509"
+  },
+  "box_1_wages_tips_other_comp": 111777,
+  "box_2_federal_income_tax_withheld": 17740.11,
+  "box_3_social_security_wages": 111777,
+  "box_4_social_security_tax_withheld": 6930.17,
+  "box_5_medicare_wages_tips": 111777,
+  "box_6_medicare_tax_withheld": 1620.77,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 5756
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "CT",
+  "box_15_state_employer_id": "85374270",
+  "box_16_state_wages": 111777,
+  "box_17_state_income_tax": 9000.18,
+  "_meta": {
+    "client_id": "C0024",
+    "source": "synthetic"
+  }
+}

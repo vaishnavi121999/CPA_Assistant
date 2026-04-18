@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-06-21",
+  "partnership": {
+    "name": "Pearl District Inns Corp",
+    "ein": "99-2171218",
+    "address": "145 Jeffrey Dale Suite 279",
+    "city": "Parkerfurt",
+    "state": "DE",
+    "zip": "49472",
+    "date_business_started": "2009-01-05",
+    "business_activity_code": "531110",
+    "total_assets": 1964938,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 5836938,
+    "returns_and_allowances": 87554,
+    "cost_of_goods_sold": 2883508,
+    "gross_profit": 2953430
+  },
+  "deductions": {
+    "salaries_and_wages": 1153403,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 157282,
+    "rent": 471846,
+    "taxes_and_licenses": 209709,
+    "interest": 131068,
+    "depreciation": 262137,
+    "other_deductions": 2097097
+  },
+  "ordinary_business_income": 594195,
+  "separately_stated_items": {
+    "interest_income": 3538,
+    "dividends": 763,
+    "net_long_term_capital_gain": 6112,
+    "net_rental_real_estate_income": 378,
+    "section_179_deduction": 41215,
+    "charitable_contributions": 12616
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Pearl District Inns Corp",
+        "ein": "99-2171218"
+      },
+      "partner": {
+        "name": "Heather Brown",
+        "tin": "930-65-4784",
+        "partner_type": "individual",
+        "address": "392 Kelly Orchard, Lopezberg, AS 06277",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.5024,
+        "loss_sharing_pct": 0.5024,
+        "capital_ownership_pct": 0.5024
+      },
+      "box_1_ordinary_business_income_loss": 298523.57,
+      "box_2_net_rental_real_estate_income_loss": 189.91,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1777.49,
+      "box_6a_ordinary_dividends": 383.33,
+      "box_6b_qualified_dividends": 345.0,
+      "box_9a_net_long_term_capital_gain_loss": 3070.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 20706.42,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6338.28
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 298523.57
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 170706
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 298523.57,
+          "w2_wages": 579469.9
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 24584,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 298523.57,
+        "withdrawals_and_distributions": -170706,
+        "ending_capital": 152401
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Pearl District Inns Corp",
+        "ein": "99-2171218"
+      },
+      "partner": {
+        "name": "Anderson PLC",
+        "tin": "926-74-2939",
+        "partner_type": "individual",
+        "address": "549 Dylan Inlet Suite 450, North John, GU 73829",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2781,
+        "loss_sharing_pct": 0.2781,
+        "capital_ownership_pct": 0.2781
+      },
+      "box_1_ordinary_business_income_loss": 165245.63,
+      "box_2_net_rental_real_estate_income_loss": 105.12,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 983.92,
+      "box_6a_ordinary_dividends": 212.19,
+      "box_6b_qualified_dividends": 190.97,
+      "box_9a_net_long_term_capital_gain_loss": 1699.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 11461.89,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3508.51
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 165245.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 51663
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 165245.63,
+          "w2_wages": 320761.5
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 51299,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 165245.63,
+        "withdrawals_and_distributions": -51663,
+        "ending_capital": 164881
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Pearl District Inns Corp",
+        "ein": "99-2171218"
+      },
+      "partner": {
+        "name": "Jennifer Gonzalez",
+        "tin": "960-90-5263",
+        "partner_type": "individual",
+        "address": "315 Elizabeth Square, Greenemouth, PR 76314",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2195,
+        "loss_sharing_pct": 0.2195,
+        "capital_ownership_pct": 0.2195
+      },
+      "box_1_ordinary_business_income_loss": 130425.8,
+      "box_2_net_rental_real_estate_income_loss": 82.97,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 776.59,
+      "box_6a_ordinary_dividends": 167.48,
+      "box_6b_qualified_dividends": 150.73,
+      "box_9a_net_long_term_capital_gain_loss": 1341.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 9046.69,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2769.21
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 130425.8
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 80502
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 130425.8,
+          "w2_wages": 253172.06
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 394916,
+        "capital_contributed": 29734,
+        "current_year_net_income_loss": 130425.8,
+        "withdrawals_and_distributions": -80502,
+        "ending_capital": 474573
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0054",
+    "source": "synthetic"
+  }
+}

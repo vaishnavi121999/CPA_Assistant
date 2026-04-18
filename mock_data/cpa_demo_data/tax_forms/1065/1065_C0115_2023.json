@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-04-11",
+  "partnership": {
+    "name": "Highland Spirits Distillery Inc",
+    "ein": "99-8671057",
+    "address": "29927 Williams Trace Suite 314",
+    "city": "Port Willie",
+    "state": "RI",
+    "zip": "48923",
+    "date_business_started": "2019-10-17",
+    "business_activity_code": "236220",
+    "total_assets": 2376500,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 19805739,
+    "returns_and_allowances": 297086,
+    "cost_of_goods_sold": 8012151,
+    "gross_profit": 11793588
+  },
+  "deductions": {
+    "salaries_and_wages": 3204860,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 437026,
+    "rent": 1311079,
+    "taxes_and_licenses": 582701,
+    "interest": 364188,
+    "depreciation": 728377,
+    "other_deductions": 5827019
+  },
+  "ordinary_business_income": 5238190,
+  "separately_stated_items": {
+    "interest_income": 8682,
+    "dividends": 4096,
+    "net_long_term_capital_gain": 20462,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 29699,
+    "charitable_contributions": 8944
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Highland Spirits Distillery Inc",
+        "ein": "99-8671057"
+      },
+      "partner": {
+        "name": "Melanie Drake",
+        "tin": "966-64-7162",
+        "partner_type": "individual",
+        "address": "6904 Brittany Field, Whitneymouth, WI 48345",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1468,
+        "loss_sharing_pct": 0.1468,
+        "capital_ownership_pct": 0.1468
+      },
+      "box_1_ordinary_business_income_loss": 768966.29,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1274.52,
+      "box_6a_ordinary_dividends": 601.29,
+      "box_6b_qualified_dividends": 541.16,
+      "box_9a_net_long_term_capital_gain_loss": 3003.82,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4359.81,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1312.98
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 768966.29
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 590922
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 768966.29,
+          "w2_wages": 470473.56
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 68130,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 768966.29,
+        "withdrawals_and_distributions": -590922,
+        "ending_capital": 246174
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Highland Spirits Distillery Inc",
+        "ein": "99-8671057"
+      },
+      "partner": {
+        "name": "Taylor Martinez",
+        "tin": "926-76-5886",
+        "partner_type": "individual",
+        "address": "60875 Lisa Hill, South Erin, FL 79336",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1045,
+        "loss_sharing_pct": 0.1045,
+        "capital_ownership_pct": 0.1045
+      },
+      "box_1_ordinary_business_income_loss": 547390.85,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 907.27,
+      "box_6a_ordinary_dividends": 428.03,
+      "box_6b_qualified_dividends": 385.23,
+      "box_9a_net_long_term_capital_gain_loss": 2138.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3103.55,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 934.65
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 547390.85
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 173050
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 547390.85,
+          "w2_wages": 334907.95
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 147915,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 547390.85,
+        "withdrawals_and_distributions": -173050,
+        "ending_capital": 522255
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Highland Spirits Distillery Inc",
+        "ein": "99-8671057"
+      },
+      "partner": {
+        "name": "Paul Sweeney",
+        "tin": "939-16-9856",
+        "partner_type": "individual",
+        "address": "548 Joshua Vista, Welchborough, NM 38707",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2637,
+        "loss_sharing_pct": 0.2637,
+        "capital_ownership_pct": 0.2637
+      },
+      "box_1_ordinary_business_income_loss": 1381310.7,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2289.44,
+      "box_6a_ordinary_dividends": 1080.12,
+      "box_6b_qualified_dividends": 972.1,
+      "box_9a_net_long_term_capital_gain_loss": 5395.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7831.63,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2358.53
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1381310.7
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 645445
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1381310.7,
+          "w2_wages": 845121.79
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 230937,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1381310.7,
+        "withdrawals_and_distributions": -645445,
+        "ending_capital": 966802
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Highland Spirits Distillery Inc",
+        "ein": "99-8671057"
+      },
+      "partner": {
+        "name": "Jamie Zavala",
+        "tin": "947-42-7396",
+        "partner_type": "individual",
+        "address": "33027 Evans Via Apt. 086, Robertofort, MI 99816",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2501,
+        "loss_sharing_pct": 0.2501,
+        "capital_ownership_pct": 0.2501
+      },
+      "box_1_ordinary_business_income_loss": 1310071.32,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2171.37,
+      "box_6a_ordinary_dividends": 1024.41,
+      "box_6b_qualified_dividends": 921.97,
+      "box_9a_net_long_term_capital_gain_loss": 5117.55,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7427.72,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2236.89
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1310071.32
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 751383
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1310071.32,
+          "w2_wages": 801535.68
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 410941,
+        "capital_contributed": 13384,
+        "current_year_net_income_loss": 1310071.32,
+        "withdrawals_and_distributions": -751383,
+        "ending_capital": 983013
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Highland Spirits Distillery Inc",
+        "ein": "99-8671057"
+      },
+      "partner": {
+        "name": "Benjamin Acosta",
+        "tin": "930-46-2225",
+        "partner_type": "individual",
+        "address": "386 David Terrace Apt. 472, South Heather, LA 19483",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2349,
+        "loss_sharing_pct": 0.2349,
+        "capital_ownership_pct": 0.2349
+      },
+      "box_1_ordinary_business_income_loss": 1230450.83,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2039.4,
+      "box_6a_ordinary_dividends": 962.15,
+      "box_6b_qualified_dividends": 865.94,
+      "box_9a_net_long_term_capital_gain_loss": 4806.52,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 6976.3,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2100.95
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1230450.83
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 835072
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1230450.83,
+          "w2_wages": 752821.8
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 394760,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1230450.83,
+        "withdrawals_and_distributions": -835072,
+        "ending_capital": 790138
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0115",
+    "source": "synthetic"
+  }
+}

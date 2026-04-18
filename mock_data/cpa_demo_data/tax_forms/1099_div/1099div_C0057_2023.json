@@ -1,0 +1,97 @@
+{
+  "client_id": "C0057",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "976-96-3174",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 13359.95,
+      "box_1b_qualified_dividends": 7299.83,
+      "box_2a_total_capital_gain_distribution": 2298.54,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 668.0,
+      "box_7_foreign_tax_paid": 227.55,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "976-96-3174",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 4949.03,
+      "box_1b_qualified_dividends": 2903.33,
+      "box_2a_total_capital_gain_distribution": 829.95,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 247.45,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "976-96-3174",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 4235.28,
+      "box_1b_qualified_dividends": 2417.81,
+      "box_2a_total_capital_gain_distribution": 343.38,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 211.76,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    }
+  ]
+}

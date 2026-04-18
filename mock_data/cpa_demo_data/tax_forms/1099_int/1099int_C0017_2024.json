@@ -1,0 +1,35 @@
+{
+  "client_id": "C0017",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Andrea Bell",
+        "tin": "99-7396087",
+        "address": "351 James Streets",
+        "city": "Kristopherbury",
+        "state": "NH",
+        "zip": "63965"
+      },
+      "box_1_interest_income": 1181.31,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1718.11,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    }
+  ]
+}

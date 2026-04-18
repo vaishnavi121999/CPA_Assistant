@@ -1,0 +1,153 @@
+{
+  "client_id": "C0138",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "987-53-5768",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "96203",
+      "box_1_nonemployee_compensation": 42137.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 42137.93,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "987-53-5768",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "76467",
+      "box_1_nonemployee_compensation": 5999.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 5999.44,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "987-53-5768",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "65320",
+      "box_1_nonemployee_compensation": 68908.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 68908.12,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "987-53-5768",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "36263",
+      "box_1_nonemployee_compensation": 16839.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 16839.46,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "987-53-5768",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "54767",
+      "box_1_nonemployee_compensation": 63143.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 63143.21,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 197028.16
+}

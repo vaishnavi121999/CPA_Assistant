@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "311469-55",
+  "employer": {
+    "name": "Westfield Education Partners",
+    "ein": "99-3540594",
+    "address": "902 Gonzales Flats Suite 309",
+    "city": "Mendezhaven",
+    "state": "MS",
+    "zip": "67419"
+  },
+  "employee": {
+    "name": "Christopher Johnson",
+    "ssn": "962-47-3627",
+    "address": "902 Gonzales Flats Suite 309",
+    "city": "Mendezhaven",
+    "state": "MS",
+    "zip": "67419"
+  },
+  "box_1_wages_tips_other_comp": 102856,
+  "box_2_federal_income_tax_withheld": 19519.38,
+  "box_3_social_security_wages": 102856,
+  "box_4_social_security_tax_withheld": 6377.07,
+  "box_5_medicare_wages_tips": 102856,
+  "box_6_medicare_tax_withheld": 1491.41,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12617
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MS",
+  "box_15_state_employer_id": "15288944",
+  "box_16_state_wages": 102856,
+  "box_17_state_income_tax": 6844.05,
+  "_meta": {
+    "client_id": "C0121",
+    "source": "synthetic"
+  }
+}

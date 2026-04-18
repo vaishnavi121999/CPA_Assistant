@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "130354-32",
+  "employer": {
+    "name": "Mountain Ridge Wind Partners",
+    "ein": "99-6578736",
+    "address": "09821 Dawson Turnpike",
+    "city": "Smithbury",
+    "state": "PW",
+    "zip": "05398"
+  },
+  "employee": {
+    "name": "Jacob Vaughan",
+    "ssn": "934-35-1944",
+    "address": "09821 Dawson Turnpike",
+    "city": "Smithbury",
+    "state": "PW",
+    "zip": "05398"
+  },
+  "box_1_wages_tips_other_comp": 207853,
+  "box_2_federal_income_tax_withheld": 37483.9,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 207853,
+  "box_6_medicare_tax_withheld": 3013.87,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 21179
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "PW",
+  "box_15_state_employer_id": "43486016",
+  "box_16_state_wages": 207853,
+  "box_17_state_income_tax": 15969.55,
+  "_meta": {
+    "client_id": "C0099",
+    "source": "synthetic"
+  }
+}

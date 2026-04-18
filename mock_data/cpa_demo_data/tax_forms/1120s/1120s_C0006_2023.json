@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-11",
+  "corporation": {
+    "name": "Crestwood Property Developers",
+    "ein": "99-9548432",
+    "address": "46247 Hickman Cliffs Apt. 799",
+    "city": "Sarahborough",
+    "state": "TN",
+    "zip": "13605",
+    "date_incorporated": "2011-07-03",
+    "s_election_effective": "2014-05-22",
+    "business_activity_code": "238210",
+    "total_assets": 4677013,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 18026342,
+    "returns_and_allowances": 360526,
+    "cost_of_goods_sold": 7757053,
+    "gross_profit": 10269289
+  },
+  "deductions": {
+    "compensation_of_officers": 1939263,
+    "salaries_and_wages": 3232105,
+    "repairs_and_maintenance": 387852,
+    "rents": 1034273,
+    "taxes_and_licenses": 517136,
+    "interest": 258568,
+    "depreciation": 646421,
+    "advertising": 387852,
+    "other_deductions": 4524948
+  },
+  "ordinary_business_income": 5097919,
+  "separately_stated_items": {
+    "interest_income": 12378,
+    "dividends": 3826,
+    "net_long_term_capital_gain": 20412,
+    "section_179_deduction": 86066,
+    "charitable_contributions": 6472
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Crestwood Property Developers",
+        "ein": "99-9548432"
+      },
+      "shareholder": {
+        "name": "Bernard Miller",
+        "ssn": "980-36-4871",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "6637 Jason Street, Brianview, WV 15704"
+      },
+      "box_1_ordinary_business_income_loss": 5097919.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 12378.0,
+      "box_5a_ordinary_dividends": 3826.0,
+      "box_5b_qualified_dividends": 3443.4,
+      "box_8a_net_long_term_capital_gain": 20412.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 86066.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6472.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 749164.56
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 5097919.0,
+          "w2_wages": 3232105.75,
+          "uba_of_qualified_property": 5171369.2
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0006",
+    "source": "synthetic"
+  }
+}

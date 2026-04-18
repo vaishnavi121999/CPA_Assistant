@@ -1,0 +1,153 @@
+{
+  "client_id": "C0052",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "924-97-6460",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "90739",
+      "box_1_nonemployee_compensation": 58365.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 58365.14,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "924-97-6460",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "35430",
+      "box_1_nonemployee_compensation": 66815.36,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 66815.36,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "924-97-6460",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "98142",
+      "box_1_nonemployee_compensation": 66955.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 66955.29,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "924-97-6460",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "14660",
+      "box_1_nonemployee_compensation": 73418.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 73418.8,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Richard Donovan",
+        "tin": "924-97-6460",
+        "address": "4019 Amanda Stream Apt. 262",
+        "city": "Woodsborough",
+        "state": "FM",
+        "zip": "05264"
+      },
+      "account_number": "92208",
+      "box_1_nonemployee_compensation": 39297.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 39297.4,
+      "_meta": {
+        "client_id": "C0052"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 304851.99
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "492073-17",
+  "employer": {
+    "name": "Granite State Construction LLC",
+    "ein": "99-9825812",
+    "address": "8300 Jeremy Wells",
+    "city": "Lake Nathan",
+    "state": "AZ",
+    "zip": "45635"
+  },
+  "employee": {
+    "name": "Tammy Reyes",
+    "ssn": "975-30-2075",
+    "address": "8300 Jeremy Wells",
+    "city": "Lake Nathan",
+    "state": "AZ",
+    "zip": "45635"
+  },
+  "box_1_wages_tips_other_comp": 190793,
+  "box_2_federal_income_tax_withheld": 30744.2,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 190793,
+  "box_6_medicare_tax_withheld": 2766.5,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 19874
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AZ",
+  "box_15_state_employer_id": "51758234",
+  "box_16_state_wages": 190793,
+  "box_17_state_income_tax": 15156.25,
+  "_meta": {
+    "client_id": "C0098",
+    "source": "synthetic"
+  }
+}

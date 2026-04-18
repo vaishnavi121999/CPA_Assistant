@@ -1,0 +1,36 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Monica Gallagher",
+        "tin": "967-21-9202",
+        "address": "8784 David Court",
+        "city": "West Angela",
+        "state": "OK",
+        "zip": "52130"
+      },
+      "box_1_rents": 47053.08,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ]
+}

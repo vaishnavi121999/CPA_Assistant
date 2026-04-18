@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-09-03",
+  "partnership": {
+    "name": "Ember & Oak Brewing Co",
+    "ein": "99-4422938",
+    "address": "2314 Rachel Island Suite 759",
+    "city": "East Jessicafort",
+    "state": "KS",
+    "zip": "86932",
+    "date_business_started": "2014-06-20",
+    "business_activity_code": "541330",
+    "total_assets": 5184610,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 1313461,
+    "returns_and_allowances": 19701,
+    "cost_of_goods_sold": 595763,
+    "gross_profit": 717698
+  },
+  "deductions": {
+    "salaries_and_wages": 238305,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 32496,
+    "rent": 97488,
+    "taxes_and_licenses": 43328,
+    "interest": 27080,
+    "depreciation": 54160,
+    "other_deductions": 433282
+  },
+  "ordinary_business_income": 230255,
+  "separately_stated_items": {
+    "interest_income": 1776,
+    "dividends": 1667,
+    "net_long_term_capital_gain": 2178,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 171,
+    "charitable_contributions": 5891
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ember & Oak Brewing Co",
+        "ein": "99-4422938"
+      },
+      "partner": {
+        "name": "Charles Powers",
+        "tin": "940-23-3850",
+        "partner_type": "individual",
+        "address": "71487 Peggy Crescent, Batesbury, IA 28241",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.298,
+        "loss_sharing_pct": 0.298,
+        "capital_ownership_pct": 0.298
+      },
+      "box_1_ordinary_business_income_loss": 68615.99,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 529.25,
+      "box_6a_ordinary_dividends": 496.77,
+      "box_6b_qualified_dividends": 447.09,
+      "box_9a_net_long_term_capital_gain_loss": 649.04,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 50.96,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1755.52
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 68615.99
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 23053
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 68615.99,
+          "w2_wages": 71014.99
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 307950,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 68615.99,
+        "withdrawals_and_distributions": -23053,
+        "ending_capital": 353512
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ember & Oak Brewing Co",
+        "ein": "99-4422938"
+      },
+      "partner": {
+        "name": "Mullins Ltd",
+        "tin": "963-18-2014",
+        "partner_type": "individual",
+        "address": "60256 Robinson Glens, Lynnville, TN 18294",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3849,
+        "loss_sharing_pct": 0.3849,
+        "capital_ownership_pct": 0.3849
+      },
+      "box_1_ordinary_business_income_loss": 88625.15,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 683.58,
+      "box_6a_ordinary_dividends": 641.63,
+      "box_6b_qualified_dividends": 577.47,
+      "box_9a_net_long_term_capital_gain_loss": 838.31,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 65.82,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2267.45
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 88625.15
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 69027
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 88625.15,
+          "w2_wages": 91723.72
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 107152,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 88625.15,
+        "withdrawals_and_distributions": -69027,
+        "ending_capital": 126750
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ember & Oak Brewing Co",
+        "ein": "99-4422938"
+      },
+      "partner": {
+        "name": "Madeline Vasquez",
+        "tin": "914-19-8234",
+        "partner_type": "individual",
+        "address": "99156 Valdez Tunnel Suite 334, West Christopherland, MA 97570",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3171,
+        "loss_sharing_pct": 0.3171,
+        "capital_ownership_pct": 0.3171
+      },
+      "box_1_ordinary_business_income_loss": 73013.86,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 563.17,
+      "box_6a_ordinary_dividends": 528.61,
+      "box_6b_qualified_dividends": 475.75,
+      "box_9a_net_long_term_capital_gain_loss": 690.64,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 54.22,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1868.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 73013.86
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 40018
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 73013.86,
+          "w2_wages": 75566.62
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 391830,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 73013.86,
+        "withdrawals_and_distributions": -40018,
+        "ending_capital": 424825
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0113",
+    "source": "synthetic"
+  }
+}

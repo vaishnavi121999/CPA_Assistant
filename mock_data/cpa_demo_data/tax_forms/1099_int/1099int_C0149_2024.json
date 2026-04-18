@@ -1,0 +1,35 @@
+{
+  "client_id": "C0149",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Jacob Gray",
+        "tin": "931-42-4397",
+        "address": "8683 Cheryl Coves Apt. 794",
+        "city": "West Thomasville",
+        "state": "OH",
+        "zip": "56475"
+      },
+      "box_1_interest_income": 275.77,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    }
+  ]
+}

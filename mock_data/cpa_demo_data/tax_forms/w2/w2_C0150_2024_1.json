@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "262325-15",
+  "employer": {
+    "name": "Summit Research Laboratories",
+    "ein": "99-9965197",
+    "address": "9217 Stanley Spur",
+    "city": "Ruizbury",
+    "state": "FL",
+    "zip": "81364"
+  },
+  "employee": {
+    "name": "Robert Mclaughlin",
+    "ssn": "929-51-1833",
+    "address": "34414 Hunter Islands",
+    "city": "Williamsstad",
+    "state": "MT",
+    "zip": "01304"
+  },
+  "box_1_wages_tips_other_comp": 163192,
+  "box_2_federal_income_tax_withheld": 25473.11,
+  "box_3_social_security_wages": 163192,
+  "box_4_social_security_tax_withheld": 10117.9,
+  "box_5_medicare_wages_tips": 163192,
+  "box_6_medicare_tax_withheld": 2366.28,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 4184
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3906
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MT",
+  "box_15_state_employer_id": "93935292",
+  "box_16_state_wages": 163192,
+  "box_17_state_income_tax": 13179.52,
+  "_meta": {
+    "client_id": "C0150",
+    "source": "synthetic"
+  }
+}

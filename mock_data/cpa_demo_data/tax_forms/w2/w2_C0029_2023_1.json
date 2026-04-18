@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "944565-17",
+  "employer": {
+    "name": "Maple & Main Coffee Roasters",
+    "ein": "99-8658158",
+    "address": "05395 Grant Center",
+    "city": "Laurenville",
+    "state": "ND",
+    "zip": "17115"
+  },
+  "employee": {
+    "name": "Tracey Huerta",
+    "ssn": "982-54-9720",
+    "address": "05395 Grant Center",
+    "city": "Laurenville",
+    "state": "ND",
+    "zip": "17115"
+  },
+  "box_1_wages_tips_other_comp": 863508,
+  "box_2_federal_income_tax_withheld": 157863.69,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 863508,
+  "box_6_medicare_tax_withheld": 12520.87,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 10770
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ND",
+  "box_15_state_employer_id": "47726592",
+  "box_16_state_wages": 863508,
+  "box_17_state_income_tax": 57828.33,
+  "_meta": {
+    "client_id": "C0029",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "client_id": "C0126",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Nancy Kennedy",
+        "tin": "995-89-7711",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "DC",
+        "zip": "59464"
+      },
+      "box_1_interest_income": 7657.07,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1340.89,
+      "_meta": {
+        "client_id": "C0126"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Nancy Kennedy",
+        "tin": "995-89-7711",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "DC",
+        "zip": "59464"
+      },
+      "box_1_interest_income": 6268.46,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0126"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Nancy Kennedy",
+        "tin": "995-89-7711",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "DC",
+        "zip": "59464"
+      },
+      "box_1_interest_income": 4883.36,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0126"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Nancy Kennedy",
+        "tin": "995-89-7711",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "DC",
+        "zip": "59464"
+      },
+      "box_1_interest_income": 5501.6,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1910.34,
+      "_meta": {
+        "client_id": "C0126"
+      }
+    }
+  ]
+}

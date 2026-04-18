@@ -1,0 +1,95 @@
+{
+  "client_id": "C0146",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Hannah Mckee",
+        "tin": "958-36-7400",
+        "address": "98266 Hayes Fall",
+        "city": "Davishaven",
+        "state": "NH",
+        "zip": "59965"
+      },
+      "account_number": "72230",
+      "box_1_nonemployee_compensation": 31835.06,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 31835.06,
+      "_meta": {
+        "client_id": "C0146"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Hannah Mckee",
+        "tin": "958-36-7400",
+        "address": "98266 Hayes Fall",
+        "city": "Davishaven",
+        "state": "NH",
+        "zip": "59965"
+      },
+      "account_number": "69183",
+      "box_1_nonemployee_compensation": 27314.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 27314.05,
+      "_meta": {
+        "client_id": "C0146"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Hannah Mckee",
+        "tin": "958-36-7400",
+        "address": "98266 Hayes Fall",
+        "city": "Davishaven",
+        "state": "NH",
+        "zip": "59965"
+      },
+      "account_number": "23672",
+      "box_1_nonemployee_compensation": 8819.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 8819.46,
+      "_meta": {
+        "client_id": "C0146"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 67968.57
+}

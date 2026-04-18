@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "545807-23",
+  "employer": {
+    "name": "Pasture Lane Dairy LLC",
+    "ein": "99-4526280",
+    "address": "842 Sloan Orchard Suite 517",
+    "city": "Thompsonberg",
+    "state": "WA",
+    "zip": "10370"
+  },
+  "employee": {
+    "name": "Christopher Phillips",
+    "ssn": "993-41-5877",
+    "address": "842 Sloan Orchard Suite 517",
+    "city": "Thompsonberg",
+    "state": "WA",
+    "zip": "10370"
+  },
+  "box_1_wages_tips_other_comp": 217093,
+  "box_2_federal_income_tax_withheld": 48251.33,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 217093,
+  "box_6_medicare_tax_withheld": 3147.85,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18462
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "WA",
+  "box_15_state_employer_id": "14325890",
+  "box_16_state_wages": 217093,
+  "box_17_state_income_tax": 7054.79,
+  "_meta": {
+    "client_id": "C0026",
+    "source": "synthetic"
+  }
+}

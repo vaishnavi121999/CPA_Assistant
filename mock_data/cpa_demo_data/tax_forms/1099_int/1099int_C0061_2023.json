@@ -1,0 +1,63 @@
+{
+  "client_id": "C0061",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Edward Robinson",
+        "tin": "99-8550515",
+        "address": "08860 Alyssa Harbor Suite 086",
+        "city": "Brucefort",
+        "state": "NH",
+        "zip": "23997"
+      },
+      "box_1_interest_income": 3639.32,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 597.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0061"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Edward Robinson",
+        "tin": "99-8550515",
+        "address": "08860 Alyssa Harbor Suite 086",
+        "city": "Brucefort",
+        "state": "NH",
+        "zip": "23997"
+      },
+      "box_1_interest_income": 2325.17,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0061"
+      }
+    }
+  ]
+}

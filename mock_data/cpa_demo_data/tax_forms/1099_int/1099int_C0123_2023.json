@@ -1,0 +1,35 @@
+{
+  "client_id": "C0123",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Patrick Kramer",
+        "tin": "961-35-5940",
+        "address": "804 Justin Locks Suite 182",
+        "city": "Port Leslie",
+        "state": "IN",
+        "zip": "62964"
+      },
+      "box_1_interest_income": 4591.31,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0123"
+      }
+    }
+  ]
+}

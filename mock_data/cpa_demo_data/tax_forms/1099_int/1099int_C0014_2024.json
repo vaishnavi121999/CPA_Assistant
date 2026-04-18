@@ -1,0 +1,91 @@
+{
+  "client_id": "C0014",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Jason Murphy",
+        "tin": "99-4858604",
+        "address": "70805 Debra Tunnel Apt. 033",
+        "city": "Ramirezchester",
+        "state": "WV",
+        "zip": "03172"
+      },
+      "box_1_interest_income": 1319.53,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 722.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Jason Murphy",
+        "tin": "99-4858604",
+        "address": "70805 Debra Tunnel Apt. 033",
+        "city": "Ramirezchester",
+        "state": "WV",
+        "zip": "03172"
+      },
+      "box_1_interest_income": 3553.49,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1350.46,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Jason Murphy",
+        "tin": "99-4858604",
+        "address": "70805 Debra Tunnel Apt. 033",
+        "city": "Ramirezchester",
+        "state": "WV",
+        "zip": "03172"
+      },
+      "box_1_interest_income": 1830.45,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1000.04,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 86.29,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    }
+  ]
+}

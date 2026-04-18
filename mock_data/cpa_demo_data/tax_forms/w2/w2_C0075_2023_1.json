@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "954017-32",
+  "employer": {
+    "name": "Greenfield Landscaping Co",
+    "ein": "99-8095702",
+    "address": "110 Thomas Curve Apt. 870",
+    "city": "Jessicabury",
+    "state": "SC",
+    "zip": "01557"
+  },
+  "employee": {
+    "name": "Deborah Williams",
+    "ssn": "958-49-5825",
+    "address": "110 Thomas Curve Apt. 870",
+    "city": "Jessicabury",
+    "state": "SC",
+    "zip": "01557"
+  },
+  "box_1_wages_tips_other_comp": 222318,
+  "box_2_federal_income_tax_withheld": 46543.62,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 222318,
+  "box_6_medicare_tax_withheld": 3223.61,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 15692
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3412
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "SC",
+  "box_15_state_employer_id": "27092408",
+  "box_16_state_wages": 222318,
+  "box_17_state_income_tax": 19059.48,
+  "_meta": {
+    "client_id": "C0075",
+    "source": "synthetic"
+  }
+}

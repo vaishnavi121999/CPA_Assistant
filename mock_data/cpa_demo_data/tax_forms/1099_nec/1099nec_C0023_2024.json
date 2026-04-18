@@ -1,0 +1,240 @@
+{
+  "client_id": "C0023",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "36170",
+      "box_1_nonemployee_compensation": 40671.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 40671.45,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "44787",
+      "box_1_nonemployee_compensation": 59231.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 59231.18,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "42728",
+      "box_1_nonemployee_compensation": 19492.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 19492.79,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "23983",
+      "box_1_nonemployee_compensation": 29448.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 29448.15,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "98580",
+      "box_1_nonemployee_compensation": 73734.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 73734.77,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "80972",
+      "box_1_nonemployee_compensation": 49685.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 49685.42,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "58653",
+      "box_1_nonemployee_compensation": 68068.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 68068.83,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "983-44-3994",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "85303",
+      "box_1_nonemployee_compensation": 26260.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 26260.23,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 366592.82
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "update_id": "LEG001",
+    "date": "2026-01-15",
+    "source": "IRS Internal Revenue Bulletin 2026-3",
+    "title": "Bonus Depreciation Phase-Down",
+    "summary": "Section 168(k) bonus depreciation drops from 60% (2024) to 40% for qualified property placed in service after Dec 31, 2025.",
+    "affects_forms": [
+      "1120",
+      "1120-S",
+      "1065",
+      "1040 + Sch C"
+    ],
+    "affects_industries": [
+      "Manufacturing",
+      "Construction",
+      "Real Estate",
+      "Logistics & Transportation",
+      "Agriculture"
+    ]
+  },
+  {
+    "update_id": "LEG002",
+    "date": "2026-02-03",
+    "source": "IRS Notice 2026-12",
+    "title": "Updated \u00a7174 R&D Capitalization Guidance",
+    "summary": "New safe harbor allows deduction of up to $500K in domestic R&D expenditures if gross receipts under $31M.",
+    "affects_forms": [
+      "1120",
+      "1120-S",
+      "1065"
+    ],
+    "affects_industries": [
+      "Technology / SaaS",
+      "Manufacturing",
+      "Healthcare"
+    ]
+  },
+  {
+    "update_id": "LEG003",
+    "date": "2026-02-20",
+    "source": "Treasury Department Announcement",
+    "title": "Form 1099-DA Phased-In Reporting for Digital Assets",
+    "summary": "Brokers must report digital-asset sales on new Form 1099-DA for transactions after Jan 1, 2026.",
+    "affects_forms": [
+      "1040",
+      "1120",
+      "1065",
+      "1120-S"
+    ],
+    "affects_industries": [
+      "Financial Services",
+      "Technology / SaaS"
+    ]
+  },
+  {
+    "update_id": "LEG004",
+    "date": "2026-01-28",
+    "source": "California FTB Notice 2026-01",
+    "title": "CA Pass-Through Entity Tax (PTET) Election Deadline",
+    "summary": "CA PTET election for 2025 tax year due by June 15, 2026, with minimum $1,000 payment.",
+    "affects_forms": [
+      "1065",
+      "1120-S"
+    ],
+    "affects_industries": [],
+    "affects_states": [
+      "CA"
+    ]
+  },
+  {
+    "update_id": "LEG005",
+    "date": "2026-03-05",
+    "source": "IRS Rev. Proc. 2026-14",
+    "title": "Automatic Accounting Method Change for Inventory",
+    "summary": "Expanded automatic consent for small-business inventory methods under \u00a7471(c).",
+    "affects_forms": [
+      "1120",
+      "1120-S",
+      "1065",
+      "1040 + Sch C"
+    ],
+    "affects_industries": [
+      "Retail / E-commerce",
+      "Manufacturing",
+      "Restaurant / Hospitality",
+      "Agriculture"
+    ]
+  },
+  {
+    "update_id": "LEG006",
+    "date": "2026-02-11",
+    "source": "IRS IR-2026-18",
+    "title": "Employee Retention Credit Enforcement Wave",
+    "summary": "IRS expanding ERC audit activity. New questionnaire for claims above $50K.",
+    "affects_forms": [
+      "941-X",
+      "1120",
+      "1120-S",
+      "1065"
+    ],
+    "affects_industries": []
+  },
+  {
+    "update_id": "LEG007",
+    "date": "2026-03-01",
+    "source": "DOL / IRS Joint Release",
+    "title": "Form 5500 Electronic Filing Thresholds",
+    "summary": "Audit-required participant count raised from 100 to 120.",
+    "affects_forms": [
+      "5500"
+    ],
+    "affects_industries": []
+  },
+  {
+    "update_id": "LEG008",
+    "date": "2026-01-22",
+    "source": "FinCEN Notice",
+    "title": "Beneficial Ownership Information (BOI) Updates",
+    "summary": "Updated deadlines for BOI reporting for entities formed in 2025.",
+    "affects_forms": [
+      "BOI Report"
+    ],
+    "affects_industries": []
+  }
+]

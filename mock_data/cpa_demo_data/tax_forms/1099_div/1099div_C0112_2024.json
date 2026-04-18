@@ -1,0 +1,157 @@
+{
+  "client_id": "C0112",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "937-33-2281",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 10421.8,
+      "box_1b_qualified_dividends": 9727.85,
+      "box_2a_total_capital_gain_distribution": 2025.31,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 521.09,
+      "box_7_foreign_tax_paid": 40.53,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "937-33-2281",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 1856.31,
+      "box_1b_qualified_dividends": 941.42,
+      "box_2a_total_capital_gain_distribution": 2911.56,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 92.82,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "937-33-2281",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 9816.15,
+      "box_1b_qualified_dividends": 6833.07,
+      "box_2a_total_capital_gain_distribution": 1878.18,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 490.81,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "937-33-2281",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 11591.87,
+      "box_1b_qualified_dividends": 6568.82,
+      "box_2a_total_capital_gain_distribution": 1265.64,
+      "box_3_nondividend_distributions": 451.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 579.59,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Erica Sloan",
+        "tin": "937-33-2281",
+        "address": "00996 Kevin Summit",
+        "city": "Susantown",
+        "state": "WY",
+        "zip": "97681"
+      },
+      "box_1a_total_ordinary_dividends": 14465.23,
+      "box_1b_qualified_dividends": 10301.7,
+      "box_2a_total_capital_gain_distribution": 2579.39,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 723.26,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    }
+  ]
+}

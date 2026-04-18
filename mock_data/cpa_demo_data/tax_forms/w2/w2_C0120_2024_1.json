@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "210010-75",
+  "employer": {
+    "name": "Learning Tree Childcare LLC",
+    "ein": "99-5454861",
+    "address": "137 Craig Pass",
+    "city": "Kimfurt",
+    "state": "ME",
+    "zip": "53003"
+  },
+  "employee": {
+    "name": "Angela King",
+    "ssn": "989-25-5631",
+    "address": "137 Craig Pass",
+    "city": "Kimfurt",
+    "state": "ME",
+    "zip": "53003"
+  },
+  "box_1_wages_tips_other_comp": 745583,
+  "box_2_federal_income_tax_withheld": 124510.66,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 745583,
+  "box_6_medicare_tax_withheld": 10810.95,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 8494
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ME",
+  "box_15_state_employer_id": "25302505",
+  "box_16_state_wages": 745583,
+  "box_17_state_income_tax": 49460.53,
+  "_meta": {
+    "client_id": "C0120",
+    "source": "synthetic"
+  }
+}

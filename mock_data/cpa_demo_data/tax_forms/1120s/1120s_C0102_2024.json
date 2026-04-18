@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-23",
+  "corporation": {
+    "name": "Prairie Wind Solar LLC",
+    "ein": "99-7163058",
+    "address": "212 Tina Vista Apt. 169",
+    "city": "Vaughnfort",
+    "state": "KY",
+    "zip": "63766",
+    "date_incorporated": "2020-12-26",
+    "s_election_effective": "2014-09-15",
+    "business_activity_code": "541990",
+    "total_assets": 3690874,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 6601413,
+    "returns_and_allowances": 132028,
+    "cost_of_goods_sold": 3294687,
+    "gross_profit": 3306726
+  },
+  "deductions": {
+    "compensation_of_officers": 823671,
+    "salaries_and_wages": 1372786,
+    "repairs_and_maintenance": 164734,
+    "rents": 439291,
+    "taxes_and_licenses": 219645,
+    "interest": 109822,
+    "depreciation": 274557,
+    "advertising": 164734,
+    "other_deductions": 1921901
+  },
+  "ordinary_business_income": 1110267,
+  "separately_stated_items": {
+    "interest_income": 11914,
+    "dividends": 7925,
+    "net_long_term_capital_gain": 8449,
+    "section_179_deduction": 37965,
+    "charitable_contributions": 1489
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Prairie Wind Solar LLC",
+        "ein": "99-7163058"
+      },
+      "shareholder": {
+        "name": "Richard Rivers",
+        "ssn": "980-42-6690",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "485 Stafford Island Suite 287, East Edgarbury, HI 05201"
+      },
+      "box_1_ordinary_business_income_loss": 1110267.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 11914.0,
+      "box_5a_ordinary_dividends": 7925.0,
+      "box_5b_qualified_dividends": 7132.5,
+      "box_8a_net_long_term_capital_gain": 8449.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 37965.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1489.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 636717.87
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1110267.0,
+          "w2_wages": 1372786.5,
+          "uba_of_qualified_property": 2196458.4
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0102",
+    "source": "synthetic"
+  }
+}

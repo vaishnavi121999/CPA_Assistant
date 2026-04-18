@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-07-09",
+  "partnership": {
+    "name": "Sycamore Private Equity Fund",
+    "ein": "99-4963933",
+    "address": "37215 Brad Mountain",
+    "city": "New Brendaland",
+    "state": "SD",
+    "zip": "07138",
+    "date_business_started": "2010-02-05",
+    "business_activity_code": "722410",
+    "total_assets": 6021032,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 1428549,
+    "returns_and_allowances": 21428,
+    "cost_of_goods_sold": 699186,
+    "gross_profit": 729363
+  },
+  "deductions": {
+    "salaries_and_wages": 279674,
+    "guaranteed_payments_to_partners": 63608,
+    "repairs_and_maintenance": 38137,
+    "rent": 114412,
+    "taxes_and_licenses": 50849,
+    "interest": 31781,
+    "depreciation": 63562,
+    "other_deductions": 508499
+  },
+  "ordinary_business_income": 157300,
+  "separately_stated_items": {
+    "interest_income": 632,
+    "dividends": 3448,
+    "net_long_term_capital_gain": 5795,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 10079,
+    "charitable_contributions": 14857
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Sycamore Private Equity Fund",
+        "ein": "99-4963933"
+      },
+      "partner": {
+        "name": "Nathan Mccoy",
+        "tin": "922-27-9627",
+        "partner_type": "individual",
+        "address": "5674 Riley Camp Apt. 692, Port Samuel, KS 99011",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1019,
+        "loss_sharing_pct": 0.1019,
+        "capital_ownership_pct": 0.1019
+      },
+      "box_1_ordinary_business_income_loss": 16028.87,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 63608,
+      "box_5_interest_income": 64.4,
+      "box_6a_ordinary_dividends": 351.35,
+      "box_6b_qualified_dividends": 316.22,
+      "box_9a_net_long_term_capital_gain_loss": 590.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1027.05,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1513.93
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 22510.53
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 5828
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 16028.87,
+          "w2_wages": 28498.86
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 314256,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 16028.87,
+        "withdrawals_and_distributions": -5828,
+        "ending_capital": 324456
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Sycamore Private Equity Fund",
+        "ein": "99-4963933"
+      },
+      "partner": {
+        "name": "Katrina Burns",
+        "tin": "974-97-6858",
+        "partner_type": "individual",
+        "address": "066 John Bypass Suite 024, Blackburnberg, KS 32930",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.4348,
+        "loss_sharing_pct": 0.4348,
+        "capital_ownership_pct": 0.4348
+      },
+      "box_1_ordinary_business_income_loss": 68394.04,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 274.79,
+      "box_6a_ordinary_dividends": 1499.19,
+      "box_6b_qualified_dividends": 1349.27,
+      "box_9a_net_long_term_capital_gain_loss": 2519.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4382.35,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6459.82
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 68394.04
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 50536
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 68394.04,
+          "w2_wages": 121602.59
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 294829,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 68394.04,
+        "withdrawals_and_distributions": -50536,
+        "ending_capital": 312687
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Sycamore Private Equity Fund",
+        "ein": "99-4963933"
+      },
+      "partner": {
+        "name": "Tiffany Skinner",
+        "tin": "969-63-7721",
+        "partner_type": "individual",
+        "address": "16691 Nancy Expressway, Kingport, NY 70388",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.4633,
+        "loss_sharing_pct": 0.4633,
+        "capital_ownership_pct": 0.4633
+      },
+      "box_1_ordinary_business_income_loss": 72877.09,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 292.81,
+      "box_6a_ordinary_dividends": 1597.46,
+      "box_6b_qualified_dividends": 1437.71,
+      "box_9a_net_long_term_capital_gain_loss": 2684.82,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4669.6,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6883.25
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 72877.09
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 36171
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 72877.09,
+          "w2_wages": 129573.33
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 38068,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 72877.09,
+        "withdrawals_and_distributions": -36171,
+        "ending_capital": 74774
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0083",
+    "source": "synthetic"
+  }
+}

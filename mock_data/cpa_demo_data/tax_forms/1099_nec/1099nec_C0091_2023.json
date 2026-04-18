@@ -1,0 +1,240 @@
+{
+  "client_id": "C0091",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "97282",
+      "box_1_nonemployee_compensation": 11247.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 11247.89,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "74472",
+      "box_1_nonemployee_compensation": 34246.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 34246.81,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "46335",
+      "box_1_nonemployee_compensation": 3732.74,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 3732.74,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "18745",
+      "box_1_nonemployee_compensation": 79555.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 79555.14,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "86161",
+      "box_1_nonemployee_compensation": 60026.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 60026.9,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "43804",
+      "box_1_nonemployee_compensation": 45897.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 45897.61,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "25674",
+      "box_1_nonemployee_compensation": 77979.31,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 77979.31,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "929-43-5917",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "85400",
+      "box_1_nonemployee_compensation": 41733.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 41733.28,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 354419.68
+}

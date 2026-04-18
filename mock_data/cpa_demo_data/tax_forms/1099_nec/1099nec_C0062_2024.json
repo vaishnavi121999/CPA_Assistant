@@ -1,0 +1,124 @@
+{
+  "client_id": "C0062",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "976-88-2449",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "96997",
+      "box_1_nonemployee_compensation": 51007.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 51007.03,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "976-88-2449",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "80673",
+      "box_1_nonemployee_compensation": 55199.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 55199.81,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "976-88-2449",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "16917",
+      "box_1_nonemployee_compensation": 26031.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 26031.23,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "976-88-2449",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "11413",
+      "box_1_nonemployee_compensation": 43500.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 43500.11,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 175738.18
+}

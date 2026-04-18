@@ -1,0 +1,36 @@
+- generic [active] [ref=e1]:
+  - status [ref=e20]:
+    - generic [ref=e21]:
+      - img [ref=e23]
+      - generic [ref=e25]:
+        - text: Static route
+        - button "Hide static indicator" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - alert [ref=e19]
+  - generic [ref=e31]:
+    - heading "Document Intake" [level=1] [ref=e32]
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: Client ID
+        - textbox "Client ID" [ref=e36]:
+          - /placeholder: Enter client ID
+      - generic [ref=e37]:
+        - generic [ref=e38]: Tax Year
+        - spinbutton "Tax Year" [ref=e39]: "2026"
+      - generic [ref=e40]:
+        - generic [ref=e41]: Form Kind
+        - combobox "Form Kind" [ref=e42]:
+          - option "W-2" [selected]
+          - option "1099-NEC"
+          - option "1099-INT"
+          - option "1099-DIV"
+          - option "1099-B"
+          - option "1099-R"
+          - option "1098"
+          - option "K-1"
+          - option "Bank/Brokerage Statement"
+          - option "Unknown"
+      - generic [ref=e43]:
+        - generic [ref=e44]: Document File (PDF)
+        - button "Document File (PDF)" [ref=e45]
+      - button "Upload Document" [disabled] [ref=e46]

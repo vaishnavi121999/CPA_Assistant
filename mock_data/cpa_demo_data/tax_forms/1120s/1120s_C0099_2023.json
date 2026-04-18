@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-09-14",
+  "corporation": {
+    "name": "Mountain Ridge Wind Partners",
+    "ein": "99-6578736",
+    "address": "09821 Dawson Turnpike",
+    "city": "Smithbury",
+    "state": "PW",
+    "zip": "05398",
+    "date_incorporated": "2007-07-09",
+    "s_election_effective": "2017-10-21",
+    "business_activity_code": "722511",
+    "total_assets": 2190500,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 2595727,
+    "returns_and_allowances": 51914,
+    "cost_of_goods_sold": 1152479,
+    "gross_profit": 1443248
+  },
+  "deductions": {
+    "compensation_of_officers": 288119,
+    "salaries_and_wages": 480199,
+    "repairs_and_maintenance": 57623,
+    "rents": 153663,
+    "taxes_and_licenses": 76831,
+    "interest": 38415,
+    "depreciation": 96039,
+    "advertising": 57623,
+    "other_deductions": 672279
+  },
+  "ordinary_business_income": 674928,
+  "separately_stated_items": {
+    "interest_income": 508,
+    "dividends": 427,
+    "net_long_term_capital_gain": 43281,
+    "section_179_deduction": 42157,
+    "charitable_contributions": 6946
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Mountain Ridge Wind Partners",
+        "ein": "99-6578736"
+      },
+      "shareholder": {
+        "name": "Jacob Vaughan",
+        "ssn": "963-41-6240",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "7133 Sophia Via Suite 476, South Melissa, PA 28755"
+      },
+      "box_1_ordinary_business_income_loss": 674928.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 508.0,
+      "box_5a_ordinary_dividends": 427.0,
+      "box_5b_qualified_dividends": 384.3,
+      "box_8a_net_long_term_capital_gain": 43281.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 42157.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6946.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 115541.05
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 674928.0,
+          "w2_wages": 480199.75,
+          "uba_of_qualified_property": 768319.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0099",
+    "source": "synthetic"
+  }
+}

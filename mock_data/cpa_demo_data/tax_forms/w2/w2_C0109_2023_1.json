@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "289117-20",
+  "employer": {
+    "name": "Cascade Medical Systems Inc",
+    "ein": "99-2240929",
+    "address": "40915 Small Cove",
+    "city": "Andrewport",
+    "state": "SC",
+    "zip": "28005"
+  },
+  "employee": {
+    "name": "Amanda Mcfarland",
+    "ssn": "972-52-3897",
+    "address": "58328 Kristie Estate Suite 886",
+    "city": "Tracyshire",
+    "state": "SC",
+    "zip": "12552"
+  },
+  "box_1_wages_tips_other_comp": 172506,
+  "box_2_federal_income_tax_withheld": 30062.1,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 172506,
+  "box_6_medicare_tax_withheld": 2501.34,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18993
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3931
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 25875.9
+    }
+  ],
+  "box_15_state": "SC",
+  "box_15_state_employer_id": "52065724",
+  "box_16_state_wages": 172506,
+  "box_17_state_income_tax": 15392.97,
+  "_meta": {
+    "client_id": "C0109",
+    "source": "synthetic"
+  }
+}

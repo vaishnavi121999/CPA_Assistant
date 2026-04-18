@@ -1,0 +1,252 @@
+[
+  {
+    "invoice_id": "INV-2025-7471",
+    "client_id": "C0011",
+    "client_name": "Santana Family Foundation",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-02-17",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_001_C0011.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-5769",
+    "client_id": "C0103",
+    "client_name": "Meadow Brook Equine Services",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-02-16",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_002_C0103.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-3907",
+    "client_id": "C0129",
+    "client_name": "Fairway Benefits Group",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-03-19",
+    "amount": 44478.75,
+    "expense_category": "Construction",
+    "file": "documents/invoices/invoice_003_C0129.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-1745",
+    "client_id": "C0012",
+    "client_name": "Milestone Developmental Group",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-01-15",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_004_C0012.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-9999",
+    "client_id": "C0028",
+    "client_name": "Cherry Lane Catering Co",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-01-11",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_005_C0028.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4068",
+    "client_id": "C0097",
+    "client_name": "Timberline Builders Inc",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2025-12-28",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_006_C0097.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-6696",
+    "client_id": "C0005",
+    "client_name": "Hillside Homes Inc",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-02-25",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_007_C0005.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2600",
+    "client_id": "C0098",
+    "client_name": "Granite State Construction LLC",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2025-12-13",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_008_C0098.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-6246",
+    "client_id": "C0106",
+    "client_name": "Pine Valley Optometry LLC",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2026-04-10",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_009_C0106.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-1127",
+    "client_id": "C0063",
+    "client_name": "Carbon Forge Metalworks",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-12-14",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_010_C0063.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2297",
+    "client_id": "C0114",
+    "client_name": "Howard Consulting",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2025-10-23",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_011_C0114.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4482",
+    "client_id": "C0073",
+    "client_name": "Oak & Ivy Outdoor Services",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2026-02-13",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_012_C0073.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-6061",
+    "client_id": "C0137",
+    "client_name": "Bayshore Wealth Management LLC",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2025-12-11",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_013_C0137.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4583",
+    "client_id": "C0081",
+    "client_name": "South Travis Community Foundation",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2025-11-12",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_014_C0081.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2863",
+    "client_id": "C0132",
+    "client_name": "Cornerstone Insurance Brokers",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2026-03-12",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_015_C0132.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-5664",
+    "client_id": "C0058",
+    "client_name": "Sapphire Hotels Group",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-02-17",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_016_C0058.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-8132",
+    "client_id": "C0117",
+    "client_name": "Gulfstream Freight LLC",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2025-10-30",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_017_C0117.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-8621",
+    "client_id": "C0100",
+    "client_name": "Coastal Breeze Renewables Inc",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-02-09",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_018_C0100.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-8408",
+    "client_id": "C0102",
+    "client_name": "Prairie Wind Solar LLC",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-01-25",
+    "amount": 44478.75,
+    "expense_category": "Construction",
+    "file": "documents/invoices/invoice_019_C0102.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-3304",
+    "client_id": "C0002",
+    "client_name": "Riverfront Litigation Group LLP",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-03-01",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_020_C0002.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-5169",
+    "client_id": "C0082",
+    "client_name": "Fieldstone Investment Group",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-03-01",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_021_C0082.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4889",
+    "client_id": "C0007",
+    "client_name": "Estate Brokers of the Bay Area LLC",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2026-01-22",
+    "amount": 44478.75,
+    "expense_category": "Construction",
+    "file": "documents/invoices/invoice_022_C0007.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-9934",
+    "client_id": "C0106",
+    "client_name": "Pine Valley Optometry LLC",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-12-28",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_023_C0106.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2868",
+    "client_id": "C0118",
+    "client_name": "Portside Marine Holdings",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2026-02-22",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_024_C0118.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2855",
+    "client_id": "C0027",
+    "client_name": "Trellis Farms Organic Co-op",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2025-10-25",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_025_C0027.pdf"
+  }
+]

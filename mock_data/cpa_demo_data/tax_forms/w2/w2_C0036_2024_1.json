@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "438548-46",
+  "employer": {
+    "name": "Driftwood Real Estate Partners",
+    "ein": "99-3747534",
+    "address": "9251 Sabrina Inlet Suite 291",
+    "city": "West Codyfurt",
+    "state": "MA",
+    "zip": "41078"
+  },
+  "employee": {
+    "name": "Brian Mccoy",
+    "ssn": "953-80-3139",
+    "address": "9251 Sabrina Inlet Suite 291",
+    "city": "West Codyfurt",
+    "state": "MA",
+    "zip": "41078"
+  },
+  "box_1_wages_tips_other_comp": 760384,
+  "box_2_federal_income_tax_withheld": 136695.44,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 760384,
+  "box_6_medicare_tax_withheld": 11025.57,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 10941
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MA",
+  "box_15_state_employer_id": "85986307",
+  "box_16_state_wages": 760384,
+  "box_17_state_income_tax": 66980.49,
+  "_meta": {
+    "client_id": "C0036",
+    "source": "synthetic"
+  }
+}

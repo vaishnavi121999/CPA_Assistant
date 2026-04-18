@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-07-22",
+  "partnership": {
+    "name": "North Star Speech Services",
+    "ein": "99-2016911",
+    "address": "893 Robinson Mews Suite 065",
+    "city": "Kennethfurt",
+    "state": "AL",
+    "zip": "88171",
+    "date_business_started": "2024-04-07",
+    "business_activity_code": "722410",
+    "total_assets": 6844268,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 4033214,
+    "returns_and_allowances": 60498,
+    "cost_of_goods_sold": 1656717,
+    "gross_profit": 2376497
+  },
+  "deductions": {
+    "salaries_and_wages": 662686,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 90366,
+    "rent": 271099,
+    "taxes_and_licenses": 120488,
+    "interest": 75305,
+    "depreciation": 150610,
+    "other_deductions": 1204885
+  },
+  "ordinary_business_income": 1021001,
+  "separately_stated_items": {
+    "interest_income": 2792,
+    "dividends": 4670,
+    "net_long_term_capital_gain": 26167,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 29235,
+    "charitable_contributions": 6360
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "North Star Speech Services",
+        "ein": "99-2016911"
+      },
+      "partner": {
+        "name": "Kathy James",
+        "tin": "962-74-8374",
+        "partner_type": "individual",
+        "address": "82496 Miller Roads, Port Tammy, MN 71337",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.6113,
+        "loss_sharing_pct": 0.6113,
+        "capital_ownership_pct": 0.6113
+      },
+      "box_1_ordinary_business_income_loss": 624137.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1706.75,
+      "box_6a_ordinary_dividends": 2854.77,
+      "box_6b_qualified_dividends": 2569.29,
+      "box_9a_net_long_term_capital_gain_loss": 15995.89,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 17871.36,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3887.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 624137.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 333442
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 624137.91,
+          "w2_wages": 405100.48
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 360827,
+        "capital_contributed": 30531,
+        "current_year_net_income_loss": 624137.91,
+        "withdrawals_and_distributions": -333442,
+        "ending_capital": 682053
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "North Star Speech Services",
+        "ein": "99-2016911"
+      },
+      "partner": {
+        "name": "Casey PLC",
+        "tin": "997-15-1934",
+        "partner_type": "individual",
+        "address": "700 Woodward River Suite 200, Nelsonview, MP 89629",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.307,
+        "loss_sharing_pct": 0.307,
+        "capital_ownership_pct": 0.307
+      },
+      "box_1_ordinary_business_income_loss": 313447.31,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 857.14,
+      "box_6a_ordinary_dividends": 1433.69,
+      "box_6b_qualified_dividends": 1290.32,
+      "box_9a_net_long_term_capital_gain_loss": 8033.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 8975.15,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1952.52
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 313447.31
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 166887
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 313447.31,
+          "w2_wages": 203444.87
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 290554,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 313447.31,
+        "withdrawals_and_distributions": -166887,
+        "ending_capital": 437114
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "North Star Speech Services",
+        "ein": "99-2016911"
+      },
+      "partner": {
+        "name": "Kidd-Kirby",
+        "tin": "999-81-1130",
+        "partner_type": "individual",
+        "address": "840 Jocelyn Port, West Christopherville, MP 18805",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0817,
+        "loss_sharing_pct": 0.0817,
+        "capital_ownership_pct": 0.0817
+      },
+      "box_1_ordinary_business_income_loss": 83415.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 228.11,
+      "box_6a_ordinary_dividends": 381.54,
+      "box_6b_qualified_dividends": 343.39,
+      "box_9a_net_long_term_capital_gain_loss": 2137.84,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2388.5,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 519.61
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 83415.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 63290
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 83415.78,
+          "w2_wages": 54141.52
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 54995,
+        "capital_contributed": 7100,
+        "current_year_net_income_loss": 83415.78,
+        "withdrawals_and_distributions": -63290,
+        "ending_capital": 82220
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0013",
+    "source": "synthetic"
+  }
+}

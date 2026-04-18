@@ -1,0 +1,240 @@
+{
+  "client_id": "C0143",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "73346",
+      "box_1_nonemployee_compensation": 42749.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 42749.84,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "86177",
+      "box_1_nonemployee_compensation": 38690.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 38690.02,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "86543",
+      "box_1_nonemployee_compensation": 51591.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 51591.29,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "36607",
+      "box_1_nonemployee_compensation": 17765.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 17765.17,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "61891",
+      "box_1_nonemployee_compensation": 69258.71,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 69258.71,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "59425",
+      "box_1_nonemployee_compensation": 25520.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 25520.92,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "59034",
+      "box_1_nonemployee_compensation": 13840.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 13840.93,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Tiffany Hill",
+        "tin": "969-32-6272",
+        "address": "25621 Meyer Springs Apt. 639",
+        "city": "Natashatown",
+        "state": "AR",
+        "zip": "20522"
+      },
+      "account_number": "27606",
+      "box_1_nonemployee_compensation": 44718.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 44718.33,
+      "_meta": {
+        "client_id": "C0143"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 304135.21
+}

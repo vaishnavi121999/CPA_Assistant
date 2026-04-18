@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "186686-82",
+  "employer": {
+    "name": "Mapletree Automotive Group",
+    "ein": "99-5164624",
+    "address": "90986 Melissa Circle Suite 800",
+    "city": "Danielport",
+    "state": "VI",
+    "zip": "04588"
+  },
+  "employee": {
+    "name": "Victoria Evans",
+    "ssn": "913-38-5785",
+    "address": "36959 Haney Hill Apt. 640",
+    "city": "Jamesfurt",
+    "state": "NH",
+    "zip": "74678"
+  },
+  "box_1_wages_tips_other_comp": 309504,
+  "box_2_federal_income_tax_withheld": 64522.2,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 309504,
+  "box_6_medicare_tax_withheld": 4487.81,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18544
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NH",
+  "box_15_state_employer_id": "14388260",
+  "box_16_state_wages": 309504,
+  "box_17_state_income_tax": 17003.48,
+  "_meta": {
+    "client_id": "C0025",
+    "source": "synthetic"
+  }
+}

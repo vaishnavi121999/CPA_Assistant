@@ -1,0 +1,244 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-05-04",
+  "partnership": {
+    "name": "Cherry Lane Catering Co",
+    "ein": "99-7705062",
+    "address": "4317 Elizabeth Row",
+    "city": "Lake Michaelstad",
+    "state": "MN",
+    "zip": "84320",
+    "date_business_started": "2005-09-20",
+    "business_activity_code": "541330",
+    "total_assets": 434876,
+    "number_of_partners": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 19008219,
+    "returns_and_allowances": 285123,
+    "cost_of_goods_sold": 8025395,
+    "gross_profit": 10982824
+  },
+  "deductions": {
+    "salaries_and_wages": 3210158,
+    "guaranteed_payments_to_partners": 169046,
+    "repairs_and_maintenance": 437748,
+    "rent": 1313246,
+    "taxes_and_licenses": 583665,
+    "interest": 364790,
+    "depreciation": 729581,
+    "other_deductions": 5836651
+  },
+  "ordinary_business_income": 4416591,
+  "separately_stated_items": {
+    "interest_income": 3404,
+    "dividends": 3846,
+    "net_long_term_capital_gain": 8155,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 416154,
+    "charitable_contributions": 14975
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cherry Lane Catering Co",
+        "ein": "99-7705062"
+      },
+      "partner": {
+        "name": "Sean Young",
+        "tin": "923-21-1269",
+        "partner_type": "individual",
+        "address": "0635 Nicole Valley Apt. 361, East Frank, ME 08738",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2581,
+        "loss_sharing_pct": 0.2581,
+        "capital_ownership_pct": 0.2581
+      },
+      "box_1_ordinary_business_income_loss": 1139922.14,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 169046,
+      "box_5_interest_income": 878.57,
+      "box_6a_ordinary_dividends": 992.65,
+      "box_6b_qualified_dividends": 893.39,
+      "box_9a_net_long_term_capital_gain_loss": 2104.81,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 107409.35,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3865.05
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1183552.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 567572
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1139922.14,
+          "w2_wages": 828541.82
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 379012,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1139922.14,
+        "withdrawals_and_distributions": -567572,
+        "ending_capital": 951362
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cherry Lane Catering Co",
+        "ein": "99-7705062"
+      },
+      "partner": {
+        "name": "Garrett, Johnson and Reynolds",
+        "tin": "923-73-9924",
+        "partner_type": "individual",
+        "address": "543 Thomas Junctions, Port Matthewbury, CA 79139",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2392,
+        "loss_sharing_pct": 0.2392,
+        "capital_ownership_pct": 0.2392
+      },
+      "box_1_ordinary_business_income_loss": 1056448.57,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 814.24,
+      "box_6a_ordinary_dividends": 919.96,
+      "box_6b_qualified_dividends": 827.97,
+      "box_9a_net_long_term_capital_gain_loss": 1950.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 99544.04,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3582.02
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1056448.57
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 585040
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1056448.57,
+          "w2_wages": 767869.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 206421,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1056448.57,
+        "withdrawals_and_distributions": -585040,
+        "ending_capital": 677829
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cherry Lane Catering Co",
+        "ein": "99-7705062"
+      },
+      "partner": {
+        "name": "Pamela Garrett",
+        "tin": "974-84-1534",
+        "partner_type": "individual",
+        "address": "00651 Bryan Unions, Brownchester, CA 13847",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2778,
+        "loss_sharing_pct": 0.2778,
+        "capital_ownership_pct": 0.2778
+      },
+      "box_1_ordinary_business_income_loss": 1226928.98,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 945.63,
+      "box_6a_ordinary_dividends": 1068.42,
+      "box_6b_qualified_dividends": 961.58,
+      "box_9a_net_long_term_capital_gain_loss": 2265.46,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 115607.58,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4160.06
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1226928.98
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 530339
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1226928.98,
+          "w2_wages": 891781.94
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 150304,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1226928.98,
+        "withdrawals_and_distributions": -530339,
+        "ending_capital": 846893
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cherry Lane Catering Co",
+        "ein": "99-7705062"
+      },
+      "partner": {
+        "name": "Kristin Phillips",
+        "tin": "963-37-4651",
+        "partner_type": "individual",
+        "address": "1963 Shawn Mountain Suite 991, Debratown, NH 68293",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2249,
+        "loss_sharing_pct": 0.2249,
+        "capital_ownership_pct": 0.2249
+      },
+      "box_1_ordinary_business_income_loss": 993291.32,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 765.56,
+      "box_6a_ordinary_dividends": 864.97,
+      "box_6b_qualified_dividends": 778.47,
+      "box_9a_net_long_term_capital_gain_loss": 1834.06,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 93593.03,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3367.88
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 993291.32
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 749606
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 993291.32,
+          "w2_wages": 721964.57
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 449607,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 993291.32,
+        "withdrawals_and_distributions": -749606,
+        "ending_capital": 693292
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0028",
+    "source": "synthetic"
+  }
+}

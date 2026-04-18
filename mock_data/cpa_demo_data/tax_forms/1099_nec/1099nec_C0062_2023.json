@@ -1,0 +1,95 @@
+{
+  "client_id": "C0062",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "982-71-7038",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "20494",
+      "box_1_nonemployee_compensation": 39300.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 39300.33,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "982-71-7038",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "78997",
+      "box_1_nonemployee_compensation": 58819.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 58819.56,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Debra Johnson",
+        "tin": "982-71-7038",
+        "address": "021 Bruce Rue",
+        "city": "Bennettfort",
+        "state": "MO",
+        "zip": "43921"
+      },
+      "account_number": "20254",
+      "box_1_nonemployee_compensation": 37997.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 37997.5,
+      "_meta": {
+        "client_id": "C0062"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 136117.39
+}

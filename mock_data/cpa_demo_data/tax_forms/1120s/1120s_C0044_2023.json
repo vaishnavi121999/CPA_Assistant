@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-05-21",
+  "corporation": {
+    "name": "Westside Urgent Care Inc",
+    "ein": "99-9014965",
+    "address": "37058 Mcdonald Plaza",
+    "city": "Williamville",
+    "state": "WY",
+    "zip": "17510",
+    "date_incorporated": "2008-11-01",
+    "s_election_effective": "2017-04-11",
+    "business_activity_code": "541990",
+    "total_assets": 5871047,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 10959745,
+    "returns_and_allowances": 219194,
+    "cost_of_goods_sold": 5814282,
+    "gross_profit": 5145463
+  },
+  "deductions": {
+    "compensation_of_officers": 1453570,
+    "salaries_and_wages": 2422617,
+    "repairs_and_maintenance": 290714,
+    "rents": 775237,
+    "taxes_and_licenses": 387618,
+    "interest": 193809,
+    "depreciation": 484523,
+    "advertising": 290714,
+    "other_deductions": 3391664
+  },
+  "ordinary_business_income": 1269274,
+  "separately_stated_items": {
+    "interest_income": 8689,
+    "dividends": 5570,
+    "net_long_term_capital_gain": 29870,
+    "section_179_deduction": 19323,
+    "charitable_contributions": 19708
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Westside Urgent Care Inc",
+        "ein": "99-9014965"
+      },
+      "shareholder": {
+        "name": "Sara Little",
+        "ssn": "985-38-2746",
+        "ownership_pct": 0.5417,
+        "shares_held": 542,
+        "address": "4864 Bryan Key Suite 788, South Jenniferside, MH 38808"
+      },
+      "box_1_ordinary_business_income_loss": 687565.73,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4706.83,
+      "box_5a_ordinary_dividends": 3017.27,
+      "box_5b_qualified_dividends": 2715.54,
+      "box_8a_net_long_term_capital_gain": 16180.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 10467.27,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 10675.82
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 116910.72
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 687565.73,
+          "w2_wages": 1312332.04,
+          "uba_of_qualified_property": 2099731.26
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Westside Urgent Care Inc",
+        "ein": "99-9014965"
+      },
+      "shareholder": {
+        "name": "Jacob Nunez",
+        "ssn": "960-11-9819",
+        "ownership_pct": 0.0733,
+        "shares_held": 73,
+        "address": "71162 Mullen Club, East Joshuaberg, NM 20227"
+      },
+      "box_1_ordinary_business_income_loss": 93037.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 636.9,
+      "box_5a_ordinary_dividends": 408.28,
+      "box_5b_qualified_dividends": 367.45,
+      "box_8a_net_long_term_capital_gain": 2189.47,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 1416.38,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1444.6
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 41702.88
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 93037.78,
+          "w2_wages": 177577.88,
+          "uba_of_qualified_property": 284124.61
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Westside Urgent Care Inc",
+        "ein": "99-9014965"
+      },
+      "shareholder": {
+        "name": "Kelly Burton",
+        "ssn": "968-50-3370",
+        "ownership_pct": 0.385,
+        "shares_held": 385,
+        "address": "8275 Wallace Rue Apt. 431, Port Lauriehaven, SD 44525"
+      },
+      "box_1_ordinary_business_income_loss": 488670.49,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3345.26,
+      "box_5a_ordinary_dividends": 2144.45,
+      "box_5b_qualified_dividends": 1930.01,
+      "box_8a_net_long_term_capital_gain": 11499.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7439.36,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7587.58
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 248966.12
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 488670.49,
+          "w2_wages": 932707.83,
+          "uba_of_qualified_property": 1492332.53
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0044",
+    "source": "synthetic"
+  }
+}

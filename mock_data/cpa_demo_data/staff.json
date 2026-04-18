@@ -1,0 +1,252 @@
+[
+  {
+    "staff_id": "S001",
+    "name": "Allison Hill",
+    "email": "allison.hill@hartwellbrenner.com",
+    "role": "Managing Partner",
+    "annual_hours_target": 2800,
+    "specialty": "Tax",
+    "hire_date": "2010-10-04",
+    "billable_rate": 550
+  },
+  {
+    "staff_id": "S002",
+    "name": "Megan Mcclain",
+    "email": "megan.mcclain@hartwellbrenner.com",
+    "role": "Partner",
+    "annual_hours_target": 2500,
+    "specialty": "Tax",
+    "hire_date": "2008-01-13",
+    "billable_rate": 450
+  },
+  {
+    "staff_id": "S003",
+    "name": "Allen Robinson",
+    "email": "allen.robinson@hartwellbrenner.com",
+    "role": "Partner",
+    "annual_hours_target": 2500,
+    "specialty": "Advisory",
+    "hire_date": "2016-05-26",
+    "billable_rate": 450
+  },
+  {
+    "staff_id": "S004",
+    "name": "Cristian Santos",
+    "email": "cristian.santos@hartwellbrenner.com",
+    "role": "Partner",
+    "annual_hours_target": 2500,
+    "specialty": "Audit",
+    "hire_date": "2017-03-11",
+    "billable_rate": 450
+  },
+  {
+    "staff_id": "S005",
+    "name": "Kevin Pacheco",
+    "email": "kevin.pacheco@hartwellbrenner.com",
+    "role": "Senior Manager",
+    "annual_hours_target": 2200,
+    "specialty": "Tax",
+    "hire_date": "2006-06-04",
+    "billable_rate": 350
+  },
+  {
+    "staff_id": "S006",
+    "name": "Melissa Peterson",
+    "email": "melissa.peterson@hartwellbrenner.com",
+    "role": "Senior Manager",
+    "annual_hours_target": 2200,
+    "specialty": "Tax",
+    "hire_date": "2009-05-27",
+    "billable_rate": 350
+  },
+  {
+    "staff_id": "S007",
+    "name": "Gabrielle Davis",
+    "email": "gabrielle.davis@hartwellbrenner.com",
+    "role": "Senior Manager",
+    "annual_hours_target": 2200,
+    "specialty": "Tax",
+    "hire_date": "2008-03-24",
+    "billable_rate": 350
+  },
+  {
+    "staff_id": "S008",
+    "name": "Lindsey Roman",
+    "email": "lindsey.roman@hartwellbrenner.com",
+    "role": "Manager",
+    "annual_hours_target": 2000,
+    "specialty": "Bookkeeping",
+    "hire_date": "2020-11-19",
+    "billable_rate": 275
+  },
+  {
+    "staff_id": "S009",
+    "name": "Valerie Gray",
+    "email": "valerie.gray@hartwellbrenner.com",
+    "role": "Manager",
+    "annual_hours_target": 2000,
+    "specialty": "Tax",
+    "hire_date": "2017-05-02",
+    "billable_rate": 275
+  },
+  {
+    "staff_id": "S010",
+    "name": "Lisa Hensley",
+    "email": "lisa.hensley@hartwellbrenner.com",
+    "role": "Manager",
+    "annual_hours_target": 2000,
+    "specialty": "Bookkeeping",
+    "hire_date": "2017-11-02",
+    "billable_rate": 275
+  },
+  {
+    "staff_id": "S011",
+    "name": "Amber Perez",
+    "email": "amber.perez@hartwellbrenner.com",
+    "role": "Manager",
+    "annual_hours_target": 2000,
+    "specialty": "Bookkeeping",
+    "hire_date": "2012-01-30",
+    "billable_rate": 275
+  },
+  {
+    "staff_id": "S012",
+    "name": "David Garcia",
+    "email": "david.garcia@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Bookkeeping",
+    "hire_date": "2011-11-08",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S013",
+    "name": "Holly Wood",
+    "email": "holly.wood@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Tax",
+    "hire_date": "2010-06-26",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S014",
+    "name": "Timothy Wong",
+    "email": "timothy.wong@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Bookkeeping",
+    "hire_date": "2018-06-23",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S015",
+    "name": "Nicholas Martin",
+    "email": "nicholas.martin@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Audit",
+    "hire_date": "2013-11-18",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S016",
+    "name": "Margaret Hawkins DDS",
+    "email": "margaret.hawkins.dds@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Tax",
+    "hire_date": "2023-02-24",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S017",
+    "name": "Crystal Johnson",
+    "email": "crystal.johnson@hartwellbrenner.com",
+    "role": "Senior Accountant",
+    "annual_hours_target": 1850,
+    "specialty": "Tax",
+    "hire_date": "2012-08-08",
+    "billable_rate": 200
+  },
+  {
+    "staff_id": "S018",
+    "name": "Daniel Hahn",
+    "email": "daniel.hahn@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2023-10-26",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S019",
+    "name": "Matthew Foster",
+    "email": "matthew.foster@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2024-07-31",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S020",
+    "name": "Derek Wright",
+    "email": "derek.wright@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2017-07-09",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S021",
+    "name": "Kevin Hurst",
+    "email": "kevin.hurst@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2014-04-13",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S022",
+    "name": "Zachary Hicks",
+    "email": "zachary.hicks@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2008-02-11",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S023",
+    "name": "Brian Burton",
+    "email": "brian.burton@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Bookkeeping",
+    "hire_date": "2022-02-18",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S024",
+    "name": "Arthur James",
+    "email": "arthur.james@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Tax",
+    "hire_date": "2026-03-19",
+    "billable_rate": 140
+  },
+  {
+    "staff_id": "S025",
+    "name": "Tricia Valencia",
+    "email": "tricia.valencia@hartwellbrenner.com",
+    "role": "Staff Accountant",
+    "annual_hours_target": 1600,
+    "specialty": "Bookkeeping",
+    "hire_date": "2006-07-10",
+    "billable_rate": 140
+  }
+]

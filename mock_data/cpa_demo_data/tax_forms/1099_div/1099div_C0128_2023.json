@@ -1,0 +1,157 @@
+{
+  "client_id": "C0128",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1a_total_ordinary_dividends": 13198.53,
+      "box_1b_qualified_dividends": 7851.58,
+      "box_2a_total_capital_gain_distribution": 1514.46,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 659.93,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1a_total_ordinary_dividends": 9600.51,
+      "box_1b_qualified_dividends": 9032.53,
+      "box_2a_total_capital_gain_distribution": 2123.26,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 480.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1a_total_ordinary_dividends": 5256.12,
+      "box_1b_qualified_dividends": 3715.6,
+      "box_2a_total_capital_gain_distribution": 1798.54,
+      "box_3_nondividend_distributions": 345.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 262.81,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1a_total_ordinary_dividends": 9210.04,
+      "box_1b_qualified_dividends": 4622.76,
+      "box_2a_total_capital_gain_distribution": 28.74,
+      "box_3_nondividend_distributions": 277.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 460.5,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1a_total_ordinary_dividends": 11484.49,
+      "box_1b_qualified_dividends": 8523.32,
+      "box_2a_total_capital_gain_distribution": 2361.92,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 574.22,
+      "box_7_foreign_tax_paid": 9.28,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    }
+  ]
+}

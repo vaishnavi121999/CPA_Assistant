@@ -1,0 +1,225 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]: CPA Assistant
+    - link "Intake" [ref=e4] [cursor=pointer]:
+      - /url: /intake
+    - link "Dependencies" [ref=e5] [cursor=pointer]:
+      - /url: /dependencies
+    - link "Reports" [ref=e6] [cursor=pointer]:
+      - /url: /reports
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - heading "Dependencies" [level=1] [ref=e11]
+      - paragraph [ref=e12]: Track outstanding document requests for each client.
+    - generic [ref=e13]:
+      - heading "AI Dependency Suggestions" [level=2] [ref=e14]
+      - paragraph [ref=e15]: Select a client and tax year — the dependency agent will predict which documents they are likely to need.
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Client
+          - combobox [ref=e19]:
+            - option "— Select client —"
+            - option "c0001 (business)" [selected]
+            - option "c0002 (business)"
+            - option "c0003 (business)"
+            - option "c0004 (business)"
+            - option "c0005 (business)"
+            - option "c0006 (business)"
+            - option "c0007 (business)"
+            - option "c0008 (business)"
+            - option "c0009 (business)"
+            - option "c0010 (individual)"
+            - option "c0011 (business)"
+            - option "c0012 (business)"
+            - option "c0013 (business)"
+            - option "c0014 (business)"
+            - option "c0015 (business)"
+            - option "c0016 (individual)"
+            - option "c0017 (business)"
+            - option "c0018 (individual)"
+            - option "c0019 (business)"
+            - option "c0020 (individual)"
+            - option "c0021 (business)"
+            - option "c0022 (business)"
+            - option "c0023 (individual)"
+            - option "c0024 (business)"
+            - option "c0025 (individual)"
+            - option "c0026 (business)"
+            - option "c0027 (business)"
+            - option "c0028 (business)"
+            - option "c0029 (business)"
+            - option "c0030 (business)"
+            - option "c0031 (individual)"
+            - option "c0032 (business)"
+            - option "c0033 (individual)"
+            - option "c0034 (individual)"
+            - option "c0035 (business)"
+            - option "c0036 (business)"
+            - option "c0037 (business)"
+            - option "c0038 (business)"
+            - option "c0039 (business)"
+            - option "c0040 (business)"
+            - option "c0041 (individual)"
+            - option "c0042 (business)"
+            - option "c0043 (business)"
+            - option "c0044 (business)"
+            - option "c0045 (business)"
+            - option "c0046 (business)"
+            - option "c0047 (individual)"
+            - option "c0048 (individual)"
+            - option "c0049 (business)"
+            - option "c0050 (individual)"
+            - option "c0051 (business)"
+            - option "c0052 (individual)"
+            - option "c0053 (business)"
+            - option "c0054 (business)"
+            - option "c0055 (business)"
+            - option "c0056 (business)"
+            - option "c0057 (individual)"
+            - option "c0058 (business)"
+            - option "c0059 (individual)"
+            - option "c0060 (business)"
+            - option "c0061 (business)"
+            - option "c0062 (individual)"
+            - option "c0063 (business)"
+            - option "c0064 (individual)"
+            - option "c0065 (business)"
+            - option "c0066 (business)"
+            - option "c0067 (business)"
+            - option "c0068 (individual)"
+            - option "c0069 (business)"
+            - option "c0070 (business)"
+            - option "c0071 (business)"
+            - option "c0072 (business)"
+            - option "c0073 (business)"
+            - option "c0074 (business)"
+            - option "c0075 (business)"
+            - option "c0076 (business)"
+            - option "c0077 (individual)"
+            - option "c0078 (business)"
+            - option "c0079 (business)"
+            - option "c0080 (individual)"
+            - option "c0081 (business)"
+            - option "c0082 (business)"
+            - option "c0083 (business)"
+            - option "c0084 (individual)"
+            - option "c0085 (business)"
+            - option "c0086 (business)"
+            - option "c0087 (individual)"
+            - option "c0088 (business)"
+            - option "c0089 (business)"
+            - option "c0090 (individual)"
+            - option "c0091 (individual)"
+            - option "c0092 (business)"
+            - option "c0093 (individual)"
+            - option "c0094 (individual)"
+            - option "c0095 (individual)"
+            - option "c0096 (individual)"
+            - option "c0097 (business)"
+            - option "c0098 (business)"
+            - option "c0099 (business)"
+            - option "c0100 (business)"
+            - option "c0101 (individual)"
+            - option "c0102 (business)"
+            - option "c0103 (business)"
+            - option "c0104 (business)"
+            - option "c0105 (business)"
+            - option "c0106 (business)"
+            - option "c0107 (individual)"
+            - option "c0108 (business)"
+            - option "c0109 (individual)"
+            - option "c0110 (business)"
+            - option "c0111 (individual)"
+            - option "c0112 (individual)"
+            - option "c0113 (business)"
+            - option "c0114 (individual)"
+            - option "c0115 (business)"
+            - option "c0116 (business)"
+            - option "c0117 (business)"
+            - option "c0118 (business)"
+            - option "c0119 (business)"
+            - option "c0120 (business)"
+            - option "c0121 (business)"
+            - option "c0122 (individual)"
+            - option "c0123 (individual)"
+            - option "c0124 (business)"
+            - option "c0125 (individual)"
+            - option "c0126 (individual)"
+            - option "c0127 (individual)"
+            - option "c0128 (individual)"
+            - option "c0129 (business)"
+            - option "c0130 (individual)"
+            - option "c0131 (business)"
+            - option "c0132 (business)"
+            - option "c0133 (business)"
+            - option "c0134 (business)"
+            - option "c0135 (business)"
+            - option "c0136 (business)"
+            - option "c0137 (business)"
+            - option "c0138 (individual)"
+            - option "c0139 (business)"
+            - option "c0140 (business)"
+            - option "c0141 (individual)"
+            - option "c0142 (business)"
+            - option "c0143 (individual)"
+            - option "c0144 (individual)"
+            - option "c0145 (individual)"
+            - option "c0146 (individual)"
+            - option "c0147 (individual)"
+            - option "c0148 (business)"
+            - option "c0149 (individual)"
+            - option "c0150 (individual)"
+        - generic [ref=e20]:
+          - generic [ref=e21]: Tax Year
+          - spinbutton [ref=e22]: "2024"
+        - button "Suggest Dependencies" [ref=e23] [cursor=pointer]
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - paragraph [ref=e37]: 6 suggestions from AI agent
+          - button "Save High-Confidence to Dependencies" [ref=e38] [cursor=pointer]
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: 95%
+            - generic [ref=e42]:
+              - paragraph [ref=e43]: k1
+              - paragraph [ref=e44]: S-corp shareholders must receive Schedule K-1 (Form 1120-S) to report their allocable share of income, deductions, and credits. This is required by IRC § 1366 and IRS regulations.
+            - generic [ref=e45]: medium
+          - generic [ref=e46]:
+            - generic [ref=e47]: 60%
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: 1099_int
+              - paragraph [ref=e50]: If the S-corp received interest income on business accounts or short-term investments, a 1099-INT will be issued by the financial institution (typically due Jan 31). Prior-year history shows diversified income sources.
+            - generic [ref=e51]: medium
+          - generic [ref=e52]:
+            - generic [ref=e53]: 55%
+            - generic [ref=e54]:
+              - paragraph [ref=e55]: 1099_div
+              - paragraph [ref=e56]: If the S-corp holds investments generating dividends, a 1099-DIV will be issued by the broker/custodian (typically due Jan 31).
+            - generic [ref=e57]: medium
+          - generic [ref=e58]:
+            - generic [ref=e59]: 50%
+            - generic [ref=e60]:
+              - paragraph [ref=e61]: 1099_b
+              - paragraph [ref=e62]: If the S-corp engaged in securities trading or sold investment positions, a 1099-B will be issued by the broker (typically due Feb 15). Useful for reconciling capital gains/losses.
+            - generic [ref=e63]: medium
+          - generic [ref=e64]:
+            - generic [ref=e65]: 45%
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: "1098"
+              - paragraph [ref=e68]: If the S-corp has a qualified mortgage and paid interest, the lender will issue a 1098 (typically due Jan 31). Relevant for business real estate or equipment financing.
+            - generic [ref=e69]: medium
+          - generic [ref=e70]:
+            - generic [ref=e71]: 35%
+            - generic [ref=e72]:
+              - paragraph [ref=e73]: 1099_r
+              - paragraph [ref=e74]: If the S-corp received distributions from retirement accounts or had rollover activity, a 1099-R may be issued (typically due Jan 31).
+            - generic [ref=e75]: medium
+    - generic [ref=e24]: No dependencies found.
+  - status [ref=e25]:
+    - generic [ref=e26]:
+      - img [ref=e28]
+      - generic [ref=e30]:
+        - text: Static route
+        - button "Hide static indicator" [ref=e31] [cursor=pointer]:
+          - img [ref=e32]
+  - alert [ref=e8]

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "872863-17",
+  "employer": {
+    "name": "Mountainview Ski Holdings",
+    "ein": "99-6512314",
+    "address": "93796 Smith Forest Apt. 419",
+    "city": "Lake Diane",
+    "state": "HI",
+    "zip": "13837"
+  },
+  "employee": {
+    "name": "Jesse Sullivan",
+    "ssn": "938-83-7363",
+    "address": "93796 Smith Forest Apt. 419",
+    "city": "Lake Diane",
+    "state": "HI",
+    "zip": "13837"
+  },
+  "box_1_wages_tips_other_comp": 304998,
+  "box_2_federal_income_tax_withheld": 50259.31,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 304998,
+  "box_6_medicare_tax_withheld": 4422.47,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 21487
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "HI",
+  "box_15_state_employer_id": "57621071",
+  "box_16_state_wages": 304998,
+  "box_17_state_income_tax": 13563.01,
+  "_meta": {
+    "client_id": "C0069",
+    "source": "synthetic"
+  }
+}

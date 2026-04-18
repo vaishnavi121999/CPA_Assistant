@@ -1,0 +1,119 @@
+{
+  "client_id": "C0079",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Anthony Roman",
+        "tin": "99-1682814",
+        "address": "7850 Villarreal Expressway",
+        "city": "West Jennifershire",
+        "state": "KY",
+        "zip": "48694"
+      },
+      "box_1_interest_income": 182.08,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 358.83,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Anthony Roman",
+        "tin": "99-1682814",
+        "address": "7850 Villarreal Expressway",
+        "city": "West Jennifershire",
+        "state": "KY",
+        "zip": "48694"
+      },
+      "box_1_interest_income": 6021.96,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Anthony Roman",
+        "tin": "99-1682814",
+        "address": "7850 Villarreal Expressway",
+        "city": "West Jennifershire",
+        "state": "KY",
+        "zip": "48694"
+      },
+      "box_1_interest_income": 5900.43,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 767.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Anthony Roman",
+        "tin": "99-1682814",
+        "address": "7850 Villarreal Expressway",
+        "city": "West Jennifershire",
+        "state": "KY",
+        "zip": "48694"
+      },
+      "box_1_interest_income": 2071.69,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 830.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    }
+  ]
+}

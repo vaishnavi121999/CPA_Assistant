@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-07-07",
+  "partnership": {
+    "name": "Maplewood Care Partners Inc",
+    "ein": "99-7642917",
+    "address": "82744 Gibson Trail",
+    "city": "Hillside",
+    "state": "VA",
+    "zip": "84128",
+    "date_business_started": "2005-01-18",
+    "business_activity_code": "236220",
+    "total_assets": 7172934,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 10739070,
+    "returns_and_allowances": 161086,
+    "cost_of_goods_sold": 4058941,
+    "gross_profit": 6680129
+  },
+  "deductions": {
+    "salaries_and_wages": 1623576,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 221396,
+    "rent": 664190,
+    "taxes_and_licenses": 295195,
+    "interest": 184497,
+    "depreciation": 368994,
+    "other_deductions": 2951957
+  },
+  "ordinary_business_income": 3359177,
+  "separately_stated_items": {
+    "interest_income": 5898,
+    "dividends": 212,
+    "net_long_term_capital_gain": 39894,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 176275,
+    "charitable_contributions": 13568
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Maplewood Care Partners Inc",
+        "ein": "99-7642917"
+      },
+      "partner": {
+        "name": "Jacob Bailey",
+        "tin": "959-73-1308",
+        "partner_type": "individual",
+        "address": "93218 York Bypass, North Williamstad, ND 22993",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.5135,
+        "loss_sharing_pct": 0.5135,
+        "capital_ownership_pct": 0.5135
+      },
+      "box_1_ordinary_business_income_loss": 1724937.39,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3028.62,
+      "box_6a_ordinary_dividends": 108.86,
+      "box_6b_qualified_dividends": 97.98,
+      "box_9a_net_long_term_capital_gain_loss": 20485.57,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 90517.21,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6967.17
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1724937.39
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 704243
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1724937.39,
+          "w2_wages": 833706.51
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 434801,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1724937.39,
+        "withdrawals_and_distributions": -704243,
+        "ending_capital": 1455495
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Maplewood Care Partners Inc",
+        "ein": "99-7642917"
+      },
+      "partner": {
+        "name": "Tony Smith",
+        "tin": "915-38-4370",
+        "partner_type": "individual",
+        "address": "84872 Neal Pike Suite 988, Lake Corey, GU 06364",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0318,
+        "loss_sharing_pct": 0.0318,
+        "capital_ownership_pct": 0.0318
+      },
+      "box_1_ordinary_business_income_loss": 106821.83,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 187.56,
+      "box_6a_ordinary_dividends": 6.74,
+      "box_6b_qualified_dividends": 6.07,
+      "box_9a_net_long_term_capital_gain_loss": 1268.63,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 5605.55,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 431.46
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 106821.83
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 76336
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 106821.83,
+          "w2_wages": 51629.73
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 24336,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 106821.83,
+        "withdrawals_and_distributions": -76336,
+        "ending_capital": 54821
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Maplewood Care Partners Inc",
+        "ein": "99-7642917"
+      },
+      "partner": {
+        "name": "Cole Evans",
+        "tin": "965-78-1856",
+        "partner_type": "individual",
+        "address": "98395 Anderson Road, Jonesview, KS 50541",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.4547,
+        "loss_sharing_pct": 0.4547,
+        "capital_ownership_pct": 0.4547
+      },
+      "box_1_ordinary_business_income_loss": 1527417.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2681.82,
+      "box_6a_ordinary_dividends": 96.4,
+      "box_6b_qualified_dividends": 86.76,
+      "box_9a_net_long_term_capital_gain_loss": 18139.8,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 80152.24,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6169.37
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1527417.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 1055913
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1527417.78,
+          "w2_wages": 738240.22
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 237580,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1527417.78,
+        "withdrawals_and_distributions": -1055913,
+        "ending_capital": 709084
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0134",
+    "source": "synthetic"
+  }
+}

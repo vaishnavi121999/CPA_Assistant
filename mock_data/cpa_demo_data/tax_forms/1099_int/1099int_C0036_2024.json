@@ -1,0 +1,63 @@
+{
+  "client_id": "C0036",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Brian Mccoy",
+        "tin": "99-6098672",
+        "address": "9251 Sabrina Inlet Suite 291",
+        "city": "West Codyfurt",
+        "state": "MA",
+        "zip": "41078"
+      },
+      "box_1_interest_income": 870.66,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0036"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Brian Mccoy",
+        "tin": "99-6098672",
+        "address": "9251 Sabrina Inlet Suite 291",
+        "city": "West Codyfurt",
+        "state": "MA",
+        "zip": "41078"
+      },
+      "box_1_interest_income": 1681.86,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0036"
+      }
+    }
+  ]
+}

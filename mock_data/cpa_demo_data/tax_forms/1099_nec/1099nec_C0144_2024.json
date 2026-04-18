@@ -1,0 +1,211 @@
+{
+  "client_id": "C0144",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "39850",
+      "box_1_nonemployee_compensation": 63191.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 63191.05,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "57216",
+      "box_1_nonemployee_compensation": 10809.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 10809.15,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "53746",
+      "box_1_nonemployee_compensation": 44363.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 44363.05,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "42771",
+      "box_1_nonemployee_compensation": 54495.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 54495.93,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "99592",
+      "box_1_nonemployee_compensation": 59999.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 59999.09,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "89171",
+      "box_1_nonemployee_compensation": 16465.43,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 16465.43,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "947-74-9401",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "81188",
+      "box_1_nonemployee_compensation": 79874.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 79874.8,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 329198.5
+}

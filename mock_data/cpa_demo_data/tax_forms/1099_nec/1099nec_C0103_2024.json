@@ -1,0 +1,95 @@
+{
+  "client_id": "C0103",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Elizabeth Morgan",
+        "tin": "99-4837070",
+        "address": "6289 Alexander Estate Suite 721",
+        "city": "South Dorothybury",
+        "state": "NC",
+        "zip": "98992"
+      },
+      "account_number": "32119",
+      "box_1_nonemployee_compensation": 17063.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 17063.9,
+      "_meta": {
+        "client_id": "C0103"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Elizabeth Morgan",
+        "tin": "99-4837070",
+        "address": "6289 Alexander Estate Suite 721",
+        "city": "South Dorothybury",
+        "state": "NC",
+        "zip": "98992"
+      },
+      "account_number": "66217",
+      "box_1_nonemployee_compensation": 32981.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 32981.24,
+      "_meta": {
+        "client_id": "C0103"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Elizabeth Morgan",
+        "tin": "99-4837070",
+        "address": "6289 Alexander Estate Suite 721",
+        "city": "South Dorothybury",
+        "state": "NC",
+        "zip": "98992"
+      },
+      "account_number": "21673",
+      "box_1_nonemployee_compensation": 21922.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 21922.39,
+      "_meta": {
+        "client_id": "C0103"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 71967.53
+}

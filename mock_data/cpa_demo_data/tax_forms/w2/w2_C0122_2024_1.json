@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "221531-22",
+  "employer": {
+    "name": "Bluewater Holdings LLC",
+    "ein": "99-8534089",
+    "address": "34485 Lambert Groves Apt. 241",
+    "city": "New Anitaville",
+    "state": "IL",
+    "zip": "71611"
+  },
+  "employee": {
+    "name": "Brandon Mitchell",
+    "ssn": "915-11-3267",
+    "address": "376 Jose Lodge",
+    "city": "Sylviaview",
+    "state": "MI",
+    "zip": "66854"
+  },
+  "box_1_wages_tips_other_comp": 130340,
+  "box_2_federal_income_tax_withheld": 29355.81,
+  "box_3_social_security_wages": 130340,
+  "box_4_social_security_tax_withheld": 8081.08,
+  "box_5_medicare_wages_tips": 130340,
+  "box_6_medicare_tax_withheld": 1889.93,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 14246
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 19551.0
+    }
+  ],
+  "box_15_state": "MI",
+  "box_15_state_employer_id": "99034004",
+  "box_16_state_wages": 130340,
+  "box_17_state_income_tax": 6727.22,
+  "_meta": {
+    "client_id": "C0122",
+    "source": "synthetic"
+  }
+}

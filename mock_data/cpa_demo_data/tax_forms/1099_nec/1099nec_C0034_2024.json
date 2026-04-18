@@ -1,0 +1,95 @@
+{
+  "client_id": "C0034",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "945-86-3627",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "48754",
+      "box_1_nonemployee_compensation": 13669.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 13669.5,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "945-86-3627",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "69517",
+      "box_1_nonemployee_compensation": 44016.07,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 44016.07,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Kimberly Bell",
+        "tin": "945-86-3627",
+        "address": "29212 Marshall Port Suite 995",
+        "city": "East Curtis",
+        "state": "GU",
+        "zip": "82711"
+      },
+      "account_number": "76316",
+      "box_1_nonemployee_compensation": 62409.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 62409.56,
+      "_meta": {
+        "client_id": "C0034"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 120095.13
+}

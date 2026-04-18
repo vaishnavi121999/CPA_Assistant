@@ -1,0 +1,97 @@
+{
+  "client_id": "C0036",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Brian Mccoy",
+        "tin": "99-5750117",
+        "address": "9251 Sabrina Inlet Suite 291",
+        "city": "West Codyfurt",
+        "state": "MA",
+        "zip": "41078"
+      },
+      "box_1a_total_ordinary_dividends": 9168.11,
+      "box_1b_qualified_dividends": 4876.46,
+      "box_2a_total_capital_gain_distribution": 2790.63,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 458.41,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0036"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Brian Mccoy",
+        "tin": "99-5750117",
+        "address": "9251 Sabrina Inlet Suite 291",
+        "city": "West Codyfurt",
+        "state": "MA",
+        "zip": "41078"
+      },
+      "box_1a_total_ordinary_dividends": 7127.28,
+      "box_1b_qualified_dividends": 5612.82,
+      "box_2a_total_capital_gain_distribution": 1082.78,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 356.36,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0036"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Brian Mccoy",
+        "tin": "99-5750117",
+        "address": "9251 Sabrina Inlet Suite 291",
+        "city": "West Codyfurt",
+        "state": "MA",
+        "zip": "41078"
+      },
+      "box_1a_total_ordinary_dividends": 11954.89,
+      "box_1b_qualified_dividends": 6291.08,
+      "box_2a_total_capital_gain_distribution": 1850.8,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 597.74,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0036"
+      }
+    }
+  ]
+}

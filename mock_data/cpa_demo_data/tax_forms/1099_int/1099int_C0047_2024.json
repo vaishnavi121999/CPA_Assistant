@@ -1,0 +1,119 @@
+{
+  "client_id": "C0047",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 1604.6,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 1683.05,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 917.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 539.72,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 1930.58,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 409.12,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "David Martinez",
+        "tin": "971-27-9230",
+        "address": "59532 Ferrell Mountain",
+        "city": "Soniachester",
+        "state": "AR",
+        "zip": "65874"
+      },
+      "box_1_interest_income": 7884.02,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0047"
+      }
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-08-28",
+  "partnership": {
+    "name": "Milestone Developmental Group",
+    "ein": "99-8930103",
+    "address": "3487 Joshua Club Suite 345",
+    "city": "Merrittfort",
+    "state": "MP",
+    "zip": "42405",
+    "date_business_started": "2001-09-21",
+    "business_activity_code": "722410",
+    "total_assets": 3476373,
+    "number_of_partners": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 2787131,
+    "returns_and_allowances": 41806,
+    "cost_of_goods_sold": 1141148,
+    "gross_profit": 1645983
+  },
+  "deductions": {
+    "salaries_and_wages": 456459,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 62244,
+    "rent": 186733,
+    "taxes_and_licenses": 82992,
+    "interest": 51870,
+    "depreciation": 103740,
+    "other_deductions": 829926
+  },
+  "ordinary_business_income": 712316,
+  "separately_stated_items": {
+    "interest_income": 6152,
+    "dividends": 2894,
+    "net_long_term_capital_gain": 5847,
+    "net_rental_real_estate_income": 23286,
+    "section_179_deduction": 60390,
+    "charitable_contributions": 4226
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Milestone Developmental Group",
+        "ein": "99-8930103"
+      },
+      "partner": {
+        "name": "Jennifer Wagner",
+        "tin": "990-21-4794",
+        "partner_type": "individual",
+        "address": "82043 Maria Villages, Millerside, PA 42500",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.485,
+        "loss_sharing_pct": 0.485,
+        "capital_ownership_pct": 0.485
+      },
+      "box_1_ordinary_business_income_loss": 345473.26,
+      "box_2_net_rental_real_estate_income_loss": 11293.71,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2983.72,
+      "box_6a_ordinary_dividends": 1403.59,
+      "box_6b_qualified_dividends": 1263.23,
+      "box_9a_net_long_term_capital_gain_loss": 2835.8,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 29289.15,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2049.61
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 345473.26
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 179999
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 345473.26,
+          "w2_wages": 221382.76
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 144231,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 345473.26,
+        "withdrawals_and_distributions": -179999,
+        "ending_capital": 309705
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Milestone Developmental Group",
+        "ein": "99-8930103"
+      },
+      "partner": {
+        "name": "Chapman-Henry",
+        "tin": "993-28-3638",
+        "partner_type": "individual",
+        "address": "6260 Reyes Course, North Amberport, FL 24443",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1651,
+        "loss_sharing_pct": 0.1651,
+        "capital_ownership_pct": 0.1651
+      },
+      "box_1_ordinary_business_income_loss": 117603.37,
+      "box_2_net_rental_real_estate_income_loss": 3844.52,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1015.7,
+      "box_6a_ordinary_dividends": 477.8,
+      "box_6b_qualified_dividends": 430.02,
+      "box_9a_net_long_term_capital_gain_loss": 965.34,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 9970.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 697.71
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 117603.37
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 92417
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 117603.37,
+          "w2_wages": 75361.43
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 494526,
+        "capital_contributed": 8124,
+        "current_year_net_income_loss": 117603.37,
+        "withdrawals_and_distributions": -92417,
+        "ending_capital": 527836
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Milestone Developmental Group",
+        "ein": "99-8930103"
+      },
+      "partner": {
+        "name": "Brandon Parker",
+        "tin": "987-93-9573",
+        "partner_type": "individual",
+        "address": "209 White Station Apt. 461, Douglasmouth, KS 49720",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0863,
+        "loss_sharing_pct": 0.0863,
+        "capital_ownership_pct": 0.0863
+      },
+      "box_1_ordinary_business_income_loss": 61472.87,
+      "box_2_net_rental_real_estate_income_loss": 2009.58,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 530.92,
+      "box_6a_ordinary_dividends": 249.75,
+      "box_6b_qualified_dividends": 224.78,
+      "box_9a_net_long_term_capital_gain_loss": 504.6,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 5211.66,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 364.7
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 61472.87
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 30765
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 61472.87,
+          "w2_wages": 39392.44
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 265988,
+        "capital_contributed": 18784,
+        "current_year_net_income_loss": 61472.87,
+        "withdrawals_and_distributions": -30765,
+        "ending_capital": 315479
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Milestone Developmental Group",
+        "ein": "99-8930103"
+      },
+      "partner": {
+        "name": "Stephanie Williams",
+        "tin": "926-53-5765",
+        "partner_type": "individual",
+        "address": "937 Avery Grove, West Stevenchester, CA 63962",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2636,
+        "loss_sharing_pct": 0.2636,
+        "capital_ownership_pct": 0.2636
+      },
+      "box_1_ordinary_business_income_loss": 187766.5,
+      "box_2_net_rental_real_estate_income_loss": 6138.19,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1621.67,
+      "box_6a_ordinary_dividends": 762.86,
+      "box_6b_qualified_dividends": 686.57,
+      "box_9a_net_long_term_capital_gain_loss": 1541.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15918.8,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1113.97
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 187766.5
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 120225
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 187766.5,
+          "w2_wages": 120322.67
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 459315,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 187766.5,
+        "withdrawals_and_distributions": -120225,
+        "ending_capital": 526856
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0012",
+    "source": "synthetic"
+  }
+}

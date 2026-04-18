@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "309100-57",
+  "employer": {
+    "name": "Riverstone Dental Group",
+    "ein": "99-9692311",
+    "address": "588 Tucker Hill",
+    "city": "Scottport",
+    "state": "DE",
+    "zip": "85898"
+  },
+  "employee": {
+    "name": "Manuel Moon",
+    "ssn": "911-51-9700",
+    "address": "588 Tucker Hill",
+    "city": "Scottport",
+    "state": "DE",
+    "zip": "85898"
+  },
+  "box_1_wages_tips_other_comp": 650268,
+  "box_2_federal_income_tax_withheld": 117268.91,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 650268,
+  "box_6_medicare_tax_withheld": 9428.89,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 16560
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3186
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "DE",
+  "box_15_state_employer_id": "35578773",
+  "box_16_state_wages": 650268,
+  "box_17_state_income_tax": 57171.35,
+  "_meta": {
+    "client_id": "C0110",
+    "source": "synthetic"
+  }
+}

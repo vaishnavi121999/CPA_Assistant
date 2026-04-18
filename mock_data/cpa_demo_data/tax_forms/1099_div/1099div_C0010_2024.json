@@ -1,0 +1,67 @@
+{
+  "client_id": "C0010",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "927-67-3608",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1a_total_ordinary_dividends": 10095.07,
+      "box_1b_qualified_dividends": 7400.17,
+      "box_2a_total_capital_gain_distribution": 2374.38,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 504.75,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "927-67-3608",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1a_total_ordinary_dividends": 790.59,
+      "box_1b_qualified_dividends": 626.02,
+      "box_2a_total_capital_gain_distribution": 309.68,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 39.53,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    }
+  ]
+}

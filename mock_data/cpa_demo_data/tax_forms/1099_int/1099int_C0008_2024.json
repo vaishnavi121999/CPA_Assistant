@@ -1,0 +1,63 @@
+{
+  "client_id": "C0008",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Sierra Vazquez",
+        "tin": "99-6550757",
+        "address": "2045 Rachel Fords",
+        "city": "Port Mikeside",
+        "state": "FL",
+        "zip": "89900"
+      },
+      "box_1_interest_income": 2459.41,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 232.2,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0008"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Sierra Vazquez",
+        "tin": "99-6550757",
+        "address": "2045 Rachel Fords",
+        "city": "Port Mikeside",
+        "state": "FL",
+        "zip": "89900"
+      },
+      "box_1_interest_income": 5258.09,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0008"
+      }
+    }
+  ]
+}

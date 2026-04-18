@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "272892-61",
+  "employer": {
+    "name": "Silver Oak Vineyards LLC",
+    "ein": "99-8229768",
+    "address": "5779 Warren Dam Suite 231",
+    "city": "New Johnbury",
+    "state": "MP",
+    "zip": "67942"
+  },
+  "employee": {
+    "name": "Michael Valdez",
+    "ssn": "912-39-4675",
+    "address": "5779 Warren Dam Suite 231",
+    "city": "New Johnbury",
+    "state": "MP",
+    "zip": "67942"
+  },
+  "box_1_wages_tips_other_comp": 110072,
+  "box_2_federal_income_tax_withheld": 19182.61,
+  "box_3_social_security_wages": 110072,
+  "box_4_social_security_tax_withheld": 6824.46,
+  "box_5_medicare_wages_tips": 110072,
+  "box_6_medicare_tax_withheld": 1596.04,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 15771
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MP",
+  "box_15_state_employer_id": "27610141",
+  "box_16_state_wages": 110072,
+  "box_17_state_income_tax": 9255.19,
+  "_meta": {
+    "client_id": "C0116",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-07-29",
+  "partnership": {
+    "name": "Timberline Builders Inc",
+    "ein": "99-9993490",
+    "address": "56972 Huffman Falls",
+    "city": "Brownberg",
+    "state": "ME",
+    "zip": "11093",
+    "date_business_started": "2007-04-05",
+    "business_activity_code": "541330",
+    "total_assets": 4690898,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 16730933,
+    "returns_and_allowances": 250963,
+    "cost_of_goods_sold": 8337209,
+    "gross_profit": 8393724
+  },
+  "deductions": {
+    "salaries_and_wages": 3334883,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 454756,
+    "rent": 1364270,
+    "taxes_and_licenses": 606342,
+    "interest": 378964,
+    "depreciation": 757928,
+    "other_deductions": 6063424
+  },
+  "ordinary_business_income": 1572371,
+  "separately_stated_items": {
+    "interest_income": 4049,
+    "dividends": 4478,
+    "net_long_term_capital_gain": 17057,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 115115,
+    "charitable_contributions": 14078
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Timberline Builders Inc",
+        "ein": "99-9993490"
+      },
+      "partner": {
+        "name": "Mikayla James",
+        "tin": "973-27-4662",
+        "partner_type": "individual",
+        "address": "95243 Hale Avenue, Port Travis, CT 09655",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.163,
+        "loss_sharing_pct": 0.163,
+        "capital_ownership_pct": 0.163
+      },
+      "box_1_ordinary_business_income_loss": 256296.47,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 659.99,
+      "box_6a_ordinary_dividends": 729.91,
+      "box_6b_qualified_dividends": 656.92,
+      "box_9a_net_long_term_capital_gain_loss": 2780.29,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 18763.74,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2294.71
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 256296.47
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 158416
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 256296.47,
+          "w2_wages": 543586.03
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 74590,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 256296.47,
+        "withdrawals_and_distributions": -158416,
+        "ending_capital": 172470
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Timberline Builders Inc",
+        "ein": "99-9993490"
+      },
+      "partner": {
+        "name": "Jennifer Butler",
+        "tin": "929-48-6093",
+        "partner_type": "individual",
+        "address": "622 Lopez Dale Apt. 728, South Ashleyborough, HI 26838",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.837,
+        "loss_sharing_pct": 0.837,
+        "capital_ownership_pct": 0.837
+      },
+      "box_1_ordinary_business_income_loss": 1316074.53,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3389.01,
+      "box_6a_ordinary_dividends": 3748.09,
+      "box_6b_qualified_dividends": 3373.28,
+      "box_9a_net_long_term_capital_gain_loss": 14276.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 96351.25,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 11783.29
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1316074.53
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 827459
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1316074.53,
+          "w2_wages": 2791297.61
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 106892,
+        "capital_contributed": 48798,
+        "current_year_net_income_loss": 1316074.53,
+        "withdrawals_and_distributions": -827459,
+        "ending_capital": 644305
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0097",
+    "source": "synthetic"
+  }
+}

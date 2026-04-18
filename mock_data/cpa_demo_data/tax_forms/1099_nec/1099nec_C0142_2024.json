@@ -1,0 +1,153 @@
+{
+  "client_id": "C0142",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-7278962",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "93380",
+      "box_1_nonemployee_compensation": 35218.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 35218.9,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-7278962",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "90744",
+      "box_1_nonemployee_compensation": 73799.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 73799.57,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-7278962",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "80184",
+      "box_1_nonemployee_compensation": 16344.52,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 16344.52,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-7278962",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "52949",
+      "box_1_nonemployee_compensation": 63482.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 63482.64,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-7278962",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "46709",
+      "box_1_nonemployee_compensation": 5680.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 5680.83,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 194526.46
+}

@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-09-04",
+  "corporation": {
+    "name": "Granite State Construction LLC",
+    "ein": "99-9825812",
+    "address": "8300 Jeremy Wells",
+    "city": "Lake Nathan",
+    "state": "AZ",
+    "zip": "45635",
+    "date_incorporated": "2003-11-16",
+    "s_election_effective": "2018-07-05",
+    "business_activity_code": "722511",
+    "total_assets": 6599795,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 12280256,
+    "returns_and_allowances": 245605,
+    "cost_of_goods_sold": 5848373,
+    "gross_profit": 6431883
+  },
+  "deductions": {
+    "compensation_of_officers": 1462093,
+    "salaries_and_wages": 2436822,
+    "repairs_and_maintenance": 292418,
+    "rents": 779783,
+    "taxes_and_licenses": 389891,
+    "interest": 194945,
+    "depreciation": 487364,
+    "advertising": 292418,
+    "other_deductions": 3411551
+  },
+  "ordinary_business_income": 2532967,
+  "separately_stated_items": {
+    "interest_income": 1505,
+    "dividends": 4176,
+    "net_long_term_capital_gain": 27988,
+    "section_179_deduction": 168787,
+    "charitable_contributions": 1692
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Granite State Construction LLC",
+        "ein": "99-9825812"
+      },
+      "shareholder": {
+        "name": "Tammy Reyes",
+        "ssn": "928-64-1289",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "08931 Gonzalez Squares, North Richard, NE 79195"
+      },
+      "box_1_ordinary_business_income_loss": 2532967.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1505.0,
+      "box_5a_ordinary_dividends": 4176.0,
+      "box_5b_qualified_dividends": 3758.4,
+      "box_8a_net_long_term_capital_gain": 27988.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 168787.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1692.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 462453.9
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2532967.0,
+          "w2_wages": 2436822.25,
+          "uba_of_qualified_property": 3898915.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0098",
+    "source": "synthetic"
+  }
+}

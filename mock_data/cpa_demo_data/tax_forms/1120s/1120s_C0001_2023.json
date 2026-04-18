@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-11",
+  "corporation": {
+    "name": "Harborlight Associates LLC",
+    "ein": "99-5661907",
+    "address": "6270 Stanton Track",
+    "city": "Kaylamouth",
+    "state": "ND",
+    "zip": "23917",
+    "date_incorporated": "2008-11-07",
+    "s_election_effective": "2019-07-12",
+    "business_activity_code": "541990",
+    "total_assets": 4402479,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 1592195,
+    "returns_and_allowances": 31843,
+    "cost_of_goods_sold": 796617,
+    "gross_profit": 795578
+  },
+  "deductions": {
+    "compensation_of_officers": 199154,
+    "salaries_and_wages": 331923,
+    "repairs_and_maintenance": 39830,
+    "rents": 106215,
+    "taxes_and_licenses": 53107,
+    "interest": 26553,
+    "depreciation": 66384,
+    "advertising": 39830,
+    "other_deductions": 464693
+  },
+  "ordinary_business_income": 264500,
+  "separately_stated_items": {
+    "interest_income": 10085,
+    "dividends": 3677,
+    "net_long_term_capital_gain": 25059,
+    "section_179_deduction": 16745,
+    "charitable_contributions": 7616
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Harborlight Associates LLC",
+        "ein": "99-5661907"
+      },
+      "shareholder": {
+        "name": "Jennifer Maldonado",
+        "ssn": "971-18-6490",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "84781 John Roads, Lake Cynthiashire, ME 80853"
+      },
+      "box_1_ordinary_business_income_loss": 264500.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 10085.0,
+      "box_5a_ordinary_dividends": 3677.0,
+      "box_5b_qualified_dividends": 3309.3,
+      "box_8a_net_long_term_capital_gain": 25059.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 16745.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7616.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 79892.76
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 264500.0,
+          "w2_wages": 331923.75,
+          "uba_of_qualified_property": 531078.0
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0001",
+    "source": "synthetic"
+  }
+}

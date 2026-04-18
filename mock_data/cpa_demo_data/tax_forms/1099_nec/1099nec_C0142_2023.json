@@ -1,0 +1,182 @@
+{
+  "client_id": "C0142",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "37556",
+      "box_1_nonemployee_compensation": 28063.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 28063.09,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "58449",
+      "box_1_nonemployee_compensation": 37311.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "WI",
+      "box_7_state_income": 37311.99,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "79065",
+      "box_1_nonemployee_compensation": 53381.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 53381.33,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "18569",
+      "box_1_nonemployee_compensation": 70710.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 70710.61,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "27143",
+      "box_1_nonemployee_compensation": 12837.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 12837.93,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "James Horton",
+        "tin": "99-3302564",
+        "address": "4510 Dillon Run",
+        "city": "South Dianatown",
+        "state": "KY",
+        "zip": "51163"
+      },
+      "account_number": "59570",
+      "box_1_nonemployee_compensation": 16546.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 16546.98,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 218851.93
+}

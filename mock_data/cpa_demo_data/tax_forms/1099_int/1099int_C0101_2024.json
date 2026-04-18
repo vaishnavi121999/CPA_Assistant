@@ -1,0 +1,91 @@
+{
+  "client_id": "C0101",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "972-70-7765",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 7458.63,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "972-70-7765",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 4328.53,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "972-70-7765",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 6284.29,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 104.2,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    }
+  ]
+}

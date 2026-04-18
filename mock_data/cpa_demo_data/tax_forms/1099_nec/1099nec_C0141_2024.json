@@ -1,0 +1,124 @@
+{
+  "client_id": "C0141",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "935-46-3853",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "54540",
+      "box_1_nonemployee_compensation": 57928.68,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 57928.68,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "935-46-3853",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "35688",
+      "box_1_nonemployee_compensation": 20808.19,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 20808.19,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "935-46-3853",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "44313",
+      "box_1_nonemployee_compensation": 15322.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 15322.08,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "935-46-3853",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "98795",
+      "box_1_nonemployee_compensation": 3148.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 3148.01,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 97206.96
+}

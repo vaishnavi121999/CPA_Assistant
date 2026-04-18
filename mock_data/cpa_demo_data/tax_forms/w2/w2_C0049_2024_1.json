@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "922615-48",
+  "employer": {
+    "name": "Jade Valley Exploration LLC",
+    "ein": "99-4840714",
+    "address": "887 Wells Brook Suite 516",
+    "city": "Franciscoport",
+    "state": "RI",
+    "zip": "77008"
+  },
+  "employee": {
+    "name": "Zachary Murphy",
+    "ssn": "989-41-8600",
+    "address": "887 Wells Brook Suite 516",
+    "city": "Franciscoport",
+    "state": "RI",
+    "zip": "77008"
+  },
+  "box_1_wages_tips_other_comp": 160799,
+  "box_2_federal_income_tax_withheld": 23900.93,
+  "box_3_social_security_wages": 160799,
+  "box_4_social_security_tax_withheld": 9969.54,
+  "box_5_medicare_wages_tips": 160799,
+  "box_6_medicare_tax_withheld": 2331.59,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 16088
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3309
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "RI",
+  "box_15_state_employer_id": "59428849",
+  "box_16_state_wages": 160799,
+  "box_17_state_income_tax": 9230.63,
+  "_meta": {
+    "client_id": "C0049",
+    "source": "synthetic"
+  }
+}

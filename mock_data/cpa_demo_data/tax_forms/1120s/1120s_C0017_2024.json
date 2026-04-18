@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-07-16",
+  "corporation": {
+    "name": "Vanguard Tactical Services Inc",
+    "ein": "99-4426900",
+    "address": "351 James Streets",
+    "city": "Kristopherbury",
+    "state": "NH",
+    "zip": "63965",
+    "date_incorporated": "2005-10-30",
+    "s_election_effective": "2017-03-03",
+    "business_activity_code": "238210",
+    "total_assets": 3614489,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 6725535,
+    "returns_and_allowances": 134510,
+    "cost_of_goods_sold": 2981328,
+    "gross_profit": 3744207
+  },
+  "deductions": {
+    "compensation_of_officers": 745332,
+    "salaries_and_wages": 1242220,
+    "repairs_and_maintenance": 149066,
+    "rents": 397510,
+    "taxes_and_licenses": 198755,
+    "interest": 99377,
+    "depreciation": 248444,
+    "advertising": 149066,
+    "other_deductions": 1739108
+  },
+  "ordinary_business_income": 1756655,
+  "separately_stated_items": {
+    "interest_income": 3553,
+    "dividends": 5767,
+    "net_long_term_capital_gain": 8803,
+    "section_179_deduction": 51909,
+    "charitable_contributions": 15940
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Vanguard Tactical Services Inc",
+        "ein": "99-4426900"
+      },
+      "shareholder": {
+        "name": "Andrea Bell",
+        "ssn": "985-49-7743",
+        "ownership_pct": 0.2607,
+        "shares_held": 261,
+        "address": "041 Carr Village, Port Lisaville, NM 78485"
+      },
+      "box_1_ordinary_business_income_loss": 457959.96,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 926.27,
+      "box_5a_ordinary_dividends": 1503.46,
+      "box_5b_qualified_dividends": 1353.11,
+      "box_8a_net_long_term_capital_gain": 2294.94,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 13532.68,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4155.56
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 50004.92
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 457959.96,
+          "w2_wages": 323846.75,
+          "uba_of_qualified_property": 518154.81
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Vanguard Tactical Services Inc",
+        "ein": "99-4426900"
+      },
+      "shareholder": {
+        "name": "Connie Brock",
+        "ssn": "921-23-6642",
+        "ownership_pct": 0.2776,
+        "shares_held": 278,
+        "address": "6519 Marc Underpass Apt. 092, Bryanview, FL 99794"
+      },
+      "box_1_ordinary_business_income_loss": 487647.43,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 986.31,
+      "box_5a_ordinary_dividends": 1600.92,
+      "box_5b_qualified_dividends": 1440.83,
+      "box_8a_net_long_term_capital_gain": 2443.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 14409.94,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4424.94
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 277515.27
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 487647.43,
+          "w2_wages": 344840.27,
+          "uba_of_qualified_property": 551744.44
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Vanguard Tactical Services Inc",
+        "ein": "99-4426900"
+      },
+      "shareholder": {
+        "name": "Michael Tran",
+        "ssn": "928-44-4432",
+        "ownership_pct": 0.4617,
+        "shares_held": 462,
+        "address": "90219 Strickland Brook Suite 100, North Jasmine, OR 37690"
+      },
+      "box_1_ordinary_business_income_loss": 811047.61,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1640.42,
+      "box_5a_ordinary_dividends": 2662.62,
+      "box_5b_qualified_dividends": 2396.36,
+      "box_8a_net_long_term_capital_gain": 4064.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 23966.39,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7359.5
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 219304.41
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 811047.61,
+          "w2_wages": 573532.97,
+          "uba_of_qualified_property": 917652.76
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0017",
+    "source": "synthetic"
+  }
+}

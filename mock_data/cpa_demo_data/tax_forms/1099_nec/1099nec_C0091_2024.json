@@ -1,0 +1,211 @@
+{
+  "client_id": "C0091",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "70429",
+      "box_1_nonemployee_compensation": 12971.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 12971.76,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "16932",
+      "box_1_nonemployee_compensation": 29554.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 29554.76,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "93394",
+      "box_1_nonemployee_compensation": 29851.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 29851.33,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "48228",
+      "box_1_nonemployee_compensation": 5324.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 5324.12,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "20069",
+      "box_1_nonemployee_compensation": 51657.3,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 51657.3,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "92317",
+      "box_1_nonemployee_compensation": 16714.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 16714.46,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Christian Vega",
+        "tin": "912-43-3668",
+        "address": "116 Arnold Walks Suite 870",
+        "city": "Port Brooke",
+        "state": "ID",
+        "zip": "92305"
+      },
+      "account_number": "88480",
+      "box_1_nonemployee_compensation": 61528.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "IL",
+      "box_7_state_income": 61528.12,
+      "_meta": {
+        "client_id": "C0091"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 207601.85
+}

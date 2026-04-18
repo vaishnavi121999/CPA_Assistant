@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-06-02",
+  "partnership": {
+    "name": "Oak & Ivy Outdoor Services",
+    "ein": "99-4607488",
+    "address": "2232 Poole Trace",
+    "city": "East Sydneychester",
+    "state": "KY",
+    "zip": "89136",
+    "date_business_started": "2007-09-18",
+    "business_activity_code": "722410",
+    "total_assets": 2026816,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 2803153,
+    "returns_and_allowances": 42047,
+    "cost_of_goods_sold": 1146900,
+    "gross_profit": 1656253
+  },
+  "deductions": {
+    "salaries_and_wages": 458760,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 62558,
+    "rent": 187674,
+    "taxes_and_licenses": 83410,
+    "interest": 52131,
+    "depreciation": 104263,
+    "other_deductions": 834109
+  },
+  "ordinary_business_income": 717880,
+  "separately_stated_items": {
+    "interest_income": 2890,
+    "dividends": 2516,
+    "net_long_term_capital_gain": 37830,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 19305,
+    "charitable_contributions": 7552
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Jane Roberts",
+        "tin": "919-43-6395",
+        "partner_type": "individual",
+        "address": "412 Emily Fall Apt. 970, East Chad, MS 37701",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2021,
+        "loss_sharing_pct": 0.2021,
+        "capital_ownership_pct": 0.2021
+      },
+      "box_1_ordinary_business_income_loss": 145083.55,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 584.07,
+      "box_6a_ordinary_dividends": 508.48,
+      "box_6b_qualified_dividends": 457.64,
+      "box_9a_net_long_term_capital_gain_loss": 7645.44,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3901.54,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1526.26
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 145083.55
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 108384
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 145083.55,
+          "w2_wages": 92715.41
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 400608,
+        "capital_contributed": 1087,
+        "current_year_net_income_loss": 145083.55,
+        "withdrawals_and_distributions": -108384,
+        "ending_capital": 438394
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Eddie Warren",
+        "tin": "958-44-3790",
+        "partner_type": "individual",
+        "address": "58025 Myers Creek Apt. 867, South Stephanieborough, DC 27459",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1909,
+        "loss_sharing_pct": 0.1909,
+        "capital_ownership_pct": 0.1909
+      },
+      "box_1_ordinary_business_income_loss": 137043.29,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 551.7,
+      "box_6a_ordinary_dividends": 480.3,
+      "box_6b_qualified_dividends": 432.27,
+      "box_9a_net_long_term_capital_gain_loss": 7221.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3685.32,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1441.68
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 137043.29
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 73745
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 137043.29,
+          "w2_wages": 87577.3
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 108057,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 137043.29,
+        "withdrawals_and_distributions": -73745,
+        "ending_capital": 171355
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Robert Ortega",
+        "tin": "925-26-6231",
+        "partner_type": "individual",
+        "address": "949 Wayne Spur, Hilltown, FL 58923",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1774,
+        "loss_sharing_pct": 0.1774,
+        "capital_ownership_pct": 0.1774
+      },
+      "box_1_ordinary_business_income_loss": 127351.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 512.69,
+      "box_6a_ordinary_dividends": 446.34,
+      "box_6b_qualified_dividends": 401.7,
+      "box_9a_net_long_term_capital_gain_loss": 6711.04,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3424.71,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1339.72
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 127351.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 55116
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 127351.91,
+          "w2_wages": 81384.03
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 288336,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 127351.91,
+        "withdrawals_and_distributions": -55116,
+        "ending_capital": 360571
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Summers PLC",
+        "tin": "962-91-8320",
+        "partner_type": "individual",
+        "address": "597 Ford Canyon, West Debbiemouth, MI 92292",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0531,
+        "loss_sharing_pct": 0.0531,
+        "capital_ownership_pct": 0.0531
+      },
+      "box_1_ordinary_business_income_loss": 38119.43,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 153.46,
+      "box_6a_ordinary_dividends": 133.6,
+      "box_6b_qualified_dividends": 120.24,
+      "box_9a_net_long_term_capital_gain_loss": 2008.77,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1025.1,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 401.01
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 38119.43
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 18191
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 38119.43,
+          "w2_wages": 24360.16
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 495977,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 38119.43,
+        "withdrawals_and_distributions": -18191,
+        "ending_capital": 515905
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Rebecca Myers",
+        "tin": "977-40-8830",
+        "partner_type": "individual",
+        "address": "3296 Cruz Shoals, Lake Ashley, MO 92073",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1604,
+        "loss_sharing_pct": 0.1604,
+        "capital_ownership_pct": 0.1604
+      },
+      "box_1_ordinary_business_income_loss": 115147.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 463.56,
+      "box_6a_ordinary_dividends": 403.57,
+      "box_6b_qualified_dividends": 363.21,
+      "box_9a_net_long_term_capital_gain_loss": 6067.93,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3096.52,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1211.34
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 115147.95
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 59350
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 115147.95,
+          "w2_wages": 73585.11
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 121183,
+        "capital_contributed": 32911,
+        "current_year_net_income_loss": 115147.95,
+        "withdrawals_and_distributions": -59350,
+        "ending_capital": 209891
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Cynthia Harrell",
+        "tin": "945-51-8908",
+        "partner_type": "individual",
+        "address": "841 Regina Loop Apt. 511, Robertburgh, KS 27681",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0226,
+        "loss_sharing_pct": 0.0226,
+        "capital_ownership_pct": 0.0226
+      },
+      "box_1_ordinary_business_income_loss": 16224.09,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 65.31,
+      "box_6a_ordinary_dividends": 56.86,
+      "box_6b_qualified_dividends": 51.18,
+      "box_9a_net_long_term_capital_gain_loss": 854.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 436.29,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 170.68
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 16224.09
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 7866
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 16224.09,
+          "w2_wages": 10367.98
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 184975,
+        "capital_contributed": 17864,
+        "current_year_net_income_loss": 16224.09,
+        "withdrawals_and_distributions": -7866,
+        "ending_capital": 211197
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Oak & Ivy Outdoor Services",
+        "ein": "99-4607488"
+      },
+      "partner": {
+        "name": "Julia Jones",
+        "tin": "947-20-6783",
+        "partner_type": "individual",
+        "address": "5636 Alex Crescent Apt. 577, Jonesside, TN 32258",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1935,
+        "loss_sharing_pct": 0.1935,
+        "capital_ownership_pct": 0.1935
+      },
+      "box_1_ordinary_business_income_loss": 138909.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 559.22,
+      "box_6a_ordinary_dividends": 486.85,
+      "box_6b_qualified_dividends": 438.16,
+      "box_9a_net_long_term_capital_gain_loss": 7320.11,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3735.52,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1461.31
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 138909.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 92514
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 138909.78,
+          "w2_wages": 88770.07
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 35760,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 138909.78,
+        "withdrawals_and_distributions": -92514,
+        "ending_capital": 82155
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0073",
+    "source": "synthetic"
+  }
+}

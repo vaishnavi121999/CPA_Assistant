@@ -1,0 +1,240 @@
+{
+  "client_id": "C0077",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "12498",
+      "box_1_nonemployee_compensation": 39878.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 39878.23,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "91051",
+      "box_1_nonemployee_compensation": 72713.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 72713.54,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "95037",
+      "box_1_nonemployee_compensation": 20550.58,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 20550.58,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "92924",
+      "box_1_nonemployee_compensation": 2627.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 2627.67,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "22752",
+      "box_1_nonemployee_compensation": 72515.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 72515.99,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "87469",
+      "box_1_nonemployee_compensation": 49481.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 49481.23,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "23937",
+      "box_1_nonemployee_compensation": 65697.31,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 65697.31,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Brittney Rice",
+        "tin": "939-19-1604",
+        "address": "658 Kathryn Trail Apt. 091",
+        "city": "Sarahberg",
+        "state": "AL",
+        "zip": "02308"
+      },
+      "account_number": "90691",
+      "box_1_nonemployee_compensation": 40525.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 40525.76,
+      "_meta": {
+        "client_id": "C0077"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 363990.31
+}

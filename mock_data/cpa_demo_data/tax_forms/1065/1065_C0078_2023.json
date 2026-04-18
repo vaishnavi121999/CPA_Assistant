@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-27",
+  "partnership": {
+    "name": "Inkwell Press LLC",
+    "ein": "99-2425342",
+    "address": "16179 Kyle Streets",
+    "city": "West Hollybury",
+    "state": "OR",
+    "zip": "86753",
+    "date_business_started": "2005-04-29",
+    "business_activity_code": "531110",
+    "total_assets": 4977789,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 533771,
+    "returns_and_allowances": 8006,
+    "cost_of_goods_sold": 232601,
+    "gross_profit": 301170
+  },
+  "deductions": {
+    "salaries_and_wages": 93040,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 12687,
+    "rent": 38062,
+    "taxes_and_licenses": 16916,
+    "interest": 10572,
+    "depreciation": 21145,
+    "other_deductions": 169164
+  },
+  "ordinary_business_income": 110859,
+  "separately_stated_items": {
+    "interest_income": 4255,
+    "dividends": 3871,
+    "net_long_term_capital_gain": 7168,
+    "net_rental_real_estate_income": 569,
+    "section_179_deduction": 9294,
+    "charitable_contributions": 11141
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Inkwell Press LLC",
+        "ein": "99-2425342"
+      },
+      "partner": {
+        "name": "Eric Murphy",
+        "tin": "928-11-8775",
+        "partner_type": "individual",
+        "address": "31060 Matthew Fields Apt. 312, North Robert, CT 43380",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.06,
+        "loss_sharing_pct": 0.06,
+        "capital_ownership_pct": 0.06
+      },
+      "box_1_ordinary_business_income_loss": 6651.54,
+      "box_2_net_rental_real_estate_income_loss": 34.14,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 255.3,
+      "box_6a_ordinary_dividends": 232.26,
+      "box_6b_qualified_dividends": 209.03,
+      "box_9a_net_long_term_capital_gain_loss": 430.08,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 557.64,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 668.46
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 6651.54
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 3668
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 6651.54,
+          "w2_wages": 5582.44
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 447968,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 6651.54,
+        "withdrawals_and_distributions": -3668,
+        "ending_capital": 450951
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Inkwell Press LLC",
+        "ein": "99-2425342"
+      },
+      "partner": {
+        "name": "Mark Weber",
+        "tin": "932-43-2261",
+        "partner_type": "individual",
+        "address": "1331 Morris Bridge Suite 506, South Jeffrey, TN 36998",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.162,
+        "loss_sharing_pct": 0.162,
+        "capital_ownership_pct": 0.162
+      },
+      "box_1_ordinary_business_income_loss": 17959.16,
+      "box_2_net_rental_real_estate_income_loss": 92.18,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 689.31,
+      "box_6a_ordinary_dividends": 627.1,
+      "box_6b_qualified_dividends": 564.39,
+      "box_9a_net_long_term_capital_gain_loss": 1161.22,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1505.63,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1804.84
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 17959.16
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 6285
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 17959.16,
+          "w2_wages": 15072.58
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 405833,
+        "capital_contributed": 6154,
+        "current_year_net_income_loss": 17959.16,
+        "withdrawals_and_distributions": -6285,
+        "ending_capital": 423661
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Inkwell Press LLC",
+        "ein": "99-2425342"
+      },
+      "partner": {
+        "name": "Jackie Jones",
+        "tin": "911-86-6769",
+        "partner_type": "individual",
+        "address": "4971 Johnathan Court, Tinafurt, TX 91428",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.778,
+        "loss_sharing_pct": 0.778,
+        "capital_ownership_pct": 0.778
+      },
+      "box_1_ordinary_business_income_loss": 86248.3,
+      "box_2_net_rental_real_estate_income_loss": 442.68,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3310.39,
+      "box_6a_ordinary_dividends": 3011.64,
+      "box_6b_qualified_dividends": 2710.47,
+      "box_9a_net_long_term_capital_gain_loss": 5576.7,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7230.73,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 8667.7
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 86248.3
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 45393
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 86248.3,
+          "w2_wages": 72385.62
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 431471,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 86248.3,
+        "withdrawals_and_distributions": -45393,
+        "ending_capital": 472326
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0078",
+    "source": "synthetic"
+  }
+}

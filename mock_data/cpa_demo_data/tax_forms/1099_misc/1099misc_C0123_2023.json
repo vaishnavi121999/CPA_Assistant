@@ -1,0 +1,65 @@
+{
+  "client_id": "C0123",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Patrick Kramer",
+        "tin": "961-35-5940",
+        "address": "804 Justin Locks Suite 182",
+        "city": "Port Leslie",
+        "state": "IN",
+        "zip": "62964"
+      },
+      "box_1_rents": 16675.77,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0123"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Patrick Kramer",
+        "tin": "961-35-5940",
+        "address": "804 Justin Locks Suite 182",
+        "city": "Port Leslie",
+        "state": "IN",
+        "zip": "62964"
+      },
+      "box_1_rents": 71011.68,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "client_id": "C0150",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "969-58-6630",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 2693.11,
+      "box_1b_qualified_dividends": 2160.21,
+      "box_2a_total_capital_gain_distribution": 33.63,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 134.66,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "969-58-6630",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 3406.75,
+      "box_1b_qualified_dividends": 1756.18,
+      "box_2a_total_capital_gain_distribution": 2025.13,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 170.34,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "969-58-6630",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 9686.98,
+      "box_1b_qualified_dividends": 7966.42,
+      "box_2a_total_capital_gain_distribution": 2691.03,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 484.35,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "969-58-6630",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 9053.44,
+      "box_1b_qualified_dividends": 4724.98,
+      "box_2a_total_capital_gain_distribution": 1132.19,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 452.67,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "969-58-6630",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 3159.79,
+      "box_1b_qualified_dividends": 1602.7,
+      "box_2a_total_capital_gain_distribution": 83.83,
+      "box_3_nondividend_distributions": 410.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 157.99,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "client_id": "C0111",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "949-97-3151",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "77194",
+      "box_1_nonemployee_compensation": 66816.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 66816.15,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "949-97-3151",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "60867",
+      "box_1_nonemployee_compensation": 39935.41,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 39935.41,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "949-97-3151",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "88687",
+      "box_1_nonemployee_compensation": 22575.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 22575.63,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "949-97-3151",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "65382",
+      "box_1_nonemployee_compensation": 8582.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 8582.45,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "949-97-3151",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "66899",
+      "box_1_nonemployee_compensation": 49688.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 49688.62,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 187598.26
+}

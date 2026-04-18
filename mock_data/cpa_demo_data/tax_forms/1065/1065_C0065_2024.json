@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-04-11",
+  "partnership": {
+    "name": "Ridgeback Adventure Tours Inc",
+    "ein": "99-2817745",
+    "address": "24447 Bryan Mews Suite 647",
+    "city": "New Adriana",
+    "state": "MH",
+    "zip": "10583",
+    "date_business_started": "2006-09-02",
+    "business_activity_code": "722410",
+    "total_assets": 2785433,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 11241492,
+    "returns_and_allowances": 168622,
+    "cost_of_goods_sold": 4486097,
+    "gross_profit": 6755395
+  },
+  "deductions": {
+    "salaries_and_wages": 1794439,
+    "guaranteed_payments_to_partners": 44863,
+    "repairs_and_maintenance": 244696,
+    "rent": 734088,
+    "taxes_and_licenses": 326261,
+    "interest": 203913,
+    "depreciation": 407827,
+    "other_deductions": 3262616
+  },
+  "ordinary_business_income": 3084951,
+  "separately_stated_items": {
+    "interest_income": 1013,
+    "dividends": 4046,
+    "net_long_term_capital_gain": 32679,
+    "net_rental_real_estate_income": 8992,
+    "section_179_deduction": 220849,
+    "charitable_contributions": 1953
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ridgeback Adventure Tours Inc",
+        "ein": "99-2817745"
+      },
+      "partner": {
+        "name": "Paul Miller",
+        "tin": "994-57-7094",
+        "partner_type": "individual",
+        "address": "8956 Mcdonald Lodge, Lindamouth, KY 50619",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.6476,
+        "loss_sharing_pct": 0.6476,
+        "capital_ownership_pct": 0.6476
+      },
+      "box_1_ordinary_business_income_loss": 1997814.27,
+      "box_2_net_rental_real_estate_income_loss": 5823.22,
+      "box_4_guaranteed_payments_for_services": 44863,
+      "box_5_interest_income": 656.02,
+      "box_6a_ordinary_dividends": 2620.19,
+      "box_6b_qualified_dividends": 2358.17,
+      "box_9a_net_long_term_capital_gain_loss": 21162.92,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 143021.81,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1264.76
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 2026867.55
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 981783
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1997814.27,
+          "w2_wages": 1162078.71
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 325322,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1997814.27,
+        "withdrawals_and_distributions": -981783,
+        "ending_capital": 1341353
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ridgeback Adventure Tours Inc",
+        "ein": "99-2817745"
+      },
+      "partner": {
+        "name": "White and Sons",
+        "tin": "925-11-6219",
+        "partner_type": "individual",
+        "address": "151 Kirby Passage Apt. 431, North Michaelside, ID 44247",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2929,
+        "loss_sharing_pct": 0.2929,
+        "capital_ownership_pct": 0.2929
+      },
+      "box_1_ordinary_business_income_loss": 903582.15,
+      "box_2_net_rental_real_estate_income_loss": 2633.76,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 296.71,
+      "box_6a_ordinary_dividends": 1185.07,
+      "box_6b_qualified_dividends": 1066.57,
+      "box_9a_net_long_term_capital_gain_loss": 9571.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 64686.67,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 572.03
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 903582.15
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 561877
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 903582.15,
+          "w2_wages": 525591.19
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 312206,
+        "capital_contributed": 1168,
+        "current_year_net_income_loss": 903582.15,
+        "withdrawals_and_distributions": -561877,
+        "ending_capital": 655079
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Ridgeback Adventure Tours Inc",
+        "ein": "99-2817745"
+      },
+      "partner": {
+        "name": "Gary Turner",
+        "tin": "952-37-8624",
+        "partner_type": "individual",
+        "address": "92840 Campbell Key Suite 690, Valdezberg, VI 52602",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0595,
+        "loss_sharing_pct": 0.0595,
+        "capital_ownership_pct": 0.0595
+      },
+      "box_1_ordinary_business_income_loss": 183554.58,
+      "box_2_net_rental_real_estate_income_loss": 535.02,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 60.27,
+      "box_6a_ordinary_dividends": 240.74,
+      "box_6b_qualified_dividends": 216.66,
+      "box_9a_net_long_term_capital_gain_loss": 1944.4,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 13140.52,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 116.2
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 183554.58
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 55492
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 183554.58,
+          "w2_wages": 106769.12
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 458844,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 183554.58,
+        "withdrawals_and_distributions": -55492,
+        "ending_capital": 586906
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0065",
+    "source": "synthetic"
+  }
+}

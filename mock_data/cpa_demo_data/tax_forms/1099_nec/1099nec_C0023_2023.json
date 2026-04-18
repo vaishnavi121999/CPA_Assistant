@@ -1,0 +1,182 @@
+{
+  "client_id": "C0023",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "40137",
+      "box_1_nonemployee_compensation": 54637.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 54637.67,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "56281",
+      "box_1_nonemployee_compensation": 33875.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 33875.44,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "44517",
+      "box_1_nonemployee_compensation": 43548.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 43548.67,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "62288",
+      "box_1_nonemployee_compensation": 24052.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 24052.23,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "33394",
+      "box_1_nonemployee_compensation": 7468.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 7468.26,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Bradley Garner",
+        "tin": "924-43-2106",
+        "address": "28951 Garcia Motorway Apt. 262",
+        "city": "Hughesberg",
+        "state": "VT",
+        "zip": "10308"
+      },
+      "account_number": "38647",
+      "box_1_nonemployee_compensation": 26139.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 26139.01,
+      "_meta": {
+        "client_id": "C0023"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 189721.28
+}

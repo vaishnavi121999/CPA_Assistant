@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-24",
+  "partnership": {
+    "name": "Portside Marine Holdings",
+    "ein": "99-9712957",
+    "address": "9908 Christopher Shoals",
+    "city": "Serranoville",
+    "state": "NC",
+    "zip": "17583",
+    "date_business_started": "2003-03-13",
+    "business_activity_code": "541512",
+    "total_assets": 5165137,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 14822158,
+    "returns_and_allowances": 222332,
+    "cost_of_goods_sold": 6573885,
+    "gross_profit": 8248273
+  },
+  "deductions": {
+    "salaries_and_wages": 2629554,
+    "guaranteed_payments_to_partners": 114432,
+    "repairs_and_maintenance": 358575,
+    "rent": 1075726,
+    "taxes_and_licenses": 478100,
+    "interest": 298812,
+    "depreciation": 597625,
+    "other_deductions": 4781007
+  },
+  "ordinary_business_income": 2869639,
+  "separately_stated_items": {
+    "interest_income": 2093,
+    "dividends": 3587,
+    "net_long_term_capital_gain": 7732,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 192785,
+    "charitable_contributions": 5763
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Portside Marine Holdings",
+        "ein": "99-9712957"
+      },
+      "partner": {
+        "name": "David Smith",
+        "tin": "987-58-1296",
+        "partner_type": "individual",
+        "address": "912 Clements Meadow Apt. 015, Whiteton, DE 68060",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.7994,
+        "loss_sharing_pct": 0.7994,
+        "capital_ownership_pct": 0.7994
+      },
+      "box_1_ordinary_business_income_loss": 2293989.42,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 114432,
+      "box_5_interest_income": 1673.14,
+      "box_6a_ordinary_dividends": 2867.45,
+      "box_6b_qualified_dividends": 2580.7,
+      "box_9a_net_long_term_capital_gain_loss": 6180.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 154112.33,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4606.94
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 2385466.36
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 793709
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 2293989.42,
+          "w2_wages": 2102065.61
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 491332,
+        "capital_contributed": 15206,
+        "current_year_net_income_loss": 2293989.42,
+        "withdrawals_and_distributions": -793709,
+        "ending_capital": 2006818
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Portside Marine Holdings",
+        "ein": "99-9712957"
+      },
+      "partner": {
+        "name": "Leslie Booker",
+        "tin": "959-58-3051",
+        "partner_type": "individual",
+        "address": "01367 Watts Extensions Suite 176, Cynthiamouth, MN 02021",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2006,
+        "loss_sharing_pct": 0.2006,
+        "capital_ownership_pct": 0.2006
+      },
+      "box_1_ordinary_business_income_loss": 575649.58,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 419.86,
+      "box_6a_ordinary_dividends": 719.55,
+      "box_6b_qualified_dividends": 647.6,
+      "box_9a_net_long_term_capital_gain_loss": 1551.04,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 38672.67,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1156.06
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 575649.58
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 387836
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 575649.58,
+          "w2_wages": 527488.57
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 15268,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 575649.58,
+        "withdrawals_and_distributions": -387836,
+        "ending_capital": 203081
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0118",
+    "source": "synthetic"
+  }
+}

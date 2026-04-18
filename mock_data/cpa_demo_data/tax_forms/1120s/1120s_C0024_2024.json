@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-04-03",
+  "corporation": {
+    "name": "Clover Hollow Meats Inc",
+    "ein": "99-2940214",
+    "address": "50455 Thomas Pines",
+    "city": "South Garrettport",
+    "state": "CT",
+    "zip": "54509",
+    "date_incorporated": "2022-08-21",
+    "s_election_effective": "2020-10-29",
+    "business_activity_code": "238210",
+    "total_assets": 8629167,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 1104995,
+    "returns_and_allowances": 22099,
+    "cost_of_goods_sold": 607941,
+    "gross_profit": 497054
+  },
+  "deductions": {
+    "compensation_of_officers": 151985,
+    "salaries_and_wages": 253309,
+    "repairs_and_maintenance": 30397,
+    "rents": 81058,
+    "taxes_and_licenses": 40529,
+    "interest": 20264,
+    "depreciation": 50661,
+    "advertising": 30397,
+    "other_deductions": 354632
+  },
+  "ordinary_business_income": 91759,
+  "separately_stated_items": {
+    "interest_income": 13813,
+    "dividends": 2639,
+    "net_long_term_capital_gain": 1089,
+    "section_179_deduction": 5901,
+    "charitable_contributions": 1499
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Julie Hamilton",
+        "ssn": "952-22-1050",
+        "ownership_pct": 0.478,
+        "shares_held": 478,
+        "address": "07811 Jennifer Ramp, Robertmouth, IN 14936"
+      },
+      "box_1_ordinary_business_income_loss": 43860.8,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6602.61,
+      "box_5a_ordinary_dividends": 1261.44,
+      "box_5b_qualified_dividends": 1135.3,
+      "box_8a_net_long_term_capital_gain": 520.54,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2820.68,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 716.52
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 25516.4
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 43860.8,
+          "w2_wages": 121081.7,
+          "uba_of_qualified_property": 193730.72
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Brent Rojas",
+        "ssn": "968-99-7583",
+        "ownership_pct": 0.0723,
+        "shares_held": 72,
+        "address": "3179 Brown Mews, East Sarah, NH 23839"
+      },
+      "box_1_ordinary_business_income_loss": 6634.18,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 998.68,
+      "box_5a_ordinary_dividends": 190.8,
+      "box_5b_qualified_dividends": 171.72,
+      "box_8a_net_long_term_capital_gain": 78.73,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 426.64,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 108.38
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 2928.91
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 6634.18,
+          "w2_wages": 18314.24,
+          "uba_of_qualified_property": 29302.79
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clover Hollow Meats Inc",
+        "ein": "99-2940214"
+      },
+      "shareholder": {
+        "name": "Chad Cortez",
+        "ssn": "927-13-3013",
+        "ownership_pct": 0.4497,
+        "shares_held": 450,
+        "address": "3520 Juan Creek Suite 762, Jeffreyport, PA 21051"
+      },
+      "box_1_ordinary_business_income_loss": 41264.02,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6211.71,
+      "box_5a_ordinary_dividends": 1186.76,
+      "box_5b_qualified_dividends": 1068.08,
+      "box_8a_net_long_term_capital_gain": 489.72,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2653.68,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 674.1
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 16784.46
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 41264.02,
+          "w2_wages": 113913.06,
+          "uba_of_qualified_property": 182260.89
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0024",
+    "source": "synthetic"
+  }
+}

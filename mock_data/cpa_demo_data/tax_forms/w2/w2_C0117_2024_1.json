@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "120700-16",
+  "employer": {
+    "name": "Gulfstream Freight LLC",
+    "ein": "99-2993318",
+    "address": "86990 Valentine Forge Suite 977",
+    "city": "New Dylanburgh",
+    "state": "DC",
+    "zip": "22857"
+  },
+  "employee": {
+    "name": "David Vargas",
+    "ssn": "998-24-7828",
+    "address": "86990 Valentine Forge Suite 977",
+    "city": "New Dylanburgh",
+    "state": "DC",
+    "zip": "22857"
+  },
+  "box_1_wages_tips_other_comp": 238351,
+  "box_2_federal_income_tax_withheld": 34527.22,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 238351,
+  "box_6_medicare_tax_withheld": 3456.09,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 7542
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "DC",
+  "box_15_state_employer_id": "69634854",
+  "box_16_state_wages": 238351,
+  "box_17_state_income_tax": 21375.51,
+  "_meta": {
+    "client_id": "C0117",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "client_id": "C0111",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "990-64-2522",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "70755",
+      "box_1_nonemployee_compensation": 28326.97,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 28326.97,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "990-64-2522",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "30325",
+      "box_1_nonemployee_compensation": 52337.43,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 52337.43,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Brian Bauer",
+        "tin": "990-64-2522",
+        "address": "7665 Perry Crest Apt. 919",
+        "city": "New Lorraineview",
+        "state": "OH",
+        "zip": "06466"
+      },
+      "account_number": "94833",
+      "box_1_nonemployee_compensation": 42891.38,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 42891.38,
+      "_meta": {
+        "client_id": "C0111"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 123555.78
+}

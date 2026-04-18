@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "673619-21",
+  "employer": {
+    "name": "Northwind Logistics Corp",
+    "ein": "99-7324856",
+    "address": "078 James Orchard Suite 521",
+    "city": "East Jenny",
+    "state": "NH",
+    "zip": "51302"
+  },
+  "employee": {
+    "name": "Karen Miller",
+    "ssn": "953-86-8909",
+    "address": "5787 Durham Parkway",
+    "city": "Lake Virginia",
+    "state": "SD",
+    "zip": "42654"
+  },
+  "box_1_wages_tips_other_comp": 139451,
+  "box_2_federal_income_tax_withheld": 24289.69,
+  "box_3_social_security_wages": 139451,
+  "box_4_social_security_tax_withheld": 8645.96,
+  "box_5_medicare_wages_tips": 139451,
+  "box_6_medicare_tax_withheld": 2022.04,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 9272
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 20917.65
+    }
+  ],
+  "box_15_state": "SD",
+  "box_15_state_employer_id": "14159837",
+  "box_16_state_wages": 139451,
+  "box_17_state_income_tax": 11612.9,
+  "_meta": {
+    "client_id": "C0084",
+    "source": "synthetic"
+  }
+}

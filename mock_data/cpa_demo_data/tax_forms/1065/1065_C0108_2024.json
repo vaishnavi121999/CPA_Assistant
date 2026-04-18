@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-08-03",
+  "partnership": {
+    "name": "Bright Smile Orthodontics PC",
+    "ein": "99-1440972",
+    "address": "347 Tonya Club",
+    "city": "Greerstad",
+    "state": "VI",
+    "zip": "25008",
+    "date_business_started": "2017-10-10",
+    "business_activity_code": "722410",
+    "total_assets": 6098568,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 2788751,
+    "returns_and_allowances": 41831,
+    "cost_of_goods_sold": 1366192,
+    "gross_profit": 1422559
+  },
+  "deductions": {
+    "salaries_and_wages": 546477,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 74519,
+    "rent": 223558,
+    "taxes_and_licenses": 99359,
+    "interest": 62099,
+    "depreciation": 124199,
+    "other_deductions": 993594
+  },
+  "ordinary_business_income": 304764,
+  "separately_stated_items": {
+    "interest_income": 8125,
+    "dividends": 3084,
+    "net_long_term_capital_gain": 30916,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 5910,
+    "charitable_contributions": 9437
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bright Smile Orthodontics PC",
+        "ein": "99-1440972"
+      },
+      "partner": {
+        "name": "James Melton",
+        "tin": "973-57-5508",
+        "partner_type": "individual",
+        "address": "9121 Miller Crossing Suite 150, South Todd, WV 13714",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1859,
+        "loss_sharing_pct": 0.1859,
+        "capital_ownership_pct": 0.1859
+      },
+      "box_1_ordinary_business_income_loss": 56655.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1510.44,
+      "box_6a_ordinary_dividends": 573.32,
+      "box_6b_qualified_dividends": 515.98,
+      "box_9a_net_long_term_capital_gain_loss": 5747.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1098.67,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1754.34
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 56655.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 31881
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 56655.63,
+          "w2_wages": 101590.1
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 275803,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 56655.63,
+        "withdrawals_and_distributions": -31881,
+        "ending_capital": 300577
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bright Smile Orthodontics PC",
+        "ein": "99-1440972"
+      },
+      "partner": {
+        "name": "Derek Moses",
+        "tin": "923-69-7830",
+        "partner_type": "individual",
+        "address": "38069 Frederick Mountains, Cassandramouth, MN 89873",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.162,
+        "loss_sharing_pct": 0.162,
+        "capital_ownership_pct": 0.162
+      },
+      "box_1_ordinary_business_income_loss": 49371.77,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1316.25,
+      "box_6a_ordinary_dividends": 499.61,
+      "box_6b_qualified_dividends": 449.65,
+      "box_9a_net_long_term_capital_gain_loss": 5008.39,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 957.42,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1528.79
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 49371.77
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 29347
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 49371.77,
+          "w2_wages": 88529.3
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 77854,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 49371.77,
+        "withdrawals_and_distributions": -29347,
+        "ending_capital": 97878
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bright Smile Orthodontics PC",
+        "ein": "99-1440972"
+      },
+      "partner": {
+        "name": "Yvonne Montoya",
+        "tin": "946-68-2968",
+        "partner_type": "individual",
+        "address": "669 Theresa Well Suite 107, Hardyberg, AK 79394",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0987,
+        "loss_sharing_pct": 0.0987,
+        "capital_ownership_pct": 0.0987
+      },
+      "box_1_ordinary_business_income_loss": 30080.21,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 801.94,
+      "box_6a_ordinary_dividends": 304.39,
+      "box_6b_qualified_dividends": 273.95,
+      "box_9a_net_long_term_capital_gain_loss": 3051.41,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 583.32,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 931.43
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 30080.21
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 18310
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 30080.21,
+          "w2_wages": 53937.29
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 314467,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 30080.21,
+        "withdrawals_and_distributions": -18310,
+        "ending_capital": 326237
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bright Smile Orthodontics PC",
+        "ein": "99-1440972"
+      },
+      "partner": {
+        "name": "Joseph Tapia",
+        "tin": "984-48-1558",
+        "partner_type": "individual",
+        "address": "7978 Keller Alley, Allenstad, VI 06498",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2271,
+        "loss_sharing_pct": 0.2271,
+        "capital_ownership_pct": 0.2271
+      },
+      "box_1_ordinary_business_income_loss": 69211.9,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1845.19,
+      "box_6a_ordinary_dividends": 700.38,
+      "box_6b_qualified_dividends": 630.34,
+      "box_9a_net_long_term_capital_gain_loss": 7021.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1342.16,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2143.14
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 69211.9
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 50248
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 69211.9,
+          "w2_wages": 124104.96
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 221693,
+        "capital_contributed": 1934,
+        "current_year_net_income_loss": 69211.9,
+        "withdrawals_and_distributions": -50248,
+        "ending_capital": 242590
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bright Smile Orthodontics PC",
+        "ein": "99-1440972"
+      },
+      "partner": {
+        "name": "Nancy Gregory",
+        "tin": "994-89-8282",
+        "partner_type": "individual",
+        "address": "769 Michael Mountains, Lake Paulborough, VT 19265",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3263,
+        "loss_sharing_pct": 0.3263,
+        "capital_ownership_pct": 0.3263
+      },
+      "box_1_ordinary_business_income_loss": 99444.49,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2651.19,
+      "box_6a_ordinary_dividends": 1006.31,
+      "box_6b_qualified_dividends": 905.68,
+      "box_9a_net_long_term_capital_gain_loss": 10087.89,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1928.43,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3079.29
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 99444.49
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 62911
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 99444.49,
+          "w2_wages": 178315.49
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 93455,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 99444.49,
+        "withdrawals_and_distributions": -62911,
+        "ending_capital": 129988
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0108",
+    "source": "synthetic"
+  }
+}

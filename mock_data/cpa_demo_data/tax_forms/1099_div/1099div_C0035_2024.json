@@ -1,0 +1,37 @@
+{
+  "client_id": "C0035",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Michelle Wyatt",
+        "tin": "99-7108168",
+        "address": "9359 Mason Circle",
+        "city": "Fordside",
+        "state": "RI",
+        "zip": "59551"
+      },
+      "box_1a_total_ordinary_dividends": 12321.94,
+      "box_1b_qualified_dividends": 7213.77,
+      "box_2a_total_capital_gain_distribution": 2049.67,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 616.1,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0035"
+      }
+    }
+  ]
+}

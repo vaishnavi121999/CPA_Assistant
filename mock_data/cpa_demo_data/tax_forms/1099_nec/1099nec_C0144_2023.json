@@ -1,0 +1,211 @@
+{
+  "client_id": "C0144",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "15392",
+      "box_1_nonemployee_compensation": 19568.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 19568.94,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "54089",
+      "box_1_nonemployee_compensation": 41712.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 41712.57,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "66689",
+      "box_1_nonemployee_compensation": 36915.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 36915.37,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "75213",
+      "box_1_nonemployee_compensation": 30349.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 30349.69,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "13239",
+      "box_1_nonemployee_compensation": 22932.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 22932.03,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "44815",
+      "box_1_nonemployee_compensation": 36172.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "IL",
+      "box_7_state_income": 36172.55,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Mary Thomas",
+        "tin": "920-47-8282",
+        "address": "7423 David Burg Suite 999",
+        "city": "Nicolechester",
+        "state": "AK",
+        "zip": "30767"
+      },
+      "account_number": "20802",
+      "box_1_nonemployee_compensation": 29688.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 29688.8,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 217339.95
+}

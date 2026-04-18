@@ -1,0 +1,69 @@
+# Secrets / env — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+.secrets.baseline.local
+
+# Client data — NEVER commit anything that might hold real taxpayer data
+data/
+uploads/
+client_docs/
+exports/
+*.csv
+*.xlsx
+*.xls
+backend/media/
+backend/static_collected/
+# Allow synthetic PDFs explicitly placed under fixtures/
+!tests/fixtures/**/*.pdf
+# Block any PDF outside fixtures by default
+/*.pdf
+!ScopeAndFeatures.pdf
+!FDE_Take_Home_Project.pdf
+
+# DB dumps
+*.sql
+*.dump
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+Thumbs.db
+
+# Docker volumes (dev)
+.docker-data/
+
+# Graphify artifacts
+graphify-out/

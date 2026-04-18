@@ -1,0 +1,127 @@
+{
+  "client_id": "C0095",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "963-44-1334",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1a_total_ordinary_dividends": 12637.63,
+      "box_1b_qualified_dividends": 9366.07,
+      "box_2a_total_capital_gain_distribution": 862.07,
+      "box_3_nondividend_distributions": 498.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 631.88,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "963-44-1334",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1a_total_ordinary_dividends": 9443.67,
+      "box_1b_qualified_dividends": 8792.75,
+      "box_2a_total_capital_gain_distribution": 2153.12,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 472.18,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "963-44-1334",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1a_total_ordinary_dividends": 1195.59,
+      "box_1b_qualified_dividends": 1028.85,
+      "box_2a_total_capital_gain_distribution": 1425.81,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 59.78,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Loretta Silva",
+        "tin": "963-44-1334",
+        "address": "171 Mcneil Route Suite 444",
+        "city": "Annaport",
+        "state": "MP",
+        "zip": "25189"
+      },
+      "box_1a_total_ordinary_dividends": 7668.67,
+      "box_1b_qualified_dividends": 4869.29,
+      "box_2a_total_capital_gain_distribution": 1990.37,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 383.43,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "934306-62",
+  "employer": {
+    "name": "Bronze Oak Antiques LLC",
+    "ein": "99-5017343",
+    "address": "36541 Bell Pass",
+    "city": "Baileybury",
+    "state": "GU",
+    "zip": "52887"
+  },
+  "employee": {
+    "name": "Michele Walker",
+    "ssn": "996-73-3280",
+    "address": "36541 Bell Pass",
+    "city": "Baileybury",
+    "state": "GU",
+    "zip": "52887"
+  },
+  "box_1_wages_tips_other_comp": 129958,
+  "box_2_federal_income_tax_withheld": 23892.19,
+  "box_3_social_security_wages": 129958,
+  "box_4_social_security_tax_withheld": 8057.4,
+  "box_5_medicare_wages_tips": 129958,
+  "box_6_medicare_tax_withheld": 1884.39,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 6266
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "GU",
+  "box_15_state_employer_id": "95004924",
+  "box_16_state_wages": 129958,
+  "box_17_state_income_tax": 6170.39,
+  "_meta": {
+    "client_id": "C0009",
+    "source": "synthetic"
+  }
+}

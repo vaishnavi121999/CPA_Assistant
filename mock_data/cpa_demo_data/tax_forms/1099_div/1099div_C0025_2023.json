@@ -1,0 +1,97 @@
+{
+  "client_id": "C0025",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "932-68-2972",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 4338.52,
+      "box_1b_qualified_dividends": 2520.46,
+      "box_2a_total_capital_gain_distribution": 393.42,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 216.93,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "932-68-2972",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 10868.07,
+      "box_1b_qualified_dividends": 9366.53,
+      "box_2a_total_capital_gain_distribution": 1666.02,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 543.4,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "932-68-2972",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 7200.21,
+      "box_1b_qualified_dividends": 3631.67,
+      "box_2a_total_capital_gain_distribution": 1264.56,
+      "box_3_nondividend_distributions": 446.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 360.01,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    }
+  ]
+}

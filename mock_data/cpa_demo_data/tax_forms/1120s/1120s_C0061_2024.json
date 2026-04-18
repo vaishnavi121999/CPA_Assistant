@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-08-06",
+  "corporation": {
+    "name": "Forge & Anvil Fabrication LLC",
+    "ein": "99-7454081",
+    "address": "08860 Alyssa Harbor Suite 086",
+    "city": "Brucefort",
+    "state": "NH",
+    "zip": "23997",
+    "date_incorporated": "2022-01-16",
+    "s_election_effective": "2012-05-07",
+    "business_activity_code": "541511",
+    "total_assets": 7324657,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 13715180,
+    "returns_and_allowances": 274303,
+    "cost_of_goods_sold": 5807282,
+    "gross_profit": 7907898
+  },
+  "deductions": {
+    "compensation_of_officers": 1451820,
+    "salaries_and_wages": 2419701,
+    "repairs_and_maintenance": 290364,
+    "rents": 774304,
+    "taxes_and_licenses": 387152,
+    "interest": 193576,
+    "depreciation": 483940,
+    "advertising": 290364,
+    "other_deductions": 3387581
+  },
+  "ordinary_business_income": 4036376,
+  "separately_stated_items": {
+    "interest_income": 10389,
+    "dividends": 2027,
+    "net_long_term_capital_gain": 5080,
+    "section_179_deduction": 141623,
+    "charitable_contributions": 4083
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Forge & Anvil Fabrication LLC",
+        "ein": "99-7454081"
+      },
+      "shareholder": {
+        "name": "Edward Robinson",
+        "ssn": "944-91-4156",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "53539 Martinez Villages, Hardyview, WV 94020"
+      },
+      "box_1_ordinary_business_income_loss": 4036376.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 10389.0,
+      "box_5a_ordinary_dividends": 2027.0,
+      "box_5b_qualified_dividends": 1824.3,
+      "box_8a_net_long_term_capital_gain": 5080.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 141623.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4083.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1287128.05
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 4036376.0,
+          "w2_wages": 2419701.0,
+          "uba_of_qualified_property": 3871521.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0061",
+    "source": "synthetic"
+  }
+}

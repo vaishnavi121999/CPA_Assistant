@@ -1,0 +1,211 @@
+{
+  "client_id": "C0040",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "69297",
+      "box_1_nonemployee_compensation": 29760.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 29760.67,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "10025",
+      "box_1_nonemployee_compensation": 76846.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 76846.22,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "88087",
+      "box_1_nonemployee_compensation": 78662.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 78662.08,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "49562",
+      "box_1_nonemployee_compensation": 42132.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 42132.33,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "39083",
+      "box_1_nonemployee_compensation": 25076.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 25076.22,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "12844",
+      "box_1_nonemployee_compensation": 68674.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 68674.05,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "John Butler",
+        "tin": "99-7292514",
+        "address": "7065 Burgess Knolls",
+        "city": "New Theresaland",
+        "state": "TN",
+        "zip": "09356"
+      },
+      "account_number": "77013",
+      "box_1_nonemployee_compensation": 73650.3,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "FL",
+      "box_7_state_income": 73650.3,
+      "_meta": {
+        "client_id": "C0040"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 394801.87
+}

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0016",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Mary Rogers",
+        "tin": "990-75-1642",
+        "address": "9480 Christopher Stravenue Suite 783",
+        "city": "West Lauren",
+        "state": "NM",
+        "zip": "91020"
+      },
+      "box_1a_total_ordinary_dividends": 3405.58,
+      "box_1b_qualified_dividends": 2632.3,
+      "box_2a_total_capital_gain_distribution": 1414.24,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 170.28,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Mary Rogers",
+        "tin": "990-75-1642",
+        "address": "9480 Christopher Stravenue Suite 783",
+        "city": "West Lauren",
+        "state": "NM",
+        "zip": "91020"
+      },
+      "box_1a_total_ordinary_dividends": 9092.41,
+      "box_1b_qualified_dividends": 7797.44,
+      "box_2a_total_capital_gain_distribution": 2461.36,
+      "box_3_nondividend_distributions": 329.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 454.62,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Mary Rogers",
+        "tin": "990-75-1642",
+        "address": "9480 Christopher Stravenue Suite 783",
+        "city": "West Lauren",
+        "state": "NM",
+        "zip": "91020"
+      },
+      "box_1a_total_ordinary_dividends": 13850.81,
+      "box_1b_qualified_dividends": 10643.52,
+      "box_2a_total_capital_gain_distribution": 206.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 692.54,
+      "box_7_foreign_tax_paid": 4.97,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    }
+  ]
+}

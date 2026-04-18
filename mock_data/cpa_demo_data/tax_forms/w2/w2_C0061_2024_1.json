@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "490321-97",
+  "employer": {
+    "name": "Forge & Anvil Fabrication LLC",
+    "ein": "99-7454081",
+    "address": "08860 Alyssa Harbor Suite 086",
+    "city": "Brucefort",
+    "state": "NH",
+    "zip": "23997"
+  },
+  "employee": {
+    "name": "Edward Robinson",
+    "ssn": "990-92-2376",
+    "address": "08860 Alyssa Harbor Suite 086",
+    "city": "Brucefort",
+    "state": "NH",
+    "zip": "23997"
+  },
+  "box_1_wages_tips_other_comp": 106838,
+  "box_2_federal_income_tax_withheld": 15085.07,
+  "box_3_social_security_wages": 106838,
+  "box_4_social_security_tax_withheld": 6623.96,
+  "box_5_medicare_wages_tips": 106838,
+  "box_6_medicare_tax_withheld": 1549.15,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 11283
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2640
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NH",
+  "box_15_state_employer_id": "88158177",
+  "box_16_state_wages": 106838,
+  "box_17_state_income_tax": 8528.06,
+  "_meta": {
+    "client_id": "C0061",
+    "source": "synthetic"
+  }
+}

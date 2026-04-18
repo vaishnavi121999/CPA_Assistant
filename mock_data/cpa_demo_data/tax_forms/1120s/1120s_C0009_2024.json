@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-10",
+  "corporation": {
+    "name": "Bronze Oak Antiques LLC",
+    "ein": "99-5017343",
+    "address": "36541 Bell Pass",
+    "city": "Baileybury",
+    "state": "GU",
+    "zip": "52887",
+    "date_incorporated": "2016-09-20",
+    "s_election_effective": "2008-07-06",
+    "business_activity_code": "561320",
+    "total_assets": 4742475,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 4916830,
+    "returns_and_allowances": 98336,
+    "cost_of_goods_sold": 2565445,
+    "gross_profit": 2351385
+  },
+  "deductions": {
+    "compensation_of_officers": 641361,
+    "salaries_and_wages": 1068935,
+    "repairs_and_maintenance": 128272,
+    "rents": 342059,
+    "taxes_and_licenses": 171029,
+    "interest": 85514,
+    "depreciation": 213787,
+    "advertising": 128272,
+    "other_deductions": 1496510
+  },
+  "ordinary_business_income": 641087,
+  "separately_stated_items": {
+    "interest_income": 11057,
+    "dividends": 5829,
+    "net_long_term_capital_gain": 25188,
+    "section_179_deduction": 26061,
+    "charitable_contributions": 19207
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Bronze Oak Antiques LLC",
+        "ein": "99-5017343"
+      },
+      "shareholder": {
+        "name": "Michele Walker",
+        "ssn": "954-75-9005",
+        "ownership_pct": 0.0476,
+        "shares_held": 48,
+        "address": "4101 Ashley Glen, Smithfort, FL 86073"
+      },
+      "box_1_ordinary_business_income_loss": 30515.74,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 526.31,
+      "box_5a_ordinary_dividends": 277.46,
+      "box_5b_qualified_dividends": 249.71,
+      "box_8a_net_long_term_capital_gain": 1198.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 1240.5,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 914.25
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 17836.06
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 30515.74,
+          "w2_wages": 50881.34,
+          "uba_of_qualified_property": 81410.15
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Bronze Oak Antiques LLC",
+        "ein": "99-5017343"
+      },
+      "shareholder": {
+        "name": "Tasha Ortega",
+        "ssn": "991-98-7032",
+        "ownership_pct": 0.2241,
+        "shares_held": 224,
+        "address": "56908 Mendoza Lodge Apt. 830, Finleyfort, DE 74850"
+      },
+      "box_1_ordinary_business_income_loss": 143667.6,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2477.87,
+      "box_5a_ordinary_dividends": 1306.28,
+      "box_5b_qualified_dividends": 1175.65,
+      "box_8a_net_long_term_capital_gain": 5644.63,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 5840.27,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4304.29
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 6926.07
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 143667.6,
+          "w2_wages": 239548.5,
+          "uba_of_qualified_property": 383277.6
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Bronze Oak Antiques LLC",
+        "ein": "99-5017343"
+      },
+      "shareholder": {
+        "name": "Wendy Cook",
+        "ssn": "999-17-7313",
+        "ownership_pct": 0.2811,
+        "shares_held": 281,
+        "address": "0158 Miller Mount Suite 328, South Donnaport, UT 51632"
+      },
+      "box_1_ordinary_business_income_loss": 180209.56,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3108.12,
+      "box_5a_ordinary_dividends": 1638.53,
+      "box_5b_qualified_dividends": 1474.68,
+      "box_8a_net_long_term_capital_gain": 7080.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7325.75,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5399.09
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 98388.92
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 180209.56,
+          "w2_wages": 300477.84,
+          "uba_of_qualified_property": 480764.54
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Bronze Oak Antiques LLC",
+        "ein": "99-5017343"
+      },
+      "shareholder": {
+        "name": "Lydia Howard",
+        "ssn": "964-41-4970",
+        "ownership_pct": 0.2265,
+        "shares_held": 226,
+        "address": "732 James Stravenue, South Paul, WY 71352"
+      },
+      "box_1_ordinary_business_income_loss": 145206.21,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2504.41,
+      "box_5a_ordinary_dividends": 1320.27,
+      "box_5b_qualified_dividends": 1188.24,
+      "box_8a_net_long_term_capital_gain": 5705.08,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 5902.82,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4350.39
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 76320.92
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 145206.21,
+          "w2_wages": 242113.95,
+          "uba_of_qualified_property": 387382.32
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Bronze Oak Antiques LLC",
+        "ein": "99-5017343"
+      },
+      "shareholder": {
+        "name": "Kathryn Hanna",
+        "ssn": "971-14-6921",
+        "ownership_pct": 0.2207,
+        "shares_held": 221,
+        "address": "05050 Wilson Valley Suite 829, North Benjamin, FL 64581"
+      },
+      "box_1_ordinary_business_income_loss": 141487.9,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2440.28,
+      "box_5a_ordinary_dividends": 1286.46,
+      "box_5b_qualified_dividends": 1157.81,
+      "box_8a_net_long_term_capital_gain": 5558.99,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 5751.66,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4238.98
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 14077.22
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 141487.9,
+          "w2_wages": 235914.12,
+          "uba_of_qualified_property": 377462.59
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0009",
+    "source": "synthetic"
+  }
+}

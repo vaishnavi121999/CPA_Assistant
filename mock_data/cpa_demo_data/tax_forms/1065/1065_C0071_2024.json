@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-03-22",
+  "partnership": {
+    "name": "Bayview Yacht Club LLC",
+    "ein": "99-1727544",
+    "address": "772 Ariana Underpass Apt. 404",
+    "city": "Ortizfort",
+    "state": "OH",
+    "zip": "29971",
+    "date_business_started": "2014-05-23",
+    "business_activity_code": "531110",
+    "total_assets": 7246342,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 13046206,
+    "returns_and_allowances": 195693,
+    "cost_of_goods_sold": 6426815,
+    "gross_profit": 6619391
+  },
+  "deductions": {
+    "salaries_and_wages": 2570726,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 350553,
+    "rent": 1051660,
+    "taxes_and_licenses": 467404,
+    "interest": 292127,
+    "depreciation": 584255,
+    "other_deductions": 4674047
+  },
+  "ordinary_business_income": 1361087,
+  "separately_stated_items": {
+    "interest_income": 1883,
+    "dividends": 239,
+    "net_long_term_capital_gain": 14681,
+    "net_rental_real_estate_income": 340,
+    "section_179_deduction": 36368,
+    "charitable_contributions": 1722
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bayview Yacht Club LLC",
+        "ein": "99-1727544"
+      },
+      "partner": {
+        "name": "James Cruz",
+        "tin": "978-77-1640",
+        "partner_type": "individual",
+        "address": "751 Singleton Meadow Suite 377, West Donberg, ME 97206",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.9631,
+        "loss_sharing_pct": 0.9631,
+        "capital_ownership_pct": 0.9631
+      },
+      "box_1_ordinary_business_income_loss": 1310862.89,
+      "box_2_net_rental_real_estate_income_loss": 327.45,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1813.52,
+      "box_6a_ordinary_dividends": 230.18,
+      "box_6b_qualified_dividends": 207.16,
+      "box_9a_net_long_term_capital_gain_loss": 14139.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 35026.02,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1658.46
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1310862.89
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 678818
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1310862.89,
+          "w2_wages": 2475866.38
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 461615,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1310862.89,
+        "withdrawals_and_distributions": -678818,
+        "ending_capital": 1093659
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Bayview Yacht Club LLC",
+        "ein": "99-1727544"
+      },
+      "partner": {
+        "name": "Robert Flowers",
+        "tin": "918-70-2558",
+        "partner_type": "individual",
+        "address": "66684 Matthews Port Apt. 225, Bairdborough, MO 08851",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0369,
+        "loss_sharing_pct": 0.0369,
+        "capital_ownership_pct": 0.0369
+      },
+      "box_1_ordinary_business_income_loss": 50224.11,
+      "box_2_net_rental_real_estate_income_loss": 12.55,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 69.48,
+      "box_6a_ordinary_dividends": 8.82,
+      "box_6b_qualified_dividends": 7.94,
+      "box_9a_net_long_term_capital_gain_loss": 541.73,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1341.98,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 63.54
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 50224.11
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 37725
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 50224.11,
+          "w2_wages": 94859.8
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 99229,
+        "capital_contributed": 47455,
+        "current_year_net_income_loss": 50224.11,
+        "withdrawals_and_distributions": -37725,
+        "ending_capital": 159183
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0071",
+    "source": "synthetic"
+  }
+}

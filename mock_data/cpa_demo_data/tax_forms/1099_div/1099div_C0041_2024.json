@@ -1,0 +1,157 @@
+{
+  "client_id": "C0041",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Curtis Williams",
+        "tin": "921-38-8076",
+        "address": "0541 Kim Locks Suite 652",
+        "city": "Kingborough",
+        "state": "GU",
+        "zip": "65539"
+      },
+      "box_1a_total_ordinary_dividends": 8505.28,
+      "box_1b_qualified_dividends": 8068.84,
+      "box_2a_total_capital_gain_distribution": 1572.74,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 425.26,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Curtis Williams",
+        "tin": "921-38-8076",
+        "address": "0541 Kim Locks Suite 652",
+        "city": "Kingborough",
+        "state": "GU",
+        "zip": "65539"
+      },
+      "box_1a_total_ordinary_dividends": 4986.49,
+      "box_1b_qualified_dividends": 4566.94,
+      "box_2a_total_capital_gain_distribution": 268.78,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 249.32,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Curtis Williams",
+        "tin": "921-38-8076",
+        "address": "0541 Kim Locks Suite 652",
+        "city": "Kingborough",
+        "state": "GU",
+        "zip": "65539"
+      },
+      "box_1a_total_ordinary_dividends": 3019.25,
+      "box_1b_qualified_dividends": 1977.72,
+      "box_2a_total_capital_gain_distribution": 1966.23,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 150.96,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Curtis Williams",
+        "tin": "921-38-8076",
+        "address": "0541 Kim Locks Suite 652",
+        "city": "Kingborough",
+        "state": "GU",
+        "zip": "65539"
+      },
+      "box_1a_total_ordinary_dividends": 9320.07,
+      "box_1b_qualified_dividends": 8812.79,
+      "box_2a_total_capital_gain_distribution": 1326.63,
+      "box_3_nondividend_distributions": 22.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 466.0,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Curtis Williams",
+        "tin": "921-38-8076",
+        "address": "0541 Kim Locks Suite 652",
+        "city": "Kingborough",
+        "state": "GU",
+        "zip": "65539"
+      },
+      "box_1a_total_ordinary_dividends": 10343.32,
+      "box_1b_qualified_dividends": 5897.72,
+      "box_2a_total_capital_gain_distribution": 2185.46,
+      "box_3_nondividend_distributions": 369.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 517.17,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    }
+  ]
+}

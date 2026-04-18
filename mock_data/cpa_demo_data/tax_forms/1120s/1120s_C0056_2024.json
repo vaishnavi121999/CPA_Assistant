@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-30",
+  "corporation": {
+    "name": "Emerald Coast Hospitality LLC",
+    "ein": "99-9310235",
+    "address": "7868 Morrow Gateway",
+    "city": "Port Adam",
+    "state": "DC",
+    "zip": "60876",
+    "date_incorporated": "2017-06-28",
+    "s_election_effective": "2017-12-21",
+    "business_activity_code": "238210",
+    "total_assets": 2876783,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 5692756,
+    "returns_and_allowances": 113855,
+    "cost_of_goods_sold": 2824594,
+    "gross_profit": 2868162
+  },
+  "deductions": {
+    "compensation_of_officers": 706148,
+    "salaries_and_wages": 1176914,
+    "repairs_and_maintenance": 141229,
+    "rents": 376612,
+    "taxes_and_licenses": 188306,
+    "interest": 94153,
+    "depreciation": 235382,
+    "advertising": 141229,
+    "other_deductions": 1647679
+  },
+  "ordinary_business_income": 985099,
+  "separately_stated_items": {
+    "interest_income": 11888,
+    "dividends": 2563,
+    "net_long_term_capital_gain": 34253,
+    "section_179_deduction": 46152,
+    "charitable_contributions": 19863
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Emerald Coast Hospitality LLC",
+        "ein": "99-9310235"
+      },
+      "shareholder": {
+        "name": "Victoria Long",
+        "ssn": "950-25-1641",
+        "ownership_pct": 0.3721,
+        "shares_held": 372,
+        "address": "40132 Hailey Inlet Apt. 321, Vazquezville, CA 02965"
+      },
+      "box_1_ordinary_business_income_loss": 366555.34,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4423.52,
+      "box_5a_ordinary_dividends": 953.69,
+      "box_5b_qualified_dividends": 858.32,
+      "box_8a_net_long_term_capital_gain": 12745.54,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 17173.16,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7391.02
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 118370.14
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 366555.34,
+          "w2_wages": 437929.79,
+          "uba_of_qualified_property": 700687.67
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Emerald Coast Hospitality LLC",
+        "ein": "99-9310235"
+      },
+      "shareholder": {
+        "name": "Nicole Williams",
+        "ssn": "926-83-4378",
+        "ownership_pct": 0.0749,
+        "shares_held": 75,
+        "address": "89071 Williams Hollow, Port Colinville, PW 79379"
+      },
+      "box_1_ordinary_business_income_loss": 73783.92,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 890.41,
+      "box_5a_ordinary_dividends": 191.97,
+      "box_5b_qualified_dividends": 172.77,
+      "box_8a_net_long_term_capital_gain": 2565.55,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 3456.78,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1487.74
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 9289.67
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 73783.92,
+          "w2_wages": 88150.88,
+          "uba_of_qualified_property": 141041.4
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Emerald Coast Hospitality LLC",
+        "ein": "99-9310235"
+      },
+      "shareholder": {
+        "name": "Steven Lopez",
+        "ssn": "993-30-2438",
+        "ownership_pct": 0.2484,
+        "shares_held": 248,
+        "address": "12495 Martin Parkway Apt. 891, Port Belindatown, NC 28943"
+      },
+      "box_1_ordinary_business_income_loss": 244698.59,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2952.98,
+      "box_5a_ordinary_dividends": 636.65,
+      "box_5b_qualified_dividends": 572.98,
+      "box_8a_net_long_term_capital_gain": 8508.45,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 11464.16,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4933.97
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 14536.44
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 244698.59,
+          "w2_wages": 292345.5,
+          "uba_of_qualified_property": 467752.8
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Emerald Coast Hospitality LLC",
+        "ein": "99-9310235"
+      },
+      "shareholder": {
+        "name": "Tracey Jackson",
+        "ssn": "981-42-1573",
+        "ownership_pct": 0.0746,
+        "shares_held": 75,
+        "address": "138 Richardson Radial, South Emily, CT 24205"
+      },
+      "box_1_ordinary_business_income_loss": 73488.39,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 886.84,
+      "box_5a_ordinary_dividends": 191.2,
+      "box_5b_qualified_dividends": 172.08,
+      "box_8a_net_long_term_capital_gain": 2555.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 3442.94,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1481.78
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 36145.85
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 73488.39,
+          "w2_wages": 87797.8,
+          "uba_of_qualified_property": 140476.48
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Emerald Coast Hospitality LLC",
+        "ein": "99-9310235"
+      },
+      "shareholder": {
+        "name": "Vicki Coleman",
+        "ssn": "920-25-9292",
+        "ownership_pct": 0.23,
+        "shares_held": 230,
+        "address": "1517 April Park, Janetside, VA 05823"
+      },
+      "box_1_ordinary_business_income_loss": 226572.77,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2734.24,
+      "box_5a_ordinary_dividends": 589.49,
+      "box_5b_qualified_dividends": 530.54,
+      "box_8a_net_long_term_capital_gain": 7878.19,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 10614.96,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4568.49
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 32232.29
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 226572.77,
+          "w2_wages": 270690.28,
+          "uba_of_qualified_property": 433104.44
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0056",
+    "source": "synthetic"
+  }
+}

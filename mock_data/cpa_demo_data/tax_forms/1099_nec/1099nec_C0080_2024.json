@@ -1,0 +1,182 @@
+{
+  "client_id": "C0080",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "15651",
+      "box_1_nonemployee_compensation": 14041.13,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "IL",
+      "box_7_state_income": 14041.13,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "47363",
+      "box_1_nonemployee_compensation": 52121.58,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 52121.58,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "53816",
+      "box_1_nonemployee_compensation": 35621.72,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 35621.72,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "69394",
+      "box_1_nonemployee_compensation": 64704.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 64704.56,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "16875",
+      "box_1_nonemployee_compensation": 9697.06,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 9697.06,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Emily Williams",
+        "tin": "924-29-8772",
+        "address": "5187 Miguel Highway Suite 937",
+        "city": "South Caseymouth",
+        "state": "IN",
+        "zip": "48771"
+      },
+      "account_number": "13809",
+      "box_1_nonemployee_compensation": 15307.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 15307.18,
+      "_meta": {
+        "client_id": "C0080"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 191493.23
+}

@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-04-28",
+  "corporation": {
+    "name": "Quarry Hill Aggregates Co",
+    "ein": "99-9315137",
+    "address": "8376 Ann Street",
+    "city": "Shawberg",
+    "state": "CO",
+    "zip": "69215",
+    "date_incorporated": "2001-11-28",
+    "s_election_effective": "2008-09-21",
+    "business_activity_code": "238210",
+    "total_assets": 7217637,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 24801930,
+    "returns_and_allowances": 496038,
+    "cost_of_goods_sold": 11161006,
+    "gross_profit": 13640924
+  },
+  "deductions": {
+    "compensation_of_officers": 2790251,
+    "salaries_and_wages": 4650419,
+    "repairs_and_maintenance": 558050,
+    "rents": 1488134,
+    "taxes_and_licenses": 744067,
+    "interest": 372033,
+    "depreciation": 930083,
+    "advertising": 558050,
+    "other_deductions": 6510586
+  },
+  "ordinary_business_income": 6200253,
+  "separately_stated_items": {
+    "interest_income": 3069,
+    "dividends": 2226,
+    "net_long_term_capital_gain": 6025,
+    "section_179_deduction": 546833,
+    "charitable_contributions": 12371
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Quarry Hill Aggregates Co",
+        "ein": "99-9315137"
+      },
+      "shareholder": {
+        "name": "Brandon Ross",
+        "ssn": "997-68-5227",
+        "ownership_pct": 0.0129,
+        "shares_held": 13,
+        "address": "277 Tammy Passage, Lake Jasonfort, AZ 98345"
+      },
+      "box_1_ordinary_business_income_loss": 79983.26,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 39.59,
+      "box_5a_ordinary_dividends": 28.72,
+      "box_5b_qualified_dividends": 25.84,
+      "box_8a_net_long_term_capital_gain": 77.72,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7054.15,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 159.59
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 46930.64
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 79983.26,
+          "w2_wages": 59990.41,
+          "uba_of_qualified_property": 95984.65
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Quarry Hill Aggregates Co",
+        "ein": "99-9315137"
+      },
+      "shareholder": {
+        "name": "Justin Dorsey",
+        "ssn": "983-74-6014",
+        "ownership_pct": 0.9871,
+        "shares_held": 987,
+        "address": "611 Armstrong Canyon, North Nathan, MN 40249"
+      },
+      "box_1_ordinary_business_income_loss": 6120269.74,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3029.41,
+      "box_5a_ordinary_dividends": 2197.28,
+      "box_5b_qualified_dividends": 1977.56,
+      "box_8a_net_long_term_capital_gain": 5947.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 539778.85,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 12211.41
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 459509.94
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 6120269.74,
+          "w2_wages": 4590428.84,
+          "uba_of_qualified_property": 7344686.15
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0140",
+    "source": "synthetic"
+  }
+}

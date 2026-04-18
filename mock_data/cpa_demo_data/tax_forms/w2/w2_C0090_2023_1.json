@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "570852-32",
+  "employer": {
+    "name": "Silverline Communications Inc",
+    "ein": "99-6956059",
+    "address": "9656 James Plains",
+    "city": "Lake Glenn",
+    "state": "DC",
+    "zip": "25172"
+  },
+  "employee": {
+    "name": "Cathy Mcclure",
+    "ssn": "931-37-4157",
+    "address": "021 Elizabeth Valley Suite 938",
+    "city": "Marshallbury",
+    "state": "KS",
+    "zip": "08494"
+  },
+  "box_1_wages_tips_other_comp": 269741,
+  "box_2_federal_income_tax_withheld": 62052.7,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 269741,
+  "box_6_medicare_tax_withheld": 3911.24,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 8831
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 4101
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 40461.15
+    }
+  ],
+  "box_15_state": "KS",
+  "box_15_state_employer_id": "26936398",
+  "box_16_state_wages": 269741,
+  "box_17_state_income_tax": 21047.09,
+  "_meta": {
+    "client_id": "C0090",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0093",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Eric Hunter",
+        "tin": "987-36-4277",
+        "address": "07053 Richardson Mountain",
+        "city": "East Jamesborough",
+        "state": "FM",
+        "zip": "66708"
+      },
+      "box_1_interest_income": 297.24,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 895.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0093"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Eric Hunter",
+        "tin": "987-36-4277",
+        "address": "07053 Richardson Mountain",
+        "city": "East Jamesborough",
+        "state": "FM",
+        "zip": "66708"
+      },
+      "box_1_interest_income": 2989.22,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 600.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0093"
+      }
+    }
+  ]
+}

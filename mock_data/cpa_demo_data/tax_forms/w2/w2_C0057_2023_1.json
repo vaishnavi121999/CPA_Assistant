@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "939717-60",
+  "employer": {
+    "name": "Heritage Manufacturing Co",
+    "ein": "99-2425760",
+    "address": "965 Newman Circle",
+    "city": "East Lisashire",
+    "state": "MH",
+    "zip": "99458"
+  },
+  "employee": {
+    "name": "Amber Yang",
+    "ssn": "999-51-6211",
+    "address": "959 Young Wells",
+    "city": "East Williamport",
+    "state": "IL",
+    "zip": "19278"
+  },
+  "box_1_wages_tips_other_comp": 442311,
+  "box_2_federal_income_tax_withheld": 104571.97,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 442311,
+  "box_6_medicare_tax_withheld": 6413.51,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12552
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "IL",
+  "box_15_state_employer_id": "70768130",
+  "box_16_state_wages": 442311,
+  "box_17_state_income_tax": 19552.93,
+  "_meta": {
+    "client_id": "C0057",
+    "source": "synthetic"
+  }
+}

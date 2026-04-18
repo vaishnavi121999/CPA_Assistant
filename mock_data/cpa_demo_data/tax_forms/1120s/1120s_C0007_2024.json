@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-29",
+  "corporation": {
+    "name": "Estate Brokers of the Bay Area LLC",
+    "ein": "99-1192619",
+    "address": "824 Jacobs Stravenue",
+    "city": "West Darrell",
+    "state": "CT",
+    "zip": "45443",
+    "date_incorporated": "2018-03-16",
+    "s_election_effective": "2010-01-02",
+    "business_activity_code": "541990",
+    "total_assets": 6956309,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 17490450,
+    "returns_and_allowances": 349809,
+    "cost_of_goods_sold": 8280001,
+    "gross_profit": 9210449
+  },
+  "deductions": {
+    "compensation_of_officers": 2070000,
+    "salaries_and_wages": 3450000,
+    "repairs_and_maintenance": 414000,
+    "rents": 1104000,
+    "taxes_and_licenses": 552000,
+    "interest": 276000,
+    "depreciation": 690000,
+    "advertising": 414000,
+    "other_deductions": 4830000
+  },
+  "ordinary_business_income": 3690448,
+  "separately_stated_items": {
+    "interest_income": 7312,
+    "dividends": 7702,
+    "net_long_term_capital_gain": 25863,
+    "section_179_deduction": 195635,
+    "charitable_contributions": 12584
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Estate Brokers of the Bay Area LLC",
+        "ein": "99-1192619"
+      },
+      "shareholder": {
+        "name": "Angela Huynh",
+        "ssn": "965-29-8897",
+        "ownership_pct": 0.1606,
+        "shares_held": 161,
+        "address": "6742 Smith Union, Reyesmouth, NC 90006"
+      },
+      "box_1_ordinary_business_income_loss": 592685.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1174.31,
+      "box_5a_ordinary_dividends": 1236.94,
+      "box_5b_qualified_dividends": 1113.25,
+      "box_8a_net_long_term_capital_gain": 4153.6,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 31418.98,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2020.99
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 174090.04
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 592685.95,
+          "w2_wages": 554070.08,
+          "uba_of_qualified_property": 886512.13
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Estate Brokers of the Bay Area LLC",
+        "ein": "99-1192619"
+      },
+      "shareholder": {
+        "name": "Anne Schmidt",
+        "ssn": "912-58-8002",
+        "ownership_pct": 0.1686,
+        "shares_held": 169,
+        "address": "9454 Lang Glens Suite 739, New Matthew, UT 24083"
+      },
+      "box_1_ordinary_business_income_loss": 622209.53,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1232.8,
+      "box_5a_ordinary_dividends": 1298.56,
+      "box_5b_qualified_dividends": 1168.7,
+      "box_8a_net_long_term_capital_gain": 4360.5,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32984.06,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2121.66
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 239319.98
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 622209.53,
+          "w2_wages": 581670.08,
+          "uba_of_qualified_property": 930672.13
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Estate Brokers of the Bay Area LLC",
+        "ein": "99-1192619"
+      },
+      "shareholder": {
+        "name": "Adam Smith",
+        "ssn": "920-48-9801",
+        "ownership_pct": 0.2101,
+        "shares_held": 210,
+        "address": "61817 Robinson Haven, Jamestown, RI 12551"
+      },
+      "box_1_ordinary_business_income_loss": 775363.12,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1536.25,
+      "box_5a_ordinary_dividends": 1618.19,
+      "box_5b_qualified_dividends": 1456.37,
+      "box_8a_net_long_term_capital_gain": 5433.82,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 41102.91,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2643.9
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 273691.87
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 775363.12,
+          "w2_wages": 724845.11,
+          "uba_of_qualified_property": 1159752.17
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Estate Brokers of the Bay Area LLC",
+        "ein": "99-1192619"
+      },
+      "shareholder": {
+        "name": "Kristopher Shannon",
+        "ssn": "929-80-3878",
+        "ownership_pct": 0.1887,
+        "shares_held": 189,
+        "address": "111 Nicholas Track, North Heather, KS 39110"
+      },
+      "box_1_ordinary_business_income_loss": 696387.54,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1379.77,
+      "box_5a_ordinary_dividends": 1453.37,
+      "box_5b_qualified_dividends": 1308.03,
+      "box_8a_net_long_term_capital_gain": 4880.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 36916.32,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2374.6
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 170804.75
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 696387.54,
+          "w2_wages": 651015.09,
+          "uba_of_qualified_property": 1041624.15
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Estate Brokers of the Bay Area LLC",
+        "ein": "99-1192619"
+      },
+      "shareholder": {
+        "name": "Timothy Fowler",
+        "ssn": "942-58-8596",
+        "ownership_pct": 0.272,
+        "shares_held": 272,
+        "address": "5421 Waters Light Suite 504, Gregoryland, NM 26803"
+      },
+      "box_1_ordinary_business_income_loss": 1003801.86,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1988.86,
+      "box_5a_ordinary_dividends": 2094.94,
+      "box_5b_qualified_dividends": 1885.45,
+      "box_8a_net_long_term_capital_gain": 7034.74,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 53212.72,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3422.85
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 23384.71
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1003801.86,
+          "w2_wages": 938400.14,
+          "uba_of_qualified_property": 1501440.22
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0007",
+    "source": "synthetic"
+  }
+}

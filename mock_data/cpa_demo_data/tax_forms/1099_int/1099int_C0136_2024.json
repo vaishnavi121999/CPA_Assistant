@@ -1,0 +1,35 @@
+{
+  "client_id": "C0136",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Joseph Williams",
+        "tin": "99-8245056",
+        "address": "38633 Ashley Fall",
+        "city": "Christianborough",
+        "state": "CA",
+        "zip": "73694"
+      },
+      "box_1_interest_income": 491.12,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "client_id": "C0033",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Julie Thompson",
+        "tin": "957-21-5075",
+        "address": "60607 Michelle Ports Suite 966",
+        "city": "New Angelica",
+        "state": "MS",
+        "zip": "38448"
+      },
+      "box_1a_total_ordinary_dividends": 7420.07,
+      "box_1b_qualified_dividends": 4767.64,
+      "box_2a_total_capital_gain_distribution": 1675.05,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 371.0,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    }
+  ]
+}

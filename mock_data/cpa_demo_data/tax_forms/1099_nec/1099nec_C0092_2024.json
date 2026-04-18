@@ -1,0 +1,124 @@
+{
+  "client_id": "C0092",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Diana Armstrong",
+        "tin": "99-4709668",
+        "address": "65307 Prince Brooks Suite 444",
+        "city": "East Joshuaberg",
+        "state": "NJ",
+        "zip": "64938"
+      },
+      "account_number": "78898",
+      "box_1_nonemployee_compensation": 49654.13,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 49654.13,
+      "_meta": {
+        "client_id": "C0092"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Diana Armstrong",
+        "tin": "99-4709668",
+        "address": "65307 Prince Brooks Suite 444",
+        "city": "East Joshuaberg",
+        "state": "NJ",
+        "zip": "64938"
+      },
+      "account_number": "24937",
+      "box_1_nonemployee_compensation": 57434.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 57434.95,
+      "_meta": {
+        "client_id": "C0092"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Diana Armstrong",
+        "tin": "99-4709668",
+        "address": "65307 Prince Brooks Suite 444",
+        "city": "East Joshuaberg",
+        "state": "NJ",
+        "zip": "64938"
+      },
+      "account_number": "20013",
+      "box_1_nonemployee_compensation": 37648.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MH",
+      "box_7_state_income": 37648.57,
+      "_meta": {
+        "client_id": "C0092"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Diana Armstrong",
+        "tin": "99-4709668",
+        "address": "65307 Prince Brooks Suite 444",
+        "city": "East Joshuaberg",
+        "state": "NJ",
+        "zip": "64938"
+      },
+      "account_number": "12277",
+      "box_1_nonemployee_compensation": 65779.31,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 65779.31,
+      "_meta": {
+        "client_id": "C0092"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 210516.96
+}

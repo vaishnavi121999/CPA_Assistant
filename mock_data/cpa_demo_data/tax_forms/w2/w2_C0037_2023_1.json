@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "921967-68",
+  "employer": {
+    "name": "Lighthouse Properties Inc",
+    "ein": "99-3030966",
+    "address": "592 Moore Falls",
+    "city": "New Kellihaven",
+    "state": "LA",
+    "zip": "91313"
+  },
+  "employee": {
+    "name": "Zoe Moore",
+    "ssn": "912-25-3588",
+    "address": "592 Moore Falls",
+    "city": "New Kellihaven",
+    "state": "LA",
+    "zip": "91313"
+  },
+  "box_1_wages_tips_other_comp": 202228,
+  "box_2_federal_income_tax_withheld": 44253.63,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 202228,
+  "box_6_medicare_tax_withheld": 2932.31,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 5586
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3564
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "LA",
+  "box_15_state_employer_id": "69228397",
+  "box_16_state_wages": 202228,
+  "box_17_state_income_tax": 16916.23,
+  "_meta": {
+    "client_id": "C0037",
+    "source": "synthetic"
+  }
+}

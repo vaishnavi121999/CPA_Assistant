@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "748276-87",
+  "employer": {
+    "name": "Mapletree Automotive Group",
+    "ein": "99-5164624",
+    "address": "90986 Melissa Circle Suite 800",
+    "city": "Danielport",
+    "state": "VI",
+    "zip": "04588"
+  },
+  "employee": {
+    "name": "Loretta Silva",
+    "ssn": "997-98-7581",
+    "address": "171 Mcneil Route Suite 444",
+    "city": "Annaport",
+    "state": "MP",
+    "zip": "25189"
+  },
+  "box_1_wages_tips_other_comp": 394904,
+  "box_2_federal_income_tax_withheld": 79334.72,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 394904,
+  "box_6_medicare_tax_withheld": 5726.11,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 13024
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MP",
+  "box_15_state_employer_id": "15205303",
+  "box_16_state_wages": 394904,
+  "box_17_state_income_tax": 12734.84,
+  "_meta": {
+    "client_id": "C0095",
+    "source": "synthetic"
+  }
+}

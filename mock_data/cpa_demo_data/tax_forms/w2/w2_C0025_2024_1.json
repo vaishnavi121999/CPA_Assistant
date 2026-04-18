@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "218710-83",
+  "employer": {
+    "name": "Ironbridge Engineering LLC",
+    "ein": "99-3790696",
+    "address": "6242 Alexander Rue Apt. 276",
+    "city": "North Derrick",
+    "state": "AS",
+    "zip": "55008"
+  },
+  "employee": {
+    "name": "Victoria Evans",
+    "ssn": "924-44-9898",
+    "address": "36959 Haney Hill Apt. 640",
+    "city": "Jamesfurt",
+    "state": "NH",
+    "zip": "74678"
+  },
+  "box_1_wages_tips_other_comp": 246346,
+  "box_2_federal_income_tax_withheld": 38632.2,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 246346,
+  "box_6_medicare_tax_withheld": 3572.02,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 20230
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NH",
+  "box_15_state_employer_id": "59239353",
+  "box_16_state_wages": 246346,
+  "box_17_state_income_tax": 14149.94,
+  "_meta": {
+    "client_id": "C0025",
+    "source": "synthetic"
+  }
+}

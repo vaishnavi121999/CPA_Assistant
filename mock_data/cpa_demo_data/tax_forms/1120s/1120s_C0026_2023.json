@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-10",
+  "corporation": {
+    "name": "Pasture Lane Dairy LLC",
+    "ein": "99-4526280",
+    "address": "842 Sloan Orchard Suite 517",
+    "city": "Thompsonberg",
+    "state": "WA",
+    "zip": "10370",
+    "date_incorporated": "2011-04-01",
+    "s_election_effective": "2010-05-20",
+    "business_activity_code": "722511",
+    "total_assets": 9706441,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 24888808,
+    "returns_and_allowances": 497776,
+    "cost_of_goods_sold": 10923630,
+    "gross_profit": 13965178
+  },
+  "deductions": {
+    "compensation_of_officers": 2730907,
+    "salaries_and_wages": 4551512,
+    "repairs_and_maintenance": 546181,
+    "rents": 1456484,
+    "taxes_and_licenses": 728242,
+    "interest": 364121,
+    "depreciation": 910302,
+    "advertising": 546181,
+    "other_deductions": 6372117
+  },
+  "ordinary_business_income": 6682757,
+  "separately_stated_items": {
+    "interest_income": 9020,
+    "dividends": 7178,
+    "net_long_term_capital_gain": 37479,
+    "section_179_deduction": 529149,
+    "charitable_contributions": 1040
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Pasture Lane Dairy LLC",
+        "ein": "99-4526280"
+      },
+      "shareholder": {
+        "name": "Christopher Phillips",
+        "ssn": "964-70-2645",
+        "ownership_pct": 0.8827,
+        "shares_held": 883,
+        "address": "8739 Hood Harbors, Lake Ronniebury, IA 43400"
+      },
+      "box_1_ordinary_business_income_loss": 5898869.6,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 7961.95,
+      "box_5a_ordinary_dividends": 6336.02,
+      "box_5b_qualified_dividends": 5702.42,
+      "box_8a_net_long_term_capital_gain": 33082.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 467079.82,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 918.01
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 452542.47
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 5898869.6,
+          "w2_wages": 4017620.3,
+          "uba_of_qualified_property": 6428192.49
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Pasture Lane Dairy LLC",
+        "ein": "99-4526280"
+      },
+      "shareholder": {
+        "name": "Daniel Pennington",
+        "ssn": "959-47-4196",
+        "ownership_pct": 0.1173,
+        "shares_held": 117,
+        "address": "060 Vickie Street, South Amandafort, AS 91812"
+      },
+      "box_1_ordinary_business_income_loss": 783887.4,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1058.05,
+      "box_5a_ordinary_dividends": 841.98,
+      "box_5b_qualified_dividends": 757.78,
+      "box_8a_net_long_term_capital_gain": 4396.29,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 62069.18,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 121.99
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 374770.65
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 783887.4,
+          "w2_wages": 533892.45,
+          "uba_of_qualified_property": 854227.91
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0026",
+    "source": "synthetic"
+  }
+}

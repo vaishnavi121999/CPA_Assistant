@@ -1,0 +1,97 @@
+{
+  "client_id": "C0082",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Melissa Davis",
+        "tin": "99-6635321",
+        "address": "2135 Palmer Springs",
+        "city": "Margaretton",
+        "state": "AS",
+        "zip": "39670"
+      },
+      "box_1a_total_ordinary_dividends": 13318.85,
+      "box_1b_qualified_dividends": 10277.31,
+      "box_2a_total_capital_gain_distribution": 2368.64,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 665.94,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0082"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Melissa Davis",
+        "tin": "99-6635321",
+        "address": "2135 Palmer Springs",
+        "city": "Margaretton",
+        "state": "AS",
+        "zip": "39670"
+      },
+      "box_1a_total_ordinary_dividends": 8756.2,
+      "box_1b_qualified_dividends": 6556.12,
+      "box_2a_total_capital_gain_distribution": 689.11,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 437.81,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0082"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Melissa Davis",
+        "tin": "99-6635321",
+        "address": "2135 Palmer Springs",
+        "city": "Margaretton",
+        "state": "AS",
+        "zip": "39670"
+      },
+      "box_1a_total_ordinary_dividends": 8955.4,
+      "box_1b_qualified_dividends": 7850.71,
+      "box_2a_total_capital_gain_distribution": 837.51,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 447.77,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0082"
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]: CPA Assistant
+    - link "Intake" [ref=e4] [cursor=pointer]:
+      - /url: /intake
+    - link "Dependencies" [ref=e5] [cursor=pointer]:
+      - /url: /dependencies
+    - link "Reports" [ref=e6] [cursor=pointer]:
+      - /url: /reports
+  - generic [ref=e8]:
+    - generic [ref=e9]:
+      - button "← Back to Intake" [ref=e10] [cursor=pointer]
+      - 'heading "Review: W2 - Tax Year 2024" [level=1] [ref=e11]'
+      - paragraph [ref=e12]: "Document ID: e9149aa3-032f-4288-aa47-b05ad08ce6fd"
+      - generic [ref=e14]: review_ready
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - heading "Extracted Fields" [level=2] [ref=e17]
+        - generic [ref=e18]:
+          - generic [ref=e19] [cursor=pointer]:
+            - generic [ref=e20]:
+              - generic [ref=e21]: box_1_wages
+              - generic [ref=e22]: pending
+            - generic [ref=e23]: "Value: 55151.93"
+            - generic [ref=e24]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]:
+              - generic [ref=e27]: box_2_fed_withheld
+              - generic [ref=e28]: pending
+            - generic [ref=e29]: "Value: 16606.17"
+            - generic [ref=e30]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]:
+              - generic [ref=e33]: box_3_ss_wages
+              - generic [ref=e34]: pending
+            - generic [ref=e35]: "Value: 67588.01"
+            - generic [ref=e36]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]:
+              - generic [ref=e39]: box_4_ss_withheld
+              - generic [ref=e40]: pending
+            - generic [ref=e41]: "Value: 5170.48"
+            - generic [ref=e42]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]:
+              - generic [ref=e45]: box_5_medicare_wages
+              - generic [ref=e46]: pending
+            - generic [ref=e47]: "Value: 50518.06"
+            - generic [ref=e48]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e49] [cursor=pointer]:
+            - generic [ref=e50]:
+              - generic [ref=e51]: box_6_medicare_withheld
+              - generic [ref=e52]: pending
+            - generic [ref=e53]: "Value: 1465.02"
+            - generic [ref=e54]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: employee_tin
+              - generic [ref=e58]: pending
+            - generic [ref=e59]: "Value: 077-49-4905"
+            - generic [ref=e60]: "Confidence: 90.0% | Page: 2"
+          - generic [ref=e61] [cursor=pointer]:
+            - generic [ref=e62]:
+              - generic [ref=e63]: employer_ein
+              - generic [ref=e64]: pending
+            - generic [ref=e65]: "Value: 37-2766773"
+            - generic [ref=e66]: "Confidence: 90.0% | Page: 2"
+          - generic [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]:
+              - generic [ref=e69]: employer_name
+              - generic [ref=e70]: pending
+            - generic [ref=e71]: "Value: Richardson-Brown PLC"
+            - generic [ref=e72]: "Confidence: 95.0% | Page: 2"
+          - generic [ref=e73] [cursor=pointer]:
+            - generic [ref=e74]:
+              - generic [ref=e75]: tax_year
+              - generic [ref=e76]: pending
+            - generic [ref=e77]: "Value: 2010"
+            - generic [ref=e78]: "Confidence: 95.0% | Page: 2"
+      - generic [ref=e79]:
+        - heading "Field Review" [level=2] [ref=e80]
+        - generic [ref=e81]: Select a field from the left to review it
+  - alert [ref=e82]

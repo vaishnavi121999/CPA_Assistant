@@ -1,0 +1,186 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - heading "Dependencies" [level=1] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - heading "w2" [level=2] [ref=e9]
+          - paragraph [ref=e10]: "Client: john_smith"
+          - paragraph [ref=e11]: "Tax Year: 2025"
+          - paragraph [ref=e12]: "Status: pending"
+          - paragraph [ref=e13]: "Due: 2/15/2025"
+        - button "Send Email" [active] [ref=e15] [cursor=pointer]
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - heading "1099-int" [level=2] [ref=e19]
+          - paragraph [ref=e20]: "Client: john_smith"
+          - paragraph [ref=e21]: "Tax Year: 2025"
+          - paragraph [ref=e22]: "Status: pending"
+          - paragraph [ref=e23]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e25] [cursor=pointer]
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - heading "w2" [level=2] [ref=e29]
+          - paragraph [ref=e30]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e31]: "Tax Year: 2025"
+          - paragraph [ref=e32]: "Status: pending"
+          - paragraph [ref=e33]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e35] [cursor=pointer]
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - heading "1099-int" [level=2] [ref=e39]
+          - paragraph [ref=e40]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e41]: "Tax Year: 2025"
+          - paragraph [ref=e42]: "Status: pending"
+          - paragraph [ref=e43]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e45] [cursor=pointer]
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - heading "w2" [level=2] [ref=e49]
+          - paragraph [ref=e50]: "Client: robert_miller"
+          - paragraph [ref=e51]: "Tax Year: 2025"
+          - paragraph [ref=e52]: "Status: pending"
+          - paragraph [ref=e53]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e55] [cursor=pointer]
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "1099-int" [level=2] [ref=e59]
+          - paragraph [ref=e60]: "Client: robert_miller"
+          - paragraph [ref=e61]: "Tax Year: 2025"
+          - paragraph [ref=e62]: "Status: pending"
+          - paragraph [ref=e63]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e65] [cursor=pointer]
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - heading "w2" [level=2] [ref=e69]
+          - paragraph [ref=e70]: "Client: davis_properties_llc"
+          - paragraph [ref=e71]: "Tax Year: 2025"
+          - paragraph [ref=e72]: "Status: pending"
+          - paragraph [ref=e73]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e75] [cursor=pointer]
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "1099-int" [level=2] [ref=e79]
+          - paragraph [ref=e80]: "Client: davis_properties_llc"
+          - paragraph [ref=e81]: "Tax Year: 2025"
+          - paragraph [ref=e82]: "Status: pending"
+          - paragraph [ref=e83]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e85] [cursor=pointer]
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - heading "1099-misc" [level=2] [ref=e89]
+          - paragraph [ref=e90]: "Client: davis_properties_llc"
+          - paragraph [ref=e91]: "Tax Year: 2025"
+          - paragraph [ref=e92]: "Status: pending"
+          - paragraph [ref=e93]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e95] [cursor=pointer]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - heading "w2" [level=2] [ref=e99]
+          - paragraph [ref=e100]: "Client: garcia_design_studio"
+          - paragraph [ref=e101]: "Tax Year: 2025"
+          - paragraph [ref=e102]: "Status: pending"
+          - paragraph [ref=e103]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e105] [cursor=pointer]
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - heading "1099-int" [level=2] [ref=e109]
+          - paragraph [ref=e110]: "Client: garcia_design_studio"
+          - paragraph [ref=e111]: "Tax Year: 2025"
+          - paragraph [ref=e112]: "Status: pending"
+          - paragraph [ref=e113]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e115] [cursor=pointer]
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - heading "w2" [level=2] [ref=e119]
+          - paragraph [ref=e120]: "Client: emily_chen"
+          - paragraph [ref=e121]: "Tax Year: 2025"
+          - paragraph [ref=e122]: "Status: pending"
+          - paragraph [ref=e123]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e125] [cursor=pointer]
+      - generic [ref=e127]:
+        - generic [ref=e128]:
+          - heading "1099-int" [level=2] [ref=e129]
+          - paragraph [ref=e130]: "Client: emily_chen"
+          - paragraph [ref=e131]: "Tax Year: 2025"
+          - paragraph [ref=e132]: "Status: pending"
+          - paragraph [ref=e133]: "Due: 2/15/2025"
+        - button "Send Email" [ref=e135] [cursor=pointer]
+      - generic [ref=e137]:
+        - generic [ref=e138]:
+          - heading "bank_statement_q1" [level=2] [ref=e139]
+          - paragraph [ref=e140]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e141]: "Tax Year: 2025"
+          - paragraph [ref=e142]: "Status: pending"
+          - paragraph [ref=e143]: "Due: 4/15/2025"
+        - button "Send Email" [ref=e145] [cursor=pointer]
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - heading "bank_statement_q1" [level=2] [ref=e149]
+          - paragraph [ref=e150]: "Client: garcia_design_studio"
+          - paragraph [ref=e151]: "Tax Year: 2025"
+          - paragraph [ref=e152]: "Status: pending"
+          - paragraph [ref=e153]: "Due: 4/15/2025"
+        - button "Send Email" [ref=e155] [cursor=pointer]
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - heading "bank_statement_q2" [level=2] [ref=e159]
+          - paragraph [ref=e160]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e161]: "Tax Year: 2025"
+          - paragraph [ref=e162]: "Status: pending"
+          - paragraph [ref=e163]: "Due: 7/15/2025"
+        - button "Send Email" [ref=e165] [cursor=pointer]
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - heading "bank_statement_q2" [level=2] [ref=e169]
+          - paragraph [ref=e170]: "Client: garcia_design_studio"
+          - paragraph [ref=e171]: "Tax Year: 2025"
+          - paragraph [ref=e172]: "Status: pending"
+          - paragraph [ref=e173]: "Due: 7/15/2025"
+        - button "Send Email" [ref=e175] [cursor=pointer]
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "bank_statement_q3" [level=2] [ref=e179]
+          - paragraph [ref=e180]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e181]: "Tax Year: 2025"
+          - paragraph [ref=e182]: "Status: pending"
+          - paragraph [ref=e183]: "Due: 10/15/2025"
+        - button "Send Email" [ref=e185] [cursor=pointer]
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - heading "bank_statement_q3" [level=2] [ref=e189]
+          - paragraph [ref=e190]: "Client: garcia_design_studio"
+          - paragraph [ref=e191]: "Tax Year: 2025"
+          - paragraph [ref=e192]: "Status: pending"
+          - paragraph [ref=e193]: "Due: 10/15/2025"
+        - button "Send Email" [ref=e195] [cursor=pointer]
+      - generic [ref=e197]:
+        - generic [ref=e198]:
+          - heading "bank_statement_q4" [level=2] [ref=e199]
+          - paragraph [ref=e200]: "Client: sarah_jones_consulting"
+          - paragraph [ref=e201]: "Tax Year: 2025"
+          - paragraph [ref=e202]: "Status: pending"
+          - paragraph [ref=e203]: "Due: 1/31/2026"
+        - button "Send Email" [ref=e205] [cursor=pointer]
+      - generic [ref=e207]:
+        - generic [ref=e208]:
+          - heading "bank_statement_q4" [level=2] [ref=e209]
+          - paragraph [ref=e210]: "Client: garcia_design_studio"
+          - paragraph [ref=e211]: "Tax Year: 2025"
+          - paragraph [ref=e212]: "Status: pending"
+          - paragraph [ref=e213]: "Due: 1/31/2026"
+        - button "Send Email" [ref=e215] [cursor=pointer]
+  - generic:
+    - generic [ref=e228] [cursor=pointer]:
+      - img [ref=e229]
+      - generic [ref=e231]: 1 error
+      - button "Hide Errors" [ref=e232]:
+        - img [ref=e233]
+    - status [ref=e216]:
+      - generic [ref=e217]:
+        - img [ref=e219]
+        - generic [ref=e221]:
+          - text: Static route
+          - button "Hide static indicator" [ref=e222] [cursor=pointer]:
+            - img [ref=e223]
+  - alert [ref=e3]

@@ -1,0 +1,182 @@
+{
+  "client_id": "C0050",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "44034",
+      "box_1_nonemployee_compensation": 68052.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 68052.14,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "91689",
+      "box_1_nonemployee_compensation": 46648.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 46648.7,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "90516",
+      "box_1_nonemployee_compensation": 74277.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 74277.77,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "92818",
+      "box_1_nonemployee_compensation": 40467.16,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 40467.16,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "33580",
+      "box_1_nonemployee_compensation": 40161.6,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 40161.6,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "998-87-5705",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "48074",
+      "box_1_nonemployee_compensation": 19768.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 19768.65,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 289376.02
+}

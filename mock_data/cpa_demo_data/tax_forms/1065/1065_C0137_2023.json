@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-06-22",
+  "partnership": {
+    "name": "Bayshore Wealth Management LLC",
+    "ein": "99-5152562",
+    "address": "398 Nicholas Plaza Suite 577",
+    "city": "Robertchester",
+    "state": "PR",
+    "zip": "52548",
+    "date_business_started": "2003-03-29",
+    "business_activity_code": "236220",
+    "total_assets": 5438020,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 15278697,
+    "returns_and_allowances": 229180,
+    "cost_of_goods_sold": 6061749,
+    "gross_profit": 9216948
+  },
+  "deductions": {
+    "salaries_and_wages": 2424699,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 330640,
+    "rent": 991922,
+    "taxes_and_licenses": 440854,
+    "interest": 275534,
+    "depreciation": 551068,
+    "other_deductions": 4408544
+  },
+  "ordinary_business_income": 4257335,
+  "separately_stated_items": {
+    "interest_income": 4724,
+    "dividends": 2126,
+    "net_long_term_capital_gain": 32435,
+    "net_rental_real_estate_income": 20654,
+    "section_179_deduction": 91485,
+    "charitable_contributions": 2406
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Bayshore Wealth Management LLC",
+        "ein": "99-5152562"
+      },
+      "partner": {
+        "name": "Andrea Shea",
+        "tin": "942-93-1202",
+        "partner_type": "individual",
+        "address": "283 Crystal Grove Apt. 598, South Lorraine, MD 57337",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2043,
+        "loss_sharing_pct": 0.2043,
+        "capital_ownership_pct": 0.2043
+      },
+      "box_1_ordinary_business_income_loss": 869773.54,
+      "box_2_net_rental_real_estate_income_loss": 4219.61,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 965.11,
+      "box_6a_ordinary_dividends": 434.34,
+      "box_6b_qualified_dividends": 390.91,
+      "box_9a_net_long_term_capital_gain_loss": 6626.47,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 18690.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 491.55
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 869773.54
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 545609
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 869773.54,
+          "w2_wages": 495366.14
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 353921,
+        "capital_contributed": 7500,
+        "current_year_net_income_loss": 869773.54,
+        "withdrawals_and_distributions": -545609,
+        "ending_capital": 685585
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Bayshore Wealth Management LLC",
+        "ein": "99-5152562"
+      },
+      "partner": {
+        "name": "Victor Wright",
+        "tin": "994-51-5333",
+        "partner_type": "individual",
+        "address": "81861 Bowman Lake Suite 423, Alejandrofurt, IN 50129",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3942,
+        "loss_sharing_pct": 0.3942,
+        "capital_ownership_pct": 0.3942
+      },
+      "box_1_ordinary_business_income_loss": 1678241.46,
+      "box_2_net_rental_real_estate_income_loss": 8141.81,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1862.2,
+      "box_6a_ordinary_dividends": 838.07,
+      "box_6b_qualified_dividends": 754.26,
+      "box_9a_net_long_term_capital_gain_loss": 12785.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 36063.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 948.45
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1678241.46
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 1225594
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1678241.46,
+          "w2_wages": 955816.6
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 106602,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1678241.46,
+        "withdrawals_and_distributions": -1225594,
+        "ending_capital": 559249
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Bayshore Wealth Management LLC",
+        "ein": "99-5152562"
+      },
+      "partner": {
+        "name": "Rachel Martinez",
+        "tin": "912-66-1145",
+        "partner_type": "individual",
+        "address": "718 Graves Way Suite 849, North Georgefurt, HI 45743",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0267,
+        "loss_sharing_pct": 0.0267,
+        "capital_ownership_pct": 0.0267
+      },
+      "box_1_ordinary_business_income_loss": 113670.84,
+      "box_2_net_rental_real_estate_income_loss": 551.46,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 126.13,
+      "box_6a_ordinary_dividends": 56.76,
+      "box_6b_qualified_dividends": 51.09,
+      "box_9a_net_long_term_capital_gain_loss": 866.01,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2442.65,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 64.24
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 113670.84
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 65554
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 113670.84,
+          "w2_wages": 64739.48
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 314029,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 113670.84,
+        "withdrawals_and_distributions": -65554,
+        "ending_capital": 362145
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Bayshore Wealth Management LLC",
+        "ein": "99-5152562"
+      },
+      "partner": {
+        "name": "Megan Kramer",
+        "tin": "955-71-4569",
+        "partner_type": "individual",
+        "address": "9240 Diane Divide Suite 940, Jasminebury, TX 80284",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1893,
+        "loss_sharing_pct": 0.1893,
+        "capital_ownership_pct": 0.1893
+      },
+      "box_1_ordinary_business_income_loss": 805913.52,
+      "box_2_net_rental_real_estate_income_loss": 3909.8,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 894.25,
+      "box_6a_ordinary_dividends": 402.45,
+      "box_6b_qualified_dividends": 362.21,
+      "box_9a_net_long_term_capital_gain_loss": 6139.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 17318.11,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 455.46
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 805913.52
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 641495
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 805913.52,
+          "w2_wages": 458995.64
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 129512,
+        "capital_contributed": 46828,
+        "current_year_net_income_loss": 805913.52,
+        "withdrawals_and_distributions": -641495,
+        "ending_capital": 340758
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Bayshore Wealth Management LLC",
+        "ein": "99-5152562"
+      },
+      "partner": {
+        "name": "Jimmy Gonzales",
+        "tin": "920-45-6145",
+        "partner_type": "individual",
+        "address": "8446 Kevin Walks Apt. 465, Lake Christopherbury, CO 22142",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1855,
+        "loss_sharing_pct": 0.1855,
+        "capital_ownership_pct": 0.1855
+      },
+      "box_1_ordinary_business_income_loss": 789735.64,
+      "box_2_net_rental_real_estate_income_loss": 3831.32,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 876.3,
+      "box_6a_ordinary_dividends": 394.37,
+      "box_6b_qualified_dividends": 354.94,
+      "box_9a_net_long_term_capital_gain_loss": 6016.69,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 16970.47,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 446.31
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 789735.64
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 450323
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 789735.64,
+          "w2_wages": 449781.78
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 144975,
+        "capital_contributed": 23156,
+        "current_year_net_income_loss": 789735.64,
+        "withdrawals_and_distributions": -450323,
+        "ending_capital": 507543
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0137",
+    "source": "synthetic"
+  }
+}

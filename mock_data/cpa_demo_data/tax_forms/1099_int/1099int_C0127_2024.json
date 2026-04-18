@@ -1,0 +1,91 @@
+{
+  "client_id": "C0127",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1_interest_income": 2739.94,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 57.81,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1_interest_income": 7771.06,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 664.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1_interest_income": 2131.37,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    }
+  ]
+}

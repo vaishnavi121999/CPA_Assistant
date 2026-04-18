@@ -1,0 +1,51 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]: CPA Assistant
+    - link "Intake" [ref=e4] [cursor=pointer]:
+      - /url: /intake
+    - link "Dependencies" [ref=e5] [cursor=pointer]:
+      - /url: /dependencies
+    - link "Reports" [ref=e6] [cursor=pointer]:
+      - /url: /reports
+  - generic [ref=e8]:
+    - heading "Document Intake" [level=1] [ref=e9]
+    - paragraph [ref=e10]: Upload a client document to start extraction and prefill review.
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: Client
+        - combobox "Client" [ref=e14]:
+          - option "— Select a client —"
+          - option "davis_properties_llc"
+          - option "emily_chen" [selected]
+          - option "garcia_design_studio"
+          - option "john_smith"
+          - option "robert_miller"
+          - option "sarah_jones_consulting"
+      - generic [ref=e15]:
+        - generic [ref=e16]: Tax Year
+        - spinbutton "Tax Year" [ref=e17]: "2025"
+      - generic [ref=e18]:
+        - generic [ref=e19]: Form Kind
+        - combobox "Form Kind" [ref=e20]:
+          - option "W-2" [selected]
+          - option "1099-NEC"
+          - option "1099-INT"
+          - option "1099-DIV"
+          - option "1099-B"
+          - option "1099-R"
+          - option "1098"
+          - option "K-1"
+          - option "Bank/Brokerage Statement"
+          - option "Unknown"
+      - generic [ref=e21]:
+        - generic [ref=e22]: Document File (PDF)
+        - button "Document File (PDF)" [ref=e23]
+      - button "Upload Document" [disabled] [ref=e24]
+  - status [ref=e26]:
+    - generic [ref=e27]:
+      - img [ref=e29]
+      - generic [ref=e31]:
+        - text: Static route
+        - button "Hide static indicator" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+  - alert [ref=e25]

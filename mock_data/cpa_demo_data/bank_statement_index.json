@@ -1,0 +1,122 @@
+[
+  {
+    "statement_id": "BS0001",
+    "client_id": "C0060",
+    "client_name": "Ironside Welding Services Inc",
+    "month": "October 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_001_C0060_October_2025.pdf"
+  },
+  {
+    "statement_id": "BS0002",
+    "client_id": "C0056",
+    "client_name": "Emerald Coast Hospitality LLC",
+    "month": "November 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_002_C0056_November_2025.pdf"
+  },
+  {
+    "statement_id": "BS0003",
+    "client_id": "C0004",
+    "client_name": "Parkside Residential LLC",
+    "month": "November 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_003_C0004_November_2025.pdf"
+  },
+  {
+    "statement_id": "BS0004",
+    "client_id": "C0137",
+    "client_name": "Bayshore Wealth Management LLC",
+    "month": "November 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_004_C0137_November_2025.pdf"
+  },
+  {
+    "statement_id": "BS0005",
+    "client_id": "C0102",
+    "client_name": "Prairie Wind Solar LLC",
+    "month": "January 2026",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_005_C0102_January_2026.pdf"
+  },
+  {
+    "statement_id": "BS0006",
+    "client_id": "C0110",
+    "client_name": "Riverstone Dental Group",
+    "month": "December 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_006_C0110_December_2025.pdf"
+  },
+  {
+    "statement_id": "BS0007",
+    "client_id": "C0049",
+    "client_name": "Jade Valley Exploration LLC",
+    "month": "November 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_007_C0049_November_2025.pdf"
+  },
+  {
+    "statement_id": "BS0008",
+    "client_id": "C0058",
+    "client_name": "Sapphire Hotels Group",
+    "month": "October 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_008_C0058_October_2025.pdf"
+  },
+  {
+    "statement_id": "BS0009",
+    "client_id": "C0085",
+    "client_name": "Birchwood Capital Partners LLC",
+    "month": "October 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_009_C0085_October_2025.pdf"
+  },
+  {
+    "statement_id": "BS0010",
+    "client_id": "C0075",
+    "client_name": "Greenfield Landscaping Co",
+    "month": "December 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_010_C0075_December_2025.pdf"
+  },
+  {
+    "statement_id": "BS0011",
+    "client_id": "C0092",
+    "client_name": "Hammerhead General Contractors",
+    "month": "December 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_011_C0092_December_2025.pdf"
+  },
+  {
+    "statement_id": "BS0012",
+    "client_id": "C0111",
+    "client_name": "Miller Design Studio",
+    "month": "January 2026",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_012_C0111_January_2026.pdf"
+  },
+  {
+    "statement_id": "BS0013",
+    "client_id": "C0074",
+    "client_name": "Stoneybrook Garden Design LLC",
+    "month": "January 2026",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_013_C0074_January_2026.pdf"
+  },
+  {
+    "statement_id": "BS0014",
+    "client_id": "C0076",
+    "client_name": "Northfield Media Holdings Inc",
+    "month": "October 2025",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_014_C0076_October_2025.pdf"
+  },
+  {
+    "statement_id": "BS0015",
+    "client_id": "C0066",
+    "client_name": "Whitepeak Resort LLC",
+    "month": "January 2026",
+    "transaction_count": 22,
+    "file": "documents/bank_statements/stmt_015_C0066_January_2026.pdf"
+  }
+]

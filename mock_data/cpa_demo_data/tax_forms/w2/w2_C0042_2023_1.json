@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "857524-37",
+  "employer": {
+    "name": "Redwood Labs LLC",
+    "ein": "99-6294016",
+    "address": "0165 Stephanie Divide Suite 021",
+    "city": "Williamsstad",
+    "state": "MI",
+    "zip": "31433"
+  },
+  "employee": {
+    "name": "Ronald Norris",
+    "ssn": "990-29-7745",
+    "address": "0165 Stephanie Divide Suite 021",
+    "city": "Williamsstad",
+    "state": "MI",
+    "zip": "31433"
+  },
+  "box_1_wages_tips_other_comp": 214069,
+  "box_2_federal_income_tax_withheld": 42027.98,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 214069,
+  "box_6_medicare_tax_withheld": 3104.0,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 9377
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MI",
+  "box_15_state_employer_id": "92688322",
+  "box_16_state_wages": 214069,
+  "box_17_state_income_tax": 14261.1,
+  "_meta": {
+    "client_id": "C0042",
+    "source": "synthetic"
+  }
+}

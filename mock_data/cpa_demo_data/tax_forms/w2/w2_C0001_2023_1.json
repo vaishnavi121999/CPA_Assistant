@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "888795-60",
+  "employer": {
+    "name": "Harborlight Associates LLC",
+    "ein": "99-5661907",
+    "address": "6270 Stanton Track",
+    "city": "Kaylamouth",
+    "state": "ND",
+    "zip": "23917"
+  },
+  "employee": {
+    "name": "Jennifer Maldonado",
+    "ssn": "919-48-3661",
+    "address": "6270 Stanton Track",
+    "city": "Kaylamouth",
+    "state": "ND",
+    "zip": "23917"
+  },
+  "box_1_wages_tips_other_comp": 122016,
+  "box_2_federal_income_tax_withheld": 28414.68,
+  "box_3_social_security_wages": 122016,
+  "box_4_social_security_tax_withheld": 7564.99,
+  "box_5_medicare_wages_tips": 122016,
+  "box_6_medicare_tax_withheld": 1769.23,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 10788
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ND",
+  "box_15_state_employer_id": "85693188",
+  "box_16_state_wages": 122016,
+  "box_17_state_income_tax": 5962.81,
+  "_meta": {
+    "client_id": "C0001",
+    "source": "synthetic"
+  }
+}

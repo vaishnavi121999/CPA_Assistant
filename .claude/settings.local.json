@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import sys; sys.path.insert\\(0,''\\); from pypdf import PdfReader; r=PdfReader\\('/Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/ScopeAndFeatures.pdf'\\); [print\\(f'--- page {i+1} ---\\\\n{p.extract_text\\(\\)}'\\) for i,p in enumerate\\(r.pages\\)]\")",
+      "Bash(python3 -c \"from pypdf import PdfReader; r=PdfReader\\('/Users/vaishnavideshmukh/Documents/Projects/CPA_Assistant/ScopeAndFeatures.pdf'\\); [print\\(f'--- page {i+1} ---\\\\n{p.extract_text\\(\\)}'\\) for i,p in enumerate\\(r.pages\\)]\")",
+      "Bash(lsof -iTCP:5432 -sTCP:LISTEN -n -P)",
+      "Bash(docker compose *)"
+    ]
+  }
+}

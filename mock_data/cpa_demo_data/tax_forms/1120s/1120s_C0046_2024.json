@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-18",
+  "corporation": {
+    "name": "Fieldtown Family Practice PC",
+    "ein": "99-2259379",
+    "address": "8447 Linda Spur",
+    "city": "Port Ashley",
+    "state": "SD",
+    "zip": "53728",
+    "date_incorporated": "2017-01-16",
+    "s_election_effective": "2013-07-25",
+    "business_activity_code": "541990",
+    "total_assets": 6577140,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 24809806,
+    "returns_and_allowances": 496196,
+    "cost_of_goods_sold": 11415928,
+    "gross_profit": 13393878
+  },
+  "deductions": {
+    "compensation_of_officers": 2853982,
+    "salaries_and_wages": 4756636,
+    "repairs_and_maintenance": 570796,
+    "rents": 1522123,
+    "taxes_and_licenses": 761061,
+    "interest": 380530,
+    "depreciation": 951327,
+    "advertising": 570796,
+    "other_deductions": 6659291
+  },
+  "ordinary_business_income": 5783259,
+  "separately_stated_items": {
+    "interest_income": 11225,
+    "dividends": 1340,
+    "net_long_term_capital_gain": 37824,
+    "section_179_deduction": 144243,
+    "charitable_contributions": 14479
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Fieldtown Family Practice PC",
+        "ein": "99-2259379"
+      },
+      "shareholder": {
+        "name": "Darlene Ray",
+        "ssn": "999-16-3933",
+        "ownership_pct": 0.1143,
+        "shares_held": 114,
+        "address": "4924 Kristina Forks Suite 540, West Justin, GA 81586"
+      },
+      "box_1_ordinary_business_income_loss": 661026.5,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1283.02,
+      "box_5a_ordinary_dividends": 153.16,
+      "box_5b_qualified_dividends": 137.85,
+      "box_8a_net_long_term_capital_gain": 4323.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 16486.97,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1654.95
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 276027.03
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 661026.5,
+          "w2_wages": 543683.58,
+          "uba_of_qualified_property": 869893.73
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Fieldtown Family Practice PC",
+        "ein": "99-2259379"
+      },
+      "shareholder": {
+        "name": "Michelle Mitchell",
+        "ssn": "972-60-5900",
+        "ownership_pct": 0.284,
+        "shares_held": 284,
+        "address": "223 Blake Island, South Jorge, HI 27391"
+      },
+      "box_1_ordinary_business_income_loss": 1642445.56,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3187.9,
+      "box_5a_ordinary_dividends": 380.56,
+      "box_5b_qualified_dividends": 342.5,
+      "box_8a_net_long_term_capital_gain": 10742.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 40965.01,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4112.04
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 286851.38
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1642445.56,
+          "w2_wages": 1350884.84,
+          "uba_of_qualified_property": 2161415.74
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Fieldtown Family Practice PC",
+        "ein": "99-2259379"
+      },
+      "shareholder": {
+        "name": "Amanda Stewart",
+        "ssn": "994-30-1353",
+        "ownership_pct": 0.0723,
+        "shares_held": 72,
+        "address": "57828 Martinez Burg Suite 727, Ericside, NY 43922"
+      },
+      "box_1_ordinary_business_income_loss": 418129.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 811.57,
+      "box_5a_ordinary_dividends": 96.88,
+      "box_5b_qualified_dividends": 87.19,
+      "box_8a_net_long_term_capital_gain": 2734.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 10428.77,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1046.83
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 36332.84
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 418129.63,
+          "w2_wages": 343904.84,
+          "uba_of_qualified_property": 550247.74
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Fieldtown Family Practice PC",
+        "ein": "99-2259379"
+      },
+      "shareholder": {
+        "name": "Elizabeth Kemp",
+        "ssn": "980-60-6528",
+        "ownership_pct": 0.2514,
+        "shares_held": 251,
+        "address": "751 Mccullough Dam, West Angelbury, NV 47345"
+      },
+      "box_1_ordinary_business_income_loss": 1453911.31,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2821.97,
+      "box_5a_ordinary_dividends": 336.88,
+      "box_5b_qualified_dividends": 303.19,
+      "box_8a_net_long_term_capital_gain": 9508.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 36262.69,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3640.02
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 190290.65
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1453911.31,
+          "w2_wages": 1195818.48,
+          "uba_of_qualified_property": 1913309.57
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Fieldtown Family Practice PC",
+        "ein": "99-2259379"
+      },
+      "shareholder": {
+        "name": "Anthony Davidson",
+        "ssn": "964-96-8756",
+        "ownership_pct": 0.278,
+        "shares_held": 278,
+        "address": "3018 Rhodes Corners, Leemouth, PA 79809"
+      },
+      "box_1_ordinary_business_income_loss": 1607746.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3120.55,
+      "box_5a_ordinary_dividends": 372.52,
+      "box_5b_qualified_dividends": 335.27,
+      "box_8a_net_long_term_capital_gain": 10515.07,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 40099.55,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4025.16
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 721925.4
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1607746.0,
+          "w2_wages": 1322345.02,
+          "uba_of_qualified_property": 2115752.03
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0046",
+    "source": "synthetic"
+  }
+}

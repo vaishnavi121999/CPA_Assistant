@@ -1,0 +1,157 @@
+{
+  "client_id": "C0094",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Kaitlyn Barker",
+        "tin": "970-56-4033",
+        "address": "33468 Michelle Trafficway",
+        "city": "South Brandonshire",
+        "state": "LA",
+        "zip": "89918"
+      },
+      "box_1a_total_ordinary_dividends": 10368.29,
+      "box_1b_qualified_dividends": 9108.45,
+      "box_2a_total_capital_gain_distribution": 677.62,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 518.41,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0094"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Kaitlyn Barker",
+        "tin": "970-56-4033",
+        "address": "33468 Michelle Trafficway",
+        "city": "South Brandonshire",
+        "state": "LA",
+        "zip": "89918"
+      },
+      "box_1a_total_ordinary_dividends": 2994.02,
+      "box_1b_qualified_dividends": 1590.8,
+      "box_2a_total_capital_gain_distribution": 2523.17,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 149.7,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0094"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Kaitlyn Barker",
+        "tin": "970-56-4033",
+        "address": "33468 Michelle Trafficway",
+        "city": "South Brandonshire",
+        "state": "LA",
+        "zip": "89918"
+      },
+      "box_1a_total_ordinary_dividends": 389.23,
+      "box_1b_qualified_dividends": 312.7,
+      "box_2a_total_capital_gain_distribution": 2016.29,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 19.46,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0094"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Kaitlyn Barker",
+        "tin": "970-56-4033",
+        "address": "33468 Michelle Trafficway",
+        "city": "South Brandonshire",
+        "state": "LA",
+        "zip": "89918"
+      },
+      "box_1a_total_ordinary_dividends": 1964.42,
+      "box_1b_qualified_dividends": 1331.22,
+      "box_2a_total_capital_gain_distribution": 2085.11,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 98.22,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0094"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Kaitlyn Barker",
+        "tin": "970-56-4033",
+        "address": "33468 Michelle Trafficway",
+        "city": "South Brandonshire",
+        "state": "LA",
+        "zip": "89918"
+      },
+      "box_1a_total_ordinary_dividends": 1157.71,
+      "box_1b_qualified_dividends": 1086.91,
+      "box_2a_total_capital_gain_distribution": 1015.89,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 57.89,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0094"
+      }
+    }
+  ]
+}

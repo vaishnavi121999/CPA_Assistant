@@ -1,0 +1,953 @@
+[     316ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:24650
+[    7808ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/dependencies/c5723001-2fcb-4c96-9edc-46bf3556b2b4/send-email:0
+[    7817ms] Error: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>Page not found at /api/dependencies/c5723001-2fcb-4c96-9edc-46bf3556b2b4/send-email</title>
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <style>
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font-family: sans-serif; background:#eee; color:#000; }
+    body > :where(header, main, footer) { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 small { font-size:60%; color:#666; font-weight:normal; }
+    table { border:none; border-collapse: collapse; width:100%; }
+    td, th { vertical-align:top; padding:2px 3px; }
+    th { width:12em; text-align:right; color:#666; padding-right:.5em; }
+    #info { background:#f6f6f6; }
+    #info ol { margin: 0.5em 4em; }
+    #info ol li { font-family: monospace; }
+    #summary { background: #ffc; }
+    #explanation { background:#eee; border-bottom: 0px none; }
+    pre.exception_value { font-family: sans-serif; color: #575757; font-size: 1.5em; margin: 10px 0 10px 0; }
+  </style>
+</head>
+<body>
+  <header id="summary">
+    <h1>Page not found <small>(404)</small></h1>
+    
+    <table class="meta">
+      <tr>
+        <th scope="row">Request Method:</th>
+        <td>POST</td>
+      </tr>
+      <tr>
+        <th scope="row">Request URL:</th>
+        <td>http://localhost:8000/api/dependencies/c5723001-2fcb-4c96-9edc-46bf3556b2b4/send-email</td>
+      </tr>
+      
+    </table>
+  </header>
+
+  <main id="info">
+    
+      <p>
+      Using the URLconf defined in <code>config.urls</code>,
+      Django tried these URL patterns, in this order:
+      </p>
+      <ol>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/$
+                [name='dependency-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='dependency-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/$
+                [name='dependency-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='dependency-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/send_email/$
+                [name='dependency-send-email']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/send_email\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='dependency-send-email']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/start_timer/$
+                [name='dependency-start-timer']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/start_timer\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='dependency-start-timer']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/stop_timer/$
+                [name='dependency-stop-timer']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^dependencies/(?P&lt;pk&gt;[^/.]+)/stop_timer\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='dependency-stop-timer']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminders/$
+                [name='reminder-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminders\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='reminder-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminders/(?P&lt;pk&gt;[^/.]+)/$
+                [name='reminder-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminders/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='reminder-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminder-schedules/$
+                [name='reminder-schedule-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminder-schedules\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='reminder-schedule-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminder-schedules/(?P&lt;pk&gt;[^/.]+)/$
+                [name='reminder-schedule-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^reminder-schedules/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='reminder-schedule-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^time-entries/$
+                [name='time-entry-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^time-entries\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='time-entry-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^time-entries/(?P&lt;pk&gt;[^/.]+)/$
+                [name='time-entry-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^time-entries/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='time-entry-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/$
+                [name='report-draft-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-draft-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)/$
+                [name='report-draft-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-draft-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)/amend/$
+                [name='report-draft-amend']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)/amend\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-draft-amend']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)/finalize/$
+                [name='report-draft-finalize']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-drafts/(?P&lt;pk&gt;[^/.]+)/finalize\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-draft-finalize']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-versions/$
+                [name='report-version-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-versions\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-version-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-versions/(?P&lt;pk&gt;[^/.]+)/$
+                [name='report-version-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^report-versions/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='report-version-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs/$
+                [name='skills-doc-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='skills-doc-list']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs/(?P&lt;pk&gt;[^/.]+)/$
+                [name='skills-doc-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs/(?P&lt;pk&gt;[^/.]+)\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='skills-doc-detail']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs/(?P&lt;pk&gt;[^/.]+)/approve/$
+                [name='skills-doc-approve']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                ^skills-docs/(?P&lt;pk&gt;[^/.]+)/approve\.(?P&lt;format&gt;[a-z0-9]+)/?$
+                [name='skills-doc-approve']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                
+                [name='api-root']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                
+                
+              </code>
+            
+              <code>
+                &lt;drf_format_suffix:format&gt;
+                [name='api-root']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                me
+                [name='me']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                auth/login
+                [name='login']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                auth/logout
+                [name='logout']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                auth/totp/verify
+                [name='totp_verify']
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/
+                
+              </code>
+            
+              <code>
+                documents
+                
+              </code>
+            
+          </li>
+        
+          <li>
+            
+              <code>
+                api/documents/
+                
+              </code>
+            
+          </li>
+        
+      </ol>
+      <p>
+        
+          The current path, <code>api/dependencies/c5723001-2fcb-4c96-9edc-46bf3556b2b4/send-email</code>,
+        
+        didn’t match any of these.
+      </p>
+    
+  </main>
+
+  <footer id="explanation">
+    <p>
+      You’re seeing this error because you have <code>DEBUG = True</code> in
+      your Django settings file. Change that to <code>False</code>, and Django
+      will display a standard 404 page.
+    </p>
+  </footer>
+</body>
+</html>
+
+    at request (webpack-internal:///(app-pages-browser)/./lib/api.ts:33:15)
+[    7821ms] [ERROR] Failed to load resource: the server responded with a status of 431 (Request Header Fields Too Large) @ http://localhost:3000/__nextjs_original-stack-frame?isServer=false&isEdgeServer=false&isAppDirectory=true&errorMessage=Error%3A+%3C%21DOCTYPE+html%3E%0A%3Chtml+lang%3D%22en%22%3E%0A%3Chead%3E%0A++%3Cmeta+http-equiv%3D%22content-type%22+content%3D%22text%2Fhtml%3B+charset%3Dutf-8%22%3E%0A++%3Ctitle%3EPage+not+found+at+%2Fapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Ftitle%3E%0A++%3Cmeta+name%3D%22robots%22+content%3D%22NONE%2CNOARCHIVE%22%3E%0A++%3Cstyle%3E%0A++++html+*+%7B+padding%3A0%3B+margin%3A0%3B+%7D%0A++++body+*+%7B+padding%3A10px+20px%3B+%7D%0A++++body+*+*+%7B+padding%3A0%3B+%7D%0A++++body+%7B+font-family%3A+sans-serif%3B+background%3A%23eee%3B+color%3A%23000%3B+%7D%0A++++body+%3E+%3Awhere%28header%2C+main%2C+footer%29+%7B+border-bottom%3A1px+solid+%23ddd%3B+%7D%0A++++h1+%7B+font-weight%3Anormal%3B+margin-bottom%3A.4em%3B+%7D%0A++++h1+small+%7B+font-size%3A60%25%3B+color%3A%23666%3B+font-weight%3Anormal%3B+%7D%0A++++table+%7B+border%3Anone%3B+border-collapse%3A+collapse%3B+width%3A100%25%3B+%7D%0A++++td%2C+th+%7B+vertical-align%3Atop%3B+padding%3A2px+3px%3B+%7D%0A++++th+%7B+width%3A12em%3B+text-align%3Aright%3B+color%3A%23666%3B+padding-right%3A.5em%3B+%7D%0A++++%23info+%7B+background%3A%23f6f6f6%3B+%7D%0A++++%23info+ol+%7B+margin%3A+0.5em+4em%3B+%7D%0A++++%23info+ol+li+%7B+font-family%3A+monospace%3B+%7D%0A++++%23summary+%7B+background%3A+%23ffc%3B+%7D%0A++++%23explanation+%7B+background%3A%23eee%3B+border-bottom%3A+0px+none%3B+%7D%0A++++pre.exception_value+%7B+font-family%3A+sans-serif%3B+color%3A+%23575757%3B+font-size%3A+1.5em%3B+margin%3A+10px+0+10px+0%3B+%7D%0A++%3C%2Fstyle%3E%0A%3C%2Fhead%3E%0A%3Cbody%3E%0A++%3Cheader+id%3D%22summary%22%3E%0A++++%3Ch1%3EPage+not+found+%3Csmall%3E%28404%29%3C%2Fsmall%3E%3C%2Fh1%3E%0A++++%0A++++%3Ctable+class%3D%22meta%22%3E%0A++++++%3Ctr%3E%0A++++++++%3Cth+scope%3D%22row%22%3ERequest+Method%3A%3C%2Fth%3E%0A++++++++%3Ctd%3EPOST%3C%2Ftd%3E%0A++++++%3C%2Ftr%3E%0A++++++%3Ctr%3E%0A++++++++%3Cth+scope%3D%22row%22%3ERequest+URL%3A%3C%2Fth%3E%0A++++++++%3Ctd%3Ehttp%3A%2F%2Flocalhost%3A8000%2Fapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Ftd%3E%0A++++++%3C%2Ftr%3E%0A++++++%0A++++%3C%2Ftable%3E%0A++%3C%2Fheader%3E%0A%0A++%3Cmain+id%3D%22info%22%3E%0A++++%0A++++++%3Cp%3E%0A++++++Using+the+URLconf+defined+in+%3Ccode%3Econfig.urls%3C%2Fcode%3E%2C%0A++++++Django+tried+these+URL+patterns%2C+in+this+order%3A%0A++++++%3C%2Fp%3E%0A++++++%3Col%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fsend_email%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-send-email%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fsend_email%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-send-email%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstart_timer%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-start-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstart_timer%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-start-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstop_timer%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-stop-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstop_timer%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-stop-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%24%0A++++++++++++++++%5Bname%3D%27time-entry-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27time-entry-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27time-entry-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27time-entry-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Famend%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-amend%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Famend%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-amend%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Ffinalize%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-finalize%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Ffinalize%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-finalize%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%24%0A++++++++++++++++%5Bname%3D%27report-version-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-version-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27report-version-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-version-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fapprove%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-approve%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fapprove%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-approve%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%5Bname%3D%27api-root%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%26lt%3Bdrf_format_suffix%3Aformat%26gt%3B%0A++++++++++++++++%5Bname%3D%27api-root%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++me%0A++++++++++++++++%5Bname%3D%27me%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Flogin%0A++++++++++++++++%5Bname%3D%27login%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Flogout%0A++++++++++++++++%5Bname%3D%27logout%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Ftotp%2Fverify%0A++++++++++++++++%5Bname%3D%27totp_verify%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++documents%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2Fdocuments%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++%3C%2Fol%3E%0A++++++%3Cp%3E%0A++++++++%0A++++++++++The+current+path%2C+%3Ccode%3Eapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Fcode%3E%2C%0A++++++++%0A++++++++didn%E2%80%99t+match+any+of+these.%0A++++++%3C%2Fp%3E%0A++++%0A++%3C%2Fmain%3E%0A%0A++%3Cfooter+id%3D%22explanation%22%3E%0A++++%3Cp%3E%0A++++++You%E2%80%99re+seeing+this+error+because+you+have+%3Ccode%3EDEBUG+%3D+True%3C%2Fcode%3E+in%0A++++++your+Django+settings+file.+Change+that+to+%3Ccode%3EFalse%3C%2Fcode%3E%2C+and+Django%0A++++++will+display+a+standard+404+page.%0A++++%3C%2Fp%3E%0A++%3C%2Ffooter%3E%0A%3C%2Fbody%3E%0A%3C%2Fhtml%3E%0A&file=webpack-internal%3A%2F%2F%2F%28app-pages-browser%29%2F.%2Flib%2Fapi.ts&methodName=request&arguments=&lineNumber=33&column=15:0
+[    7826ms] [ERROR] Failed to load resource: the server responded with a status of 431 (Request Header Fields Too Large) @ http://localhost:3000/__nextjs_original-stack-frame?isServer=false&isEdgeServer=false&isAppDirectory=true&errorMessage=Error%3A+%3C%21DOCTYPE+html%3E%0A%3Chtml+lang%3D%22en%22%3E%0A%3Chead%3E%0A++%3Cmeta+http-equiv%3D%22content-type%22+content%3D%22text%2Fhtml%3B+charset%3Dutf-8%22%3E%0A++%3Ctitle%3EPage+not+found+at+%2Fapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Ftitle%3E%0A++%3Cmeta+name%3D%22robots%22+content%3D%22NONE%2CNOARCHIVE%22%3E%0A++%3Cstyle%3E%0A++++html+*+%7B+padding%3A0%3B+margin%3A0%3B+%7D%0A++++body+*+%7B+padding%3A10px+20px%3B+%7D%0A++++body+*+*+%7B+padding%3A0%3B+%7D%0A++++body+%7B+font-family%3A+sans-serif%3B+background%3A%23eee%3B+color%3A%23000%3B+%7D%0A++++body+%3E+%3Awhere%28header%2C+main%2C+footer%29+%7B+border-bottom%3A1px+solid+%23ddd%3B+%7D%0A++++h1+%7B+font-weight%3Anormal%3B+margin-bottom%3A.4em%3B+%7D%0A++++h1+small+%7B+font-size%3A60%25%3B+color%3A%23666%3B+font-weight%3Anormal%3B+%7D%0A++++table+%7B+border%3Anone%3B+border-collapse%3A+collapse%3B+width%3A100%25%3B+%7D%0A++++td%2C+th+%7B+vertical-align%3Atop%3B+padding%3A2px+3px%3B+%7D%0A++++th+%7B+width%3A12em%3B+text-align%3Aright%3B+color%3A%23666%3B+padding-right%3A.5em%3B+%7D%0A++++%23info+%7B+background%3A%23f6f6f6%3B+%7D%0A++++%23info+ol+%7B+margin%3A+0.5em+4em%3B+%7D%0A++++%23info+ol+li+%7B+font-family%3A+monospace%3B+%7D%0A++++%23summary+%7B+background%3A+%23ffc%3B+%7D%0A++++%23explanation+%7B+background%3A%23eee%3B+border-bottom%3A+0px+none%3B+%7D%0A++++pre.exception_value+%7B+font-family%3A+sans-serif%3B+color%3A+%23575757%3B+font-size%3A+1.5em%3B+margin%3A+10px+0+10px+0%3B+%7D%0A++%3C%2Fstyle%3E%0A%3C%2Fhead%3E%0A%3Cbody%3E%0A++%3Cheader+id%3D%22summary%22%3E%0A++++%3Ch1%3EPage+not+found+%3Csmall%3E%28404%29%3C%2Fsmall%3E%3C%2Fh1%3E%0A++++%0A++++%3Ctable+class%3D%22meta%22%3E%0A++++++%3Ctr%3E%0A++++++++%3Cth+scope%3D%22row%22%3ERequest+Method%3A%3C%2Fth%3E%0A++++++++%3Ctd%3EPOST%3C%2Ftd%3E%0A++++++%3C%2Ftr%3E%0A++++++%3Ctr%3E%0A++++++++%3Cth+scope%3D%22row%22%3ERequest+URL%3A%3C%2Fth%3E%0A++++++++%3Ctd%3Ehttp%3A%2F%2Flocalhost%3A8000%2Fapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Ftd%3E%0A++++++%3C%2Ftr%3E%0A++++++%0A++++%3C%2Ftable%3E%0A++%3C%2Fheader%3E%0A%0A++%3Cmain+id%3D%22info%22%3E%0A++++%0A++++++%3Cp%3E%0A++++++Using+the+URLconf+defined+in+%3Ccode%3Econfig.urls%3C%2Fcode%3E%2C%0A++++++Django+tried+these+URL+patterns%2C+in+this+order%3A%0A++++++%3C%2Fp%3E%0A++++++%3Col%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fsend_email%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-send-email%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fsend_email%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-send-email%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstart_timer%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-start-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstart_timer%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-start-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstop_timer%2F%24%0A++++++++++++++++%5Bname%3D%27dependency-stop-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Edependencies%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fstop_timer%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27dependency-stop-timer%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminders%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereminder-schedules%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27reminder-schedule-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%24%0A++++++++++++++++%5Bname%3D%27time-entry-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27time-entry-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27time-entry-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Etime-entries%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27time-entry-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Famend%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-amend%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Famend%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-amend%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Ffinalize%2F%24%0A++++++++++++++++%5Bname%3D%27report-draft-finalize%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-drafts%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Ffinalize%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-draft-finalize%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%24%0A++++++++++++++++%5Bname%3D%27report-version-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-version-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27report-version-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Ereport-versions%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27report-version-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-list%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-detail%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fapprove%2F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-approve%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%5Eskills-docs%2F%28%3FP%26lt%3Bpk%26gt%3B%5B%5E%2F.%5D%2B%29%2Fapprove%5C.%28%3FP%26lt%3Bformat%26gt%3B%5Ba-z0-9%5D%2B%29%2F%3F%24%0A++++++++++++++++%5Bname%3D%27skills-doc-approve%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%5Bname%3D%27api-root%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++%26lt%3Bdrf_format_suffix%3Aformat%26gt%3B%0A++++++++++++++++%5Bname%3D%27api-root%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++me%0A++++++++++++++++%5Bname%3D%27me%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Flogin%0A++++++++++++++++%5Bname%3D%27login%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Flogout%0A++++++++++++++++%5Bname%3D%27logout%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++auth%2Ftotp%2Fverify%0A++++++++++++++++%5Bname%3D%27totp_verify%27%5D%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++documents%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++++++%3Cli%3E%0A++++++++++++%0A++++++++++++++%3Ccode%3E%0A++++++++++++++++api%2Fdocuments%2F%0A++++++++++++++++%0A++++++++++++++%3C%2Fcode%3E%0A++++++++++++%0A++++++++++%3C%2Fli%3E%0A++++++++%0A++++++%3C%2Fol%3E%0A++++++%3Cp%3E%0A++++++++%0A++++++++++The+current+path%2C+%3Ccode%3Eapi%2Fdependencies%2Fc5723001-2fcb-4c96-9edc-46bf3556b2b4%2Fsend-email%3C%2Fcode%3E%2C%0A++++++++%0A++++++++didn%E2%80%99t+match+any+of+these.%0A++++++%3C%2Fp%3E%0A++++%0A++%3C%2Fmain%3E%0A%0A++%3Cfooter+id%3D%22explanation%22%3E%0A++++%3Cp%3E%0A++++++You%E2%80%99re+seeing+this+error+because+you+have+%3Ccode%3EDEBUG+%3D+True%3C%2Fcode%3E+in%0A++++++your+Django+settings+file.+Change+that+to+%3Ccode%3EFalse%3C%2Fcode%3E%2C+and+Django%0A++++++will+display+a+standard+404+page.%0A++++%3C%2Fp%3E%0A++%3C%2Ffooter%3E%0A%3C%2Fbody%3E%0A%3C%2Fhtml%3E%0A&file=webpack-internal%3A%2F%2F%2F%28app-pages-browser%29%2F.%2Flib%2Fapi.ts&methodName=request&arguments=&lineNumber=33&column=15:0
+[  221956ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed:  @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/use-websocket.js:41

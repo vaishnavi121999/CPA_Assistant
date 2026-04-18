@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "578938-47",
+  "employer": {
+    "name": "Meridian Financial Services LLC",
+    "ein": "99-8098909",
+    "address": "1735 Gallegos Hollow Apt. 842",
+    "city": "West Kristenborough",
+    "state": "PW",
+    "zip": "12638"
+  },
+  "employee": {
+    "name": "Brandon Mitchell",
+    "ssn": "943-69-1820",
+    "address": "376 Jose Lodge",
+    "city": "Sylviaview",
+    "state": "MI",
+    "zip": "66854"
+  },
+  "box_1_wages_tips_other_comp": 254140,
+  "box_2_federal_income_tax_withheld": 37486.88,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 254140,
+  "box_6_medicare_tax_withheld": 3685.03,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12385
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 38121.0
+    }
+  ],
+  "box_15_state": "MI",
+  "box_15_state_employer_id": "23396125",
+  "box_16_state_wages": 254140,
+  "box_17_state_income_tax": 18657.58,
+  "_meta": {
+    "client_id": "C0122",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "client_id": "C0138",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "43591",
+      "box_1_nonemployee_compensation": 51533.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 51533.05,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "91376",
+      "box_1_nonemployee_compensation": 34549.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 34549.05,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "28045",
+      "box_1_nonemployee_compensation": 16094.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 16094.99,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "50850",
+      "box_1_nonemployee_compensation": 6248.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 6248.56,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "95420",
+      "box_1_nonemployee_compensation": 35714.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 35714.08,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "80928",
+      "box_1_nonemployee_compensation": 25928.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 25928.28,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Joseph Preston",
+        "tin": "918-85-4172",
+        "address": "693 Jennifer Turnpike",
+        "city": "West Lisa",
+        "state": "IA",
+        "zip": "63747"
+      },
+      "account_number": "50458",
+      "box_1_nonemployee_compensation": 13071.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 13071.61,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 183139.62
+}

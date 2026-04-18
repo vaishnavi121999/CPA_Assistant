@@ -1,0 +1,157 @@
+{
+  "client_id": "C0057",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "916-26-1475",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 1575.16,
+      "box_1b_qualified_dividends": 1356.3,
+      "box_2a_total_capital_gain_distribution": 2095.8,
+      "box_3_nondividend_distributions": 155.2,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 78.76,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "916-26-1475",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 7164.08,
+      "box_1b_qualified_dividends": 6636.46,
+      "box_2a_total_capital_gain_distribution": 431.17,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 358.2,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "916-26-1475",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 6002.74,
+      "box_1b_qualified_dividends": 4891.19,
+      "box_2a_total_capital_gain_distribution": 1995.54,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 300.14,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "916-26-1475",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 7415.1,
+      "box_1b_qualified_dividends": 3925.66,
+      "box_2a_total_capital_gain_distribution": 338.66,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 370.76,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Amber Yang",
+        "tin": "916-26-1475",
+        "address": "959 Young Wells",
+        "city": "East Williamport",
+        "state": "IL",
+        "zip": "19278"
+      },
+      "box_1a_total_ordinary_dividends": 11565.53,
+      "box_1b_qualified_dividends": 8928.57,
+      "box_2a_total_capital_gain_distribution": 382.18,
+      "box_3_nondividend_distributions": 408.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 578.28,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0057"
+      }
+    }
+  ]
+}

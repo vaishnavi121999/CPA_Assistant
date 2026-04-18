@@ -1,0 +1,211 @@
+{
+  "client_id": "C0020",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "18993",
+      "box_1_nonemployee_compensation": 59348.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 59348.65,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "83284",
+      "box_1_nonemployee_compensation": 44643.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 44643.02,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "46242",
+      "box_1_nonemployee_compensation": 28825.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 28825.48,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "35496",
+      "box_1_nonemployee_compensation": 49099.53,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 49099.53,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "85354",
+      "box_1_nonemployee_compensation": 74482.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 74482.54,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "63363",
+      "box_1_nonemployee_compensation": 21996.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 21996.94,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Brooke Holloway",
+        "tin": "961-85-4281",
+        "address": "648 Kim Rapid Apt. 659",
+        "city": "Scottmouth",
+        "state": "PW",
+        "zip": "33317"
+      },
+      "account_number": "19487",
+      "box_1_nonemployee_compensation": 9857.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 9857.5,
+      "_meta": {
+        "client_id": "C0020"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 288253.66
+}

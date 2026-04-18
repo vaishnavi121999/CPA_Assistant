@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "818430-50",
+  "employer": {
+    "name": "Horizon Software Group Inc",
+    "ein": "99-9499549",
+    "address": "6255 Freeman Circles Suite 157",
+    "city": "Singletonport",
+    "state": "WI",
+    "zip": "46194"
+  },
+  "employee": {
+    "name": "Jacob Gray",
+    "ssn": "980-16-1212",
+    "address": "8683 Cheryl Coves Apt. 794",
+    "city": "West Thomasville",
+    "state": "OH",
+    "zip": "56475"
+  },
+  "box_1_wages_tips_other_comp": 294193,
+  "box_2_federal_income_tax_withheld": 42569.14,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 294193,
+  "box_6_medicare_tax_withheld": 4265.8,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17650
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 44128.95
+    }
+  ],
+  "box_15_state": "OH",
+  "box_15_state_employer_id": "43734435",
+  "box_16_state_wages": 294193,
+  "box_17_state_income_tax": 15561.33,
+  "_meta": {
+    "client_id": "C0149",
+    "source": "synthetic"
+  }
+}

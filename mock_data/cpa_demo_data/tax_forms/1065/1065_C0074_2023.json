@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-01",
+  "partnership": {
+    "name": "Stoneybrook Garden Design LLC",
+    "ein": "99-2126310",
+    "address": "74545 Ashlee Oval Suite 001",
+    "city": "Port Amandaborough",
+    "state": "MI",
+    "zip": "82575",
+    "date_business_started": "2019-01-22",
+    "business_activity_code": "531110",
+    "total_assets": 4553800,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 7867874,
+    "returns_and_allowances": 118018,
+    "cost_of_goods_sold": 3057229,
+    "gross_profit": 4810645
+  },
+  "deductions": {
+    "salaries_and_wages": 1222891,
+    "guaranteed_payments_to_partners": 162587,
+    "repairs_and_maintenance": 166757,
+    "rent": 500273,
+    "taxes_and_licenses": 222343,
+    "interest": 138964,
+    "depreciation": 277929,
+    "other_deductions": 2223439
+  },
+  "ordinary_business_income": 2309275,
+  "separately_stated_items": {
+    "interest_income": 784,
+    "dividends": 4712,
+    "net_long_term_capital_gain": 17444,
+    "net_rental_real_estate_income": 17436,
+    "section_179_deduction": 26484,
+    "charitable_contributions": 4513
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Stoneybrook Garden Design LLC",
+        "ein": "99-2126310"
+      },
+      "partner": {
+        "name": "Stephen Beck",
+        "tin": "977-87-9087",
+        "partner_type": "individual",
+        "address": "09124 Amanda Lock, North Emily, AL 89286",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.404,
+        "loss_sharing_pct": 0.404,
+        "capital_ownership_pct": 0.404
+      },
+      "box_1_ordinary_business_income_loss": 932947.1,
+      "box_2_net_rental_real_estate_income_loss": 7044.14,
+      "box_4_guaranteed_payments_for_services": 162587,
+      "box_5_interest_income": 316.74,
+      "box_6a_ordinary_dividends": 1903.65,
+      "box_6b_qualified_dividends": 1713.28,
+      "box_9a_net_long_term_capital_gain_loss": 7047.38,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 10699.54,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1823.25
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 998632.25
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 462698
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 932947.1,
+          "w2_wages": 494048.28
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 376745,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 932947.1,
+        "withdrawals_and_distributions": -462698,
+        "ending_capital": 846994
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Stoneybrook Garden Design LLC",
+        "ein": "99-2126310"
+      },
+      "partner": {
+        "name": "Jeremiah Thompson",
+        "tin": "997-16-5078",
+        "partner_type": "individual",
+        "address": "837 Mary Valleys, South Hannahmouth, AR 78908",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.596,
+        "loss_sharing_pct": 0.596,
+        "capital_ownership_pct": 0.596
+      },
+      "box_1_ordinary_business_income_loss": 1376327.9,
+      "box_2_net_rental_real_estate_income_loss": 10391.86,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 467.26,
+      "box_6a_ordinary_dividends": 2808.35,
+      "box_6b_qualified_dividends": 2527.52,
+      "box_9a_net_long_term_capital_gain_loss": 10396.62,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15784.46,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2689.75
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1376327.9
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 979992
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1376327.9,
+          "w2_wages": 728843.5
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 63112,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1376327.9,
+        "withdrawals_and_distributions": -979992,
+        "ending_capital": 459447
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0074",
+    "source": "synthetic"
+  }
+}

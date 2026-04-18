@@ -1,0 +1,35 @@
+{
+  "client_id": "C0069",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Jesse Sullivan",
+        "tin": "99-2732870",
+        "address": "93796 Smith Forest Apt. 419",
+        "city": "Lake Diane",
+        "state": "HI",
+        "zip": "13837"
+      },
+      "box_1_interest_income": 6197.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 995.4,
+      "_meta": {
+        "client_id": "C0069"
+      }
+    }
+  ]
+}

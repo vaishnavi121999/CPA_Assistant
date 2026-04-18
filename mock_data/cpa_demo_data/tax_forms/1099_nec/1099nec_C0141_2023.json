@@ -1,0 +1,240 @@
+{
+  "client_id": "C0141",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "37936",
+      "box_1_nonemployee_compensation": 38123.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 38123.14,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "53452",
+      "box_1_nonemployee_compensation": 39238.58,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 39238.58,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "34149",
+      "box_1_nonemployee_compensation": 17617.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 17617.33,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "19664",
+      "box_1_nonemployee_compensation": 29981.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 29981.15,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "25098",
+      "box_1_nonemployee_compensation": 3856.38,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NE",
+      "box_7_state_income": 3856.38,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "35480",
+      "box_1_nonemployee_compensation": 24310.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 24310.23,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "57174",
+      "box_1_nonemployee_compensation": 73147.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 73147.64,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Nathaniel Todd",
+        "tin": "910-91-4654",
+        "address": "0514 Ruiz Isle",
+        "city": "North Jodibury",
+        "state": "PR",
+        "zip": "27896"
+      },
+      "account_number": "36099",
+      "box_1_nonemployee_compensation": 78061.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 78061.78,
+      "_meta": {
+        "client_id": "C0141"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 304336.23
+}

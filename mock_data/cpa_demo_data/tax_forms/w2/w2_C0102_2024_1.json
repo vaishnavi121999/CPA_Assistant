@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "390334-43",
+  "employer": {
+    "name": "Prairie Wind Solar LLC",
+    "ein": "99-7163058",
+    "address": "212 Tina Vista Apt. 169",
+    "city": "Vaughnfort",
+    "state": "KY",
+    "zip": "63766"
+  },
+  "employee": {
+    "name": "Richard Rivers",
+    "ssn": "993-93-5895",
+    "address": "212 Tina Vista Apt. 169",
+    "city": "Vaughnfort",
+    "state": "KY",
+    "zip": "63766"
+  },
+  "box_1_wages_tips_other_comp": 103338,
+  "box_2_federal_income_tax_withheld": 19445.51,
+  "box_3_social_security_wages": 103338,
+  "box_4_social_security_tax_withheld": 6406.96,
+  "box_5_medicare_wages_tips": 103338,
+  "box_6_medicare_tax_withheld": 1498.4,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 13059
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "KY",
+  "box_15_state_employer_id": "35281262",
+  "box_16_state_wages": 103338,
+  "box_17_state_income_tax": 5185.19,
+  "_meta": {
+    "client_id": "C0102",
+    "source": "synthetic"
+  }
+}

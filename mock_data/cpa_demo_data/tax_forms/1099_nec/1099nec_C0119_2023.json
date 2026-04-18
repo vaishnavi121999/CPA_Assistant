@@ -1,0 +1,240 @@
+{
+  "client_id": "C0119",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "57400",
+      "box_1_nonemployee_compensation": 69863.25,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 69863.25,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "67870",
+      "box_1_nonemployee_compensation": 58675.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "IL",
+      "box_7_state_income": 58675.42,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "23014",
+      "box_1_nonemployee_compensation": 40623.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 40623.69,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "53857",
+      "box_1_nonemployee_compensation": 52296.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 52296.8,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "36462",
+      "box_1_nonemployee_compensation": 11154.2,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 11154.2,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "10863",
+      "box_1_nonemployee_compensation": 77616.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 77616.48,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-7724393",
+        "address": "60166 Janet Ramp",
+        "city": "Jensenport",
+        "state": "MA",
+        "zip": "26472"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "72084",
+      "box_1_nonemployee_compensation": 67032.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 67032.85,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Jesse Trevino",
+        "tin": "99-3802571",
+        "address": "818 Nicholas Ford",
+        "city": "Scotttown",
+        "state": "LA",
+        "zip": "90647"
+      },
+      "account_number": "32447",
+      "box_1_nonemployee_compensation": 24010.53,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 24010.53,
+      "_meta": {
+        "client_id": "C0119"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 401273.22
+}

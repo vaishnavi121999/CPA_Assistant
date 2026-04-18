@@ -1,0 +1,157 @@
+{
+  "client_id": "C0029",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Tracey Huerta",
+        "tin": "99-5570355",
+        "address": "05395 Grant Center",
+        "city": "Laurenville",
+        "state": "ND",
+        "zip": "17115"
+      },
+      "box_1a_total_ordinary_dividends": 8944.3,
+      "box_1b_qualified_dividends": 6309.71,
+      "box_2a_total_capital_gain_distribution": 2246.73,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 447.21,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0029"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Tracey Huerta",
+        "tin": "99-5570355",
+        "address": "05395 Grant Center",
+        "city": "Laurenville",
+        "state": "ND",
+        "zip": "17115"
+      },
+      "box_1a_total_ordinary_dividends": 4782.99,
+      "box_1b_qualified_dividends": 3138.72,
+      "box_2a_total_capital_gain_distribution": 1619.0,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 239.15,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0029"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Tracey Huerta",
+        "tin": "99-5570355",
+        "address": "05395 Grant Center",
+        "city": "Laurenville",
+        "state": "ND",
+        "zip": "17115"
+      },
+      "box_1a_total_ordinary_dividends": 6300.62,
+      "box_1b_qualified_dividends": 3591.81,
+      "box_2a_total_capital_gain_distribution": 31.67,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 315.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0029"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Tracey Huerta",
+        "tin": "99-5570355",
+        "address": "05395 Grant Center",
+        "city": "Laurenville",
+        "state": "ND",
+        "zip": "17115"
+      },
+      "box_1a_total_ordinary_dividends": 5289.5,
+      "box_1b_qualified_dividends": 3761.57,
+      "box_2a_total_capital_gain_distribution": 24.95,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 264.48,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0029"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Tracey Huerta",
+        "tin": "99-5570355",
+        "address": "05395 Grant Center",
+        "city": "Laurenville",
+        "state": "ND",
+        "zip": "17115"
+      },
+      "box_1a_total_ordinary_dividends": 4634.24,
+      "box_1b_qualified_dividends": 3914.27,
+      "box_2a_total_capital_gain_distribution": 2393.89,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 231.71,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0029"
+      }
+    }
+  ]
+}

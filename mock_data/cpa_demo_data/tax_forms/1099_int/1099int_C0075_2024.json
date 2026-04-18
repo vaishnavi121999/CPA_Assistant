@@ -1,0 +1,35 @@
+{
+  "client_id": "C0075",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Deborah Williams",
+        "tin": "99-1275453",
+        "address": "110 Thomas Curve Apt. 870",
+        "city": "Jessicabury",
+        "state": "SC",
+        "zip": "01557"
+      },
+      "box_1_interest_income": 6706.73,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 141.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    }
+  ]
+}

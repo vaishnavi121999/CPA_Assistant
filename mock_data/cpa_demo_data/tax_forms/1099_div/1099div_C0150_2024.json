@@ -1,0 +1,127 @@
+{
+  "client_id": "C0150",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "951-81-4105",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 6989.88,
+      "box_1b_qualified_dividends": 3702.59,
+      "box_2a_total_capital_gain_distribution": 2445.25,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 349.49,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "951-81-4105",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 13304.81,
+      "box_1b_qualified_dividends": 9113.71,
+      "box_2a_total_capital_gain_distribution": 2302.64,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 665.24,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "951-81-4105",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 11910.64,
+      "box_1b_qualified_dividends": 10898.24,
+      "box_2a_total_capital_gain_distribution": 1707.62,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 595.53,
+      "box_7_foreign_tax_paid": 97.31,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Robert Mclaughlin",
+        "tin": "951-81-4105",
+        "address": "34414 Hunter Islands",
+        "city": "Williamsstad",
+        "state": "MT",
+        "zip": "01304"
+      },
+      "box_1a_total_ordinary_dividends": 10232.93,
+      "box_1b_qualified_dividends": 9594.04,
+      "box_2a_total_capital_gain_distribution": 2081.16,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 511.65,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    }
+  ]
+}

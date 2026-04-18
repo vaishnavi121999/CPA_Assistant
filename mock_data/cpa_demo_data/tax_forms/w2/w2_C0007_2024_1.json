@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "434640-47",
+  "employer": {
+    "name": "Estate Brokers of the Bay Area LLC",
+    "ein": "99-1192619",
+    "address": "824 Jacobs Stravenue",
+    "city": "West Darrell",
+    "state": "CT",
+    "zip": "45443"
+  },
+  "employee": {
+    "name": "Angela Huynh",
+    "ssn": "998-91-9044",
+    "address": "824 Jacobs Stravenue",
+    "city": "West Darrell",
+    "state": "CT",
+    "zip": "45443"
+  },
+  "box_1_wages_tips_other_comp": 233128,
+  "box_2_federal_income_tax_withheld": 54721.64,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 233128,
+  "box_6_medicare_tax_withheld": 3380.36,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 14295
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2631
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "CT",
+  "box_15_state_employer_id": "87293208",
+  "box_16_state_wages": 233128,
+  "box_17_state_income_tax": 9803.29,
+  "_meta": {
+    "client_id": "C0007",
+    "source": "synthetic"
+  }
+}

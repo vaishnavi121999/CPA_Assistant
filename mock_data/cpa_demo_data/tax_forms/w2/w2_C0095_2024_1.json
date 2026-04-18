@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "121215-53",
+  "employer": {
+    "name": "Sterling & Main Capital LLC",
+    "ein": "99-8017921",
+    "address": "161 Hawkins Cliffs",
+    "city": "Amandafurt",
+    "state": "OR",
+    "zip": "54691"
+  },
+  "employee": {
+    "name": "Loretta Silva",
+    "ssn": "948-49-5593",
+    "address": "171 Mcneil Route Suite 444",
+    "city": "Annaport",
+    "state": "MP",
+    "zip": "25189"
+  },
+  "box_1_wages_tips_other_comp": 219559,
+  "box_2_federal_income_tax_withheld": 31820.49,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 219559,
+  "box_6_medicare_tax_withheld": 3183.61,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 12800
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MP",
+  "box_15_state_employer_id": "75984013",
+  "box_16_state_wages": 219559,
+  "box_17_state_income_tax": 12847.08,
+  "_meta": {
+    "client_id": "C0095",
+    "source": "synthetic"
+  }
+}

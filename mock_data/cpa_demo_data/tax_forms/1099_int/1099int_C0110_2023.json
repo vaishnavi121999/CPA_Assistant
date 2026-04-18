@@ -1,0 +1,35 @@
+{
+  "client_id": "C0110",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Manuel Moon",
+        "tin": "99-3169632",
+        "address": "588 Tucker Hill",
+        "city": "Scottport",
+        "state": "DE",
+        "zip": "85898"
+      },
+      "box_1_interest_income": 2780.79,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 84.87,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0110"
+      }
+    }
+  ]
+}

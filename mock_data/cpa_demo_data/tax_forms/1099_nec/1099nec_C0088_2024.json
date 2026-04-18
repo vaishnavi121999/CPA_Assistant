@@ -1,0 +1,95 @@
+{
+  "client_id": "C0088",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Robert Jackson",
+        "tin": "99-4283564",
+        "address": "79327 Lauren Bypass Suite 054",
+        "city": "Maciasstad",
+        "state": "MT",
+        "zip": "14227"
+      },
+      "account_number": "68387",
+      "box_1_nonemployee_compensation": 43765.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 43765.37,
+      "_meta": {
+        "client_id": "C0088"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Robert Jackson",
+        "tin": "99-4283564",
+        "address": "79327 Lauren Bypass Suite 054",
+        "city": "Maciasstad",
+        "state": "MT",
+        "zip": "14227"
+      },
+      "account_number": "61697",
+      "box_1_nonemployee_compensation": 78103.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 78103.4,
+      "_meta": {
+        "client_id": "C0088"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Robert Jackson",
+        "tin": "99-4283564",
+        "address": "79327 Lauren Bypass Suite 054",
+        "city": "Maciasstad",
+        "state": "MT",
+        "zip": "14227"
+      },
+      "account_number": "89058",
+      "box_1_nonemployee_compensation": 40001.53,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 40001.53,
+      "_meta": {
+        "client_id": "C0088"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 161870.3
+}

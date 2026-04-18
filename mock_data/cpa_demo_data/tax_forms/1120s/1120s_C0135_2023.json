@@ -1,0 +1,193 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-24",
+  "corporation": {
+    "name": "Willowbrook Senior Living LLC",
+    "ein": "99-1532422",
+    "address": "17310 Barrett Pine",
+    "city": "Port Sharonburgh",
+    "state": "CA",
+    "zip": "82286",
+    "date_incorporated": "2013-03-04",
+    "s_election_effective": "2010-09-10",
+    "business_activity_code": "722511",
+    "total_assets": 6554201,
+    "number_of_shareholders": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 24591896,
+    "returns_and_allowances": 491837,
+    "cost_of_goods_sold": 10611821,
+    "gross_profit": 13980075
+  },
+  "deductions": {
+    "compensation_of_officers": 2652955,
+    "salaries_and_wages": 4421592,
+    "repairs_and_maintenance": 530591,
+    "rents": 1414909,
+    "taxes_and_licenses": 707454,
+    "interest": 353727,
+    "depreciation": 884318,
+    "advertising": 530591,
+    "other_deductions": 6190229
+  },
+  "ordinary_business_income": 6905527,
+  "separately_stated_items": {
+    "interest_income": 6426,
+    "dividends": 23,
+    "net_long_term_capital_gain": 13322,
+    "section_179_deduction": 17987,
+    "charitable_contributions": 11875
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Willowbrook Senior Living LLC",
+        "ein": "99-1532422"
+      },
+      "shareholder": {
+        "name": "Daniel Mills",
+        "ssn": "978-73-9724",
+        "ownership_pct": 0.3602,
+        "shares_held": 360,
+        "address": "2081 Matthew Locks, South Bryan, WV 05362"
+      },
+      "box_1_ordinary_business_income_loss": 2487370.83,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2314.65,
+      "box_5a_ordinary_dividends": 8.28,
+      "box_5b_qualified_dividends": 7.46,
+      "box_8a_net_long_term_capital_gain": 4798.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6478.92,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4277.38
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 833330.62
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2487370.83,
+          "w2_wages": 1592657.53,
+          "uba_of_qualified_property": 2548252.05
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Willowbrook Senior Living LLC",
+        "ein": "99-1532422"
+      },
+      "shareholder": {
+        "name": "Margaret Orr",
+        "ssn": "978-39-7301",
+        "ownership_pct": 0.1354,
+        "shares_held": 135,
+        "address": "846 Blackwell Squares, Jennifermouth, PW 45610"
+      },
+      "box_1_ordinary_business_income_loss": 935008.36,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 870.08,
+      "box_5a_ordinary_dividends": 3.11,
+      "box_5b_qualified_dividends": 2.8,
+      "box_8a_net_long_term_capital_gain": 1803.8,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2435.44,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1607.88
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 537227.25
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 935008.36,
+          "w2_wages": 598683.59,
+          "uba_of_qualified_property": 957893.75
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Willowbrook Senior Living LLC",
+        "ein": "99-1532422"
+      },
+      "shareholder": {
+        "name": "Douglas Rose",
+        "ssn": "920-84-7911",
+        "ownership_pct": 0.2306,
+        "shares_held": 231,
+        "address": "673 Terry Valleys, Roweport, CO 05346"
+      },
+      "box_1_ordinary_business_income_loss": 1592414.53,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1481.84,
+      "box_5a_ordinary_dividends": 5.3,
+      "box_5b_qualified_dividends": 4.77,
+      "box_8a_net_long_term_capital_gain": 3072.05,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 4147.8,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2738.38
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 879876.64
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1592414.53,
+          "w2_wages": 1019619.17,
+          "uba_of_qualified_property": 1631390.68
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Willowbrook Senior Living LLC",
+        "ein": "99-1532422"
+      },
+      "shareholder": {
+        "name": "Jean Higgins",
+        "ssn": "977-83-4593",
+        "ownership_pct": 0.2738,
+        "shares_held": 274,
+        "address": "843 William Inlet, Katherineburgh, AK 04156"
+      },
+      "box_1_ordinary_business_income_loss": 1890733.29,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1759.44,
+      "box_5a_ordinary_dividends": 6.3,
+      "box_5b_qualified_dividends": 5.67,
+      "box_8a_net_long_term_capital_gain": 3647.56,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 4924.84,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3251.38
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 67586.97
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1890733.29,
+          "w2_wages": 1210631.96,
+          "uba_of_qualified_property": 1937011.13
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0135",
+    "source": "synthetic"
+  }
+}

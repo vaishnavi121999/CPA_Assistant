@@ -1,0 +1,153 @@
+{
+  "client_id": "C0050",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "918-64-2063",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "45968",
+      "box_1_nonemployee_compensation": 12061.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VI",
+      "box_7_state_income": 12061.84,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "918-64-2063",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "78766",
+      "box_1_nonemployee_compensation": 42873.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 42873.64,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "918-64-2063",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "90223",
+      "box_1_nonemployee_compensation": 56122.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NJ",
+      "box_7_state_income": 56122.62,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "918-64-2063",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "92441",
+      "box_1_nonemployee_compensation": 10080.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 10080.23,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Robert Harris",
+        "tin": "918-64-2063",
+        "address": "385 Fox Island",
+        "city": "Salaston",
+        "state": "NY",
+        "zip": "23200"
+      },
+      "account_number": "73394",
+      "box_1_nonemployee_compensation": 78994.36,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "DC",
+      "box_7_state_income": 78994.36,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 200132.69
+}

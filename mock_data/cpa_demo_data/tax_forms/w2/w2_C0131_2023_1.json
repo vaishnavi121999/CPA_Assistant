@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "985331-68",
+  "employer": {
+    "name": "Keystone Risk Partners LLC",
+    "ein": "99-3679603",
+    "address": "14427 Jesse Drive",
+    "city": "Andrewton",
+    "state": "ID",
+    "zip": "02431"
+  },
+  "employee": {
+    "name": "Joseph Dean",
+    "ssn": "952-81-8751",
+    "address": "14427 Jesse Drive",
+    "city": "Andrewton",
+    "state": "ID",
+    "zip": "02431"
+  },
+  "box_1_wages_tips_other_comp": 194592,
+  "box_2_federal_income_tax_withheld": 45736.03,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 194592,
+  "box_6_medicare_tax_withheld": 2821.58,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 5778
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ID",
+  "box_15_state_employer_id": "98203489",
+  "box_16_state_wages": 194592,
+  "box_17_state_income_tax": 10079.97,
+  "_meta": {
+    "client_id": "C0131",
+    "source": "synthetic"
+  }
+}

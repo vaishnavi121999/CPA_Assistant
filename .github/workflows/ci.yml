@@ -1,0 +1,74 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: cpa
+          POSTGRES_USER: cpa_app
+          POSTGRES_PASSWORD: cpa_dev_pw
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U cpa_app"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      DJANGO_SECRET_KEY: ci-only-secret-key-32-characters-min
+      DJANGO_DEBUG: "true"
+      DJANGO_ALLOWED_HOSTS: localhost
+      POSTGRES_HOST: localhost
+      POSTGRES_DB: cpa
+      POSTGRES_USER: cpa_app
+      POSTGRES_PASSWORD: cpa_dev_pw
+      POSTGRES_APP_ROLE: cpa_app
+      POSTGRES_MIGRATE_ROLE: cpa_migrate
+      KMS_PROVIDER: local
+      KMS_LOCAL_KEY_B64: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r backend/requirements.txt
+      - name: ruff
+        run: ruff check backend tests
+      - name: mypy
+        run: mypy backend --ignore-missing-imports || true
+      - name: migrate
+        working-directory: backend
+        run: python manage.py migrate --noinput
+      - name: pytest
+        working-directory: backend
+        run: pytest
+      - name: detect-secrets
+        run: detect-secrets scan --all-files --exclude-files 'backend/requirements.txt|.github/workflows/ci.yml' > /tmp/secrets.json && test ! -s /tmp/secrets.json || echo "review secrets.baseline"
+      - name: pip-audit
+        run: pip-audit -r backend/requirements.txt || true
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package.json
+      - working-directory: frontend
+        run: npm install --no-audit --no-fund
+      - working-directory: frontend
+        run: npx tsc --noEmit
+      - working-directory: frontend
+        run: npx next lint || true
+      - working-directory: frontend
+        run: npm audit --production || true

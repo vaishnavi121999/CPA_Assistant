@@ -1,0 +1,91 @@
+{
+  "client_id": "C0109",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Amanda Mcfarland",
+        "tin": "960-57-2737",
+        "address": "58328 Kristie Estate Suite 886",
+        "city": "Tracyshire",
+        "state": "SC",
+        "zip": "12552"
+      },
+      "box_1_interest_income": 293.99,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0109"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Amanda Mcfarland",
+        "tin": "960-57-2737",
+        "address": "58328 Kristie Estate Suite 886",
+        "city": "Tracyshire",
+        "state": "SC",
+        "zip": "12552"
+      },
+      "box_1_interest_income": 3886.77,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0109"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Amanda Mcfarland",
+        "tin": "960-57-2737",
+        "address": "58328 Kristie Estate Suite 886",
+        "city": "Tracyshire",
+        "state": "SC",
+        "zip": "12552"
+      },
+      "box_1_interest_income": 2833.66,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 746.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0109"
+      }
+    }
+  ]
+}

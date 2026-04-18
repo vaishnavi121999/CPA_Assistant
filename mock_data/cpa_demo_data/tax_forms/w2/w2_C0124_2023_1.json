@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "381342-21",
+  "employer": {
+    "name": "Brightwood Academy Inc",
+    "ein": "99-6811015",
+    "address": "075 Vasquez Ports",
+    "city": "Lake Stephaniefort",
+    "state": "DE",
+    "zip": "36510"
+  },
+  "employee": {
+    "name": "Michael Maxwell",
+    "ssn": "957-53-3996",
+    "address": "075 Vasquez Ports",
+    "city": "Lake Stephaniefort",
+    "state": "DE",
+    "zip": "36510"
+  },
+  "box_1_wages_tips_other_comp": 878636,
+  "box_2_federal_income_tax_withheld": 137990.86,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 878636,
+  "box_6_medicare_tax_withheld": 12740.22,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18343
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "DE",
+  "box_15_state_employer_id": "25278272",
+  "box_16_state_wages": 878636,
+  "box_17_state_income_tax": 45207.27,
+  "_meta": {
+    "client_id": "C0124",
+    "source": "synthetic"
+  }
+}

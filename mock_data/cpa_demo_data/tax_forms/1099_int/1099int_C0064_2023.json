@@ -1,0 +1,35 @@
+{
+  "client_id": "C0064",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Angelica Montgomery",
+        "tin": "947-47-3744",
+        "address": "5110 Wallace Trace Suite 121",
+        "city": "Ericberg",
+        "state": "CO",
+        "zip": "25062"
+      },
+      "box_1_interest_income": 6382.64,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    }
+  ]
+}

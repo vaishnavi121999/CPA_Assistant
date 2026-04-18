@@ -1,0 +1,63 @@
+{
+  "client_id": "C0010",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "927-67-3608",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1_interest_income": 8066.61,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Andrew Graham",
+        "tin": "927-67-3608",
+        "address": "514 Estrada Islands Suite 482",
+        "city": "West Ryan",
+        "state": "TX",
+        "zip": "25645"
+      },
+      "box_1_interest_income": 7986.03,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 913.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 528.71,
+      "_meta": {
+        "client_id": "C0010"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0122",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Brandon Mitchell",
+        "tin": "954-11-5583",
+        "address": "376 Jose Lodge",
+        "city": "Sylviaview",
+        "state": "MI",
+        "zip": "66854"
+      },
+      "box_1_interest_income": 3820.3,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 653.31,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0122"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Brandon Mitchell",
+        "tin": "954-11-5583",
+        "address": "376 Jose Lodge",
+        "city": "Sylviaview",
+        "state": "MI",
+        "zip": "66854"
+      },
+      "box_1_interest_income": 5943.63,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0122"
+      }
+    }
+  ]
+}

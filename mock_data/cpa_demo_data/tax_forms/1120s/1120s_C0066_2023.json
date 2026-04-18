@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-06",
+  "corporation": {
+    "name": "Whitepeak Resort LLC",
+    "ein": "99-2948178",
+    "address": "5265 Navarro Roads",
+    "city": "West Malik",
+    "state": "PA",
+    "zip": "64858",
+    "date_incorporated": "2005-03-27",
+    "s_election_effective": "2016-07-27",
+    "business_activity_code": "238210",
+    "total_assets": 6852396,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 5910007,
+    "returns_and_allowances": 118200,
+    "cost_of_goods_sold": 3160014,
+    "gross_profit": 2749993
+  },
+  "deductions": {
+    "compensation_of_officers": 790003,
+    "salaries_and_wages": 1316672,
+    "repairs_and_maintenance": 158000,
+    "rents": 421335,
+    "taxes_and_licenses": 210667,
+    "interest": 105333,
+    "depreciation": 263334,
+    "advertising": 158000,
+    "other_deductions": 1843341
+  },
+  "ordinary_business_income": 643316,
+  "separately_stated_items": {
+    "interest_income": 4198,
+    "dividends": 2241,
+    "net_long_term_capital_gain": 646,
+    "section_179_deduction": 6419,
+    "charitable_contributions": 12358
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Whitepeak Resort LLC",
+        "ein": "99-2948178"
+      },
+      "shareholder": {
+        "name": "Lisa Villarreal",
+        "ssn": "956-52-5476",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "8427 David Overpass Suite 320, Lake Brianland, NM 89381"
+      },
+      "box_1_ordinary_business_income_loss": 643316.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4198.0,
+      "box_5a_ordinary_dividends": 2241.0,
+      "box_5b_qualified_dividends": 2016.9,
+      "box_8a_net_long_term_capital_gain": 646.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6419.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 12358.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 378071.11
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 643316.0,
+          "w2_wages": 1316672.75,
+          "uba_of_qualified_property": 2106676.4
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0066",
+    "source": "synthetic"
+  }
+}

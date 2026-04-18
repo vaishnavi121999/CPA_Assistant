@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-06-05",
+  "corporation": {
+    "name": "Providence Capital Group",
+    "ein": "99-2990334",
+    "address": "38633 Ashley Fall",
+    "city": "Christianborough",
+    "state": "CA",
+    "zip": "73694",
+    "date_incorporated": "2022-09-15",
+    "s_election_effective": "2020-04-19",
+    "business_activity_code": "541511",
+    "total_assets": 3412192,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 16776773,
+    "returns_and_allowances": 335535,
+    "cost_of_goods_sold": 7957575,
+    "gross_profit": 8819198
+  },
+  "deductions": {
+    "compensation_of_officers": 1989393,
+    "salaries_and_wages": 3315656,
+    "repairs_and_maintenance": 397878,
+    "rents": 1061010,
+    "taxes_and_licenses": 530505,
+    "interest": 265252,
+    "depreciation": 663131,
+    "advertising": 397878,
+    "other_deductions": 4641918
+  },
+  "ordinary_business_income": 3514148,
+  "separately_stated_items": {
+    "interest_income": 6026,
+    "dividends": 3637,
+    "net_long_term_capital_gain": 42260,
+    "section_179_deduction": 6925,
+    "charitable_contributions": 9396
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Providence Capital Group",
+        "ein": "99-2990334"
+      },
+      "shareholder": {
+        "name": "Joseph Williams",
+        "ssn": "923-94-2208",
+        "ownership_pct": 0.5925,
+        "shares_held": 592,
+        "address": "054 Martinez Throughway, South Kennethtown, NH 44931"
+      },
+      "box_1_ordinary_business_income_loss": 2082132.69,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3570.41,
+      "box_5a_ordinary_dividends": 2154.92,
+      "box_5b_qualified_dividends": 1939.43,
+      "box_8a_net_long_term_capital_gain": 25039.05,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 4103.06,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5567.13
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 139003.18
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2082132.69,
+          "w2_wages": 1964526.33,
+          "uba_of_qualified_property": 3143242.12
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Providence Capital Group",
+        "ein": "99-2990334"
+      },
+      "shareholder": {
+        "name": "Dr. Virginia Cunningham",
+        "ssn": "971-86-3591",
+        "ownership_pct": 0.3615,
+        "shares_held": 362,
+        "address": "4492 Stone Gateway, West Zacharyborough, GU 47853"
+      },
+      "box_1_ordinary_business_income_loss": 1270364.5,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2178.4,
+      "box_5a_ordinary_dividends": 1314.78,
+      "box_5b_qualified_dividends": 1183.3,
+      "box_8a_net_long_term_capital_gain": 15276.99,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2503.39,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3396.65
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 45733.73
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1270364.5,
+          "w2_wages": 1198609.73,
+          "uba_of_qualified_property": 1917775.57
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Providence Capital Group",
+        "ein": "99-2990334"
+      },
+      "shareholder": {
+        "name": "Charles Simmons",
+        "ssn": "913-28-6984",
+        "ownership_pct": 0.046,
+        "shares_held": 46,
+        "address": "10627 Sean Land Suite 988, Wigginsshire, NM 83923"
+      },
+      "box_1_ordinary_business_income_loss": 161650.81,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 277.2,
+      "box_5a_ordinary_dividends": 167.3,
+      "box_5b_qualified_dividends": 150.57,
+      "box_8a_net_long_term_capital_gain": 1943.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 318.55,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 432.22
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 62311.95
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 161650.81,
+          "w2_wages": 152520.19,
+          "uba_of_qualified_property": 244032.3
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0136",
+    "source": "synthetic"
+  }
+}

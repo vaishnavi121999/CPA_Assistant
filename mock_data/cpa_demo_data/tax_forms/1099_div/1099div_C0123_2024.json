@@ -1,0 +1,67 @@
+{
+  "client_id": "C0123",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Patrick Kramer",
+        "tin": "983-10-8424",
+        "address": "804 Justin Locks Suite 182",
+        "city": "Port Leslie",
+        "state": "IN",
+        "zip": "62964"
+      },
+      "box_1a_total_ordinary_dividends": 5052.14,
+      "box_1b_qualified_dividends": 3850.06,
+      "box_2a_total_capital_gain_distribution": 2468.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 252.61,
+      "box_7_foreign_tax_paid": 213.49,
+      "_meta": {
+        "client_id": "C0123"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Patrick Kramer",
+        "tin": "983-10-8424",
+        "address": "804 Justin Locks Suite 182",
+        "city": "Port Leslie",
+        "state": "IN",
+        "zip": "62964"
+      },
+      "box_1a_total_ordinary_dividends": 1412.82,
+      "box_1b_qualified_dividends": 745.95,
+      "box_2a_total_capital_gain_distribution": 2665.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 70.64,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0123"
+      }
+    }
+  ]
+}

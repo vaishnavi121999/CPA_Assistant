@@ -1,0 +1,157 @@
+{
+  "client_id": "C0107",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "919-22-1962",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1a_total_ordinary_dividends": 10701.58,
+      "box_1b_qualified_dividends": 9250.81,
+      "box_2a_total_capital_gain_distribution": 16.08,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 535.08,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-7031903",
+        "address": "321 Wilson Ranch Suite 581",
+        "city": "Thompsonfurt",
+        "state": "CA",
+        "zip": "78916"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "919-22-1962",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1a_total_ordinary_dividends": 10134.68,
+      "box_1b_qualified_dividends": 5670.43,
+      "box_2a_total_capital_gain_distribution": 2676.68,
+      "box_3_nondividend_distributions": 89.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 506.73,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "919-22-1962",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1a_total_ordinary_dividends": 13968.84,
+      "box_1b_qualified_dividends": 12502.86,
+      "box_2a_total_capital_gain_distribution": 395.76,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 698.44,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "919-22-1962",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1a_total_ordinary_dividends": 4054.01,
+      "box_1b_qualified_dividends": 2598.5,
+      "box_2a_total_capital_gain_distribution": 2935.55,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 202.7,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Allison Thomas",
+        "tin": "919-22-1962",
+        "address": "43805 Garcia Ways",
+        "city": "West Frances",
+        "state": "WV",
+        "zip": "89043"
+      },
+      "box_1a_total_ordinary_dividends": 11267.79,
+      "box_1b_qualified_dividends": 10330.39,
+      "box_2a_total_capital_gain_distribution": 848.78,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 563.39,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-04-25",
+  "partnership": {
+    "name": "Trellis Farms Organic Co-op",
+    "ein": "99-6207974",
+    "address": "317 Banks Crescent Apt. 004",
+    "city": "South Angel",
+    "state": "CT",
+    "zip": "65070",
+    "date_business_started": "2010-12-15",
+    "business_activity_code": "531110",
+    "total_assets": 6289579,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 15800736,
+    "returns_and_allowances": 237011,
+    "cost_of_goods_sold": 6737082,
+    "gross_profit": 9063654
+  },
+  "deductions": {
+    "salaries_and_wages": 2694833,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 367477,
+    "rent": 1102431,
+    "taxes_and_licenses": 489969,
+    "interest": 306231,
+    "depreciation": 612462,
+    "other_deductions": 4899696
+  },
+  "ordinary_business_income": 3551495,
+  "separately_stated_items": {
+    "interest_income": 5962,
+    "dividends": 2885,
+    "net_long_term_capital_gain": 35551,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 176069,
+    "charitable_contributions": 1857
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Trellis Farms Organic Co-op",
+        "ein": "99-6207974"
+      },
+      "partner": {
+        "name": "Lynn Bentley",
+        "tin": "943-76-1060",
+        "partner_type": "individual",
+        "address": "0479 Adrian View Suite 149, Jacksonborough, TN 97338",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1775,
+        "loss_sharing_pct": 0.1775,
+        "capital_ownership_pct": 0.1775
+      },
+      "box_1_ordinary_business_income_loss": 630390.36,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1058.25,
+      "box_6a_ordinary_dividends": 512.09,
+      "box_6b_qualified_dividends": 460.88,
+      "box_9a_net_long_term_capital_gain_loss": 6310.3,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 31252.25,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 329.62
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 630390.36
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 244873
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 630390.36,
+          "w2_wages": 478332.86
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 250555,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 630390.36,
+        "withdrawals_and_distributions": -244873,
+        "ending_capital": 636072
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Trellis Farms Organic Co-op",
+        "ein": "99-6207974"
+      },
+      "partner": {
+        "name": "Chambers, Morrison and Thompson",
+        "tin": "926-91-8361",
+        "partner_type": "individual",
+        "address": "124 Nicole Stream, Jamestown, UT 89333",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.4444,
+        "loss_sharing_pct": 0.4444,
+        "capital_ownership_pct": 0.4444
+      },
+      "box_1_ordinary_business_income_loss": 1578284.38,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2649.51,
+      "box_6a_ordinary_dividends": 1282.09,
+      "box_6b_qualified_dividends": 1153.88,
+      "box_9a_net_long_term_capital_gain_loss": 15798.86,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 78245.06,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 825.25
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1578284.38
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 774593
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1578284.38,
+          "w2_wages": 1197583.79
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 321894,
+        "capital_contributed": 28565,
+        "current_year_net_income_loss": 1578284.38,
+        "withdrawals_and_distributions": -774593,
+        "ending_capital": 1154150
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Trellis Farms Organic Co-op",
+        "ein": "99-6207974"
+      },
+      "partner": {
+        "name": "Mendez, Becker and Ware",
+        "tin": "922-14-4581",
+        "partner_type": "individual",
+        "address": "0566 Martinez Path, Simpsonhaven, WV 06198",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3781,
+        "loss_sharing_pct": 0.3781,
+        "capital_ownership_pct": 0.3781
+      },
+      "box_1_ordinary_business_income_loss": 1342820.26,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2254.23,
+      "box_6a_ordinary_dividends": 1090.82,
+      "box_6b_qualified_dividends": 981.74,
+      "box_9a_net_long_term_capital_gain_loss": 13441.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 66571.69,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 702.13
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1342820.26
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 859594
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1342820.26,
+          "w2_wages": 1018916.36
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 453071,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1342820.26,
+        "withdrawals_and_distributions": -859594,
+        "ending_capital": 936297
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0027",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "client_id": "C0125",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "991-64-8210",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 7011.21,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 152.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "991-64-8210",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 8229.87,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "991-64-8210",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 3898.4,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 188.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Joyce Martinez",
+        "tin": "991-64-8210",
+        "address": "5942 Young Mountains",
+        "city": "Lake Jasonshire",
+        "state": "AL",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 5133.52,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1143.53,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    }
+  ]
+}

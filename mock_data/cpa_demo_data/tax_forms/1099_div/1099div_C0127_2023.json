@@ -1,0 +1,157 @@
+{
+  "client_id": "C0127",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 1452.79,
+      "box_1b_qualified_dividends": 1075.2,
+      "box_2a_total_capital_gain_distribution": 961.29,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 72.64,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 5231.36,
+      "box_1b_qualified_dividends": 3040.62,
+      "box_2a_total_capital_gain_distribution": 72.17,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 261.57,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 1896.74,
+      "box_1b_qualified_dividends": 1033.15,
+      "box_2a_total_capital_gain_distribution": 504.47,
+      "box_3_nondividend_distributions": 127.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 94.84,
+      "box_7_foreign_tax_paid": 92.04,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 10243.41,
+      "box_1b_qualified_dividends": 5393.27,
+      "box_2a_total_capital_gain_distribution": 2883.37,
+      "box_3_nondividend_distributions": 356.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 512.17,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-7324856",
+        "address": "078 James Orchard Suite 521",
+        "city": "East Jenny",
+        "state": "NH",
+        "zip": "51302"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "979-83-1866",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 4936.61,
+      "box_1b_qualified_dividends": 3385.38,
+      "box_2a_total_capital_gain_distribution": 972.65,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 246.83,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    }
+  ]
+}

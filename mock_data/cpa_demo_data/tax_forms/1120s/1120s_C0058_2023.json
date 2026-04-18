@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-07-09",
+  "corporation": {
+    "name": "Sapphire Hotels Group",
+    "ein": "99-5821419",
+    "address": "270 Faulkner Point Apt. 634",
+    "city": "Allenbury",
+    "state": "ND",
+    "zip": "27152",
+    "date_incorporated": "2003-03-02",
+    "s_election_effective": "2008-09-24",
+    "business_activity_code": "722511",
+    "total_assets": 6905244,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 20856947,
+    "returns_and_allowances": 417138,
+    "cost_of_goods_sold": 9748465,
+    "gross_profit": 11108482
+  },
+  "deductions": {
+    "compensation_of_officers": 2437116,
+    "salaries_and_wages": 4061860,
+    "repairs_and_maintenance": 487423,
+    "rents": 1299795,
+    "taxes_and_licenses": 649897,
+    "interest": 324948,
+    "depreciation": 812372,
+    "advertising": 487423,
+    "other_deductions": 5686605
+  },
+  "ordinary_business_income": 4609504,
+  "separately_stated_items": {
+    "interest_income": 2605,
+    "dividends": 5972,
+    "net_long_term_capital_gain": 40783,
+    "section_179_deduction": 221257,
+    "charitable_contributions": 2436
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Sapphire Hotels Group",
+        "ein": "99-5821419"
+      },
+      "shareholder": {
+        "name": "Kevin White",
+        "ssn": "927-87-4539",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "86463 Patricia Unions Suite 520, Powersfurt, NV 69007"
+      },
+      "box_1_ordinary_business_income_loss": 4609504.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2605.0,
+      "box_5a_ordinary_dividends": 5972.0,
+      "box_5b_qualified_dividends": 5374.8,
+      "box_8a_net_long_term_capital_gain": 40783.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 221257.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2436.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1520717.62
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 4609504.0,
+          "w2_wages": 4061860.75,
+          "uba_of_qualified_property": 6498977.2
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0058",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-04-25",
+  "corporation": {
+    "name": "Coastal Breeze Renewables Inc",
+    "ein": "99-5923149",
+    "address": "926 William River Apt. 411",
+    "city": "Robertville",
+    "state": "AL",
+    "zip": "65740",
+    "date_incorporated": "2009-03-24",
+    "s_election_effective": "2013-08-09",
+    "business_activity_code": "541511",
+    "total_assets": 3078194,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 24644467,
+    "returns_and_allowances": 492889,
+    "cost_of_goods_sold": 11800795,
+    "gross_profit": 12843672
+  },
+  "deductions": {
+    "compensation_of_officers": 2950198,
+    "salaries_and_wages": 4916998,
+    "repairs_and_maintenance": 590039,
+    "rents": 1573439,
+    "taxes_and_licenses": 786719,
+    "interest": 393359,
+    "depreciation": 983399,
+    "advertising": 590039,
+    "other_deductions": 6883797
+  },
+  "ordinary_business_income": 4976474,
+  "separately_stated_items": {
+    "interest_income": 2116,
+    "dividends": 613,
+    "net_long_term_capital_gain": 35820,
+    "section_179_deduction": 324539,
+    "charitable_contributions": 11236
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Coastal Breeze Renewables Inc",
+        "ein": "99-5923149"
+      },
+      "shareholder": {
+        "name": "Jamie Jennings",
+        "ssn": "985-77-7088",
+        "ownership_pct": 0.1001,
+        "shares_held": 100,
+        "address": "3973 Aguilar Rue Suite 107, Port Marcus, UT 52609"
+      },
+      "box_1_ordinary_business_income_loss": 498145.05,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 211.81,
+      "box_5a_ordinary_dividends": 61.36,
+      "box_5b_qualified_dividends": 55.23,
+      "box_8a_net_long_term_capital_gain": 3585.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32486.35,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1124.72
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 90107.39
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 498145.05,
+          "w2_wages": 492191.52,
+          "uba_of_qualified_property": 787506.44
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Coastal Breeze Renewables Inc",
+        "ein": "99-5923149"
+      },
+      "shareholder": {
+        "name": "Michelle Erickson",
+        "ssn": "940-93-5521",
+        "ownership_pct": 0.2772,
+        "shares_held": 277,
+        "address": "18005 Thomas Knoll Apt. 048, Turnerfurt, TN 49115"
+      },
+      "box_1_ordinary_business_income_loss": 1379478.59,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 586.56,
+      "box_5a_ordinary_dividends": 169.92,
+      "box_5b_qualified_dividends": 152.93,
+      "box_8a_net_long_term_capital_gain": 9929.3,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 89962.21,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3114.62
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 392488.02
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1379478.59,
+          "w2_wages": 1362991.91,
+          "uba_of_qualified_property": 2180787.06
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Coastal Breeze Renewables Inc",
+        "ein": "99-5923149"
+      },
+      "shareholder": {
+        "name": "Steven Williams",
+        "ssn": "936-84-7292",
+        "ownership_pct": 0.6227,
+        "shares_held": 623,
+        "address": "2875 Anderson Island, Thomasville, MD 06289"
+      },
+      "box_1_ordinary_business_income_loss": 3098850.36,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1317.63,
+      "box_5a_ordinary_dividends": 381.72,
+      "box_5b_qualified_dividends": 343.54,
+      "box_8a_net_long_term_capital_gain": 22305.11,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 202090.44,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 6996.66
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1414912.79
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 3098850.36,
+          "w2_wages": 3061814.81,
+          "uba_of_qualified_property": 4898903.7
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0100",
+    "source": "synthetic"
+  }
+}

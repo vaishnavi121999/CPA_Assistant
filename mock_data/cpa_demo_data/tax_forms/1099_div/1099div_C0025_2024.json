@@ -1,0 +1,97 @@
+{
+  "client_id": "C0025",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 493.56,
+      "box_1b_qualified_dividends": 273.71,
+      "box_2a_total_capital_gain_distribution": 2602.11,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 24.68,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 9818.01,
+      "box_1b_qualified_dividends": 7287.88,
+      "box_2a_total_capital_gain_distribution": 2938.12,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 490.9,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Victoria Evans",
+        "tin": "950-72-5915",
+        "address": "36959 Haney Hill Apt. 640",
+        "city": "Jamesfurt",
+        "state": "NH",
+        "zip": "74678"
+      },
+      "box_1a_total_ordinary_dividends": 7414.91,
+      "box_1b_qualified_dividends": 6165.03,
+      "box_2a_total_capital_gain_distribution": 2668.9,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 370.75,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0025"
+      }
+    }
+  ]
+}

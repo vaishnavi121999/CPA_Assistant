@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "870786-75",
+  "employer": {
+    "name": "Redstone Industries Inc",
+    "ein": "99-9040224",
+    "address": "542 Andrews Extension Apt. 495",
+    "city": "Williamstown",
+    "state": "NJ",
+    "zip": "89039"
+  },
+  "employee": {
+    "name": "Robert Mclaughlin",
+    "ssn": "925-58-1665",
+    "address": "34414 Hunter Islands",
+    "city": "Williamsstad",
+    "state": "MT",
+    "zip": "01304"
+  },
+  "box_1_wages_tips_other_comp": 249233,
+  "box_2_federal_income_tax_withheld": 46078.57,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 249233,
+  "box_6_medicare_tax_withheld": 3613.88,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 6440
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1711
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MT",
+  "box_15_state_employer_id": "67513345",
+  "box_16_state_wages": 249233,
+  "box_17_state_income_tax": 22183.53,
+  "_meta": {
+    "client_id": "C0150",
+    "source": "synthetic"
+  }
+}

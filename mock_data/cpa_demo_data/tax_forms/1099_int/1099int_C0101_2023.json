@@ -1,0 +1,91 @@
+{
+  "client_id": "C0101",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "959-11-7438",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 812.62,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 420.77,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "959-11-7438",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 7789.28,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-2425760",
+        "address": "965 Newman Circle",
+        "city": "East Lisashire",
+        "state": "MH",
+        "zip": "99458"
+      },
+      "recipient": {
+        "name": "Brandon Rodriguez",
+        "tin": "959-11-7438",
+        "address": "4470 Lisa Well",
+        "city": "Lake Jenniferview",
+        "state": "CO",
+        "zip": "05671"
+      },
+      "box_1_interest_income": 6719.73,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 96.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0101"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0090",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Cathy Mcclure",
+        "tin": "986-21-3353",
+        "address": "021 Elizabeth Valley Suite 938",
+        "city": "Marshallbury",
+        "state": "KS",
+        "zip": "08494"
+      },
+      "box_1_interest_income": 4060.48,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0090"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Cathy Mcclure",
+        "tin": "986-21-3353",
+        "address": "021 Elizabeth Valley Suite 938",
+        "city": "Marshallbury",
+        "state": "KS",
+        "zip": "08494"
+      },
+      "box_1_interest_income": 7935.14,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0090"
+      }
+    }
+  ]
+}

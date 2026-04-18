@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-07-31",
+  "corporation": {
+    "name": "Keystone Risk Partners LLC",
+    "ein": "99-3679603",
+    "address": "14427 Jesse Drive",
+    "city": "Andrewton",
+    "state": "ID",
+    "zip": "02431",
+    "date_incorporated": "2001-06-09",
+    "s_election_effective": "2020-06-26",
+    "business_activity_code": "238210",
+    "total_assets": 5873004,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 17752076,
+    "returns_and_allowances": 355041,
+    "cost_of_goods_sold": 9006490,
+    "gross_profit": 8745586
+  },
+  "deductions": {
+    "compensation_of_officers": 2251622,
+    "salaries_and_wages": 3752704,
+    "repairs_and_maintenance": 450324,
+    "rents": 1200865,
+    "taxes_and_licenses": 600432,
+    "interest": 300216,
+    "depreciation": 750540,
+    "advertising": 450324,
+    "other_deductions": 5253785
+  },
+  "ordinary_business_income": 2741259,
+  "separately_stated_items": {
+    "interest_income": 4848,
+    "dividends": 6641,
+    "net_long_term_capital_gain": 46616,
+    "section_179_deduction": 40039,
+    "charitable_contributions": 71
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Keystone Risk Partners LLC",
+        "ein": "99-3679603"
+      },
+      "shareholder": {
+        "name": "Joseph Dean",
+        "ssn": "920-15-3475",
+        "ownership_pct": 0.8388,
+        "shares_held": 839,
+        "address": "89107 Estes Throughway Apt. 199, Port Annahaven, CT 22396"
+      },
+      "box_1_ordinary_business_income_loss": 2299368.05,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4066.5,
+      "box_5a_ordinary_dividends": 5570.47,
+      "box_5b_qualified_dividends": 5013.42,
+      "box_8a_net_long_term_capital_gain": 39101.5,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 33584.71,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 59.55
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1188838.55
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2299368.05,
+          "w2_wages": 3147768.32,
+          "uba_of_qualified_property": 5036429.32
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Keystone Risk Partners LLC",
+        "ein": "99-3679603"
+      },
+      "shareholder": {
+        "name": "Shelby Bartlett",
+        "ssn": "932-64-9691",
+        "ownership_pct": 0.1612,
+        "shares_held": 161,
+        "address": "478 Oconnor Courts, Lake Michael, GU 18559"
+      },
+      "box_1_ordinary_business_income_loss": 441890.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 781.5,
+      "box_5a_ordinary_dividends": 1070.53,
+      "box_5b_qualified_dividends": 963.48,
+      "box_8a_net_long_term_capital_gain": 7514.5,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6454.29,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 11.45
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 259314.71
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 441890.95,
+          "w2_wages": 604935.93,
+          "uba_of_qualified_property": 967897.48
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0131",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,21 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - heading "CPA Assistant" [level=1] [ref=e3]
+    - paragraph [ref=e4]: Sign in to your account
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: Email
+        - textbox "Email" [ref=e8]:
+          - /placeholder: partner@johnsonsmithcpas.com
+      - generic [ref=e9]:
+        - generic [ref=e10]: Password
+        - textbox "Password" [ref=e11]:
+          - /placeholder: Partner123!
+      - button "Sign in" [ref=e12] [cursor=pointer]
+    - generic [ref=e13]:
+      - paragraph [ref=e14]: "Sample credentials:"
+      - list [ref=e15]:
+        - listitem [ref=e16]: partner@johnsonsmithcpas.com / Partner123!
+        - listitem [ref=e17]: senior@johnsonsmithcpas.com / Senior123!
+        - listitem [ref=e18]: staff@johnsonsmithcpas.com / Staff123!
+  - alert [ref=e19]

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0127",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 6219.84,
+      "box_1b_qualified_dividends": 3344.77,
+      "box_2a_total_capital_gain_distribution": 1907.4,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 310.99,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-1616817",
+        "address": "382 Reyes Junctions",
+        "city": "Port Heather",
+        "state": "NE",
+        "zip": "57563"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 8198.51,
+      "box_1b_qualified_dividends": 4719.76,
+      "box_2a_total_capital_gain_distribution": 735.48,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 409.93,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Jill Preston",
+        "tin": "974-59-2885",
+        "address": "569 Sweeney Cliffs",
+        "city": "Stevenberg",
+        "state": "MS",
+        "zip": "10870"
+      },
+      "box_1a_total_ordinary_dividends": 6885.78,
+      "box_1b_qualified_dividends": 3445.99,
+      "box_2a_total_capital_gain_distribution": 1393.96,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 344.29,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0127"
+      }
+    }
+  ]
+}

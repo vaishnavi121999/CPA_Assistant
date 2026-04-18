@@ -1,0 +1,35 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-8534089",
+        "address": "34485 Lambert Groves Apt. 241",
+        "city": "New Anitaville",
+        "state": "IL",
+        "zip": "71611"
+      },
+      "recipient": {
+        "name": "Monica Gallagher",
+        "tin": "967-21-9202",
+        "address": "8784 David Court",
+        "city": "West Angela",
+        "state": "OK",
+        "zip": "52130"
+      },
+      "box_1_interest_income": 6630.28,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ]
+}

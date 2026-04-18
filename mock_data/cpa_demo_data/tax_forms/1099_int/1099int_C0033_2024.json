@@ -1,0 +1,63 @@
+{
+  "client_id": "C0033",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5164624",
+        "address": "90986 Melissa Circle Suite 800",
+        "city": "Danielport",
+        "state": "VI",
+        "zip": "04588"
+      },
+      "recipient": {
+        "name": "Julie Thompson",
+        "tin": "957-21-5075",
+        "address": "60607 Michelle Ports Suite 966",
+        "city": "New Angelica",
+        "state": "MS",
+        "zip": "38448"
+      },
+      "box_1_interest_income": 822.34,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Julie Thompson",
+        "tin": "957-21-5075",
+        "address": "60607 Michelle Ports Suite 966",
+        "city": "New Angelica",
+        "state": "MS",
+        "zip": "38448"
+      },
+      "box_1_interest_income": 555.1,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    }
+  ]
+}

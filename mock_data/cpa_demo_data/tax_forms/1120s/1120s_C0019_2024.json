@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-06-09",
+  "corporation": {
+    "name": "Shieldwall Security LLC",
+    "ein": "99-2936571",
+    "address": "34123 Andrea Estate",
+    "city": "Ashleyton",
+    "state": "NE",
+    "zip": "00851",
+    "date_incorporated": "2011-07-04",
+    "s_election_effective": "2016-12-10",
+    "business_activity_code": "541990",
+    "total_assets": 659493,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 10286598,
+    "returns_and_allowances": 205731,
+    "cost_of_goods_sold": 4407628,
+    "gross_profit": 5878970
+  },
+  "deductions": {
+    "compensation_of_officers": 1101907,
+    "salaries_and_wages": 1836511,
+    "repairs_and_maintenance": 220381,
+    "rents": 587683,
+    "taxes_and_licenses": 293841,
+    "interest": 146920,
+    "depreciation": 367302,
+    "advertising": 220381,
+    "other_deductions": 2571116
+  },
+  "ordinary_business_income": 2940551,
+  "separately_stated_items": {
+    "interest_income": 986,
+    "dividends": 4797,
+    "net_long_term_capital_gain": 15386,
+    "section_179_deduction": 250555,
+    "charitable_contributions": 15898
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Shieldwall Security LLC",
+        "ein": "99-2936571"
+      },
+      "shareholder": {
+        "name": "Kenneth Chapman",
+        "ssn": "934-43-7697",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "3290 Jennifer Ridge Apt. 456, New Joeville, NC 13042"
+      },
+      "box_1_ordinary_business_income_loss": 2940551.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 986.0,
+      "box_5a_ordinary_dividends": 4797.0,
+      "box_5b_qualified_dividends": 4317.3,
+      "box_8a_net_long_term_capital_gain": 15386.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 250555.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 15898.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1187049.73
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2940551.0,
+          "w2_wages": 1836511.75,
+          "uba_of_qualified_property": 2938418.8
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0019",
+    "source": "synthetic"
+  }
+}

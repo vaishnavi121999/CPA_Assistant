@@ -1,0 +1,211 @@
+{
+  "client_id": "C0053",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-8017921",
+        "address": "161 Hawkins Cliffs",
+        "city": "Amandafurt",
+        "state": "OR",
+        "zip": "54691"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "64257",
+      "box_1_nonemployee_compensation": 37803.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 37803.9,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-3586094",
+        "address": "962 Michelle Terrace",
+        "city": "Janetmouth",
+        "state": "VT",
+        "zip": "04646"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "49235",
+      "box_1_nonemployee_compensation": 67055.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "VT",
+      "box_7_state_income": 67055.8,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "51353",
+      "box_1_nonemployee_compensation": 58409.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 58409.69,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-3790696",
+        "address": "6242 Alexander Rue Apt. 276",
+        "city": "North Derrick",
+        "state": "AS",
+        "zip": "55008"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "37297",
+      "box_1_nonemployee_compensation": 43567.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AS",
+      "box_7_state_income": 43567.01,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "56346",
+      "box_1_nonemployee_compensation": 55311.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 55311.22,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "46760",
+      "box_1_nonemployee_compensation": 77614.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "PW",
+      "box_7_state_income": 77614.64,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-5239295",
+        "address": "6084 Peters Brook Apt. 955",
+        "city": "East Juantown",
+        "state": "MA",
+        "zip": "49684"
+      },
+      "recipient": {
+        "name": "Taylor Lee",
+        "tin": "99-8727886",
+        "address": "205 Bradley Throughway Apt. 296",
+        "city": "Franciscomouth",
+        "state": "DE",
+        "zip": "56560"
+      },
+      "account_number": "59183",
+      "box_1_nonemployee_compensation": 28123.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MA",
+      "box_7_state_income": 28123.46,
+      "_meta": {
+        "client_id": "C0053"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 367885.72
+}

@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "494763-54",
+  "employer": {
+    "name": "Summit Research Laboratories",
+    "ein": "99-9965197",
+    "address": "9217 Stanley Spur",
+    "city": "Ruizbury",
+    "state": "FL",
+    "zip": "81364"
+  },
+  "employee": {
+    "name": "Brandon Rodriguez",
+    "ssn": "968-42-4575",
+    "address": "4470 Lisa Well",
+    "city": "Lake Jenniferview",
+    "state": "CO",
+    "zip": "05671"
+  },
+  "box_1_wages_tips_other_comp": 279473,
+  "box_2_federal_income_tax_withheld": 61626.19,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 279473,
+  "box_6_medicare_tax_withheld": 4052.36,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 13023
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 41920.95
+    }
+  ],
+  "box_15_state": "CO",
+  "box_15_state_employer_id": "72639147",
+  "box_16_state_wages": 279473,
+  "box_17_state_income_tax": 13506.25,
+  "_meta": {
+    "client_id": "C0101",
+    "source": "synthetic"
+  }
+}

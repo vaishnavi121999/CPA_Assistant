@@ -1,0 +1,812 @@
+[
+  {
+    "meeting_id": "MC0071-2025-09-18",
+    "client_id": "C0071",
+    "client_name": "Bayview Yacht Club LLC",
+    "meeting_date": "2025-09-18",
+    "meeting_title": "Audit Kickoff",
+    "duration_minutes": 31,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Lindsey Roman",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "James Cruz",
+        "role": "Managing Partner",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:29] Cristian Santos: Welcome. We'll walk through timeline, PBC list, and changes since last year.\n\n[07:20] James Cruz (Managing Partner): Major change: new revenue recognition policy as of Jan 1. Moved to over-time for 40% of contracts.\n\n[10:24] Lindsey Roman: That's a 606 consideration. Did you restate comparatives?\n\n[13:16] James Cruz (Managing Partner): Yes, Q1 catch-up entry.\n\n[17:21] Cristian Santos: We'll test the transition adjustments. Any new debt covenants?\n\n[19:55] James Cruz (Managing Partner): New $5M line of credit in June \u2014 2.0x DSCR, 3.5x leverage.\n\n[21:15] Lindsey Roman: I'll add covenant testing. Estimated wrap date?\n\n[23:23] James Cruz (Managing Partner): Audited financials by April 15 for our lender.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0029-2025-12-07",
+    "client_id": "C0029",
+    "client_name": "Maple & Main Coffee Roasters",
+    "meeting_date": "2025-12-07",
+    "meeting_title": "Audit Kickoff",
+    "duration_minutes": 21,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Arthur James",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Tracey Huerta",
+        "role": "Controller",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:10] Cristian Santos: Welcome. We'll walk through timeline, PBC list, and changes since last year.\n\n[02:23] Tracey Huerta (Controller): Major change: new revenue recognition policy as of Jan 1. Moved to over-time for 40% of contracts.\n\n[03:28] Arthur James: That's a 606 consideration. Did you restate comparatives?\n\n[06:59] Tracey Huerta (Controller): Yes, Q1 catch-up entry.\n\n[10:39] Cristian Santos: We'll test the transition adjustments. Any new debt covenants?\n\n[11:33] Tracey Huerta (Controller): New $5M line of credit in June \u2014 2.0x DSCR, 3.5x leverage.\n\n[12:56] Arthur James: I'll add covenant testing. Estimated wrap date?\n\n[16:34] Tracey Huerta (Controller): Audited financials by April 15 for our lender.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0093-2025-09-22",
+    "client_id": "C0093",
+    "client_name": "Eric Hunter",
+    "meeting_date": "2025-09-22",
+    "meeting_title": "Annual Tax Strategy Meeting",
+    "duration_minutes": 37,
+    "attendees": [
+      {
+        "name": "Allen Robinson",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Holly Wood",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Derek York",
+        "role": "CFO",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:46] Allen Robinson: Big picture \u2014 any major life changes this year?\n\n[03:35] Derek York (CFO): Sold the rental property in Q2. Net gain around $380K.\n\n[06:38] Holly Wood: We'll need the closing statement, original purchase docs, and any improvements you capitalized.\n\n[10:52] Derek York (CFO): Also did a backdoor Roth conversion in November.\n\n[14:33] Allen Robinson: Pro-rata rule applies \u2014 do you have any other pre-tax IRA balances?\n\n[18:34] Derek York (CFO): Traditional IRA from an old 401(k) rollover.\n\n[21:40] Holly Wood: That complicates the conversion. We'll need year-end balances to calculate the taxable portion.\n\n[22:45] Allen Robinson: Charitable giving for the year?\n\n[24:10] Derek York (CFO): Around $25K to the usual places. Donor-advised fund contributions.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0132-2025-09-21",
+    "client_id": "C0132",
+    "client_name": "Cornerstone Insurance Brokers",
+    "meeting_date": "2025-09-21",
+    "meeting_title": "Partnership Dissolution Planning",
+    "duration_minutes": 34,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Lisa Hensley",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "John James",
+        "role": "Owner",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:29] Megan Mcclain: Understand you're thinking about restructuring the partnership.\n\n[07:21] John James (Owner): Two partners want out. Rest of us want to continue.\n\n[11:33] Lisa Hensley: Technical termination rules \u2014 if more than 50% of interests change hands, it triggers a new tax year.\n\n[14:46] Megan Mcclain: We should walk through Section 708 carefully. Timing matters.\n\n[18:43] John James (Owner): They want to be bought out by year-end.\n\n[22:19] Lisa Hensley: That could force a short-period return. Let's model both scenarios.\n\n[25:29] Megan Mcclain: Also \u2014 capital account implications for remaining partners. We'll need the updated operating agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0038-2026-02-15",
+    "client_id": "C0038",
+    "client_name": "Harbor Point Realty LLC",
+    "meeting_date": "2026-02-15",
+    "meeting_title": "Audit Kickoff",
+    "duration_minutes": 36,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Arthur James",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Juan Reyes",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:14] Megan Mcclain: Welcome. We'll walk through timeline, PBC list, and changes since last year.\n\n[07:54] Juan Reyes (Bookkeeper): Major change: new revenue recognition policy as of Jan 1. Moved to over-time for 40% of contracts.\n\n[11:48] Arthur James: That's a 606 consideration. Did you restate comparatives?\n\n[15:53] Juan Reyes (Bookkeeper): Yes, Q1 catch-up entry.\n\n[19:53] Megan Mcclain: We'll test the transition adjustments. Any new debt covenants?\n\n[20:13] Juan Reyes (Bookkeeper): New $5M line of credit in June \u2014 2.0x DSCR, 3.5x leverage.\n\n[24:18] Arthur James: I'll add covenant testing. Estimated wrap date?\n\n[28:37] Juan Reyes (Bookkeeper): Audited financials by April 15 for our lender.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0056-2026-01-04",
+    "client_id": "C0056",
+    "client_name": "Emerald Coast Hospitality LLC",
+    "meeting_date": "2026-01-04",
+    "meeting_title": "Q4 Tax Planning",
+    "duration_minutes": 30,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Daniel Hahn",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Victoria Long",
+        "role": "CEO",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:26] Megan Mcclain: Thanks for making time. Let's walk through Q4 and anything unusual this year.\n\n[02:22] Victoria Long (CEO): Main thing is we restructured ownership in July. Kim bought out Amy's 30% \u2014 agreement was amended in August.\n\n[04:46] Daniel Hahn: That affects capital account reconciliation. We'll need the purchase agreement and all amendments.\n\n[06:11] Victoria Long (CEO): Also opened a second location in Lake Calvin. State nexus there starting September.\n\n[07:17] Megan Mcclain: Good catch \u2014 we'll need state registrations and apportionment workpapers. Payroll in the new state?\n\n[10:52] Victoria Long (CEO): Two employees hired in October.\n\n[14:32] Daniel Hahn: I'll set up multi-state payroll. Any fixed asset additions over $2,500?\n\n[17:31] Victoria Long (CEO): Equipment in November, about $150K. I'll send the invoices and financing agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0122-2025-10-17",
+    "client_id": "C0122",
+    "client_name": "Brandon Mitchell",
+    "meeting_date": "2025-10-17",
+    "meeting_title": "Schedule C Expat Return Prep",
+    "duration_minutes": 36,
+    "attendees": [
+      {
+        "name": "Allen Robinson",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Margaret Hawkins DDS",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Maria Herman",
+        "role": "Finance Director",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:54] Margaret Hawkins DDS: Let's go through your 2024 days in country.\n\n[05:19] Maria Herman (Finance Director): 183 days in Singapore, 42 in the US, rest traveling.\n\n[09:16] Allen Robinson: Good \u2014 you'll qualify for the Foreign Earned Income Exclusion under physical presence.\n\n[10:27] Margaret Hawkins DDS: FBAR filing \u2014 total foreign account balances over $10K at any point?\n\n[14:48] Maria Herman (Finance Director): Yes. Probably around $280K peak across all accounts.\n\n[17:32] Allen Robinson: We'll need the full account list with institution names and highest balance.\n\n[19:30] Margaret Hawkins DDS: Any foreign pension contributions this year?\n\n[23:46] Maria Herman (Finance Director): Employer is contributing to a Singapore CPF. Around SGD 36K.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0140-2026-02-16",
+    "client_id": "C0140",
+    "client_name": "Quarry Hill Aggregates Co",
+    "meeting_date": "2026-02-16",
+    "meeting_title": "IRS CP2000 Notice Review",
+    "duration_minutes": 26,
+    "attendees": [
+      {
+        "name": "Allen Robinson",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Derek Wright",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Brandon Ross",
+        "role": "CEO",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:52] Brandon Ross (CEO): Got a CP2000 this morning \u2014 $47K in additional tax from a missing 1099-B.\n\n[04:32] Derek Wright: Let me look... wash-sale reporting issue. Broker reported gross proceeds without basis.\n\n[08:49] Allen Robinson: Classic. We'll respond with cost basis detail and request abatement.\n\n[10:52] Derek Wright: I'll draft the response. Send me the 1099-B and trade confirmations.\n\n[13:55] Brandon Ross (CEO): How long does this take?\n\n[17:52] Allen Robinson: Response in 30 days, IRS typically closes within 90. Don't pay \u2014 we'll handle it.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0099-2025-11-29",
+    "client_id": "C0099",
+    "client_name": "Mountain Ridge Wind Partners",
+    "meeting_date": "2025-11-29",
+    "meeting_title": "Year-End Distributions & Basis Planning",
+    "duration_minutes": 33,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Tricia Valencia",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Jacob Vaughan",
+        "role": "Controller",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:30] Allison Hill: Six weeks before year-end. What are you thinking on distributions?\n\n[03:54] Jacob Vaughan (Controller): Want to take another $250K out before December 31.\n\n[04:59] Tricia Valencia: Check basis first \u2014 last we tracked, you had about $180K of stock basis.\n\n[06:26] Jacob Vaughan (Controller): Oh. That's going to be a problem.\n\n[09:50] Allison Hill: Not necessarily. We can structure part as a loan repayment if loan basis is positive.\n\n[13:55] Jacob Vaughan (Controller): How about \u00a7179 for the new machines?\n\n[15:35] Tricia Valencia: Big win \u2014 $400K is well below the cap. We'll bake that into Q4 estimates.\n\n[18:18] Allison Hill: Have you logged engineering hours? R&D credit opportunity.\n\n[21:17] Jacob Vaughan (Controller): Not in a structured way. On the Q1 list.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0101-2025-10-01",
+    "client_id": "C0101",
+    "client_name": "Brandon Rodriguez",
+    "meeting_date": "2025-10-01",
+    "meeting_title": "Schedule C Expat Return Prep",
+    "duration_minutes": 28,
+    "attendees": [
+      {
+        "name": "Allen Robinson",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Valerie Gray",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "Audrey Snyder",
+        "role": "Managing Partner",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:46] Valerie Gray: Let's go through your 2024 days in country.\n\n[05:15] Audrey Snyder (Managing Partner): 183 days in Singapore, 42 in the US, rest traveling.\n\n[07:51] Allen Robinson: Good \u2014 you'll qualify for the Foreign Earned Income Exclusion under physical presence.\n\n[08:48] Valerie Gray: FBAR filing \u2014 total foreign account balances over $10K at any point?\n\n[11:56] Audrey Snyder (Managing Partner): Yes. Probably around $280K peak across all accounts.\n\n[12:22] Allen Robinson: We'll need the full account list with institution names and highest balance.\n\n[16:20] Valerie Gray: Any foreign pension contributions this year?\n\n[18:17] Audrey Snyder (Managing Partner): Employer is contributing to a Singapore CPF. Around SGD 36K.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0129-2025-12-19",
+    "client_id": "C0129",
+    "client_name": "Fairway Benefits Group",
+    "meeting_date": "2025-12-19",
+    "meeting_title": "Year-End Distributions & Basis Planning",
+    "duration_minutes": 32,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Kevin Hurst",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Mark Alvarez",
+        "role": "Controller",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:32] Cristian Santos: Six weeks before year-end. What are you thinking on distributions?\n\n[05:29] Mark Alvarez (Controller): Want to take another $250K out before December 31.\n\n[09:54] Kevin Hurst: Check basis first \u2014 last we tracked, you had about $180K of stock basis.\n\n[11:12] Mark Alvarez (Controller): Oh. That's going to be a problem.\n\n[15:31] Cristian Santos: Not necessarily. We can structure part as a loan repayment if loan basis is positive.\n\n[19:23] Mark Alvarez (Controller): How about \u00a7179 for the new machines?\n\n[21:53] Kevin Hurst: Big win \u2014 $400K is well below the cap. We'll bake that into Q4 estimates.\n\n[22:43] Cristian Santos: Have you logged engineering hours? R&D credit opportunity.\n\n[25:22] Mark Alvarez (Controller): Not in a structured way. On the Q1 list.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0022-2026-02-20",
+    "client_id": "C0022",
+    "client_name": "Gilmorefort Community Foundation",
+    "meeting_date": "2026-02-20",
+    "meeting_title": "Non-Profit 990 Review",
+    "duration_minutes": 28,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Valerie Gray",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "Victoria Durham",
+        "role": "Controller",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:53] Valerie Gray: Walking through the 990 before we file. Functional expense allocation looks high on fundraising.\n\n[03:27] Victoria Durham (Controller): We had the big gala this year. Direct event costs were significant.\n\n[05:13] Valerie Gray: We can separate special event costs from ongoing fundraising \u2014 that helps the program ratio.\n\n[08:30] Allison Hill: Any new related organizations to report on Schedule R?\n\n[11:14] Victoria Durham (Controller): We started a 501(c)(4) advocacy arm in March.\n\n[13:13] Valerie Gray: That needs to be disclosed. I'll need the formation docs and any intercompany transactions.\n\n[16:43] Allison Hill: Executive compensation review \u2014 any changes to Board or officers?\n\n[18:58] Victoria Durham (Controller): New CFO hired in June.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0113-2025-12-01",
+    "client_id": "C0113",
+    "client_name": "Ember & Oak Brewing Co",
+    "meeting_date": "2025-12-01",
+    "meeting_title": "Q4 Tax Planning",
+    "duration_minutes": 28,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Daniel Hahn",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Charles Powers",
+        "role": "Finance Director",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:10] Megan Mcclain: Thanks for making time. Let's walk through Q4 and anything unusual this year.\n\n[05:57] Charles Powers (Finance Director): Main thing is we restructured ownership in July. Alyssa bought out Kimberly's 30% \u2014 agreement was amended in August.\n\n[07:42] Daniel Hahn: That affects capital account reconciliation. We'll need the purchase agreement and all amendments.\n\n[11:11] Charles Powers (Finance Director): Also opened a second location in West Jordan. State nexus there starting September.\n\n[14:27] Megan Mcclain: Good catch \u2014 we'll need state registrations and apportionment workpapers. Payroll in the new state?\n\n[17:22] Charles Powers (Finance Director): Two employees hired in October.\n\n[18:49] Daniel Hahn: I'll set up multi-state payroll. Any fixed asset additions over $2,500?\n\n[22:40] Charles Powers (Finance Director): Equipment in November, about $85K. I'll send the invoices and financing agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0063-2026-02-27",
+    "client_id": "C0063",
+    "client_name": "Carbon Forge Metalworks",
+    "meeting_date": "2026-02-27",
+    "meeting_title": "Audit Kickoff",
+    "duration_minutes": 39,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "David Garcia",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Leonard Ali",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:18] Megan Mcclain: Welcome. We'll walk through timeline, PBC list, and changes since last year.\n\n[06:50] Leonard Ali (Bookkeeper): Major change: new revenue recognition policy as of Jan 1. Moved to over-time for 40% of contracts.\n\n[10:37] David Garcia: That's a 606 consideration. Did you restate comparatives?\n\n[13:26] Leonard Ali (Bookkeeper): Yes, Q1 catch-up entry.\n\n[17:14] Megan Mcclain: We'll test the transition adjustments. Any new debt covenants?\n\n[19:38] Leonard Ali (Bookkeeper): New $5M line of credit in June \u2014 2.0x DSCR, 3.5x leverage.\n\n[23:24] David Garcia: I'll add covenant testing. Estimated wrap date?\n\n[26:29] Leonard Ali (Bookkeeper): Audited financials by April 15 for our lender.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0058-2025-11-18",
+    "client_id": "C0058",
+    "client_name": "Sapphire Hotels Group",
+    "meeting_date": "2025-11-18",
+    "meeting_title": "Year-End Distributions & Basis Planning",
+    "duration_minutes": 27,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Amber Perez",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "Kevin White",
+        "role": "Owner",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:21] Allison Hill: Six weeks before year-end. What are you thinking on distributions?\n\n[05:37] Kevin White (Owner): Want to take another $250K out before December 31.\n\n[08:53] Amber Perez: Check basis first \u2014 last we tracked, you had about $180K of stock basis.\n\n[10:59] Kevin White (Owner): Oh. That's going to be a problem.\n\n[12:48] Allison Hill: Not necessarily. We can structure part as a loan repayment if loan basis is positive.\n\n[14:39] Kevin White (Owner): How about \u00a7179 for the new machines?\n\n[16:14] Amber Perez: Big win \u2014 $400K is well below the cap. We'll bake that into Q4 estimates.\n\n[17:51] Allison Hill: Have you logged engineering hours? R&D credit opportunity.\n\n[19:26] Kevin White (Owner): Not in a structured way. On the Q1 list.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0010-2026-02-26",
+    "client_id": "C0010",
+    "client_name": "Andrew Graham",
+    "meeting_date": "2026-02-26",
+    "meeting_title": "IRS CP2000 Notice Review",
+    "duration_minutes": 24,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Timothy Wong",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "April Drake",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:40] April Drake (Bookkeeper): Got a CP2000 this morning \u2014 $47K in additional tax from a missing 1099-B.\n\n[05:42] Timothy Wong: Let me look... wash-sale reporting issue. Broker reported gross proceeds without basis.\n\n[08:38] Megan Mcclain: Classic. We'll respond with cost basis detail and request abatement.\n\n[10:23] Timothy Wong: I'll draft the response. Send me the 1099-B and trade confirmations.\n\n[11:18] April Drake (Bookkeeper): How long does this take?\n\n[12:24] Megan Mcclain: Response in 30 days, IRS typically closes within 90. Don't pay \u2014 we'll handle it.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0133-2025-10-26",
+    "client_id": "C0133",
+    "client_name": "Sunnyside Assisted Living Group",
+    "meeting_date": "2025-10-26",
+    "meeting_title": "Year-End Distributions & Basis Planning",
+    "duration_minutes": 31,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Zachary Hicks",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Bobby Logan",
+        "role": "Executive Director",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:38] Allison Hill: Six weeks before year-end. What are you thinking on distributions?\n\n[04:46] Bobby Logan (Executive Director): Want to take another $250K out before December 31.\n\n[07:39] Zachary Hicks: Check basis first \u2014 last we tracked, you had about $180K of stock basis.\n\n[10:21] Bobby Logan (Executive Director): Oh. That's going to be a problem.\n\n[11:36] Allison Hill: Not necessarily. We can structure part as a loan repayment if loan basis is positive.\n\n[13:12] Bobby Logan (Executive Director): How about \u00a7179 for the new machines?\n\n[16:48] Zachary Hicks: Big win \u2014 $400K is well below the cap. We'll bake that into Q4 estimates.\n\n[17:10] Allison Hill: Have you logged engineering hours? R&D credit opportunity.\n\n[20:22] Bobby Logan (Executive Director): Not in a structured way. On the Q1 list.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0047-2026-01-15",
+    "client_id": "C0047",
+    "client_name": "David Martinez",
+    "meeting_date": "2026-01-15",
+    "meeting_title": "Annual Tax Strategy Meeting",
+    "duration_minutes": 30,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Tricia Valencia",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Shannon Thomas",
+        "role": "Owner",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:28] Cristian Santos: Big picture \u2014 any major life changes this year?\n\n[05:20] Shannon Thomas (Owner): Sold the rental property in Q2. Net gain around $380K.\n\n[09:47] Tricia Valencia: We'll need the closing statement, original purchase docs, and any improvements you capitalized.\n\n[12:19] Shannon Thomas (Owner): Also did a backdoor Roth conversion in November.\n\n[13:50] Cristian Santos: Pro-rata rule applies \u2014 do you have any other pre-tax IRA balances?\n\n[17:50] Shannon Thomas (Owner): Traditional IRA from an old 401(k) rollover.\n\n[19:38] Tricia Valencia: That complicates the conversion. We'll need year-end balances to calculate the taxable portion.\n\n[21:30] Cristian Santos: Charitable giving for the year?\n\n[25:42] Shannon Thomas (Owner): Around $25K to the usual places. Donor-advised fund contributions.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0149-2025-10-07",
+    "client_id": "C0149",
+    "client_name": "Jacob Gray",
+    "meeting_date": "2025-10-07",
+    "meeting_title": "Schedule C Expat Return Prep",
+    "duration_minutes": 30,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Derek Wright",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Carlos Simmons",
+        "role": "CFO",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:16] Derek Wright: Let's go through your 2024 days in country.\n\n[06:22] Carlos Simmons (CFO): 183 days in Singapore, 42 in the US, rest traveling.\n\n[09:23] Allison Hill: Good \u2014 you'll qualify for the Foreign Earned Income Exclusion under physical presence.\n\n[10:12] Derek Wright: FBAR filing \u2014 total foreign account balances over $10K at any point?\n\n[11:13] Carlos Simmons (CFO): Yes. Probably around $280K peak across all accounts.\n\n[13:50] Allison Hill: We'll need the full account list with institution names and highest balance.\n\n[16:42] Derek Wright: Any foreign pension contributions this year?\n\n[20:38] Carlos Simmons (CFO): Employer is contributing to a Singapore CPF. Around SGD 36K.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0096-2026-03-09",
+    "client_id": "C0096",
+    "client_name": "Joseph Glover",
+    "meeting_date": "2026-03-09",
+    "meeting_title": "Annual Tax Strategy Meeting",
+    "duration_minutes": 39,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Crystal Johnson",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Rebecca Powers",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:17] Allison Hill: Big picture \u2014 any major life changes this year?\n\n[06:45] Rebecca Powers (Bookkeeper): Sold the rental property in Q2. Net gain around $380K.\n\n[10:51] Crystal Johnson: We'll need the closing statement, original purchase docs, and any improvements you capitalized.\n\n[12:28] Rebecca Powers (Bookkeeper): Also did a backdoor Roth conversion in November.\n\n[16:50] Allison Hill: Pro-rata rule applies \u2014 do you have any other pre-tax IRA balances?\n\n[18:21] Rebecca Powers (Bookkeeper): Traditional IRA from an old 401(k) rollover.\n\n[22:32] Crystal Johnson: That complicates the conversion. We'll need year-end balances to calculate the taxable portion.\n\n[25:59] Allison Hill: Charitable giving for the year?\n\n[28:28] Rebecca Powers (Bookkeeper): Around $25K to the usual places. Donor-advised fund contributions.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0094-2026-01-05",
+    "client_id": "C0094",
+    "client_name": "The Kline Family Trust",
+    "meeting_date": "2026-01-05",
+    "meeting_title": "IRS CP2000 Notice Review",
+    "duration_minutes": 30,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Matthew Foster",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Kaitlyn Barker",
+        "role": "CEO",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:30] Kaitlyn Barker (CEO): Got a CP2000 this morning \u2014 $47K in additional tax from a missing 1099-B.\n\n[06:30] Matthew Foster: Let me look... wash-sale reporting issue. Broker reported gross proceeds without basis.\n\n[09:16] Cristian Santos: Classic. We'll respond with cost basis detail and request abatement.\n\n[13:46] Matthew Foster: I'll draft the response. Send me the 1099-B and trade confirmations.\n\n[16:55] Kaitlyn Barker (CEO): How long does this take?\n\n[19:47] Cristian Santos: Response in 30 days, IRS typically closes within 90. Don't pay \u2014 we'll handle it.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0079-2025-09-20",
+    "client_id": "C0079",
+    "client_name": "Copperfield Publishing House",
+    "meeting_date": "2025-09-20",
+    "meeting_title": "Partnership Dissolution Planning",
+    "duration_minutes": 22,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Brian Burton",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Anthony Roman",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:50] Allison Hill: Understand you're thinking about restructuring the partnership.\n\n[03:38] Anthony Roman (Bookkeeper): Two partners want out. Rest of us want to continue.\n\n[05:21] Brian Burton: Technical termination rules \u2014 if more than 50% of interests change hands, it triggers a new tax year.\n\n[09:57] Allison Hill: We should walk through Section 708 carefully. Timing matters.\n\n[12:50] Anthony Roman (Bookkeeper): They want to be bought out by year-end.\n\n[13:10] Brian Burton: That could force a short-period return. Let's model both scenarios.\n\n[15:21] Allison Hill: Also \u2014 capital account implications for remaining partners. We'll need the updated operating agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0013-2026-01-22",
+    "client_id": "C0013",
+    "client_name": "North Star Speech Services",
+    "meeting_date": "2026-01-22",
+    "meeting_title": "Partnership Dissolution Planning",
+    "duration_minutes": 29,
+    "attendees": [
+      {
+        "name": "Allen Robinson",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Amber Perez",
+        "role": "Manager",
+        "internal": true
+      },
+      {
+        "name": "Kathy James",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:32] Allen Robinson: Understand you're thinking about restructuring the partnership.\n\n[06:56] Kathy James (Bookkeeper): Two partners want out. Rest of us want to continue.\n\n[10:51] Amber Perez: Technical termination rules \u2014 if more than 50% of interests change hands, it triggers a new tax year.\n\n[12:41] Allen Robinson: We should walk through Section 708 carefully. Timing matters.\n\n[16:12] Kathy James (Bookkeeper): They want to be bought out by year-end.\n\n[17:28] Amber Perez: That could force a short-period return. Let's model both scenarios.\n\n[21:29] Allen Robinson: Also \u2014 capital account implications for remaining partners. We'll need the updated operating agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0042-2026-01-26",
+    "client_id": "C0042",
+    "client_name": "Redwood Labs LLC",
+    "meeting_date": "2026-01-26",
+    "meeting_title": "Q4 Tax Planning",
+    "duration_minutes": 25,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Timothy Wong",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Ronald Norris",
+        "role": "CFO",
+        "internal": false
+      }
+    ],
+    "transcript": "[04:12] Megan Mcclain: Thanks for making time. Let's walk through Q4 and anything unusual this year.\n\n[05:24] Ronald Norris (CFO): Main thing is we restructured ownership in July. Kristi bought out Peter's 30% \u2014 agreement was amended in August.\n\n[07:21] Timothy Wong: That affects capital account reconciliation. We'll need the purchase agreement and all amendments.\n\n[09:17] Ronald Norris (CFO): Also opened a second location in Port Nicole. State nexus there starting September.\n\n[11:33] Megan Mcclain: Good catch \u2014 we'll need state registrations and apportionment workpapers. Payroll in the new state?\n\n[14:52] Ronald Norris (CFO): Two employees hired in October.\n\n[16:20] Timothy Wong: I'll set up multi-state payroll. Any fixed asset additions over $2,500?\n\n[19:12] Ronald Norris (CFO): Equipment in November, about $220K. I'll send the invoices and financing agreement.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0096-2025-09-08",
+    "client_id": "C0096",
+    "client_name": "Joseph Glover",
+    "meeting_date": "2025-09-08",
+    "meeting_title": "Annual Tax Strategy Meeting",
+    "duration_minutes": 35,
+    "attendees": [
+      {
+        "name": "Allison Hill",
+        "role": "Managing Partner",
+        "internal": true
+      },
+      {
+        "name": "Crystal Johnson",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Rebecca Powers",
+        "role": "Bookkeeper",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:11] Allison Hill: Big picture \u2014 any major life changes this year?\n\n[07:53] Rebecca Powers (Bookkeeper): Sold the rental property in Q2. Net gain around $380K.\n\n[10:22] Crystal Johnson: We'll need the closing statement, original purchase docs, and any improvements you capitalized.\n\n[11:44] Rebecca Powers (Bookkeeper): Also did a backdoor Roth conversion in November.\n\n[13:52] Allison Hill: Pro-rata rule applies \u2014 do you have any other pre-tax IRA balances?\n\n[17:35] Rebecca Powers (Bookkeeper): Traditional IRA from an old 401(k) rollover.\n\n[18:13] Crystal Johnson: That complicates the conversion. We'll need year-end balances to calculate the taxable portion.\n\n[20:29] Allison Hill: Charitable giving for the year?\n\n[24:37] Rebecca Powers (Bookkeeper): Around $25K to the usual places. Donor-advised fund contributions.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0032-2025-10-24",
+    "client_id": "C0032",
+    "client_name": "Jonestown Community Foundation",
+    "meeting_date": "2025-10-24",
+    "meeting_title": "Non-Profit 990 Review",
+    "duration_minutes": 32,
+    "attendees": [
+      {
+        "name": "Megan Mcclain",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Kevin Hurst",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Jennifer Frank",
+        "role": "Executive Director",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:37] Kevin Hurst: Walking through the 990 before we file. Functional expense allocation looks high on fundraising.\n\n[05:23] Jennifer Frank (Executive Director): We had the big gala this year. Direct event costs were significant.\n\n[09:42] Kevin Hurst: We can separate special event costs from ongoing fundraising \u2014 that helps the program ratio.\n\n[12:56] Megan Mcclain: Any new related organizations to report on Schedule R?\n\n[15:31] Jennifer Frank (Executive Director): We started a 501(c)(4) advocacy arm in March.\n\n[17:31] Kevin Hurst: That needs to be disclosed. I'll need the formation docs and any intercompany transactions.\n\n[19:46] Megan Mcclain: Executive compensation review \u2014 any changes to Board or officers?\n\n[21:34] Jennifer Frank (Executive Director): New CFO hired in June.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0054-2026-02-28",
+    "client_id": "C0054",
+    "client_name": "Pearl District Inns Corp",
+    "meeting_date": "2026-02-28",
+    "meeting_title": "Audit Kickoff",
+    "duration_minutes": 36,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Arthur James",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Heather Brown",
+        "role": "Managing Partner",
+        "internal": false
+      }
+    ],
+    "transcript": "[03:38] Cristian Santos: Welcome. We'll walk through timeline, PBC list, and changes since last year.\n\n[07:25] Heather Brown (Managing Partner): Major change: new revenue recognition policy as of Jan 1. Moved to over-time for 40% of contracts.\n\n[11:44] Arthur James: That's a 606 consideration. Did you restate comparatives?\n\n[13:40] Heather Brown (Managing Partner): Yes, Q1 catch-up entry.\n\n[16:39] Cristian Santos: We'll test the transition adjustments. Any new debt covenants?\n\n[18:59] Heather Brown (Managing Partner): New $5M line of credit in June \u2014 2.0x DSCR, 3.5x leverage.\n\n[21:50] Arthur James: I'll add covenant testing. Estimated wrap date?\n\n[25:36] Heather Brown (Managing Partner): Audited financials by April 15 for our lender.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0004-2025-12-18",
+    "client_id": "C0004",
+    "client_name": "Parkside Residential LLC",
+    "meeting_date": "2025-12-18",
+    "meeting_title": "Year-End Distributions & Basis Planning",
+    "duration_minutes": 40,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Margaret Hawkins DDS",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Brian Valdez",
+        "role": "Controller",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:29] Cristian Santos: Six weeks before year-end. What are you thinking on distributions?\n\n[05:15] Brian Valdez (Controller): Want to take another $250K out before December 31.\n\n[06:34] Margaret Hawkins DDS: Check basis first \u2014 last we tracked, you had about $180K of stock basis.\n\n[10:20] Brian Valdez (Controller): Oh. That's going to be a problem.\n\n[14:58] Cristian Santos: Not necessarily. We can structure part as a loan repayment if loan basis is positive.\n\n[18:49] Brian Valdez (Controller): How about \u00a7179 for the new machines?\n\n[21:26] Margaret Hawkins DDS: Big win \u2014 $400K is well below the cap. We'll bake that into Q4 estimates.\n\n[24:11] Cristian Santos: Have you logged engineering hours? R&D credit opportunity.\n\n[27:15] Brian Valdez (Controller): Not in a structured way. On the Q1 list.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0039-2025-10-13",
+    "client_id": "C0039",
+    "client_name": "Hortonberg Housing Initiative",
+    "meeting_date": "2025-10-13",
+    "meeting_title": "Non-Profit 990 Review",
+    "duration_minutes": 24,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Daniel Hahn",
+        "role": "Staff Accountant",
+        "internal": true
+      },
+      {
+        "name": "Katherine Harrison",
+        "role": "CEO",
+        "internal": false
+      }
+    ],
+    "transcript": "[01:24] Daniel Hahn: Walking through the 990 before we file. Functional expense allocation looks high on fundraising.\n\n[04:13] Katherine Harrison (CEO): We had the big gala this year. Direct event costs were significant.\n\n[06:54] Daniel Hahn: We can separate special event costs from ongoing fundraising \u2014 that helps the program ratio.\n\n[07:44] Cristian Santos: Any new related organizations to report on Schedule R?\n\n[08:17] Katherine Harrison (CEO): We started a 501(c)(4) advocacy arm in March.\n\n[10:27] Daniel Hahn: That needs to be disclosed. I'll need the formation docs and any intercompany transactions.\n\n[14:47] Cristian Santos: Executive compensation review \u2014 any changes to Board or officers?\n\n[16:51] Katherine Harrison (CEO): New CFO hired in June.",
+    "recording_file": null
+  },
+  {
+    "meeting_id": "MC0130-2025-11-09",
+    "client_id": "C0130",
+    "client_name": "Adam Weeks",
+    "meeting_date": "2025-11-09",
+    "meeting_title": "Schedule C Expat Return Prep",
+    "duration_minutes": 26,
+    "attendees": [
+      {
+        "name": "Cristian Santos",
+        "role": "Partner",
+        "internal": true
+      },
+      {
+        "name": "Margaret Hawkins DDS",
+        "role": "Senior Accountant",
+        "internal": true
+      },
+      {
+        "name": "Stacey Woods",
+        "role": "Owner",
+        "internal": false
+      }
+    ],
+    "transcript": "[02:50] Margaret Hawkins DDS: Let's go through your 2024 days in country.\n\n[03:15] Stacey Woods (Owner): 183 days in Singapore, 42 in the US, rest traveling.\n\n[05:11] Cristian Santos: Good \u2014 you'll qualify for the Foreign Earned Income Exclusion under physical presence.\n\n[09:23] Margaret Hawkins DDS: FBAR filing \u2014 total foreign account balances over $10K at any point?\n\n[12:21] Stacey Woods (Owner): Yes. Probably around $280K peak across all accounts.\n\n[13:50] Cristian Santos: We'll need the full account list with institution names and highest balance.\n\n[15:47] Margaret Hawkins DDS: Any foreign pension contributions this year?\n\n[18:19] Stacey Woods (Owner): Employer is contributing to a Singapore CPF. Around SGD 36K.",
+    "recording_file": null
+  }
+]

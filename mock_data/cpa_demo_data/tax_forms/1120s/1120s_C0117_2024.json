@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-08-17",
+  "corporation": {
+    "name": "Gulfstream Freight LLC",
+    "ein": "99-2993318",
+    "address": "86990 Valentine Forge Suite 977",
+    "city": "New Dylanburgh",
+    "state": "DC",
+    "zip": "22857",
+    "date_incorporated": "2013-02-21",
+    "s_election_effective": "2007-10-04",
+    "business_activity_code": "561320",
+    "total_assets": 2181644,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 14227067,
+    "returns_and_allowances": 284541,
+    "cost_of_goods_sold": 7266223,
+    "gross_profit": 6960844
+  },
+  "deductions": {
+    "compensation_of_officers": 1816555,
+    "salaries_and_wages": 3027593,
+    "repairs_and_maintenance": 363311,
+    "rents": 968829,
+    "taxes_and_licenses": 484414,
+    "interest": 242207,
+    "depreciation": 605518,
+    "advertising": 363311,
+    "other_deductions": 4238630
+  },
+  "ordinary_business_income": 2116694,
+  "separately_stated_items": {
+    "interest_income": 3577,
+    "dividends": 568,
+    "net_long_term_capital_gain": 9405,
+    "section_179_deduction": 18887,
+    "charitable_contributions": 13972
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Gulfstream Freight LLC",
+        "ein": "99-2993318"
+      },
+      "shareholder": {
+        "name": "David Vargas",
+        "ssn": "928-71-2535",
+        "ownership_pct": 0.6271,
+        "shares_held": 627,
+        "address": "941 Ferguson Avenue, Wilsonburgh, SD 63038"
+      },
+      "box_1_ordinary_business_income_loss": 1327378.81,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2243.14,
+      "box_5a_ordinary_dividends": 356.19,
+      "box_5b_qualified_dividends": 320.57,
+      "box_8a_net_long_term_capital_gain": 5897.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 11844.04,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 8761.84
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 195326.85
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1327378.81,
+          "w2_wages": 1898603.73,
+          "uba_of_qualified_property": 3037765.96
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Gulfstream Freight LLC",
+        "ein": "99-2993318"
+      },
+      "shareholder": {
+        "name": "Jared Sandoval",
+        "ssn": "973-33-8526",
+        "ownership_pct": 0.3729,
+        "shares_held": 373,
+        "address": "9956 Miller Dale Apt. 310, Port Anthony, NJ 85517"
+      },
+      "box_1_ordinary_business_income_loss": 789315.19,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1333.86,
+      "box_5a_ordinary_dividends": 211.81,
+      "box_5b_qualified_dividends": 190.63,
+      "box_8a_net_long_term_capital_gain": 3507.12,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7042.96,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5210.16
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 430554.57
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 789315.19,
+          "w2_wages": 1128989.52,
+          "uba_of_qualified_property": 1806383.24
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0117",
+    "source": "synthetic"
+  }
+}

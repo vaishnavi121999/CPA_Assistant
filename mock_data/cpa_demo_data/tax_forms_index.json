@@ -1,0 +1,3698 @@
+{
+  "w2": [
+    {
+      "file": "tax_forms/w2/w2_C0001_2023_1.json",
+      "client_id": "C0001",
+      "tax_year": 2023,
+      "employer_name": "Harborlight Associates LLC",
+      "wages": 122016
+    },
+    {
+      "file": "tax_forms/w2/w2_C0001_2024_1.json",
+      "client_id": "C0001",
+      "tax_year": 2024,
+      "employer_name": "Harborlight Associates LLC",
+      "wages": 138038
+    },
+    {
+      "file": "tax_forms/w2/w2_C0003_2023_1.json",
+      "client_id": "C0003",
+      "tax_year": 2023,
+      "employer_name": "Beacon Hill Legal Services PC",
+      "wages": 89076
+    },
+    {
+      "file": "tax_forms/w2/w2_C0003_2024_1.json",
+      "client_id": "C0003",
+      "tax_year": 2024,
+      "employer_name": "Beacon Hill Legal Services PC",
+      "wages": 146651
+    },
+    {
+      "file": "tax_forms/w2/w2_C0004_2023_1.json",
+      "client_id": "C0004",
+      "tax_year": 2023,
+      "employer_name": "Parkside Residential LLC",
+      "wages": 237166
+    },
+    {
+      "file": "tax_forms/w2/w2_C0004_2024_1.json",
+      "client_id": "C0004",
+      "tax_year": 2024,
+      "employer_name": "Parkside Residential LLC",
+      "wages": 102931
+    },
+    {
+      "file": "tax_forms/w2/w2_C0005_2023_1.json",
+      "client_id": "C0005",
+      "tax_year": 2023,
+      "employer_name": "Hillside Homes Inc",
+      "wages": 784041
+    },
+    {
+      "file": "tax_forms/w2/w2_C0005_2024_1.json",
+      "client_id": "C0005",
+      "tax_year": 2024,
+      "employer_name": "Hillside Homes Inc",
+      "wages": 506024
+    },
+    {
+      "file": "tax_forms/w2/w2_C0006_2023_1.json",
+      "client_id": "C0006",
+      "tax_year": 2023,
+      "employer_name": "Crestwood Property Developers",
+      "wages": 111396
+    },
+    {
+      "file": "tax_forms/w2/w2_C0006_2024_1.json",
+      "client_id": "C0006",
+      "tax_year": 2024,
+      "employer_name": "Crestwood Property Developers",
+      "wages": 140981
+    },
+    {
+      "file": "tax_forms/w2/w2_C0007_2023_1.json",
+      "client_id": "C0007",
+      "tax_year": 2023,
+      "employer_name": "Estate Brokers of the Bay Area LLC",
+      "wages": 178728
+    },
+    {
+      "file": "tax_forms/w2/w2_C0007_2024_1.json",
+      "client_id": "C0007",
+      "tax_year": 2024,
+      "employer_name": "Estate Brokers of the Bay Area LLC",
+      "wages": 233128
+    },
+    {
+      "file": "tax_forms/w2/w2_C0009_2023_1.json",
+      "client_id": "C0009",
+      "tax_year": 2023,
+      "employer_name": "Bronze Oak Antiques LLC",
+      "wages": 138550
+    },
+    {
+      "file": "tax_forms/w2/w2_C0009_2024_1.json",
+      "client_id": "C0009",
+      "tax_year": 2024,
+      "employer_name": "Bronze Oak Antiques LLC",
+      "wages": 129958
+    },
+    {
+      "file": "tax_forms/w2/w2_C0010_2023_1.json",
+      "client_id": "C0010",
+      "tax_year": 2023,
+      "employer_name": "Sterling & Main Capital LLC",
+      "wages": 320682
+    },
+    {
+      "file": "tax_forms/w2/w2_C0010_2024_1.json",
+      "client_id": "C0010",
+      "tax_year": 2024,
+      "employer_name": "Evergreen Pharmaceuticals Inc",
+      "wages": 403590
+    },
+    {
+      "file": "tax_forms/w2/w2_C0016_2023_1.json",
+      "client_id": "C0016",
+      "tax_year": 2023,
+      "employer_name": "Evergreen Pharmaceuticals Inc",
+      "wages": 203458
+    },
+    {
+      "file": "tax_forms/w2/w2_C0017_2023_1.json",
+      "client_id": "C0017",
+      "tax_year": 2023,
+      "employer_name": "Vanguard Tactical Services Inc",
+      "wages": 105168
+    },
+    {
+      "file": "tax_forms/w2/w2_C0017_2024_1.json",
+      "client_id": "C0017",
+      "tax_year": 2024,
+      "employer_name": "Vanguard Tactical Services Inc",
+      "wages": 221761
+    },
+    {
+      "file": "tax_forms/w2/w2_C0019_2023_1.json",
+      "client_id": "C0019",
+      "tax_year": 2023,
+      "employer_name": "Shieldwall Security LLC",
+      "wages": 192853
+    },
+    {
+      "file": "tax_forms/w2/w2_C0019_2024_1.json",
+      "client_id": "C0019",
+      "tax_year": 2024,
+      "employer_name": "Shieldwall Security LLC",
+      "wages": 170890
+    },
+    {
+      "file": "tax_forms/w2/w2_C0021_2023_1.json",
+      "client_id": "C0021",
+      "tax_year": 2023,
+      "employer_name": "Arrowhead Defense Systems",
+      "wages": 177903
+    },
+    {
+      "file": "tax_forms/w2/w2_C0021_2024_1.json",
+      "client_id": "C0021",
+      "tax_year": 2024,
+      "employer_name": "Arrowhead Defense Systems",
+      "wages": 157099
+    },
+    {
+      "file": "tax_forms/w2/w2_C0024_2023_1.json",
+      "client_id": "C0024",
+      "tax_year": 2023,
+      "employer_name": "Clover Hollow Meats Inc",
+      "wages": 175587
+    },
+    {
+      "file": "tax_forms/w2/w2_C0024_2024_1.json",
+      "client_id": "C0024",
+      "tax_year": 2024,
+      "employer_name": "Clover Hollow Meats Inc",
+      "wages": 111777
+    },
+    {
+      "file": "tax_forms/w2/w2_C0025_2023_1.json",
+      "client_id": "C0025",
+      "tax_year": 2023,
+      "employer_name": "Mapletree Automotive Group",
+      "wages": 309504
+    },
+    {
+      "file": "tax_forms/w2/w2_C0025_2024_1.json",
+      "client_id": "C0025",
+      "tax_year": 2024,
+      "employer_name": "Ironbridge Engineering LLC",
+      "wages": 246346
+    },
+    {
+      "file": "tax_forms/w2/w2_C0026_2023_1.json",
+      "client_id": "C0026",
+      "tax_year": 2023,
+      "employer_name": "Pasture Lane Dairy LLC",
+      "wages": 217093
+    },
+    {
+      "file": "tax_forms/w2/w2_C0026_2024_1.json",
+      "client_id": "C0026",
+      "tax_year": 2024,
+      "employer_name": "Pasture Lane Dairy LLC",
+      "wages": 192894
+    },
+    {
+      "file": "tax_forms/w2/w2_C0029_2023_1.json",
+      "client_id": "C0029",
+      "tax_year": 2023,
+      "employer_name": "Maple & Main Coffee Roasters",
+      "wages": 863508
+    },
+    {
+      "file": "tax_forms/w2/w2_C0029_2024_1.json",
+      "client_id": "C0029",
+      "tax_year": 2024,
+      "employer_name": "Maple & Main Coffee Roasters",
+      "wages": 825850
+    },
+    {
+      "file": "tax_forms/w2/w2_C0035_2023_1.json",
+      "client_id": "C0035",
+      "tax_year": 2023,
+      "employer_name": "Plum Street Bakery LLC",
+      "wages": 887757
+    },
+    {
+      "file": "tax_forms/w2/w2_C0035_2024_1.json",
+      "client_id": "C0035",
+      "tax_year": 2024,
+      "employer_name": "Plum Street Bakery LLC",
+      "wages": 805474
+    },
+    {
+      "file": "tax_forms/w2/w2_C0036_2023_1.json",
+      "client_id": "C0036",
+      "tax_year": 2023,
+      "employer_name": "Driftwood Real Estate Partners",
+      "wages": 676782
+    },
+    {
+      "file": "tax_forms/w2/w2_C0036_2024_1.json",
+      "client_id": "C0036",
+      "tax_year": 2024,
+      "employer_name": "Driftwood Real Estate Partners",
+      "wages": 760384
+    },
+    {
+      "file": "tax_forms/w2/w2_C0037_2023_1.json",
+      "client_id": "C0037",
+      "tax_year": 2023,
+      "employer_name": "Lighthouse Properties Inc",
+      "wages": 202228
+    },
+    {
+      "file": "tax_forms/w2/w2_C0037_2024_1.json",
+      "client_id": "C0037",
+      "tax_year": 2024,
+      "employer_name": "Lighthouse Properties Inc",
+      "wages": 194673
+    },
+    {
+      "file": "tax_forms/w2/w2_C0038_2023_1.json",
+      "client_id": "C0038",
+      "tax_year": 2023,
+      "employer_name": "Harbor Point Realty LLC",
+      "wages": 886385
+    },
+    {
+      "file": "tax_forms/w2/w2_C0038_2024_1.json",
+      "client_id": "C0038",
+      "tax_year": 2024,
+      "employer_name": "Harbor Point Realty LLC",
+      "wages": 201139
+    },
+    {
+      "file": "tax_forms/w2/w2_C0041_2024_1.json",
+      "client_id": "C0041",
+      "tax_year": 2024,
+      "employer_name": "Cascade Medical Systems Inc",
+      "wages": 345452
+    },
+    {
+      "file": "tax_forms/w2/w2_C0042_2023_1.json",
+      "client_id": "C0042",
+      "tax_year": 2023,
+      "employer_name": "Redwood Labs LLC",
+      "wages": 214069
+    },
+    {
+      "file": "tax_forms/w2/w2_C0042_2024_1.json",
+      "client_id": "C0042",
+      "tax_year": 2024,
+      "employer_name": "Redwood Labs LLC",
+      "wages": 190968
+    },
+    {
+      "file": "tax_forms/w2/w2_C0043_2023_1.json",
+      "client_id": "C0043",
+      "tax_year": 2023,
+      "employer_name": "Juniper Tech Ventures",
+      "wages": 459822
+    },
+    {
+      "file": "tax_forms/w2/w2_C0043_2024_1.json",
+      "client_id": "C0043",
+      "tax_year": 2024,
+      "employer_name": "Juniper Tech Ventures",
+      "wages": 516302
+    },
+    {
+      "file": "tax_forms/w2/w2_C0044_2023_1.json",
+      "client_id": "C0044",
+      "tax_year": 2023,
+      "employer_name": "Westside Urgent Care Inc",
+      "wages": 104555
+    },
+    {
+      "file": "tax_forms/w2/w2_C0044_2024_1.json",
+      "client_id": "C0044",
+      "tax_year": 2024,
+      "employer_name": "Westside Urgent Care Inc",
+      "wages": 185326
+    },
+    {
+      "file": "tax_forms/w2/w2_C0045_2023_1.json",
+      "client_id": "C0045",
+      "tax_year": 2023,
+      "employer_name": "Elmgrove Pediatrics LLC",
+      "wages": 474921
+    },
+    {
+      "file": "tax_forms/w2/w2_C0045_2024_1.json",
+      "client_id": "C0045",
+      "tax_year": 2024,
+      "employer_name": "Elmgrove Pediatrics LLC",
+      "wages": 871652
+    },
+    {
+      "file": "tax_forms/w2/w2_C0046_2023_1.json",
+      "client_id": "C0046",
+      "tax_year": 2023,
+      "employer_name": "Fieldtown Family Practice PC",
+      "wages": 228730
+    },
+    {
+      "file": "tax_forms/w2/w2_C0046_2024_1.json",
+      "client_id": "C0046",
+      "tax_year": 2024,
+      "employer_name": "Fieldtown Family Practice PC",
+      "wages": 105405
+    },
+    {
+      "file": "tax_forms/w2/w2_C0047_2023_1.json",
+      "client_id": "C0047",
+      "tax_year": 2023,
+      "employer_name": "Greenfield Ventures Inc",
+      "wages": 369205
+    },
+    {
+      "file": "tax_forms/w2/w2_C0047_2024_1.json",
+      "client_id": "C0047",
+      "tax_year": 2024,
+      "employer_name": "Meridian Financial Services LLC",
+      "wages": 232861
+    },
+    {
+      "file": "tax_forms/w2/w2_C0048_2023_1.json",
+      "client_id": "C0048",
+      "tax_year": 2023,
+      "employer_name": "Northwind Logistics Corp",
+      "wages": 395895
+    },
+    {
+      "file": "tax_forms/w2/w2_C0048_2024_1.json",
+      "client_id": "C0048",
+      "tax_year": 2024,
+      "employer_name": "Pinnacle Technologies Inc",
+      "wages": 384860
+    },
+    {
+      "file": "tax_forms/w2/w2_C0049_2023_1.json",
+      "client_id": "C0049",
+      "tax_year": 2023,
+      "employer_name": "Jade Valley Exploration LLC",
+      "wages": 206607
+    },
+    {
+      "file": "tax_forms/w2/w2_C0049_2024_1.json",
+      "client_id": "C0049",
+      "tax_year": 2024,
+      "employer_name": "Jade Valley Exploration LLC",
+      "wages": 160799
+    },
+    {
+      "file": "tax_forms/w2/w2_C0051_2023_1.json",
+      "client_id": "C0051",
+      "tax_year": 2023,
+      "employer_name": "Amber Ridge Natural Resources",
+      "wages": 230108
+    },
+    {
+      "file": "tax_forms/w2/w2_C0051_2024_1.json",
+      "client_id": "C0051",
+      "tax_year": 2024,
+      "employer_name": "Amber Ridge Natural Resources",
+      "wages": 136078
+    },
+    {
+      "file": "tax_forms/w2/w2_C0056_2023_1.json",
+      "client_id": "C0056",
+      "tax_year": 2023,
+      "employer_name": "Emerald Coast Hospitality LLC",
+      "wages": 213887
+    },
+    {
+      "file": "tax_forms/w2/w2_C0056_2024_1.json",
+      "client_id": "C0056",
+      "tax_year": 2024,
+      "employer_name": "Emerald Coast Hospitality LLC",
+      "wages": 183280
+    },
+    {
+      "file": "tax_forms/w2/w2_C0057_2023_1.json",
+      "client_id": "C0057",
+      "tax_year": 2023,
+      "employer_name": "Heritage Manufacturing Co",
+      "wages": 442311
+    },
+    {
+      "file": "tax_forms/w2/w2_C0057_2024_1.json",
+      "client_id": "C0057",
+      "tax_year": 2024,
+      "employer_name": "Meridian Financial Services LLC",
+      "wages": 201279
+    },
+    {
+      "file": "tax_forms/w2/w2_C0058_2023_1.json",
+      "client_id": "C0058",
+      "tax_year": 2023,
+      "employer_name": "Sapphire Hotels Group",
+      "wages": 168922
+    },
+    {
+      "file": "tax_forms/w2/w2_C0058_2024_1.json",
+      "client_id": "C0058",
+      "tax_year": 2024,
+      "employer_name": "Sapphire Hotels Group",
+      "wages": 85572
+    },
+    {
+      "file": "tax_forms/w2/w2_C0061_2023_1.json",
+      "client_id": "C0061",
+      "tax_year": 2023,
+      "employer_name": "Forge & Anvil Fabrication LLC",
+      "wages": 120578
+    },
+    {
+      "file": "tax_forms/w2/w2_C0061_2024_1.json",
+      "client_id": "C0061",
+      "tax_year": 2024,
+      "employer_name": "Forge & Anvil Fabrication LLC",
+      "wages": 106838
+    },
+    {
+      "file": "tax_forms/w2/w2_C0063_2023_1.json",
+      "client_id": "C0063",
+      "tax_year": 2023,
+      "employer_name": "Carbon Forge Metalworks",
+      "wages": 814590
+    },
+    {
+      "file": "tax_forms/w2/w2_C0063_2024_1.json",
+      "client_id": "C0063",
+      "tax_year": 2024,
+      "employer_name": "Carbon Forge Metalworks",
+      "wages": 328479
+    },
+    {
+      "file": "tax_forms/w2/w2_C0064_2023_1.json",
+      "client_id": "C0064",
+      "tax_year": 2023,
+      "employer_name": "Bluewater Holdings LLC",
+      "wages": 212784
+    },
+    {
+      "file": "tax_forms/w2/w2_C0064_2024_1.json",
+      "client_id": "C0064",
+      "tax_year": 2024,
+      "employer_name": "Horizon Software Group Inc",
+      "wages": 250781
+    },
+    {
+      "file": "tax_forms/w2/w2_C0066_2023_1.json",
+      "client_id": "C0066",
+      "tax_year": 2023,
+      "employer_name": "Whitepeak Resort LLC",
+      "wages": 217516
+    },
+    {
+      "file": "tax_forms/w2/w2_C0066_2024_1.json",
+      "client_id": "C0066",
+      "tax_year": 2024,
+      "employer_name": "Whitepeak Resort LLC",
+      "wages": 176811
+    },
+    {
+      "file": "tax_forms/w2/w2_C0069_2023_1.json",
+      "client_id": "C0069",
+      "tax_year": 2023,
+      "employer_name": "Mountainview Ski Holdings",
+      "wages": 304998
+    },
+    {
+      "file": "tax_forms/w2/w2_C0069_2024_1.json",
+      "client_id": "C0069",
+      "tax_year": 2024,
+      "employer_name": "Mountainview Ski Holdings",
+      "wages": 382150
+    },
+    {
+      "file": "tax_forms/w2/w2_C0070_2023_1.json",
+      "client_id": "C0070",
+      "tax_year": 2023,
+      "employer_name": "Seaborne Charters Inc",
+      "wages": 124344
+    },
+    {
+      "file": "tax_forms/w2/w2_C0070_2024_1.json",
+      "client_id": "C0070",
+      "tax_year": 2024,
+      "employer_name": "Seaborne Charters Inc",
+      "wages": 232722
+    },
+    {
+      "file": "tax_forms/w2/w2_C0072_2023_1.json",
+      "client_id": "C0072",
+      "tax_year": 2023,
+      "employer_name": "Lakeview Marina Partners",
+      "wages": 80744
+    },
+    {
+      "file": "tax_forms/w2/w2_C0072_2024_1.json",
+      "client_id": "C0072",
+      "tax_year": 2024,
+      "employer_name": "Lakeview Marina Partners",
+      "wages": 178703
+    },
+    {
+      "file": "tax_forms/w2/w2_C0075_2023_1.json",
+      "client_id": "C0075",
+      "tax_year": 2023,
+      "employer_name": "Greenfield Landscaping Co",
+      "wages": 222318
+    },
+    {
+      "file": "tax_forms/w2/w2_C0075_2024_1.json",
+      "client_id": "C0075",
+      "tax_year": 2024,
+      "employer_name": "Greenfield Landscaping Co",
+      "wages": 121585
+    },
+    {
+      "file": "tax_forms/w2/w2_C0076_2023_1.json",
+      "client_id": "C0076",
+      "tax_year": 2023,
+      "employer_name": "Northfield Media Holdings Inc",
+      "wages": 223255
+    },
+    {
+      "file": "tax_forms/w2/w2_C0076_2024_1.json",
+      "client_id": "C0076",
+      "tax_year": 2024,
+      "employer_name": "Northfield Media Holdings Inc",
+      "wages": 163014
+    },
+    {
+      "file": "tax_forms/w2/w2_C0082_2023_1.json",
+      "client_id": "C0082",
+      "tax_year": 2023,
+      "employer_name": "Fieldstone Investment Group",
+      "wages": 659507
+    },
+    {
+      "file": "tax_forms/w2/w2_C0082_2024_1.json",
+      "client_id": "C0082",
+      "tax_year": 2024,
+      "employer_name": "Fieldstone Investment Group",
+      "wages": 806135
+    },
+    {
+      "file": "tax_forms/w2/w2_C0084_2023_1.json",
+      "client_id": "C0084",
+      "tax_year": 2023,
+      "employer_name": "Northwind Logistics Corp",
+      "wages": 139451
+    },
+    {
+      "file": "tax_forms/w2/w2_C0084_2024_1.json",
+      "client_id": "C0084",
+      "tax_year": 2024,
+      "employer_name": "Heritage Manufacturing Co",
+      "wages": 291346
+    },
+    {
+      "file": "tax_forms/w2/w2_C0085_2023_1.json",
+      "client_id": "C0085",
+      "tax_year": 2023,
+      "employer_name": "Birchwood Capital Partners LLC",
+      "wages": 148799
+    },
+    {
+      "file": "tax_forms/w2/w2_C0085_2024_1.json",
+      "client_id": "C0085",
+      "tax_year": 2024,
+      "employer_name": "Birchwood Capital Partners LLC",
+      "wages": 187094
+    },
+    {
+      "file": "tax_forms/w2/w2_C0086_2023_1.json",
+      "client_id": "C0086",
+      "tax_year": 2023,
+      "employer_name": "Peak Performance Training Inc",
+      "wages": 105279
+    },
+    {
+      "file": "tax_forms/w2/w2_C0086_2024_1.json",
+      "client_id": "C0086",
+      "tax_year": 2024,
+      "employer_name": "Peak Performance Training Inc",
+      "wages": 172260
+    },
+    {
+      "file": "tax_forms/w2/w2_C0089_2023_1.json",
+      "client_id": "C0089",
+      "tax_year": 2023,
+      "employer_name": "Velocity Athletics Group",
+      "wages": 97467
+    },
+    {
+      "file": "tax_forms/w2/w2_C0089_2024_1.json",
+      "client_id": "C0089",
+      "tax_year": 2024,
+      "employer_name": "Velocity Athletics Group",
+      "wages": 184741
+    },
+    {
+      "file": "tax_forms/w2/w2_C0090_2023_1.json",
+      "client_id": "C0090",
+      "tax_year": 2023,
+      "employer_name": "Silverline Communications Inc",
+      "wages": 269741
+    },
+    {
+      "file": "tax_forms/w2/w2_C0090_2024_1.json",
+      "client_id": "C0090",
+      "tax_year": 2024,
+      "employer_name": "Pinnacle Technologies Inc",
+      "wages": 230985
+    },
+    {
+      "file": "tax_forms/w2/w2_C0093_2023_1.json",
+      "client_id": "C0093",
+      "tax_year": 2023,
+      "employer_name": "Ironbridge Engineering LLC",
+      "wages": 303328
+    },
+    {
+      "file": "tax_forms/w2/w2_C0093_2024_1.json",
+      "client_id": "C0093",
+      "tax_year": 2024,
+      "employer_name": "Cascade Medical Systems Inc",
+      "wages": 172699
+    },
+    {
+      "file": "tax_forms/w2/w2_C0095_2023_1.json",
+      "client_id": "C0095",
+      "tax_year": 2023,
+      "employer_name": "Mapletree Automotive Group",
+      "wages": 394904
+    },
+    {
+      "file": "tax_forms/w2/w2_C0095_2024_1.json",
+      "client_id": "C0095",
+      "tax_year": 2024,
+      "employer_name": "Sterling & Main Capital LLC",
+      "wages": 219559
+    },
+    {
+      "file": "tax_forms/w2/w2_C0098_2023_1.json",
+      "client_id": "C0098",
+      "tax_year": 2023,
+      "employer_name": "Granite State Construction LLC",
+      "wages": 134757
+    },
+    {
+      "file": "tax_forms/w2/w2_C0098_2024_1.json",
+      "client_id": "C0098",
+      "tax_year": 2024,
+      "employer_name": "Granite State Construction LLC",
+      "wages": 190793
+    },
+    {
+      "file": "tax_forms/w2/w2_C0099_2023_1.json",
+      "client_id": "C0099",
+      "tax_year": 2023,
+      "employer_name": "Mountain Ridge Wind Partners",
+      "wages": 207853
+    },
+    {
+      "file": "tax_forms/w2/w2_C0099_2024_1.json",
+      "client_id": "C0099",
+      "tax_year": 2024,
+      "employer_name": "Mountain Ridge Wind Partners",
+      "wages": 83669
+    },
+    {
+      "file": "tax_forms/w2/w2_C0100_2023_1.json",
+      "client_id": "C0100",
+      "tax_year": 2023,
+      "employer_name": "Coastal Breeze Renewables Inc",
+      "wages": 172639
+    },
+    {
+      "file": "tax_forms/w2/w2_C0100_2024_1.json",
+      "client_id": "C0100",
+      "tax_year": 2024,
+      "employer_name": "Coastal Breeze Renewables Inc",
+      "wages": 82195
+    },
+    {
+      "file": "tax_forms/w2/w2_C0101_2023_1.json",
+      "client_id": "C0101",
+      "tax_year": 2023,
+      "employer_name": "Heritage Manufacturing Co",
+      "wages": 254553
+    },
+    {
+      "file": "tax_forms/w2/w2_C0101_2024_1.json",
+      "client_id": "C0101",
+      "tax_year": 2024,
+      "employer_name": "Summit Research Laboratories",
+      "wages": 279473
+    },
+    {
+      "file": "tax_forms/w2/w2_C0102_2023_1.json",
+      "client_id": "C0102",
+      "tax_year": 2023,
+      "employer_name": "Prairie Wind Solar LLC",
+      "wages": 154205
+    },
+    {
+      "file": "tax_forms/w2/w2_C0102_2024_1.json",
+      "client_id": "C0102",
+      "tax_year": 2024,
+      "employer_name": "Prairie Wind Solar LLC",
+      "wages": 103338
+    },
+    {
+      "file": "tax_forms/w2/w2_C0104_2023_1.json",
+      "client_id": "C0104",
+      "tax_year": 2023,
+      "employer_name": "Four Paws Animal Hospital LLC",
+      "wages": 114303
+    },
+    {
+      "file": "tax_forms/w2/w2_C0104_2024_1.json",
+      "client_id": "C0104",
+      "tax_year": 2024,
+      "employer_name": "Four Paws Animal Hospital LLC",
+      "wages": 81672
+    },
+    {
+      "file": "tax_forms/w2/w2_C0105_2023_1.json",
+      "client_id": "C0105",
+      "tax_year": 2023,
+      "employer_name": "Keystone Veterinary Partners",
+      "wages": 948021
+    },
+    {
+      "file": "tax_forms/w2/w2_C0105_2024_1.json",
+      "client_id": "C0105",
+      "tax_year": 2024,
+      "employer_name": "Keystone Veterinary Partners",
+      "wages": 785365
+    },
+    {
+      "file": "tax_forms/w2/w2_C0107_2023_1.json",
+      "client_id": "C0107",
+      "tax_year": 2023,
+      "employer_name": "Greenfield Ventures Inc",
+      "wages": 212088
+    },
+    {
+      "file": "tax_forms/w2/w2_C0107_2024_1.json",
+      "client_id": "C0107",
+      "tax_year": 2024,
+      "employer_name": "Westwind Aviation Services",
+      "wages": 132337
+    },
+    {
+      "file": "tax_forms/w2/w2_C0109_2023_1.json",
+      "client_id": "C0109",
+      "tax_year": 2023,
+      "employer_name": "Cascade Medical Systems Inc",
+      "wages": 172506
+    },
+    {
+      "file": "tax_forms/w2/w2_C0109_2024_1.json",
+      "client_id": "C0109",
+      "tax_year": 2024,
+      "employer_name": "Pinnacle Technologies Inc",
+      "wages": 121235
+    },
+    {
+      "file": "tax_forms/w2/w2_C0110_2023_1.json",
+      "client_id": "C0110",
+      "tax_year": 2023,
+      "employer_name": "Riverstone Dental Group",
+      "wages": 650268
+    },
+    {
+      "file": "tax_forms/w2/w2_C0110_2024_1.json",
+      "client_id": "C0110",
+      "tax_year": 2024,
+      "employer_name": "Riverstone Dental Group",
+      "wages": 218786
+    },
+    {
+      "file": "tax_forms/w2/w2_C0116_2023_1.json",
+      "client_id": "C0116",
+      "tax_year": 2023,
+      "employer_name": "Silver Oak Vineyards LLC",
+      "wages": 155246
+    },
+    {
+      "file": "tax_forms/w2/w2_C0116_2024_1.json",
+      "client_id": "C0116",
+      "tax_year": 2024,
+      "employer_name": "Silver Oak Vineyards LLC",
+      "wages": 110072
+    },
+    {
+      "file": "tax_forms/w2/w2_C0117_2023_1.json",
+      "client_id": "C0117",
+      "tax_year": 2023,
+      "employer_name": "Gulfstream Freight LLC",
+      "wages": 130362
+    },
+    {
+      "file": "tax_forms/w2/w2_C0117_2024_1.json",
+      "client_id": "C0117",
+      "tax_year": 2024,
+      "employer_name": "Gulfstream Freight LLC",
+      "wages": 238351
+    },
+    {
+      "file": "tax_forms/w2/w2_C0120_2023_1.json",
+      "client_id": "C0120",
+      "tax_year": 2023,
+      "employer_name": "Learning Tree Childcare LLC",
+      "wages": 598724
+    },
+    {
+      "file": "tax_forms/w2/w2_C0120_2024_1.json",
+      "client_id": "C0120",
+      "tax_year": 2024,
+      "employer_name": "Learning Tree Childcare LLC",
+      "wages": 745583
+    },
+    {
+      "file": "tax_forms/w2/w2_C0121_2023_1.json",
+      "client_id": "C0121",
+      "tax_year": 2023,
+      "employer_name": "Westfield Education Partners",
+      "wages": 102856
+    },
+    {
+      "file": "tax_forms/w2/w2_C0121_2024_1.json",
+      "client_id": "C0121",
+      "tax_year": 2024,
+      "employer_name": "Westfield Education Partners",
+      "wages": 218691
+    },
+    {
+      "file": "tax_forms/w2/w2_C0122_2023_1.json",
+      "client_id": "C0122",
+      "tax_year": 2023,
+      "employer_name": "Meridian Financial Services LLC",
+      "wages": 254140
+    },
+    {
+      "file": "tax_forms/w2/w2_C0122_2024_1.json",
+      "client_id": "C0122",
+      "tax_year": 2024,
+      "employer_name": "Bluewater Holdings LLC",
+      "wages": 130340
+    },
+    {
+      "file": "tax_forms/w2/w2_C0124_2023_1.json",
+      "client_id": "C0124",
+      "tax_year": 2023,
+      "employer_name": "Brightwood Academy Inc",
+      "wages": 878636
+    },
+    {
+      "file": "tax_forms/w2/w2_C0124_2024_1.json",
+      "client_id": "C0124",
+      "tax_year": 2024,
+      "employer_name": "Brightwood Academy Inc",
+      "wages": 620245
+    },
+    {
+      "file": "tax_forms/w2/w2_C0125_2024_1.json",
+      "client_id": "C0125",
+      "tax_year": 2024,
+      "employer_name": "Bluewater Holdings LLC",
+      "wages": 149375
+    },
+    {
+      "file": "tax_forms/w2/w2_C0126_2023_1.json",
+      "client_id": "C0126",
+      "tax_year": 2023,
+      "employer_name": "Mapletree Automotive Group",
+      "wages": 247958
+    },
+    {
+      "file": "tax_forms/w2/w2_C0126_2024_1.json",
+      "client_id": "C0126",
+      "tax_year": 2024,
+      "employer_name": "Sterling & Main Capital LLC",
+      "wages": 256078
+    },
+    {
+      "file": "tax_forms/w2/w2_C0129_2023_1.json",
+      "client_id": "C0129",
+      "tax_year": 2023,
+      "employer_name": "Fairway Benefits Group",
+      "wages": 221366
+    },
+    {
+      "file": "tax_forms/w2/w2_C0129_2024_1.json",
+      "client_id": "C0129",
+      "tax_year": 2024,
+      "employer_name": "Fairway Benefits Group",
+      "wages": 203882
+    },
+    {
+      "file": "tax_forms/w2/w2_C0130_2023_1.json",
+      "client_id": "C0130",
+      "tax_year": 2023,
+      "employer_name": "Evergreen Pharmaceuticals Inc",
+      "wages": 236441
+    },
+    {
+      "file": "tax_forms/w2/w2_C0130_2024_1.json",
+      "client_id": "C0130",
+      "tax_year": 2024,
+      "employer_name": "Heritage Manufacturing Co",
+      "wages": 129393
+    },
+    {
+      "file": "tax_forms/w2/w2_C0131_2023_1.json",
+      "client_id": "C0131",
+      "tax_year": 2023,
+      "employer_name": "Keystone Risk Partners LLC",
+      "wages": 194592
+    },
+    {
+      "file": "tax_forms/w2/w2_C0131_2024_1.json",
+      "client_id": "C0131",
+      "tax_year": 2024,
+      "employer_name": "Keystone Risk Partners LLC",
+      "wages": 170235
+    },
+    {
+      "file": "tax_forms/w2/w2_C0133_2023_1.json",
+      "client_id": "C0133",
+      "tax_year": 2023,
+      "employer_name": "Sunnyside Assisted Living Group",
+      "wages": 102871
+    },
+    {
+      "file": "tax_forms/w2/w2_C0133_2024_1.json",
+      "client_id": "C0133",
+      "tax_year": 2024,
+      "employer_name": "Sunnyside Assisted Living Group",
+      "wages": 106652
+    },
+    {
+      "file": "tax_forms/w2/w2_C0135_2023_1.json",
+      "client_id": "C0135",
+      "tax_year": 2023,
+      "employer_name": "Willowbrook Senior Living LLC",
+      "wages": 229353
+    },
+    {
+      "file": "tax_forms/w2/w2_C0135_2024_1.json",
+      "client_id": "C0135",
+      "tax_year": 2024,
+      "employer_name": "Willowbrook Senior Living LLC",
+      "wages": 220024
+    },
+    {
+      "file": "tax_forms/w2/w2_C0136_2023_1.json",
+      "client_id": "C0136",
+      "tax_year": 2023,
+      "employer_name": "Providence Capital Group",
+      "wages": 102146
+    },
+    {
+      "file": "tax_forms/w2/w2_C0136_2024_1.json",
+      "client_id": "C0136",
+      "tax_year": 2024,
+      "employer_name": "Providence Capital Group",
+      "wages": 179299
+    },
+    {
+      "file": "tax_forms/w2/w2_C0139_2023_1.json",
+      "client_id": "C0139",
+      "tax_year": 2023,
+      "employer_name": "Hillcrest Financial Advisors",
+      "wages": 935570
+    },
+    {
+      "file": "tax_forms/w2/w2_C0139_2024_1.json",
+      "client_id": "C0139",
+      "tax_year": 2024,
+      "employer_name": "Hillcrest Financial Advisors",
+      "wages": 944904
+    },
+    {
+      "file": "tax_forms/w2/w2_C0140_2023_1.json",
+      "client_id": "C0140",
+      "tax_year": 2023,
+      "employer_name": "Quarry Hill Aggregates Co",
+      "wages": 224589
+    },
+    {
+      "file": "tax_forms/w2/w2_C0140_2024_1.json",
+      "client_id": "C0140",
+      "tax_year": 2024,
+      "employer_name": "Quarry Hill Aggregates Co",
+      "wages": 113096
+    },
+    {
+      "file": "tax_forms/w2/w2_C0147_2024_1.json",
+      "client_id": "C0147",
+      "tax_year": 2024,
+      "employer_name": "Ironbridge Engineering LLC",
+      "wages": 111937
+    },
+    {
+      "file": "tax_forms/w2/w2_C0149_2023_1.json",
+      "client_id": "C0149",
+      "tax_year": 2023,
+      "employer_name": "Horizon Software Group Inc",
+      "wages": 294193
+    },
+    {
+      "file": "tax_forms/w2/w2_C0149_2024_1.json",
+      "client_id": "C0149",
+      "tax_year": 2024,
+      "employer_name": "Redstone Industries Inc",
+      "wages": 282676
+    },
+    {
+      "file": "tax_forms/w2/w2_C0150_2023_1.json",
+      "client_id": "C0150",
+      "tax_year": 2023,
+      "employer_name": "Redstone Industries Inc",
+      "wages": 249233
+    },
+    {
+      "file": "tax_forms/w2/w2_C0150_2024_1.json",
+      "client_id": "C0150",
+      "tax_year": 2024,
+      "employer_name": "Summit Research Laboratories",
+      "wages": 163192
+    }
+  ],
+  "1099_nec": [
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0002_2023.json",
+      "client_id": "C0002",
+      "tax_year": 2023,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0002_2024.json",
+      "client_id": "C0002",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0020_2023.json",
+      "client_id": "C0020",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0020_2024.json",
+      "client_id": "C0020",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0023_2023.json",
+      "client_id": "C0023",
+      "tax_year": 2023,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0023_2024.json",
+      "client_id": "C0023",
+      "tax_year": 2024,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0034_2023.json",
+      "client_id": "C0034",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0034_2024.json",
+      "client_id": "C0034",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0040_2023.json",
+      "client_id": "C0040",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0040_2024.json",
+      "client_id": "C0040",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0050_2023.json",
+      "client_id": "C0050",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0050_2024.json",
+      "client_id": "C0050",
+      "tax_year": 2024,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0052_2023.json",
+      "client_id": "C0052",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0052_2024.json",
+      "client_id": "C0052",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0053_2023.json",
+      "client_id": "C0053",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0053_2024.json",
+      "client_id": "C0053",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0062_2023.json",
+      "client_id": "C0062",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0062_2024.json",
+      "client_id": "C0062",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0077_2023.json",
+      "client_id": "C0077",
+      "tax_year": 2023,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0077_2024.json",
+      "client_id": "C0077",
+      "tax_year": 2024,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0080_2023.json",
+      "client_id": "C0080",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0080_2024.json",
+      "client_id": "C0080",
+      "tax_year": 2024,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0088_2023.json",
+      "client_id": "C0088",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0088_2024.json",
+      "client_id": "C0088",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0091_2023.json",
+      "client_id": "C0091",
+      "tax_year": 2023,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0091_2024.json",
+      "client_id": "C0091",
+      "tax_year": 2024,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0092_2023.json",
+      "client_id": "C0092",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0092_2024.json",
+      "client_id": "C0092",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0103_2023.json",
+      "client_id": "C0103",
+      "tax_year": 2023,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0103_2024.json",
+      "client_id": "C0103",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0106_2023.json",
+      "client_id": "C0106",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0106_2024.json",
+      "client_id": "C0106",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0111_2023.json",
+      "client_id": "C0111",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0111_2024.json",
+      "client_id": "C0111",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0114_2023.json",
+      "client_id": "C0114",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0114_2024.json",
+      "client_id": "C0114",
+      "tax_year": 2024,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0119_2023.json",
+      "client_id": "C0119",
+      "tax_year": 2023,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0119_2024.json",
+      "client_id": "C0119",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0138_2023.json",
+      "client_id": "C0138",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0138_2024.json",
+      "client_id": "C0138",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0141_2023.json",
+      "client_id": "C0141",
+      "tax_year": 2023,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0141_2024.json",
+      "client_id": "C0141",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0142_2023.json",
+      "client_id": "C0142",
+      "tax_year": 2023,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0142_2024.json",
+      "client_id": "C0142",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0143_2023.json",
+      "client_id": "C0143",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0143_2024.json",
+      "client_id": "C0143",
+      "tax_year": 2024,
+      "form_count": 8
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0144_2023.json",
+      "client_id": "C0144",
+      "tax_year": 2023,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0144_2024.json",
+      "client_id": "C0144",
+      "tax_year": 2024,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0145_2023.json",
+      "client_id": "C0145",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0145_2024.json",
+      "client_id": "C0145",
+      "tax_year": 2024,
+      "form_count": 7
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0146_2023.json",
+      "client_id": "C0146",
+      "tax_year": 2023,
+      "form_count": 6
+    },
+    {
+      "file": "tax_forms/1099_nec/1099nec_C0146_2024.json",
+      "client_id": "C0146",
+      "tax_year": 2024,
+      "form_count": 3
+    }
+  ],
+  "1099_int": [
+    {
+      "file": "tax_forms/1099_int/1099int_C0001_2024.json",
+      "client_id": "C0001",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0003_2023.json",
+      "client_id": "C0003",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0003_2024.json",
+      "client_id": "C0003",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0005_2023.json",
+      "client_id": "C0005",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0006_2024.json",
+      "client_id": "C0006",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0007_2023.json",
+      "client_id": "C0007",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0008_2023.json",
+      "client_id": "C0008",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0008_2024.json",
+      "client_id": "C0008",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0009_2024.json",
+      "client_id": "C0009",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0010_2023.json",
+      "client_id": "C0010",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0010_2024.json",
+      "client_id": "C0010",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0014_2024.json",
+      "client_id": "C0014",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0016_2023.json",
+      "client_id": "C0016",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0016_2024.json",
+      "client_id": "C0016",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0017_2023.json",
+      "client_id": "C0017",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0017_2024.json",
+      "client_id": "C0017",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0018_2023.json",
+      "client_id": "C0018",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0018_2024.json",
+      "client_id": "C0018",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0019_2024.json",
+      "client_id": "C0019",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0024_2024.json",
+      "client_id": "C0024",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0025_2023.json",
+      "client_id": "C0025",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0025_2024.json",
+      "client_id": "C0025",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0027_2024.json",
+      "client_id": "C0027",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0028_2023.json",
+      "client_id": "C0028",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0028_2024.json",
+      "client_id": "C0028",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0031_2023.json",
+      "client_id": "C0031",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0031_2024.json",
+      "client_id": "C0031",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0033_2023.json",
+      "client_id": "C0033",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0033_2024.json",
+      "client_id": "C0033",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0036_2023.json",
+      "client_id": "C0036",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0036_2024.json",
+      "client_id": "C0036",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0041_2023.json",
+      "client_id": "C0041",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0041_2024.json",
+      "client_id": "C0041",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0042_2024.json",
+      "client_id": "C0042",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0044_2023.json",
+      "client_id": "C0044",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0045_2023.json",
+      "client_id": "C0045",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0045_2024.json",
+      "client_id": "C0045",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0046_2024.json",
+      "client_id": "C0046",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0047_2023.json",
+      "client_id": "C0047",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0047_2024.json",
+      "client_id": "C0047",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0048_2023.json",
+      "client_id": "C0048",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0048_2024.json",
+      "client_id": "C0048",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0049_2023.json",
+      "client_id": "C0049",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0049_2024.json",
+      "client_id": "C0049",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0051_2023.json",
+      "client_id": "C0051",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0054_2024.json",
+      "client_id": "C0054",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0057_2023.json",
+      "client_id": "C0057",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0057_2024.json",
+      "client_id": "C0057",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0058_2024.json",
+      "client_id": "C0058",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0059_2023.json",
+      "client_id": "C0059",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0059_2024.json",
+      "client_id": "C0059",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0061_2023.json",
+      "client_id": "C0061",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0064_2023.json",
+      "client_id": "C0064",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0064_2024.json",
+      "client_id": "C0064",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0065_2023.json",
+      "client_id": "C0065",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0068_2023.json",
+      "client_id": "C0068",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0068_2024.json",
+      "client_id": "C0068",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0069_2023.json",
+      "client_id": "C0069",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0069_2024.json",
+      "client_id": "C0069",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0070_2024.json",
+      "client_id": "C0070",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0071_2023.json",
+      "client_id": "C0071",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0074_2023.json",
+      "client_id": "C0074",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0075_2024.json",
+      "client_id": "C0075",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0079_2023.json",
+      "client_id": "C0079",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0082_2023.json",
+      "client_id": "C0082",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0082_2024.json",
+      "client_id": "C0082",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0083_2023.json",
+      "client_id": "C0083",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0083_2024.json",
+      "client_id": "C0083",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0084_2023.json",
+      "client_id": "C0084",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0084_2024.json",
+      "client_id": "C0084",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0085_2023.json",
+      "client_id": "C0085",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0085_2024.json",
+      "client_id": "C0085",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0086_2024.json",
+      "client_id": "C0086",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0087_2023.json",
+      "client_id": "C0087",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0087_2024.json",
+      "client_id": "C0087",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0089_2024.json",
+      "client_id": "C0089",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0090_2023.json",
+      "client_id": "C0090",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0090_2024.json",
+      "client_id": "C0090",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0093_2023.json",
+      "client_id": "C0093",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0093_2024.json",
+      "client_id": "C0093",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0094_2023.json",
+      "client_id": "C0094",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0094_2024.json",
+      "client_id": "C0094",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0095_2023.json",
+      "client_id": "C0095",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0095_2024.json",
+      "client_id": "C0095",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0096_2023.json",
+      "client_id": "C0096",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0096_2024.json",
+      "client_id": "C0096",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0098_2023.json",
+      "client_id": "C0098",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0098_2024.json",
+      "client_id": "C0098",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0101_2023.json",
+      "client_id": "C0101",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0101_2024.json",
+      "client_id": "C0101",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0102_2024.json",
+      "client_id": "C0102",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0104_2023.json",
+      "client_id": "C0104",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0105_2023.json",
+      "client_id": "C0105",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0107_2023.json",
+      "client_id": "C0107",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0107_2024.json",
+      "client_id": "C0107",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0108_2023.json",
+      "client_id": "C0108",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0109_2023.json",
+      "client_id": "C0109",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0109_2024.json",
+      "client_id": "C0109",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0110_2023.json",
+      "client_id": "C0110",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0110_2024.json",
+      "client_id": "C0110",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0112_2023.json",
+      "client_id": "C0112",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0112_2024.json",
+      "client_id": "C0112",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0113_2023.json",
+      "client_id": "C0113",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0115_2024.json",
+      "client_id": "C0115",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0116_2023.json",
+      "client_id": "C0116",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0116_2024.json",
+      "client_id": "C0116",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0122_2023.json",
+      "client_id": "C0122",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0122_2024.json",
+      "client_id": "C0122",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0123_2023.json",
+      "client_id": "C0123",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0123_2024.json",
+      "client_id": "C0123",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0125_2023.json",
+      "client_id": "C0125",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0125_2024.json",
+      "client_id": "C0125",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0126_2023.json",
+      "client_id": "C0126",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0126_2024.json",
+      "client_id": "C0126",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0127_2023.json",
+      "client_id": "C0127",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0127_2024.json",
+      "client_id": "C0127",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0128_2023.json",
+      "client_id": "C0128",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0128_2024.json",
+      "client_id": "C0128",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0130_2023.json",
+      "client_id": "C0130",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0130_2024.json",
+      "client_id": "C0130",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0132_2023.json",
+      "client_id": "C0132",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0132_2024.json",
+      "client_id": "C0132",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0136_2023.json",
+      "client_id": "C0136",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0136_2024.json",
+      "client_id": "C0136",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0137_2023.json",
+      "client_id": "C0137",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0137_2024.json",
+      "client_id": "C0137",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0140_2024.json",
+      "client_id": "C0140",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0147_2023.json",
+      "client_id": "C0147",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0147_2024.json",
+      "client_id": "C0147",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0149_2023.json",
+      "client_id": "C0149",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0149_2024.json",
+      "client_id": "C0149",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0150_2023.json",
+      "client_id": "C0150",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_int/1099int_C0150_2024.json",
+      "client_id": "C0150",
+      "tax_year": 2024,
+      "form_count": 2
+    }
+  ],
+  "1099_div": [
+    {
+      "file": "tax_forms/1099_div/1099div_C0005_2024.json",
+      "client_id": "C0005",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0010_2023.json",
+      "client_id": "C0010",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0010_2024.json",
+      "client_id": "C0010",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0016_2023.json",
+      "client_id": "C0016",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0016_2024.json",
+      "client_id": "C0016",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0018_2023.json",
+      "client_id": "C0018",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0018_2024.json",
+      "client_id": "C0018",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0025_2023.json",
+      "client_id": "C0025",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0025_2024.json",
+      "client_id": "C0025",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0029_2023.json",
+      "client_id": "C0029",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0029_2024.json",
+      "client_id": "C0029",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0031_2023.json",
+      "client_id": "C0031",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0031_2024.json",
+      "client_id": "C0031",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0033_2023.json",
+      "client_id": "C0033",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0033_2024.json",
+      "client_id": "C0033",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0035_2024.json",
+      "client_id": "C0035",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0036_2023.json",
+      "client_id": "C0036",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0038_2023.json",
+      "client_id": "C0038",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0041_2023.json",
+      "client_id": "C0041",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0041_2024.json",
+      "client_id": "C0041",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0047_2023.json",
+      "client_id": "C0047",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0047_2024.json",
+      "client_id": "C0047",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0048_2023.json",
+      "client_id": "C0048",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0048_2024.json",
+      "client_id": "C0048",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0057_2023.json",
+      "client_id": "C0057",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0057_2024.json",
+      "client_id": "C0057",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0059_2023.json",
+      "client_id": "C0059",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0059_2024.json",
+      "client_id": "C0059",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0068_2023.json",
+      "client_id": "C0068",
+      "tax_year": 2023,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0068_2024.json",
+      "client_id": "C0068",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0082_2023.json",
+      "client_id": "C0082",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0082_2024.json",
+      "client_id": "C0082",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0087_2023.json",
+      "client_id": "C0087",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0087_2024.json",
+      "client_id": "C0087",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0093_2023.json",
+      "client_id": "C0093",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0093_2024.json",
+      "client_id": "C0093",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0094_2023.json",
+      "client_id": "C0094",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0094_2024.json",
+      "client_id": "C0094",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0095_2023.json",
+      "client_id": "C0095",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0095_2024.json",
+      "client_id": "C0095",
+      "tax_year": 2024,
+      "form_count": 4
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0096_2023.json",
+      "client_id": "C0096",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0096_2024.json",
+      "client_id": "C0096",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0107_2023.json",
+      "client_id": "C0107",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0107_2024.json",
+      "client_id": "C0107",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0112_2023.json",
+      "client_id": "C0112",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0112_2024.json",
+      "client_id": "C0112",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0123_2023.json",
+      "client_id": "C0123",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0123_2024.json",
+      "client_id": "C0123",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0125_2023.json",
+      "client_id": "C0125",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0125_2024.json",
+      "client_id": "C0125",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0127_2023.json",
+      "client_id": "C0127",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0127_2024.json",
+      "client_id": "C0127",
+      "tax_year": 2024,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0128_2023.json",
+      "client_id": "C0128",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0128_2024.json",
+      "client_id": "C0128",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0147_2023.json",
+      "client_id": "C0147",
+      "tax_year": 2023,
+      "form_count": 3
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0147_2024.json",
+      "client_id": "C0147",
+      "tax_year": 2024,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0150_2023.json",
+      "client_id": "C0150",
+      "tax_year": 2023,
+      "form_count": 5
+    },
+    {
+      "file": "tax_forms/1099_div/1099div_C0150_2024.json",
+      "client_id": "C0150",
+      "tax_year": 2024,
+      "form_count": 4
+    }
+  ],
+  "1099_misc": [
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0010_2024.json",
+      "client_id": "C0010",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0031_2023.json",
+      "client_id": "C0031",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0031_2024.json",
+      "client_id": "C0031",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0047_2024.json",
+      "client_id": "C0047",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0048_2023.json",
+      "client_id": "C0048",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0057_2023.json",
+      "client_id": "C0057",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0057_2024.json",
+      "client_id": "C0057",
+      "tax_year": 2024,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0059_2024.json",
+      "client_id": "C0059",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0068_2024.json",
+      "client_id": "C0068",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0093_2023.json",
+      "client_id": "C0093",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0094_2023.json",
+      "client_id": "C0094",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0095_2024.json",
+      "client_id": "C0095",
+      "tax_year": 2024,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0123_2023.json",
+      "client_id": "C0123",
+      "tax_year": 2023,
+      "form_count": 2
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0127_2023.json",
+      "client_id": "C0127",
+      "tax_year": 2023,
+      "form_count": 1
+    },
+    {
+      "file": "tax_forms/1099_misc/1099misc_C0150_2023.json",
+      "client_id": "C0150",
+      "tax_year": 2023,
+      "form_count": 1
+    }
+  ],
+  "1120s": [
+    {
+      "file": "tax_forms/1120s/1120s_C0001_2023.json",
+      "client_id": "C0001",
+      "tax_year": 2023,
+      "revenue": 1592195,
+      "ordinary_business_income": 264500,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0001_2024.json",
+      "client_id": "C0001",
+      "tax_year": 2024,
+      "revenue": 1711802,
+      "ordinary_business_income": 281426,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0003_2023.json",
+      "client_id": "C0003",
+      "tax_year": 2023,
+      "revenue": 13608008,
+      "ordinary_business_income": 3470522,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0003_2024.json",
+      "client_id": "C0003",
+      "tax_year": 2024,
+      "revenue": 10332374,
+      "ordinary_business_income": 2377908,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0004_2023.json",
+      "client_id": "C0004",
+      "tax_year": 2023,
+      "revenue": 19096299,
+      "ordinary_business_income": 5501715,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0004_2024.json",
+      "client_id": "C0004",
+      "tax_year": 2024,
+      "revenue": 7158764,
+      "ordinary_business_income": 1450943,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0006_2023.json",
+      "client_id": "C0006",
+      "tax_year": 2023,
+      "revenue": 18026342,
+      "ordinary_business_income": 5097919,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0006_2024.json",
+      "client_id": "C0006",
+      "tax_year": 2024,
+      "revenue": 11170372,
+      "ordinary_business_income": 2649863,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0007_2023.json",
+      "client_id": "C0007",
+      "tax_year": 2023,
+      "revenue": 11262531,
+      "ordinary_business_income": 2254842,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0007_2024.json",
+      "client_id": "C0007",
+      "tax_year": 2024,
+      "revenue": 17490450,
+      "ordinary_business_income": 3690448,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0009_2023.json",
+      "client_id": "C0009",
+      "tax_year": 2023,
+      "revenue": 22171259,
+      "ordinary_business_income": 3205012,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0009_2024.json",
+      "client_id": "C0009",
+      "tax_year": 2024,
+      "revenue": 4916830,
+      "ordinary_business_income": 641087,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0017_2023.json",
+      "client_id": "C0017",
+      "tax_year": 2023,
+      "revenue": 14353664,
+      "ordinary_business_income": 2098765,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0017_2024.json",
+      "client_id": "C0017",
+      "tax_year": 2024,
+      "revenue": 6725535,
+      "ordinary_business_income": 1756655,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0019_2023.json",
+      "client_id": "C0019",
+      "tax_year": 2023,
+      "revenue": 15788459,
+      "ordinary_business_income": 2559243,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0019_2024.json",
+      "client_id": "C0019",
+      "tax_year": 2024,
+      "revenue": 10286598,
+      "ordinary_business_income": 2940551,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0021_2023.json",
+      "client_id": "C0021",
+      "tax_year": 2023,
+      "revenue": 4249473,
+      "ordinary_business_income": 1077518,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0021_2024.json",
+      "client_id": "C0021",
+      "tax_year": 2024,
+      "revenue": 16879023,
+      "ordinary_business_income": 2253003,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0024_2023.json",
+      "client_id": "C0024",
+      "tax_year": 2023,
+      "revenue": 18804966,
+      "ordinary_business_income": 4485307,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0024_2024.json",
+      "client_id": "C0024",
+      "tax_year": 2024,
+      "revenue": 1104995,
+      "ordinary_business_income": 91759,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0026_2023.json",
+      "client_id": "C0026",
+      "tax_year": 2023,
+      "revenue": 24888808,
+      "ordinary_business_income": 6682757,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0026_2024.json",
+      "client_id": "C0026",
+      "tax_year": 2024,
+      "revenue": 16663311,
+      "ordinary_business_income": 4382924,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0037_2023.json",
+      "client_id": "C0037",
+      "tax_year": 2023,
+      "revenue": 23501644,
+      "ordinary_business_income": 6414032,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0037_2024.json",
+      "client_id": "C0037",
+      "tax_year": 2024,
+      "revenue": 22608602,
+      "ordinary_business_income": 5075413,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0042_2023.json",
+      "client_id": "C0042",
+      "tax_year": 2023,
+      "revenue": 12416487,
+      "ordinary_business_income": 1701955,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0042_2024.json",
+      "client_id": "C0042",
+      "tax_year": 2024,
+      "revenue": 20358116,
+      "ordinary_business_income": 2806938,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0044_2023.json",
+      "client_id": "C0044",
+      "tax_year": 2023,
+      "revenue": 10959745,
+      "ordinary_business_income": 1269274,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0044_2024.json",
+      "client_id": "C0044",
+      "tax_year": 2024,
+      "revenue": 11364676,
+      "ordinary_business_income": 2153343,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0046_2023.json",
+      "client_id": "C0046",
+      "tax_year": 2023,
+      "revenue": 12687248,
+      "ordinary_business_income": 1691247,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0046_2024.json",
+      "client_id": "C0046",
+      "tax_year": 2024,
+      "revenue": 24809806,
+      "ordinary_business_income": 5783259,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0049_2023.json",
+      "client_id": "C0049",
+      "tax_year": 2023,
+      "revenue": 7027479,
+      "ordinary_business_income": 647134,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0049_2024.json",
+      "client_id": "C0049",
+      "tax_year": 2024,
+      "revenue": 4986351,
+      "ordinary_business_income": 1231688,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0051_2023.json",
+      "client_id": "C0051",
+      "tax_year": 2023,
+      "revenue": 20893718,
+      "ordinary_business_income": 5435684,
+      "shareholder_count": 4
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0051_2024.json",
+      "client_id": "C0051",
+      "tax_year": 2024,
+      "revenue": 14600635,
+      "ordinary_business_income": 1769146,
+      "shareholder_count": 4
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0056_2023.json",
+      "client_id": "C0056",
+      "tax_year": 2023,
+      "revenue": 11018612,
+      "ordinary_business_income": 2424281,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0056_2024.json",
+      "client_id": "C0056",
+      "tax_year": 2024,
+      "revenue": 5692756,
+      "ordinary_business_income": 985099,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0058_2023.json",
+      "client_id": "C0058",
+      "tax_year": 2023,
+      "revenue": 20856947,
+      "ordinary_business_income": 4609504,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0058_2024.json",
+      "client_id": "C0058",
+      "tax_year": 2024,
+      "revenue": 22802627,
+      "ordinary_business_income": 2307508,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0061_2023.json",
+      "client_id": "C0061",
+      "tax_year": 2023,
+      "revenue": 24972795,
+      "ordinary_business_income": 5447284,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0061_2024.json",
+      "client_id": "C0061",
+      "tax_year": 2024,
+      "revenue": 13715180,
+      "ordinary_business_income": 4036376,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0066_2023.json",
+      "client_id": "C0066",
+      "tax_year": 2023,
+      "revenue": 5910007,
+      "ordinary_business_income": 643316,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0066_2024.json",
+      "client_id": "C0066",
+      "tax_year": 2024,
+      "revenue": 4523306,
+      "ordinary_business_income": 578073,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0070_2023.json",
+      "client_id": "C0070",
+      "tax_year": 2023,
+      "revenue": 14071576,
+      "ordinary_business_income": 3662157,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0070_2024.json",
+      "client_id": "C0070",
+      "tax_year": 2024,
+      "revenue": 9692645,
+      "ordinary_business_income": 2887542,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0072_2023.json",
+      "client_id": "C0072",
+      "tax_year": 2023,
+      "revenue": 8676049,
+      "ordinary_business_income": 2020295,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0072_2024.json",
+      "client_id": "C0072",
+      "tax_year": 2024,
+      "revenue": 6540277,
+      "ordinary_business_income": 1134283,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0075_2023.json",
+      "client_id": "C0075",
+      "tax_year": 2023,
+      "revenue": 1244620,
+      "ordinary_business_income": 177838,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0075_2024.json",
+      "client_id": "C0075",
+      "tax_year": 2024,
+      "revenue": 21380074,
+      "ordinary_business_income": 4303736,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0076_2023.json",
+      "client_id": "C0076",
+      "tax_year": 2023,
+      "revenue": 2188804,
+      "ordinary_business_income": 206205,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0076_2024.json",
+      "client_id": "C0076",
+      "tax_year": 2024,
+      "revenue": 12896130,
+      "ordinary_business_income": 3843692,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0085_2023.json",
+      "client_id": "C0085",
+      "tax_year": 2023,
+      "revenue": 6430258,
+      "ordinary_business_income": 1731204,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0085_2024.json",
+      "client_id": "C0085",
+      "tax_year": 2024,
+      "revenue": 15128287,
+      "ordinary_business_income": 2062542,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0086_2023.json",
+      "client_id": "C0086",
+      "tax_year": 2023,
+      "revenue": 4682021,
+      "ordinary_business_income": 418155,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0086_2024.json",
+      "client_id": "C0086",
+      "tax_year": 2024,
+      "revenue": 23760317,
+      "ordinary_business_income": 2790320,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0089_2023.json",
+      "client_id": "C0089",
+      "tax_year": 2023,
+      "revenue": 10433453,
+      "ordinary_business_income": 1370121,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0089_2024.json",
+      "client_id": "C0089",
+      "tax_year": 2024,
+      "revenue": 21505128,
+      "ordinary_business_income": 5594314,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0098_2023.json",
+      "client_id": "C0098",
+      "tax_year": 2023,
+      "revenue": 21685212,
+      "ordinary_business_income": 5553116,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0098_2024.json",
+      "client_id": "C0098",
+      "tax_year": 2024,
+      "revenue": 12280256,
+      "ordinary_business_income": 2532967,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0099_2023.json",
+      "client_id": "C0099",
+      "tax_year": 2023,
+      "revenue": 2595727,
+      "ordinary_business_income": 674928,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0099_2024.json",
+      "client_id": "C0099",
+      "tax_year": 2024,
+      "revenue": 15458857,
+      "ordinary_business_income": 4009026,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0100_2023.json",
+      "client_id": "C0100",
+      "tax_year": 2023,
+      "revenue": 3926992,
+      "ordinary_business_income": 411617,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0100_2024.json",
+      "client_id": "C0100",
+      "tax_year": 2024,
+      "revenue": 24644467,
+      "ordinary_business_income": 4976474,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0102_2023.json",
+      "client_id": "C0102",
+      "tax_year": 2023,
+      "revenue": 13281325,
+      "ordinary_business_income": 2673982,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0102_2024.json",
+      "client_id": "C0102",
+      "tax_year": 2024,
+      "revenue": 6601413,
+      "ordinary_business_income": 1110267,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0104_2023.json",
+      "client_id": "C0104",
+      "tax_year": 2023,
+      "revenue": 7943237,
+      "ordinary_business_income": 2061313,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0104_2024.json",
+      "client_id": "C0104",
+      "tax_year": 2024,
+      "revenue": 11180755,
+      "ordinary_business_income": 1257338,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0116_2023.json",
+      "client_id": "C0116",
+      "tax_year": 2023,
+      "revenue": 21517932,
+      "ordinary_business_income": 5059362,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0116_2024.json",
+      "client_id": "C0116",
+      "tax_year": 2024,
+      "revenue": 24089321,
+      "ordinary_business_income": 5202431,
+      "shareholder_count": 5
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0117_2023.json",
+      "client_id": "C0117",
+      "tax_year": 2023,
+      "revenue": 7208510,
+      "ordinary_business_income": 869119,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0117_2024.json",
+      "client_id": "C0117",
+      "tax_year": 2024,
+      "revenue": 14227067,
+      "ordinary_business_income": 2116694,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0121_2023.json",
+      "client_id": "C0121",
+      "tax_year": 2023,
+      "revenue": 9333006,
+      "ordinary_business_income": 1218650,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0121_2024.json",
+      "client_id": "C0121",
+      "tax_year": 2024,
+      "revenue": 24738276,
+      "ordinary_business_income": 6959067,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0129_2023.json",
+      "client_id": "C0129",
+      "tax_year": 2023,
+      "revenue": 18164515,
+      "ordinary_business_income": 1906902,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0129_2024.json",
+      "client_id": "C0129",
+      "tax_year": 2024,
+      "revenue": 8579422,
+      "ordinary_business_income": 834161,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0131_2023.json",
+      "client_id": "C0131",
+      "tax_year": 2023,
+      "revenue": 12235502,
+      "ordinary_business_income": 2056611,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0131_2024.json",
+      "client_id": "C0131",
+      "tax_year": 2024,
+      "revenue": 17752076,
+      "ordinary_business_income": 2741259,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0133_2023.json",
+      "client_id": "C0133",
+      "tax_year": 2023,
+      "revenue": 20389189,
+      "ordinary_business_income": 4199364,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0133_2024.json",
+      "client_id": "C0133",
+      "tax_year": 2024,
+      "revenue": 12831586,
+      "ordinary_business_income": 2948064,
+      "shareholder_count": 1
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0135_2023.json",
+      "client_id": "C0135",
+      "tax_year": 2023,
+      "revenue": 24591896,
+      "ordinary_business_income": 6905527,
+      "shareholder_count": 4
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0135_2024.json",
+      "client_id": "C0135",
+      "tax_year": 2024,
+      "revenue": 5675785,
+      "ordinary_business_income": 1334756,
+      "shareholder_count": 4
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0136_2023.json",
+      "client_id": "C0136",
+      "tax_year": 2023,
+      "revenue": 5740486,
+      "ordinary_business_income": 1622385,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0136_2024.json",
+      "client_id": "C0136",
+      "tax_year": 2024,
+      "revenue": 16776773,
+      "ordinary_business_income": 3514148,
+      "shareholder_count": 3
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0140_2023.json",
+      "client_id": "C0140",
+      "tax_year": 2023,
+      "revenue": 24801930,
+      "ordinary_business_income": 6200253,
+      "shareholder_count": 2
+    },
+    {
+      "file": "tax_forms/1120s/1120s_C0140_2024.json",
+      "client_id": "C0140",
+      "tax_year": 2024,
+      "revenue": 21771661,
+      "ordinary_business_income": 6263287,
+      "shareholder_count": 2
+    }
+  ],
+  "1065": [
+    {
+      "file": "tax_forms/1065/1065_C0008_2023.json",
+      "client_id": "C0008",
+      "tax_year": 2023,
+      "revenue": 5961332,
+      "ordinary_business_income": 1165080,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0008_2024.json",
+      "client_id": "C0008",
+      "tax_year": 2024,
+      "revenue": 3627639,
+      "ordinary_business_income": 373622,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0012_2023.json",
+      "client_id": "C0012",
+      "tax_year": 2023,
+      "revenue": 14958653,
+      "ordinary_business_income": 4649105,
+      "partner_count": 4
+    },
+    {
+      "file": "tax_forms/1065/1065_C0012_2024.json",
+      "client_id": "C0012",
+      "tax_year": 2024,
+      "revenue": 2787131,
+      "ordinary_business_income": 712316,
+      "partner_count": 4
+    },
+    {
+      "file": "tax_forms/1065/1065_C0013_2023.json",
+      "client_id": "C0013",
+      "tax_year": 2023,
+      "revenue": 4033214,
+      "ordinary_business_income": 1021001,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0013_2024.json",
+      "client_id": "C0013",
+      "tax_year": 2024,
+      "revenue": 15032907,
+      "ordinary_business_income": 4120846,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0014_2023.json",
+      "client_id": "C0014",
+      "tax_year": 2023,
+      "revenue": 14091842,
+      "ordinary_business_income": 4244561,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0014_2024.json",
+      "client_id": "C0014",
+      "tax_year": 2024,
+      "revenue": 15156038,
+      "ordinary_business_income": 3613514,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0027_2023.json",
+      "client_id": "C0027",
+      "tax_year": 2023,
+      "revenue": 6796722,
+      "ordinary_business_income": 1518113,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0027_2024.json",
+      "client_id": "C0027",
+      "tax_year": 2024,
+      "revenue": 15800736,
+      "ordinary_business_income": 3551495,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0028_2023.json",
+      "client_id": "C0028",
+      "tax_year": 2023,
+      "revenue": 19008219,
+      "ordinary_business_income": 4416591,
+      "partner_count": 4
+    },
+    {
+      "file": "tax_forms/1065/1065_C0028_2024.json",
+      "client_id": "C0028",
+      "tax_year": 2024,
+      "revenue": 14410213,
+      "ordinary_business_income": 4502974,
+      "partner_count": 4
+    },
+    {
+      "file": "tax_forms/1065/1065_C0054_2023.json",
+      "client_id": "C0054",
+      "tax_year": 2023,
+      "revenue": 5836938,
+      "ordinary_business_income": 594195,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0054_2024.json",
+      "client_id": "C0054",
+      "tax_year": 2024,
+      "revenue": 8543731,
+      "ordinary_business_income": 1451749,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0060_2023.json",
+      "client_id": "C0060",
+      "tax_year": 2023,
+      "revenue": 1491709,
+      "ordinary_business_income": 293465,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0060_2024.json",
+      "client_id": "C0060",
+      "tax_year": 2024,
+      "revenue": 10955062,
+      "ordinary_business_income": 3088230,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0065_2023.json",
+      "client_id": "C0065",
+      "tax_year": 2023,
+      "revenue": 11289804,
+      "ordinary_business_income": 1279010,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0065_2024.json",
+      "client_id": "C0065",
+      "tax_year": 2024,
+      "revenue": 11241492,
+      "ordinary_business_income": 3084951,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0071_2023.json",
+      "client_id": "C0071",
+      "tax_year": 2023,
+      "revenue": 10599826,
+      "ordinary_business_income": 2722302,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0071_2024.json",
+      "client_id": "C0071",
+      "tax_year": 2024,
+      "revenue": 13046206,
+      "ordinary_business_income": 1361087,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0073_2023.json",
+      "client_id": "C0073",
+      "tax_year": 2023,
+      "revenue": 8632797,
+      "ordinary_business_income": 1453068,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0073_2024.json",
+      "client_id": "C0073",
+      "tax_year": 2024,
+      "revenue": 2803153,
+      "ordinary_business_income": 717880,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0074_2023.json",
+      "client_id": "C0074",
+      "tax_year": 2023,
+      "revenue": 7867874,
+      "ordinary_business_income": 2309275,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0074_2024.json",
+      "client_id": "C0074",
+      "tax_year": 2024,
+      "revenue": 7402327,
+      "ordinary_business_income": 2077562,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0078_2023.json",
+      "client_id": "C0078",
+      "tax_year": 2023,
+      "revenue": 533771,
+      "ordinary_business_income": 110859,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0078_2024.json",
+      "client_id": "C0078",
+      "tax_year": 2024,
+      "revenue": 9134881,
+      "ordinary_business_income": 1529326,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0079_2023.json",
+      "client_id": "C0079",
+      "tax_year": 2023,
+      "revenue": 17241212,
+      "ordinary_business_income": 1840265,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0079_2024.json",
+      "client_id": "C0079",
+      "tax_year": 2024,
+      "revenue": 9582141,
+      "ordinary_business_income": 2751913,
+      "partner_count": 7
+    },
+    {
+      "file": "tax_forms/1065/1065_C0083_2023.json",
+      "client_id": "C0083",
+      "tax_year": 2023,
+      "revenue": 1428549,
+      "ordinary_business_income": 157300,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0083_2024.json",
+      "client_id": "C0083",
+      "tax_year": 2024,
+      "revenue": 699744,
+      "ordinary_business_income": 149434,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0097_2023.json",
+      "client_id": "C0097",
+      "tax_year": 2023,
+      "revenue": 716452,
+      "ordinary_business_income": 96512,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0097_2024.json",
+      "client_id": "C0097",
+      "tax_year": 2024,
+      "revenue": 16730933,
+      "ordinary_business_income": 1572371,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0108_2023.json",
+      "client_id": "C0108",
+      "tax_year": 2023,
+      "revenue": 12402658,
+      "ordinary_business_income": 1222367,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0108_2024.json",
+      "client_id": "C0108",
+      "tax_year": 2024,
+      "revenue": 2788751,
+      "ordinary_business_income": 304764,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0113_2023.json",
+      "client_id": "C0113",
+      "tax_year": 2023,
+      "revenue": 1488495,
+      "ordinary_business_income": 160138,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0113_2024.json",
+      "client_id": "C0113",
+      "tax_year": 2024,
+      "revenue": 1313461,
+      "ordinary_business_income": 230255,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0115_2023.json",
+      "client_id": "C0115",
+      "tax_year": 2023,
+      "revenue": 19805739,
+      "ordinary_business_income": 5238190,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0115_2024.json",
+      "client_id": "C0115",
+      "tax_year": 2024,
+      "revenue": 17060961,
+      "ordinary_business_income": 5173400,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0118_2023.json",
+      "client_id": "C0118",
+      "tax_year": 2023,
+      "revenue": 14822158,
+      "ordinary_business_income": 2869639,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0118_2024.json",
+      "client_id": "C0118",
+      "tax_year": 2024,
+      "revenue": 2036112,
+      "ordinary_business_income": 187494,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0132_2023.json",
+      "client_id": "C0132",
+      "tax_year": 2023,
+      "revenue": 10320825,
+      "ordinary_business_income": 1239910,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0132_2024.json",
+      "client_id": "C0132",
+      "tax_year": 2024,
+      "revenue": 17981689,
+      "ordinary_business_income": 4800693,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0134_2023.json",
+      "client_id": "C0134",
+      "tax_year": 2023,
+      "revenue": 10739070,
+      "ordinary_business_income": 3359177,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0134_2024.json",
+      "client_id": "C0134",
+      "tax_year": 2024,
+      "revenue": 4164486,
+      "ordinary_business_income": 802673,
+      "partner_count": 3
+    },
+    {
+      "file": "tax_forms/1065/1065_C0137_2023.json",
+      "client_id": "C0137",
+      "tax_year": 2023,
+      "revenue": 15278697,
+      "ordinary_business_income": 4257335,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0137_2024.json",
+      "client_id": "C0137",
+      "tax_year": 2024,
+      "revenue": 8375119,
+      "ordinary_business_income": 2006362,
+      "partner_count": 5
+    },
+    {
+      "file": "tax_forms/1065/1065_C0148_2023.json",
+      "client_id": "C0148",
+      "tax_year": 2023,
+      "revenue": 12044494,
+      "ordinary_business_income": 1250386,
+      "partner_count": 2
+    },
+    {
+      "file": "tax_forms/1065/1065_C0148_2024.json",
+      "client_id": "C0148",
+      "tax_year": 2024,
+      "revenue": 14528440,
+      "ordinary_business_income": 2848120,
+      "partner_count": 2
+    }
+  ]
+}

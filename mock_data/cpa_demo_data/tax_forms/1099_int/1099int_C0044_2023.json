@@ -1,0 +1,35 @@
+{
+  "client_id": "C0044",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-9965197",
+        "address": "9217 Stanley Spur",
+        "city": "Ruizbury",
+        "state": "FL",
+        "zip": "81364"
+      },
+      "recipient": {
+        "name": "Sara Little",
+        "tin": "99-1308508",
+        "address": "37058 Mcdonald Plaza",
+        "city": "Williamville",
+        "state": "WY",
+        "zip": "17510"
+      },
+      "box_1_interest_income": 1489.2,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 947.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    }
+  ]
+}

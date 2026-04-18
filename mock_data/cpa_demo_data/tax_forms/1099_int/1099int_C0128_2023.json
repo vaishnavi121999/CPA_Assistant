@@ -1,0 +1,91 @@
+{
+  "client_id": "C0128",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7704473",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1_interest_income": 2170.01,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-9040224",
+        "address": "542 Andrews Extension Apt. 495",
+        "city": "Williamstown",
+        "state": "NJ",
+        "zip": "89039"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1_interest_income": 4994.59,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1478.37,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-1743175",
+        "address": "969 Shawn Manors Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Johnathan Manning",
+        "tin": "910-17-8900",
+        "address": "78006 Dalton River",
+        "city": "East Garrettville",
+        "state": "WA",
+        "zip": "20853"
+      },
+      "box_1_interest_income": 640.95,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 838.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0128"
+      }
+    }
+  ]
+}

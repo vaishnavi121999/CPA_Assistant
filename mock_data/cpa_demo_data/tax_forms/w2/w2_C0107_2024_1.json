@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "500209-77",
+  "employer": {
+    "name": "Westwind Aviation Services",
+    "ein": "99-7704473",
+    "address": "846 Johnson Camp",
+    "city": "Bushville",
+    "state": "OR",
+    "zip": "63616"
+  },
+  "employee": {
+    "name": "Allison Thomas",
+    "ssn": "948-62-1885",
+    "address": "43805 Garcia Ways",
+    "city": "West Frances",
+    "state": "WV",
+    "zip": "89043"
+  },
+  "box_1_wages_tips_other_comp": 132337,
+  "box_2_federal_income_tax_withheld": 24776.39,
+  "box_3_social_security_wages": 132337,
+  "box_4_social_security_tax_withheld": 8204.89,
+  "box_5_medicare_wages_tips": 132337,
+  "box_6_medicare_tax_withheld": 1918.89,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 7926
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "WV",
+  "box_15_state_employer_id": "30237141",
+  "box_16_state_wages": 132337,
+  "box_17_state_income_tax": 5514.83,
+  "_meta": {
+    "client_id": "C0107",
+    "source": "synthetic"
+  }
+}

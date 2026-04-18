@@ -1,0 +1,35 @@
+{
+  "client_id": "C0137",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-2834914",
+        "address": "27846 Gonzalez Springs",
+        "city": "Kevinport",
+        "state": "PW",
+        "zip": "57481"
+      },
+      "recipient": {
+        "name": "Andrea Shea",
+        "tin": "99-7897247",
+        "address": "398 Nicholas Plaza Suite 577",
+        "city": "Robertchester",
+        "state": "PR",
+        "zip": "52548"
+      },
+      "box_1_interest_income": 3294.12,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    }
+  ]
+}

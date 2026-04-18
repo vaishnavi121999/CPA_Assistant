@@ -1,0 +1,63 @@
+{
+  "client_id": "C0102",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-9499549",
+        "address": "6255 Freeman Circles Suite 157",
+        "city": "Singletonport",
+        "state": "WI",
+        "zip": "46194"
+      },
+      "recipient": {
+        "name": "Richard Rivers",
+        "tin": "99-3283248",
+        "address": "212 Tina Vista Apt. 169",
+        "city": "Vaughnfort",
+        "state": "KY",
+        "zip": "63766"
+      },
+      "box_1_interest_income": 2700.95,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 189.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0102"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Richard Rivers",
+        "tin": "99-3283248",
+        "address": "212 Tina Vista Apt. 169",
+        "city": "Vaughnfort",
+        "state": "KY",
+        "zip": "63766"
+      },
+      "box_1_interest_income": 7206.82,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0102"
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-07-08",
+  "corporation": {
+    "name": "Greenfield Landscaping Co",
+    "ein": "99-8095702",
+    "address": "110 Thomas Curve Apt. 870",
+    "city": "Jessicabury",
+    "state": "SC",
+    "zip": "01557",
+    "date_incorporated": "2007-12-08",
+    "s_election_effective": "2019-12-18",
+    "business_activity_code": "541511",
+    "total_assets": 1210615,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 1244620,
+    "returns_and_allowances": 24892,
+    "cost_of_goods_sold": 640069,
+    "gross_profit": 604551
+  },
+  "deductions": {
+    "compensation_of_officers": 160017,
+    "salaries_and_wages": 266695,
+    "repairs_and_maintenance": 32003,
+    "rents": 85342,
+    "taxes_and_licenses": 42671,
+    "interest": 21335,
+    "depreciation": 53339,
+    "advertising": 32003,
+    "other_deductions": 373373
+  },
+  "ordinary_business_income": 177838,
+  "separately_stated_items": {
+    "interest_income": 12011,
+    "dividends": 4377,
+    "net_long_term_capital_gain": 49130,
+    "section_179_deduction": 11306,
+    "charitable_contributions": 8002
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Greenfield Landscaping Co",
+        "ein": "99-8095702"
+      },
+      "shareholder": {
+        "name": "Deborah Williams",
+        "ssn": "978-99-3042",
+        "ownership_pct": 0.3404,
+        "shares_held": 340,
+        "address": "35785 Christina Lakes Suite 371, West Joseph, ME 75673"
+      },
+      "box_1_ordinary_business_income_loss": 60536.06,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4088.54,
+      "box_5a_ordinary_dividends": 1489.93,
+      "box_5b_qualified_dividends": 1340.94,
+      "box_8a_net_long_term_capital_gain": 16723.85,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 3848.56,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2723.88
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 36111.76
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 60536.06,
+          "w2_wages": 90783.15,
+          "uba_of_qualified_property": 145253.04
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Greenfield Landscaping Co",
+        "ein": "99-8095702"
+      },
+      "shareholder": {
+        "name": "Darrell Newton",
+        "ssn": "961-11-4115",
+        "ownership_pct": 0.6596,
+        "shares_held": 660,
+        "address": "919 Nelson Port, Simmonsstad, WY 10549"
+      },
+      "box_1_ordinary_business_income_loss": 117301.94,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 7922.46,
+      "box_5a_ordinary_dividends": 2887.07,
+      "box_5b_qualified_dividends": 2598.36,
+      "box_8a_net_long_term_capital_gain": 32406.15,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7457.44,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5278.12
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 46534.21
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 117301.94,
+          "w2_wages": 175912.35,
+          "uba_of_qualified_property": 281459.76
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0075",
+    "source": "synthetic"
+  }
+}

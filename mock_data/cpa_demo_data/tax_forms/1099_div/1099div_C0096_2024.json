@@ -1,0 +1,97 @@
+{
+  "client_id": "C0096",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-8098909",
+        "address": "1735 Gallegos Hollow Apt. 842",
+        "city": "West Kristenborough",
+        "state": "PW",
+        "zip": "12638"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "994-80-3883",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1a_total_ordinary_dividends": 13528.51,
+      "box_1b_qualified_dividends": 9242.04,
+      "box_2a_total_capital_gain_distribution": 1090.3,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 676.43,
+      "box_7_foreign_tax_paid": 282.95,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-2240929",
+        "address": "40915 Small Cove",
+        "city": "Andrewport",
+        "state": "SC",
+        "zip": "28005"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "994-80-3883",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1a_total_ordinary_dividends": 3693.41,
+      "box_1b_qualified_dividends": 2795.68,
+      "box_2a_total_capital_gain_distribution": 1500.75,
+      "box_3_nondividend_distributions": 332.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 184.67,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-6956059",
+        "address": "9656 James Plains",
+        "city": "Lake Glenn",
+        "state": "DC",
+        "zip": "25172"
+      },
+      "recipient": {
+        "name": "Joseph Glover",
+        "tin": "994-80-3883",
+        "address": "1724 Stacey Isle",
+        "city": "Meganside",
+        "state": "NY",
+        "zip": "86279"
+      },
+      "box_1a_total_ordinary_dividends": 3926.76,
+      "box_1b_qualified_dividends": 3526.44,
+      "box_2a_total_capital_gain_distribution": 714.23,
+      "box_3_nondividend_distributions": 403.34,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 196.34,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0096"
+      }
+    }
+  ]
+}
