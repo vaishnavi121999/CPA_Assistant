@@ -1,115 +1,79 @@
 {
   "form": "1120-S",
   "tax_year": 2023,
-  "filed_date": "2024-03-25",
+  "filed_date": "2024-07-12",
   "corporation": {
-    "name": "Keystone Risk Partners LLC",
-    "ein": "99-3679603",
-    "address": "14427 Jesse Drive",
-    "city": "Andrewton",
-    "state": "ID",
-    "zip": "02431",
-    "date_incorporated": "2005-09-26",
-    "s_election_effective": "2022-10-11",
-    "business_activity_code": "541990",
-    "total_assets": 5048190,
-    "number_of_shareholders": 2
+    "name": "Nevada Canyon Gold Corp.",
+    "ein": "99-1436075",
+    "address": "7435 Michelle Forge",
+    "city": "Lake Sharonhaven",
+    "state": "GA",
+    "zip": "15302",
+    "date_incorporated": "2018-02-27",
+    "s_election_effective": "2011-02-18",
+    "business_activity_code": "722511",
+    "total_assets": 1396246,
+    "number_of_shareholders": 1
   },
   "income": {
-    "gross_receipts_or_sales": 12235502,
-    "returns_and_allowances": 244710,
-    "cost_of_goods_sold": 6107334,
-    "gross_profit": 6128168
+    "gross_receipts_or_sales": 20524802,
+    "returns_and_allowances": 410496,
+    "cost_of_goods_sold": 9919762,
+    "gross_profit": 10605040
   },
   "deductions": {
-    "compensation_of_officers": 1526833,
-    "salaries_and_wages": 2544722,
-    "repairs_and_maintenance": 305366,
-    "rents": 814311,
-    "taxes_and_licenses": 407155,
-    "interest": 203577,
-    "depreciation": 508944,
-    "advertising": 305366,
-    "other_deductions": 3562611
+    "compensation_of_officers": 2479940,
+    "salaries_and_wages": 4133234,
+    "repairs_and_maintenance": 495988,
+    "rents": 1322634,
+    "taxes_and_licenses": 661317,
+    "interest": 330658,
+    "depreciation": 826646,
+    "advertising": 495988,
+    "other_deductions": 5786527
   },
-  "ordinary_business_income": 2056611,
+  "ordinary_business_income": 3991865,
   "separately_stated_items": {
-    "interest_income": 11631,
-    "dividends": 3483,
-    "net_long_term_capital_gain": 9844,
-    "section_179_deduction": 174921,
-    "charitable_contributions": 9881
+    "interest_income": 3324,
+    "dividends": 6583,
+    "net_long_term_capital_gain": 33362,
+    "section_179_deduction": 144761,
+    "charitable_contributions": 10869
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2023,
       "corporation": {
-        "name": "Keystone Risk Partners LLC",
-        "ein": "99-3679603"
+        "name": "Nevada Canyon Gold Corp.",
+        "ein": "99-1436075"
       },
       "shareholder": {
-        "name": "Joseph Dean",
-        "ssn": "920-15-3475",
-        "ownership_pct": 0.8388,
-        "shares_held": 839,
-        "address": "89107 Estes Throughway Apt. 199, Port Annahaven, CT 22396"
+        "name": "Susan Mayer",
+        "ssn": "987-29-9331",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "46719 Keller Spur Suite 782, South Joseshire, MS 81364"
       },
-      "box_1_ordinary_business_income_loss": 1725085.31,
+      "box_1_ordinary_business_income_loss": 3991865.0,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 9756.08,
-      "box_5a_ordinary_dividends": 2921.54,
-      "box_5b_qualified_dividends": 2629.39,
-      "box_8a_net_long_term_capital_gain": 8257.15,
+      "box_4_interest_income": 3324.0,
+      "box_5a_ordinary_dividends": 6583.0,
+      "box_5b_qualified_dividends": 5924.7,
+      "box_8a_net_long_term_capital_gain": 33362.0,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 146723.73,
+      "box_11_section_179_deduction": 144761.0,
       "box_12_other_deductions": {
-        "A_cash_contributions": 8288.18
+        "A_cash_contributions": 10869.0
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 646656.79
+        "D_distributions": 2302775.02
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 1725085.31,
-          "w2_wages": 2134513.44,
-          "uba_of_qualified_property": 3415221.51
-        }
-      }
-    },
-    {
-      "form": "Schedule K-1 (1120-S)",
-      "tax_year": 2023,
-      "corporation": {
-        "name": "Keystone Risk Partners LLC",
-        "ein": "99-3679603"
-      },
-      "shareholder": {
-        "name": "Shelby Bartlett",
-        "ssn": "932-64-9691",
-        "ownership_pct": 0.1612,
-        "shares_held": 161,
-        "address": "478 Oconnor Courts, Lake Michael, GU 18559"
-      },
-      "box_1_ordinary_business_income_loss": 331525.69,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 1874.92,
-      "box_5a_ordinary_dividends": 561.46,
-      "box_5b_qualified_dividends": 505.31,
-      "box_8a_net_long_term_capital_gain": 1586.85,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 28197.27,
-      "box_12_other_deductions": {
-        "A_cash_contributions": 1592.82
-      },
-      "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 57089.83
-      },
-      "box_17_other_information": {
-        "V_section_199A_info": {
-          "qbi": 331525.69,
-          "w2_wages": 410209.31,
-          "uba_of_qualified_property": 656334.89
+          "qbi": 3991865.0,
+          "w2_wages": 4133234.25,
+          "uba_of_qualified_property": 6613174.8
         }
       }
     }

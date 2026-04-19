@@ -1,0 +1,36 @@
+{
+  "client_id": "C0112",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Cheyenne White",
+        "tin": "986-71-3700",
+        "address": "141 Jessica Oval Suite 523",
+        "city": "Newmanland",
+        "state": "PR",
+        "zip": "13614"
+      },
+      "box_1_rents": 78035.2,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0075",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "997-75-4909",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 9322.5,
+      "box_1b_qualified_dividends": 8393.1,
+      "box_2a_total_capital_gain_distribution": 2120.71,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 466.12,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "997-75-4909",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 14671.67,
+      "box_1b_qualified_dividends": 10013.34,
+      "box_2a_total_capital_gain_distribution": 573.49,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 733.58,
+      "box_7_foreign_tax_paid": 55.31,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "997-75-4909",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 1975.66,
+      "box_1b_qualified_dividends": 1584.4,
+      "box_2a_total_capital_gain_distribution": 397.35,
+      "box_3_nondividend_distributions": 499.07,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 98.78,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    }
+  ]
+}

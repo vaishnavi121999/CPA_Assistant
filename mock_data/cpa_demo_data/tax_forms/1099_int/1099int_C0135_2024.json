@@ -1,0 +1,91 @@
+{
+  "client_id": "C0135",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1_interest_income": 5692.15,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1_interest_income": 407.41,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1_interest_income": 2564.96,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    }
+  ]
+}

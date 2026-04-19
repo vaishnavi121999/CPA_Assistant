@@ -1,0 +1,37 @@
+{
+  "client_id": "C0104",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Peter Walker",
+        "tin": "964-61-2949",
+        "address": "27261 Carr Field",
+        "city": "Amystad",
+        "state": "AS",
+        "zip": "16327"
+      },
+      "box_1a_total_ordinary_dividends": 10245.46,
+      "box_1b_qualified_dividends": 8163.58,
+      "box_2a_total_capital_gain_distribution": 44.5,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 512.27,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0104"
+      }
+    }
+  ]
+}

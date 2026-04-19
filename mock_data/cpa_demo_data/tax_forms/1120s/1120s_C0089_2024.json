@@ -1,79 +1,115 @@
 {
   "form": "1120-S",
   "tax_year": 2024,
-  "filed_date": "2025-04-06",
+  "filed_date": "2025-07-07",
   "corporation": {
-    "name": "Velocity Athletics Group",
-    "ein": "99-3144023",
-    "address": "06987 Brian Alley",
-    "city": "Donnaport",
-    "state": "UT",
-    "zip": "56548",
-    "date_incorporated": "2020-07-28",
-    "s_election_effective": "2022-05-09",
-    "business_activity_code": "561320",
-    "total_assets": 1143681,
-    "number_of_shareholders": 1
+    "name": "MOVADO GROUP INC",
+    "ein": "99-3379602",
+    "address": "68844 Young Causeway",
+    "city": "North Craig",
+    "state": "NE",
+    "zip": "51999",
+    "date_incorporated": "2007-10-19",
+    "s_election_effective": "2021-07-12",
+    "business_activity_code": "238210",
+    "total_assets": 6322105,
+    "number_of_shareholders": 2
   },
   "income": {
-    "gross_receipts_or_sales": 21505128,
-    "returns_and_allowances": 430102,
-    "cost_of_goods_sold": 9546488,
-    "gross_profit": 11958640
+    "gross_receipts_or_sales": 1354860,
+    "returns_and_allowances": 27097,
+    "cost_of_goods_sold": 597281,
+    "gross_profit": 757579
   },
   "deductions": {
-    "compensation_of_officers": 2386622,
-    "salaries_and_wages": 3977703,
-    "repairs_and_maintenance": 477324,
-    "rents": 1272865,
-    "taxes_and_licenses": 636432,
-    "interest": 318216,
-    "depreciation": 795540,
-    "advertising": 477324,
-    "other_deductions": 5568784
+    "compensation_of_officers": 149320,
+    "salaries_and_wages": 248867,
+    "repairs_and_maintenance": 29864,
+    "rents": 79637,
+    "taxes_and_licenses": 39818,
+    "interest": 19909,
+    "depreciation": 49773,
+    "advertising": 29864,
+    "other_deductions": 348414
   },
-  "ordinary_business_income": 5594314,
+  "ordinary_business_income": 359391,
   "separately_stated_items": {
-    "interest_income": 14506,
-    "dividends": 4843,
-    "net_long_term_capital_gain": 41216,
-    "section_179_deduction": 155950,
-    "charitable_contributions": 7516
+    "interest_income": 7343,
+    "dividends": 6222,
+    "net_long_term_capital_gain": 45851,
+    "section_179_deduction": 3327,
+    "charitable_contributions": 2586
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2024,
       "corporation": {
-        "name": "Velocity Athletics Group",
-        "ein": "99-3144023"
+        "name": "MOVADO GROUP INC",
+        "ein": "99-3379602"
       },
       "shareholder": {
-        "name": "Jamie Lee",
-        "ssn": "975-33-5087",
-        "ownership_pct": 1.0,
-        "shares_held": 1000,
-        "address": "657 Russo Dale, Glennshire, GU 43437"
+        "name": "Desiree Lawson",
+        "ssn": "939-50-5391",
+        "ownership_pct": 0.3954,
+        "shares_held": 395,
+        "address": "31059 Scott Land, East Anna, AZ 87736"
       },
-      "box_1_ordinary_business_income_loss": 5594314.0,
+      "box_1_ordinary_business_income_loss": 142103.2,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 14506.0,
-      "box_5a_ordinary_dividends": 4843.0,
-      "box_5b_qualified_dividends": 4358.7,
-      "box_8a_net_long_term_capital_gain": 41216.0,
+      "box_4_interest_income": 2903.42,
+      "box_5a_ordinary_dividends": 2460.18,
+      "box_5b_qualified_dividends": 2214.16,
+      "box_8a_net_long_term_capital_gain": 18129.49,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 155950.0,
+      "box_11_section_179_deduction": 1315.5,
       "box_12_other_deductions": {
-        "A_cash_contributions": 7516.0
+        "A_cash_contributions": 1022.5
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 404338.63
+        "D_distributions": 27241.83
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 5594314.0,
-          "w2_wages": 3977703.5,
-          "uba_of_qualified_property": 6364325.6
+          "qbi": 142103.2,
+          "w2_wages": 98402.11,
+          "uba_of_qualified_property": 157443.38
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "MOVADO GROUP INC",
+        "ein": "99-3379602"
+      },
+      "shareholder": {
+        "name": "Gregg Watson",
+        "ssn": "999-20-3902",
+        "ownership_pct": 0.6046,
+        "shares_held": 605,
+        "address": "410 Velazquez Trafficway, South Sarah, FL 01063"
+      },
+      "box_1_ordinary_business_income_loss": 217287.8,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4439.58,
+      "box_5a_ordinary_dividends": 3761.82,
+      "box_5b_qualified_dividends": 3385.64,
+      "box_8a_net_long_term_capital_gain": 27721.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2011.5,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1563.5
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 43969.57
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 217287.8,
+          "w2_wages": 150465.14,
+          "uba_of_qualified_property": 240744.22
         }
       }
     }

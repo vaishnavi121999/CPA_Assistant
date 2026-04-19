@@ -1,0 +1,63 @@
+{
+  "client_id": "C0144",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1_interest_income": 2528.53,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1_interest_income": 6687.62,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0142",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Amanda Ball",
+        "tin": "99-8746461",
+        "address": "6647 Hernandez Field",
+        "city": "Maryberg",
+        "state": "HI",
+        "zip": "14495"
+      },
+      "box_1a_total_ordinary_dividends": 6754.19,
+      "box_1b_qualified_dividends": 4634.49,
+      "box_2a_total_capital_gain_distribution": 2543.37,
+      "box_3_nondividend_distributions": 113.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 337.71,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Amanda Ball",
+        "tin": "99-8746461",
+        "address": "6647 Hernandez Field",
+        "city": "Maryberg",
+        "state": "HI",
+        "zip": "14495"
+      },
+      "box_1a_total_ordinary_dividends": 13802.93,
+      "box_1b_qualified_dividends": 10793.42,
+      "box_2a_total_capital_gain_distribution": 2841.55,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 690.15,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Amanda Ball",
+        "tin": "99-8746461",
+        "address": "6647 Hernandez Field",
+        "city": "Maryberg",
+        "state": "HI",
+        "zip": "14495"
+      },
+      "box_1a_total_ordinary_dividends": 9337.62,
+      "box_1b_qualified_dividends": 8514.16,
+      "box_2a_total_capital_gain_distribution": 2096.64,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 466.88,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    }
+  ]
+}

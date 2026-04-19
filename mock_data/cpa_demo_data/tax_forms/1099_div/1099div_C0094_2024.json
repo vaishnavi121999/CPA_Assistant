@@ -1,93 +1,33 @@
 {
   "client_id": "C0094",
   "tax_year": 2024,
-  "count": 4,
+  "count": 2,
   "forms": [
     {
       "form": "1099-DIV",
       "tax_year": 2024,
       "payer": {
-        "name": "Evergreen Pharmaceuticals Inc",
-        "ein": "99-2834914",
-        "address": "27846 Gonzalez Springs",
-        "city": "Kevinport",
-        "state": "PW",
-        "zip": "57481"
-      },
-      "recipient": {
-        "name": "Kaitlyn Barker",
-        "tin": "975-45-3414",
-        "address": "33468 Michelle Trafficway",
-        "city": "South Brandonshire",
-        "state": "LA",
-        "zip": "89918"
-      },
-      "box_1a_total_ordinary_dividends": 3188.59,
-      "box_1b_qualified_dividends": 2544.31,
-      "box_2a_total_capital_gain_distribution": 1470.75,
-      "box_3_nondividend_distributions": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_5_section_199A_dividends": 159.43,
-      "box_7_foreign_tax_paid": 0.0,
-      "_meta": {
-        "client_id": "C0094"
-      }
-    },
-    {
-      "form": "1099-DIV",
-      "tax_year": 2024,
-      "payer": {
-        "name": "Ironbridge Engineering LLC",
-        "ein": "99-3790696",
-        "address": "6242 Alexander Rue Apt. 276",
-        "city": "North Derrick",
-        "state": "AS",
-        "zip": "55008"
-      },
-      "recipient": {
-        "name": "Kaitlyn Barker",
-        "tin": "975-45-3414",
-        "address": "33468 Michelle Trafficway",
-        "city": "South Brandonshire",
-        "state": "LA",
-        "zip": "89918"
-      },
-      "box_1a_total_ordinary_dividends": 8289.98,
-      "box_1b_qualified_dividends": 7698.58,
-      "box_2a_total_capital_gain_distribution": 94.8,
-      "box_3_nondividend_distributions": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_5_section_199A_dividends": 414.5,
-      "box_7_foreign_tax_paid": 0.0,
-      "_meta": {
-        "client_id": "C0094"
-      }
-    },
-    {
-      "form": "1099-DIV",
-      "tax_year": 2024,
-      "payer": {
         "name": "Crossroads Media Group",
-        "ein": "99-7031903",
-        "address": "321 Wilson Ranch Suite 581",
-        "city": "Thompsonfurt",
-        "state": "CA",
-        "zip": "78916"
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
       },
       "recipient": {
-        "name": "Kaitlyn Barker",
-        "tin": "975-45-3414",
-        "address": "33468 Michelle Trafficway",
-        "city": "South Brandonshire",
-        "state": "LA",
+        "name": "Ronald Davis",
+        "tin": "925-16-2678",
+        "address": "346 Michelle Trafficway",
+        "city": "Port Jeffrey",
+        "state": "PR",
         "zip": "89918"
       },
-      "box_1a_total_ordinary_dividends": 6861.71,
-      "box_1b_qualified_dividends": 6064.33,
-      "box_2a_total_capital_gain_distribution": 1327.67,
-      "box_3_nondividend_distributions": 88.43,
+      "box_1a_total_ordinary_dividends": 11392.04,
+      "box_1b_qualified_dividends": 9316.1,
+      "box_2a_total_capital_gain_distribution": 1871.33,
+      "box_3_nondividend_distributions": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
-      "box_5_section_199A_dividends": 343.09,
+      "box_5_section_199A_dividends": 569.6,
       "box_7_foreign_tax_paid": 0.0,
       "_meta": {
         "client_id": "C0094"
@@ -97,27 +37,27 @@
       "form": "1099-DIV",
       "tax_year": 2024,
       "payer": {
-        "name": "Horizon Software Group Inc",
-        "ein": "99-9499549",
-        "address": "6255 Freeman Circles Suite 157",
-        "city": "Singletonport",
-        "state": "WI",
-        "zip": "46194"
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
       },
       "recipient": {
-        "name": "Kaitlyn Barker",
-        "tin": "975-45-3414",
-        "address": "33468 Michelle Trafficway",
-        "city": "South Brandonshire",
-        "state": "LA",
+        "name": "Ronald Davis",
+        "tin": "925-16-2678",
+        "address": "346 Michelle Trafficway",
+        "city": "Port Jeffrey",
+        "state": "PR",
         "zip": "89918"
       },
-      "box_1a_total_ordinary_dividends": 13293.56,
-      "box_1b_qualified_dividends": 7628.71,
-      "box_2a_total_capital_gain_distribution": 1292.04,
+      "box_1a_total_ordinary_dividends": 12159.44,
+      "box_1b_qualified_dividends": 10837.84,
+      "box_2a_total_capital_gain_distribution": 1970.31,
       "box_3_nondividend_distributions": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
-      "box_5_section_199A_dividends": 664.68,
+      "box_5_section_199A_dividends": 607.97,
       "box_7_foreign_tax_paid": 0.0,
       "_meta": {
         "client_id": "C0094"

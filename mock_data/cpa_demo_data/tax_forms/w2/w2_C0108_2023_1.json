@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "927614-25",
+  "employer": {
+    "name": "Meridian Financial Services LLC",
+    "ein": "99-5433714",
+    "address": "4857 Joseph Estate",
+    "city": "Dannyside",
+    "state": "NY",
+    "zip": "13919"
+  },
+  "employee": {
+    "name": "Jose Bennett",
+    "ssn": "993-35-6840",
+    "address": "7202 Carlson Trail",
+    "city": "New Meghan",
+    "state": "DC",
+    "zip": "82469"
+  },
+  "box_1_wages_tips_other_comp": 209749,
+  "box_2_federal_income_tax_withheld": 34080.55,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 209749,
+  "box_6_medicare_tax_withheld": 3041.36,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 8918
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3985
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 31462.35
+    }
+  ],
+  "box_15_state": "DC",
+  "box_15_state_employer_id": "76946493",
+  "box_16_state_wages": 209749,
+  "box_17_state_income_tax": 8890.37,
+  "_meta": {
+    "client_id": "C0108",
+    "source": "synthetic"
+  }
+}

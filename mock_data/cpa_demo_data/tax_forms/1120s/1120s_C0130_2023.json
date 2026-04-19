@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-08",
+  "corporation": {
+    "name": "Anghami Inc",
+    "ein": "99-5534857",
+    "address": "56475 Terry Bypass Suite 120",
+    "city": "North Edward",
+    "state": "AL",
+    "zip": "35432",
+    "date_incorporated": "2005-03-10",
+    "s_election_effective": "2017-07-04",
+    "business_activity_code": "541990",
+    "total_assets": 6904194,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 19462926,
+    "returns_and_allowances": 389258,
+    "cost_of_goods_sold": 9588981,
+    "gross_profit": 9873945
+  },
+  "deductions": {
+    "compensation_of_officers": 2397245,
+    "salaries_and_wages": 3995409,
+    "repairs_and_maintenance": 479449,
+    "rents": 1278530,
+    "taxes_and_licenses": 639265,
+    "interest": 319632,
+    "depreciation": 799081,
+    "advertising": 479449,
+    "other_deductions": 5593572
+  },
+  "ordinary_business_income": 3481290,
+  "separately_stated_items": {
+    "interest_income": 12465,
+    "dividends": 4821,
+    "net_long_term_capital_gain": 20509,
+    "section_179_deduction": 298306,
+    "charitable_contributions": 15196
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Anghami Inc",
+        "ein": "99-5534857"
+      },
+      "shareholder": {
+        "name": "David Gonzales",
+        "ssn": "974-65-4464",
+        "ownership_pct": 0.3595,
+        "shares_held": 360,
+        "address": "017 Teresa Light, Ericville, WV 10530"
+      },
+      "box_1_ordinary_business_income_loss": 1251523.75,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4481.17,
+      "box_5a_ordinary_dividends": 1733.15,
+      "box_5b_qualified_dividends": 1559.83,
+      "box_8a_net_long_term_capital_gain": 7372.99,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 107241.01,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5462.96
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 518331.62
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1251523.75,
+          "w2_wages": 1436349.54,
+          "uba_of_qualified_property": 2298159.26
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Anghami Inc",
+        "ein": "99-5534857"
+      },
+      "shareholder": {
+        "name": "Kelly Vasquez",
+        "ssn": "978-57-6444",
+        "ownership_pct": 0.6405,
+        "shares_held": 640,
+        "address": "47784 Pacheco Plains Apt. 061, Colefurt, NV 60749"
+      },
+      "box_1_ordinary_business_income_loss": 2229766.24,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 7983.83,
+      "box_5a_ordinary_dividends": 3087.85,
+      "box_5b_qualified_dividends": 2779.07,
+      "box_8a_net_long_term_capital_gain": 13136.01,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 191064.99,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 9733.04
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 629389.67
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2229766.24,
+          "w2_wages": 2559059.46,
+          "uba_of_qualified_property": 4094495.14
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0130",
+    "source": "synthetic"
+  }
+}

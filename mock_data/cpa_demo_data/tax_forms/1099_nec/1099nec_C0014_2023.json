@@ -1,0 +1,153 @@
+{
+  "client_id": "C0014",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "935-43-8953",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "57377",
+      "box_1_nonemployee_compensation": 64762.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 64762.95,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "935-43-8953",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "52304",
+      "box_1_nonemployee_compensation": 76805.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 76805.7,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "935-43-8953",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "86263",
+      "box_1_nonemployee_compensation": 10251.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 10251.23,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "935-43-8953",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "94188",
+      "box_1_nonemployee_compensation": 72843.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 72843.18,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "935-43-8953",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "83389",
+      "box_1_nonemployee_compensation": 24751.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 24751.99,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 249415.05
+}

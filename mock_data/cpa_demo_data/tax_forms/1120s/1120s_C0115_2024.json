@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-09",
+  "corporation": {
+    "name": "Clarus Corp",
+    "ein": "99-4367185",
+    "address": "498 Nicholas Lane Suite 918",
+    "city": "Dakotahaven",
+    "state": "AZ",
+    "zip": "33476",
+    "date_incorporated": "2003-04-18",
+    "s_election_effective": "2020-09-03",
+    "business_activity_code": "561320",
+    "total_assets": 1278376,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 8342888,
+    "returns_and_allowances": 166857,
+    "cost_of_goods_sold": 4373212,
+    "gross_profit": 3969676
+  },
+  "deductions": {
+    "compensation_of_officers": 1093303,
+    "salaries_and_wages": 1822172,
+    "repairs_and_maintenance": 218660,
+    "rents": 583095,
+    "taxes_and_licenses": 291547,
+    "interest": 145773,
+    "depreciation": 364434,
+    "advertising": 218660,
+    "other_deductions": 2551040
+  },
+  "ordinary_business_income": 1054200,
+  "separately_stated_items": {
+    "interest_income": 5541,
+    "dividends": 2711,
+    "net_long_term_capital_gain": 6242,
+    "section_179_deduction": 9141,
+    "charitable_contributions": 499
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clarus Corp",
+        "ein": "99-4367185"
+      },
+      "shareholder": {
+        "name": "Samantha Keith",
+        "ssn": "930-91-6700",
+        "ownership_pct": 0.7121,
+        "shares_held": 712,
+        "address": "13283 Laura Points Apt. 671, Port Davidtown, NJ 46141"
+      },
+      "box_1_ordinary_business_income_loss": 750695.82,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 3945.75,
+      "box_5a_ordinary_dividends": 1930.5,
+      "box_5b_qualified_dividends": 1737.45,
+      "box_8a_net_long_term_capital_gain": 4444.93,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6509.31,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 355.34
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 332060.73
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 750695.82,
+          "w2_wages": 1297568.68,
+          "uba_of_qualified_property": 2076109.89
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clarus Corp",
+        "ein": "99-4367185"
+      },
+      "shareholder": {
+        "name": "Jack Montoya",
+        "ssn": "911-19-9081",
+        "ownership_pct": 0.2811,
+        "shares_held": 281,
+        "address": "40132 Hailey Inlet Apt. 321, Vazquezville, CA 02965"
+      },
+      "box_1_ordinary_business_income_loss": 296335.62,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1557.58,
+      "box_5a_ordinary_dividends": 762.06,
+      "box_5b_qualified_dividends": 685.86,
+      "box_8a_net_long_term_capital_gain": 1754.63,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 2569.54,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 140.27
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 5680.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 296335.62,
+          "w2_wages": 512212.55,
+          "uba_of_qualified_property": 819540.08
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Clarus Corp",
+        "ein": "99-4367185"
+      },
+      "shareholder": {
+        "name": "Nicole Williams",
+        "ssn": "937-58-6129",
+        "ownership_pct": 0.0068,
+        "shares_held": 7,
+        "address": "89071 Williams Hollow, Port Colinville, PW 79379"
+      },
+      "box_1_ordinary_business_income_loss": 7168.56,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 37.68,
+      "box_5a_ordinary_dividends": 18.43,
+      "box_5b_qualified_dividends": 16.59,
+      "box_8a_net_long_term_capital_gain": 42.45,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 62.16,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 3.39
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 171.33
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 7168.56,
+          "w2_wages": 12390.77,
+          "uba_of_qualified_property": 19825.23
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0115",
+    "source": "synthetic"
+  }
+}

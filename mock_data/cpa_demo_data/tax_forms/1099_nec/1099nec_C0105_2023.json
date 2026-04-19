@@ -1,0 +1,182 @@
+{
+  "client_id": "C0105",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "19550",
+      "box_1_nonemployee_compensation": 13301.73,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 13301.73,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "32834",
+      "box_1_nonemployee_compensation": 52627.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 52627.18,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "28185",
+      "box_1_nonemployee_compensation": 78563.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 78563.61,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "69863",
+      "box_1_nonemployee_compensation": 46077.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 46077.56,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "83076",
+      "box_1_nonemployee_compensation": 76458.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 76458.96,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5444428",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "99373",
+      "box_1_nonemployee_compensation": 43439.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 43439.37,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 310468.41
+}

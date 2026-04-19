@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-05-29",
+  "corporation": {
+    "name": "PLAYSTUDIOS, Inc.",
+    "ein": "99-7383228",
+    "address": "25790 Crane Oval Apt. 368",
+    "city": "New Garrett",
+    "state": "NM",
+    "zip": "66749",
+    "date_incorporated": "2009-05-25",
+    "s_election_effective": "2017-09-28",
+    "business_activity_code": "541511",
+    "total_assets": 4559357,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 8441669,
+    "returns_and_allowances": 168833,
+    "cost_of_goods_sold": 4308353,
+    "gross_profit": 4133316
+  },
+  "deductions": {
+    "compensation_of_officers": 1077088,
+    "salaries_and_wages": 1795147,
+    "repairs_and_maintenance": 215417,
+    "rents": 574447,
+    "taxes_and_licenses": 287223,
+    "interest": 143611,
+    "depreciation": 359029,
+    "advertising": 215417,
+    "other_deductions": 2513206
+  },
+  "ordinary_business_income": 1261080,
+  "separately_stated_items": {
+    "interest_income": 1625,
+    "dividends": 3836,
+    "net_long_term_capital_gain": 19449,
+    "section_179_deduction": 27962,
+    "charitable_contributions": 11794
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "PLAYSTUDIOS, Inc.",
+        "ein": "99-7383228"
+      },
+      "shareholder": {
+        "name": "Bailey Henderson",
+        "ssn": "955-81-7607",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "4864 Bryan Key Suite 788, South Jenniferside, MH 38808"
+      },
+      "box_1_ordinary_business_income_loss": 1261080.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1625.0,
+      "box_5a_ordinary_dividends": 3836.0,
+      "box_5b_qualified_dividends": 3452.4,
+      "box_8a_net_long_term_capital_gain": 19449.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 27962.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 11794.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 331298.63
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1261080.0,
+          "w2_wages": 1795147.25,
+          "uba_of_qualified_property": 2872235.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0071",
+    "source": "synthetic"
+  }
+}

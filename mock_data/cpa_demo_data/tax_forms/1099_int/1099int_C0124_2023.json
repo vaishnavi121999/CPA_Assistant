@@ -1,0 +1,91 @@
+{
+  "client_id": "C0124",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Helen Stevens",
+        "tin": "99-9740807",
+        "address": "5942 Young Mountains",
+        "city": "North Emilyfurt",
+        "state": "UT",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 898.88,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 947.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0124"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Helen Stevens",
+        "tin": "99-9740807",
+        "address": "5942 Young Mountains",
+        "city": "North Emilyfurt",
+        "state": "UT",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 1238.16,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1329.85,
+      "_meta": {
+        "client_id": "C0124"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Helen Stevens",
+        "tin": "99-9740807",
+        "address": "5942 Young Mountains",
+        "city": "North Emilyfurt",
+        "state": "UT",
+        "zip": "80859"
+      },
+      "box_1_interest_income": 1318.58,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 154.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0124"
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-06-14",
+  "corporation": {
+    "name": "Viper Energy, Inc.",
+    "ein": "99-7304004",
+    "address": "627 Brent Light",
+    "city": "Vargastown",
+    "state": "PW",
+    "zip": "43407",
+    "date_incorporated": "2022-06-09",
+    "s_election_effective": "2007-08-31",
+    "business_activity_code": "561320",
+    "total_assets": 8202643,
+    "number_of_shareholders": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 7531280,
+    "returns_and_allowances": 150625,
+    "cost_of_goods_sold": 3590509,
+    "gross_profit": 3940771
+  },
+  "deductions": {
+    "compensation_of_officers": 897627,
+    "salaries_and_wages": 1496045,
+    "repairs_and_maintenance": 179525,
+    "rents": 478734,
+    "taxes_and_licenses": 239367,
+    "interest": 119683,
+    "depreciation": 299209,
+    "advertising": 179525,
+    "other_deductions": 2094464
+  },
+  "ordinary_business_income": 1547097,
+  "separately_stated_items": {
+    "interest_income": 9482,
+    "dividends": 1657,
+    "net_long_term_capital_gain": 19280,
+    "section_179_deduction": 145217,
+    "charitable_contributions": 4614
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Viper Energy, Inc.",
+        "ein": "99-7304004"
+      },
+      "shareholder": {
+        "name": "Tina Ferguson",
+        "ssn": "944-21-2209",
+        "ownership_pct": 0.0262,
+        "shares_held": 26,
+        "address": "4717 Hammond Square, Jonathanland, KY 08678"
+      },
+      "box_1_ordinary_business_income_loss": 40533.94,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 248.43,
+      "box_5a_ordinary_dividends": 43.41,
+      "box_5b_qualified_dividends": 39.07,
+      "box_8a_net_long_term_capital_gain": 505.14,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 3804.69,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 120.89
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 9191.17
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 40533.94,
+          "w2_wages": 39196.4,
+          "uba_of_qualified_property": 62714.24
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Viper Energy, Inc.",
+        "ein": "99-7304004"
+      },
+      "shareholder": {
+        "name": "Gary Brown",
+        "ssn": "911-92-7438",
+        "ownership_pct": 0.2451,
+        "shares_held": 245,
+        "address": "71739 White Overpass Apt. 286, New Dawn, PW 58379"
+      },
+      "box_1_ordinary_business_income_loss": 379193.47,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2324.04,
+      "box_5a_ordinary_dividends": 406.13,
+      "box_5b_qualified_dividends": 365.52,
+      "box_8a_net_long_term_capital_gain": 4725.53,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 35592.69,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1130.89
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 165089.22
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 379193.47,
+          "w2_wages": 366680.81,
+          "uba_of_qualified_property": 586689.3
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Viper Energy, Inc.",
+        "ein": "99-7304004"
+      },
+      "shareholder": {
+        "name": "Ashley Jones",
+        "ssn": "957-48-2417",
+        "ownership_pct": 0.5079,
+        "shares_held": 508,
+        "address": "0720 Elizabeth Grove Apt. 569, New Jasminefort, NJ 57655"
+      },
+      "box_1_ordinary_business_income_loss": 785770.57,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4815.91,
+      "box_5a_ordinary_dividends": 841.59,
+      "box_5b_qualified_dividends": 757.43,
+      "box_8a_net_long_term_capital_gain": 9792.31,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 73755.71,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2343.45
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 266188.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 785770.57,
+          "w2_wages": 759841.64,
+          "uba_of_qualified_property": 1215746.62
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Viper Energy, Inc.",
+        "ein": "99-7304004"
+      },
+      "shareholder": {
+        "name": "Nicholas Burnett",
+        "ssn": "921-38-5623",
+        "ownership_pct": 0.2208,
+        "shares_held": 221,
+        "address": "306 Martinez Plain, Mathewport, MO 07735"
+      },
+      "box_1_ordinary_business_income_loss": 341599.02,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2093.63,
+      "box_5a_ordinary_dividends": 365.87,
+      "box_5b_qualified_dividends": 329.28,
+      "box_8a_net_long_term_capital_gain": 4257.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32063.91,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1018.77
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 83061.12
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 341599.02,
+          "w2_wages": 330326.9,
+          "uba_of_qualified_property": 528523.04
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0013",
+    "source": "synthetic"
+  }
+}

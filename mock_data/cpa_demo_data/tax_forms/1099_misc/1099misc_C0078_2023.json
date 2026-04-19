@@ -1,0 +1,36 @@
+{
+  "client_id": "C0078",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    }
+  ]
+}

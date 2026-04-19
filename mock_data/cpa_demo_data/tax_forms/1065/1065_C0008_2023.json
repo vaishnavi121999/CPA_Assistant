@@ -1,190 +1,190 @@
 {
   "form": "1065",
   "tax_year": 2023,
-  "filed_date": "2024-03-11",
+  "filed_date": "2024-07-24",
   "partnership": {
-    "name": "Vintage Vault Holdings",
-    "ein": "99-9517485",
-    "address": "2045 Rachel Fords",
-    "city": "Port Mikeside",
-    "state": "FL",
-    "zip": "89900",
-    "date_business_started": "2014-05-30",
-    "business_activity_code": "236220",
-    "total_assets": 3038890,
+    "name": "ABVC BIOPHARMA, INC.",
+    "ein": "99-3575243",
+    "address": "26025 Pham Way",
+    "city": "Dicksonberg",
+    "state": "VI",
+    "zip": "96846",
+    "date_business_started": "2019-10-31",
+    "business_activity_code": "541330",
+    "total_assets": 3632469,
     "number_of_partners": 3
   },
   "income": {
-    "gross_receipts_or_sales": 5961332,
-    "returns_and_allowances": 89419,
-    "cost_of_goods_sold": 2637938,
-    "gross_profit": 3323394
+    "gross_receipts_or_sales": 10583210,
+    "returns_and_allowances": 158748,
+    "cost_of_goods_sold": 4836393,
+    "gross_profit": 5746817
   },
   "deductions": {
-    "salaries_and_wages": 1055175,
+    "salaries_and_wages": 1934557,
     "guaranteed_payments_to_partners": 0,
-    "repairs_and_maintenance": 143887,
-    "rent": 431662,
-    "taxes_and_licenses": 191850,
-    "interest": 119906,
-    "depreciation": 239812,
-    "other_deductions": 1918500
+    "repairs_and_maintenance": 263803,
+    "rent": 791409,
+    "taxes_and_licenses": 351737,
+    "interest": 219836,
+    "depreciation": 439672,
+    "other_deductions": 3517377
   },
-  "ordinary_business_income": 1165080,
+  "ordinary_business_income": 1789767,
   "separately_stated_items": {
-    "interest_income": 1270,
-    "dividends": 1735,
-    "net_long_term_capital_gain": 39132,
-    "net_rental_real_estate_income": 29808,
-    "section_179_deduction": 40516,
-    "charitable_contributions": 3075
+    "interest_income": 7424,
+    "dividends": 3534,
+    "net_long_term_capital_gain": 25658,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 80260,
+    "charitable_contributions": 9906
   },
   "partners_and_k1s": [
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2023,
       "partnership": {
-        "name": "Vintage Vault Holdings",
-        "ein": "99-9517485"
+        "name": "ABVC BIOPHARMA, INC.",
+        "ein": "99-3575243"
       },
       "partner": {
-        "name": "Sierra Vazquez",
-        "tin": "957-92-7950",
+        "name": "Michael Castro",
+        "tin": "915-59-4831",
         "partner_type": "individual",
-        "address": "3270 Amy Cliff Apt. 679, Arielmouth, WY 49955",
-        "partner_classification": "general",
-        "profit_sharing_pct": 0.3928,
-        "loss_sharing_pct": 0.3928,
-        "capital_ownership_pct": 0.3928
-      },
-      "box_1_ordinary_business_income_loss": 457643.42,
-      "box_2_net_rental_real_estate_income_loss": 11708.58,
-      "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 498.86,
-      "box_6a_ordinary_dividends": 681.51,
-      "box_6b_qualified_dividends": 613.36,
-      "box_9a_net_long_term_capital_gain_loss": 15371.05,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 15914.68,
-      "box_13_other_deductions": {
-        "A_cash_contributions": 1207.86
-      },
-      "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 457643.42
-      },
-      "box_19_distributions": {
-        "A_cash_and_marketable_securities": 192286
-      },
-      "box_20_other_information": {
-        "Z_section_199A_info": {
-          "qbi": 457643.42,
-          "w2_wages": 414472.91
-        }
-      },
-      "capital_account_analysis": {
-        "beginning_capital": 344699,
-        "capital_contributed": 0,
-        "current_year_net_income_loss": 457643.42,
-        "withdrawals_and_distributions": -192286,
-        "ending_capital": 610056
-      }
-    },
-    {
-      "form": "Schedule K-1 (1065)",
-      "tax_year": 2023,
-      "partnership": {
-        "name": "Vintage Vault Holdings",
-        "ein": "99-9517485"
-      },
-      "partner": {
-        "name": "Nathan Obrien",
-        "tin": "923-19-6942",
-        "partner_type": "individual",
-        "address": "777 Michelle Islands, Port Colleenchester, MS 31017",
+        "address": "3123 John Views, Stevenside, NE 55815",
         "partner_classification": "LLC member",
-        "profit_sharing_pct": 0.5063,
-        "loss_sharing_pct": 0.5063,
-        "capital_ownership_pct": 0.5063
+        "profit_sharing_pct": 0.4185,
+        "loss_sharing_pct": 0.4185,
+        "capital_ownership_pct": 0.4185
       },
-      "box_1_ordinary_business_income_loss": 589880.0,
-      "box_2_net_rental_real_estate_income_loss": 15091.79,
+      "box_1_ordinary_business_income_loss": 749017.49,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
       "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 643.0,
-      "box_6a_ordinary_dividends": 878.43,
-      "box_6b_qualified_dividends": 790.59,
-      "box_9a_net_long_term_capital_gain_loss": 19812.53,
+      "box_5_interest_income": 3106.94,
+      "box_6a_ordinary_dividends": 1478.98,
+      "box_6b_qualified_dividends": 1331.08,
+      "box_9a_net_long_term_capital_gain_loss": 10737.87,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 20513.25,
+      "box_12_section_179_deduction": 33588.81,
       "box_13_other_deductions": {
-        "A_cash_contributions": 1556.87
+        "A_cash_contributions": 4145.66
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 589880.0
+        "A_net_earnings_from_self_employment": 749017.49
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 343545
+        "A_cash_and_marketable_securities": 380812
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 589880.0,
-          "w2_wages": 534235.33
+          "qbi": 749017.49,
+          "w2_wages": 809612.3
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 54585,
+        "beginning_capital": 386061,
         "capital_contributed": 0,
-        "current_year_net_income_loss": 589880.0,
-        "withdrawals_and_distributions": -343545,
-        "ending_capital": 300920
+        "current_year_net_income_loss": 749017.49,
+        "withdrawals_and_distributions": -380812,
+        "ending_capital": 754266
       }
     },
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2023,
       "partnership": {
-        "name": "Vintage Vault Holdings",
-        "ein": "99-9517485"
+        "name": "ABVC BIOPHARMA, INC.",
+        "ein": "99-3575243"
       },
       "partner": {
-        "name": "Morgan-Williams",
-        "tin": "952-13-4924",
+        "name": "Amanda Moore",
+        "tin": "929-20-9390",
         "partner_type": "individual",
-        "address": "412 Ashley Underpass Suite 818, East Stephanieside, OK 99803",
+        "address": "44820 Casey Centers, West Carolynland, MH 53848",
         "partner_classification": "limited",
-        "profit_sharing_pct": 0.1009,
-        "loss_sharing_pct": 0.1009,
-        "capital_ownership_pct": 0.1009
+        "profit_sharing_pct": 0.1697,
+        "loss_sharing_pct": 0.1697,
+        "capital_ownership_pct": 0.1697
       },
-      "box_1_ordinary_business_income_loss": 117556.57,
-      "box_2_net_rental_real_estate_income_loss": 3007.63,
+      "box_1_ordinary_business_income_loss": 303723.46,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
       "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 128.14,
-      "box_6a_ordinary_dividends": 175.06,
-      "box_6b_qualified_dividends": 157.56,
-      "box_9a_net_long_term_capital_gain_loss": 3948.42,
+      "box_5_interest_income": 1259.85,
+      "box_6a_ordinary_dividends": 599.72,
+      "box_6b_qualified_dividends": 539.75,
+      "box_9a_net_long_term_capital_gain_loss": 4354.16,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 4088.06,
+      "box_12_section_179_deduction": 13620.12,
       "box_13_other_deductions": {
-        "A_cash_contributions": 310.27
+        "A_cash_contributions": 1681.05
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 117556.57
+        "A_net_earnings_from_self_employment": 303723.46
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 63704
+        "A_cash_and_marketable_securities": 182920
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 117556.57,
-          "w2_wages": 106467.2
+          "qbi": 303723.46,
+          "w2_wages": 328294.4
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 305561,
+        "beginning_capital": 14475,
         "capital_contributed": 0,
-        "current_year_net_income_loss": 117556.57,
-        "withdrawals_and_distributions": -63704,
-        "ending_capital": 359413
+        "current_year_net_income_loss": 303723.46,
+        "withdrawals_and_distributions": -182920,
+        "ending_capital": 135278
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "ABVC BIOPHARMA, INC.",
+        "ein": "99-3575243"
+      },
+      "partner": {
+        "name": "Megan Blackwell",
+        "tin": "917-48-5701",
+        "partner_type": "individual",
+        "address": "231 Alejandra Village Suite 713, Port Lindsaymouth, MP 77089",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.4118,
+        "loss_sharing_pct": 0.4118,
+        "capital_ownership_pct": 0.4118
+      },
+      "box_1_ordinary_business_income_loss": 737026.05,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3057.2,
+      "box_6a_ordinary_dividends": 1455.3,
+      "box_6b_qualified_dividends": 1309.77,
+      "box_9a_net_long_term_capital_gain_loss": 10565.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 33051.07,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4079.29
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 737026.05
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 268821
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 737026.05,
+          "w2_wages": 796650.76
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 97700,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 737026.05,
+        "withdrawals_and_distributions": -268821,
+        "ending_capital": 565905
       }
     }
   ],

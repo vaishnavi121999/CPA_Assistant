@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "877391-35",
+  "employer": {
+    "name": "Evergreen Pharmaceuticals Inc",
+    "ein": "99-9499228",
+    "address": "2201 Douglas Oval",
+    "city": "Proctorberg",
+    "state": "CO",
+    "zip": "18486"
+  },
+  "employee": {
+    "name": "Jose Bennett",
+    "ssn": "956-95-1538",
+    "address": "7202 Carlson Trail",
+    "city": "New Meghan",
+    "state": "DC",
+    "zip": "82469"
+  },
+  "box_1_wages_tips_other_comp": 269266,
+  "box_2_federal_income_tax_withheld": 62273.22,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 269266,
+  "box_6_medicare_tax_withheld": 3904.36,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 21174
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 40389.9
+    }
+  ],
+  "box_15_state": "DC",
+  "box_15_state_employer_id": "63484586",
+  "box_16_state_wages": 269266,
+  "box_17_state_income_tax": 22720.16,
+  "_meta": {
+    "client_id": "C0108",
+    "source": "synthetic"
+  }
+}

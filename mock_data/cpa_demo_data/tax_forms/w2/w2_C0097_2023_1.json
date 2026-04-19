@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "446057-92",
+  "employer": {
+    "name": "Avalyn Pharma Inc.",
+    "ein": "99-1789750",
+    "address": "52175 Lawrence Centers Apt. 743",
+    "city": "Robertshire",
+    "state": "ID",
+    "zip": "22600"
+  },
+  "employee": {
+    "name": "Melissa Taylor",
+    "ssn": "998-19-8507",
+    "address": "52175 Lawrence Centers Apt. 743",
+    "city": "Robertshire",
+    "state": "ID",
+    "zip": "22600"
+  },
+  "box_1_wages_tips_other_comp": 888428,
+  "box_2_federal_income_tax_withheld": 154571.78,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 888428,
+  "box_6_medicare_tax_withheld": 12882.21,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 19813
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1397
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "ID",
+  "box_15_state_employer_id": "75978338",
+  "box_16_state_wages": 888428,
+  "box_17_state_income_tax": 75319.57,
+  "_meta": {
+    "client_id": "C0097",
+    "source": "synthetic"
+  }
+}

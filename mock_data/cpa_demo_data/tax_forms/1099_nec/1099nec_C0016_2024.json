@@ -1,0 +1,240 @@
+{
+  "client_id": "C0016",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "85885",
+      "box_1_nonemployee_compensation": 63951.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 63951.23,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "76512",
+      "box_1_nonemployee_compensation": 9084.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 9084.78,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "23737",
+      "box_1_nonemployee_compensation": 43525.75,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 43525.75,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "55657",
+      "box_1_nonemployee_compensation": 19384.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 19384.22,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "39355",
+      "box_1_nonemployee_compensation": 65954.59,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 65954.59,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "16973",
+      "box_1_nonemployee_compensation": 22626.97,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 22626.97,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "75160",
+      "box_1_nonemployee_compensation": 50076.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 50076.27,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Jonathan Ramirez",
+        "tin": "99-6396602",
+        "address": "36783 Brewer Overpass",
+        "city": "Angelahaven",
+        "state": "PA",
+        "zip": "59244"
+      },
+      "account_number": "32458",
+      "box_1_nonemployee_compensation": 35740.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 35740.46,
+      "_meta": {
+        "client_id": "C0016"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 310344.27
+}

@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-03-10",
+  "corporation": {
+    "name": "Louis Hachette Group/ADR",
+    "ein": "99-4918463",
+    "address": "743 Robinson Field",
+    "city": "Hillshire",
+    "state": "MP",
+    "zip": "81882",
+    "date_incorporated": "2005-02-10",
+    "s_election_effective": "2007-05-16",
+    "business_activity_code": "541511",
+    "total_assets": 3601741,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 17329529,
+    "returns_and_allowances": 346590,
+    "cost_of_goods_sold": 8323601,
+    "gross_profit": 9005928
+  },
+  "deductions": {
+    "compensation_of_officers": 2080900,
+    "salaries_and_wages": 3468167,
+    "repairs_and_maintenance": 416180,
+    "rents": 1109813,
+    "taxes_and_licenses": 554906,
+    "interest": 277453,
+    "depreciation": 693633,
+    "advertising": 416180,
+    "other_deductions": 4855434
+  },
+  "ordinary_business_income": 3456860,
+  "separately_stated_items": {
+    "interest_income": 12068,
+    "dividends": 739,
+    "net_long_term_capital_gain": 43972,
+    "section_179_deduction": 72335,
+    "charitable_contributions": 15999
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Louis Hachette Group/ADR",
+        "ein": "99-4918463"
+      },
+      "shareholder": {
+        "name": "Victoria Phillips",
+        "ssn": "980-10-7038",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "9931 Ronald Valleys, Nguyenshire, ND 18501"
+      },
+      "box_1_ordinary_business_income_loss": 3456860.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 12068.0,
+      "box_5a_ordinary_dividends": 739.0,
+      "box_5b_qualified_dividends": 665.1,
+      "box_8a_net_long_term_capital_gain": 43972.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 72335.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 15999.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 615593.19
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 3456860.0,
+          "w2_wages": 3468167.25,
+          "uba_of_qualified_property": 5549067.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0025",
+    "source": "synthetic"
+  }
+}

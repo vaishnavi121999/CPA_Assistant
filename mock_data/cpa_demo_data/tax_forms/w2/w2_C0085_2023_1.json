@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "980651-72",
+  "control_number": "321569-24",
   "employer": {
-    "name": "Birchwood Capital Partners LLC",
-    "ein": "99-8746753",
-    "address": "2239 Drake Square Suite 905",
-    "city": "Port Wendybury",
-    "state": "WY",
-    "zip": "74904"
+    "name": "Maase Inc.",
+    "ein": "99-6882321",
+    "address": "321 Diane Grove Apt. 396",
+    "city": "Brianfort",
+    "state": "AK",
+    "zip": "47005"
   },
   "employee": {
-    "name": "John Ferguson",
-    "ssn": "929-16-6911",
-    "address": "2239 Drake Square Suite 905",
-    "city": "Port Wendybury",
-    "state": "WY",
-    "zip": "74904"
+    "name": "Anthony Harper",
+    "ssn": "983-47-3926",
+    "address": "321 Diane Grove Apt. 396",
+    "city": "Brianfort",
+    "state": "AK",
+    "zip": "47005"
   },
-  "box_1_wages_tips_other_comp": 148799,
-  "box_2_federal_income_tax_withheld": 25257.15,
-  "box_3_social_security_wages": 148799,
-  "box_4_social_security_tax_withheld": 9225.54,
-  "box_5_medicare_wages_tips": 148799,
-  "box_6_medicare_tax_withheld": 2157.59,
+  "box_1_wages_tips_other_comp": 338094,
+  "box_2_federal_income_tax_withheld": 60127.61,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 338094,
+  "box_6_medicare_tax_withheld": 4902.36,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 16874
+      "amount": 8046
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1894
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "WY",
-  "box_15_state_employer_id": "10512117",
-  "box_16_state_wages": 148799,
-  "box_17_state_income_tax": 5320.3,
+  "box_15_state": "AK",
+  "box_15_state_employer_id": "31356391",
+  "box_16_state_wages": 338094,
+  "box_17_state_income_tax": 29390.22,
   "_meta": {
     "client_id": "C0085",
     "source": "synthetic"

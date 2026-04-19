@@ -1,0 +1,451 @@
+[
+  {
+    "client_id": "C0001",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Payroll Summary (if employees added)"
+    ]
+  },
+  {
+    "client_id": "C0002",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 199A DPAD Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0003",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Vehicle Log & Actual Expense Detail"
+    ]
+  },
+  {
+    "client_id": "C0005",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)",
+      "Form 5471 Foreign Subsidiary"
+    ]
+  },
+  {
+    "client_id": "C0006",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)"
+    ]
+  },
+  {
+    "client_id": "C0011",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule D Crypto Transactions"
+    ]
+  },
+  {
+    "client_id": "C0012",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0013",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)"
+    ]
+  },
+  {
+    "client_id": "C0014",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0015",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Guaranteed Payment Reconciliation"
+    ]
+  },
+  {
+    "client_id": "C0018",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Payroll Summary (if employees added)"
+    ]
+  },
+  {
+    "client_id": "C0019",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule D Crypto Transactions"
+    ]
+  },
+  {
+    "client_id": "C0021",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Vehicle Log & Actual Expense Detail"
+    ]
+  },
+  {
+    "client_id": "C0022",
+    "tax_year": 2025,
+    "additional_documents": [
+      "ERC (Employee Retention Credit) Documentation"
+    ]
+  },
+  {
+    "client_id": "C0023",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Guaranteed Payment Reconciliation"
+    ]
+  },
+  {
+    "client_id": "C0024",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Payroll Summary (if employees added)"
+    ]
+  },
+  {
+    "client_id": "C0025",
+    "tax_year": 2025,
+    "additional_documents": [
+      "ERC (Employee Retention Credit) Documentation"
+    ]
+  },
+  {
+    "client_id": "C0028",
+    "tax_year": 2025,
+    "additional_documents": [
+      "FBAR (FinCEN 114)",
+      "Form 2555 Foreign Earned Income"
+    ]
+  },
+  {
+    "client_id": "C0032",
+    "tax_year": 2025,
+    "additional_documents": [
+      "ASC 740 Tax Provision Workpapers"
+    ]
+  },
+  {
+    "client_id": "C0034",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)"
+    ]
+  },
+  {
+    "client_id": "C0037",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Transfer Pricing Documentation"
+    ]
+  },
+  {
+    "client_id": "C0041",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Vehicle Log & Actual Expense Detail"
+    ]
+  },
+  {
+    "client_id": "C0043",
+    "tax_year": 2025,
+    "additional_documents": [
+      "K-1 Received",
+      "AMT Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0044",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule E Rental Income/Loss"
+    ]
+  },
+  {
+    "client_id": "C0048",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Vehicle Log & Actual Expense Detail"
+    ]
+  },
+  {
+    "client_id": "C0053",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0059",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0060",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 199A DPAD Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0061",
+    "tax_year": 2025,
+    "additional_documents": [
+      "FBAR (FinCEN 114)",
+      "Form 8938 FATCA"
+    ]
+  },
+  {
+    "client_id": "C0062",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Transfer Pricing Documentation"
+    ]
+  },
+  {
+    "client_id": "C0063",
+    "tax_year": 2025,
+    "additional_documents": [
+      "ASC 740 Tax Provision Workpapers"
+    ]
+  },
+  {
+    "client_id": "C0064",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0066",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0067",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0068",
+    "tax_year": 2025,
+    "additional_documents": [
+      "ASC 740 Tax Provision Workpapers"
+    ]
+  },
+  {
+    "client_id": "C0069",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Transfer Pricing Documentation"
+    ]
+  },
+  {
+    "client_id": "C0073",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Payroll Summary (if employees added)"
+    ]
+  },
+  {
+    "client_id": "C0074",
+    "tax_year": 2025,
+    "additional_documents": [
+      "FBAR (FinCEN 114)",
+      "Form 8938 FATCA"
+    ]
+  },
+  {
+    "client_id": "C0078",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Form 706 Estate Tax Return (prior year)"
+    ]
+  },
+  {
+    "client_id": "C0080",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0081",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)"
+    ]
+  },
+  {
+    "client_id": "C0083",
+    "tax_year": 2025,
+    "additional_documents": [
+      "K-1 Received",
+      "AMT Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0087",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0089",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0090",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule D Crypto Transactions"
+    ]
+  },
+  {
+    "client_id": "C0095",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0098",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)"
+    ]
+  },
+  {
+    "client_id": "C0099",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Charitable Remainder Trust Docs"
+    ]
+  },
+  {
+    "client_id": "C0102",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 754 Election Statement"
+    ]
+  },
+  {
+    "client_id": "C0105",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Payroll Summary (if employees added)"
+    ]
+  },
+  {
+    "client_id": "C0106",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 743(b) Basis Adjustment Workpapers"
+    ]
+  },
+  {
+    "client_id": "C0108",
+    "tax_year": 2025,
+    "additional_documents": [
+      "FBAR (FinCEN 114)",
+      "Form 2555 Foreign Earned Income"
+    ]
+  },
+  {
+    "client_id": "C0110",
+    "tax_year": 2025,
+    "additional_documents": [
+      "R&D Credit Study (Form 6765)",
+      "Form 5471 Foreign Subsidiary"
+    ]
+  },
+  {
+    "client_id": "C0111",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0112",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule D Crypto Transactions"
+    ]
+  },
+  {
+    "client_id": "C0115",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 199A DPAD Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0116",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0123",
+    "tax_year": 2025,
+    "additional_documents": [
+      "State PTET Election Confirmation"
+    ]
+  },
+  {
+    "client_id": "C0126",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Form 990-T Unrelated Business Income"
+    ]
+  },
+  {
+    "client_id": "C0134",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Section 754 Election Statement"
+    ]
+  },
+  {
+    "client_id": "C0136",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Home Office Calculation Worksheet"
+    ]
+  },
+  {
+    "client_id": "C0137",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Schedule E Rental Income/Loss"
+    ]
+  },
+  {
+    "client_id": "C0149",
+    "tax_year": 2025,
+    "additional_documents": [
+      "Form 8829 Home Office"
+    ]
+  }
+]

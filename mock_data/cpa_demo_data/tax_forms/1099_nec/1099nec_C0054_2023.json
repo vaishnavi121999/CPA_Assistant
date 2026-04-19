@@ -1,0 +1,124 @@
+{
+  "client_id": "C0054",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Paula Padilla",
+        "tin": "981-15-4805",
+        "address": "332 Hernandez Summit Suite 687",
+        "city": "Lake Sabrinaport",
+        "state": "ME",
+        "zip": "99768"
+      },
+      "account_number": "61211",
+      "box_1_nonemployee_compensation": 25076.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 25076.93,
+      "_meta": {
+        "client_id": "C0054"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Paula Padilla",
+        "tin": "981-15-4805",
+        "address": "332 Hernandez Summit Suite 687",
+        "city": "Lake Sabrinaport",
+        "state": "ME",
+        "zip": "99768"
+      },
+      "account_number": "76872",
+      "box_1_nonemployee_compensation": 30690.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 30690.9,
+      "_meta": {
+        "client_id": "C0054"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Paula Padilla",
+        "tin": "981-15-4805",
+        "address": "332 Hernandez Summit Suite 687",
+        "city": "Lake Sabrinaport",
+        "state": "ME",
+        "zip": "99768"
+      },
+      "account_number": "97282",
+      "box_1_nonemployee_compensation": 10351.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 10351.08,
+      "_meta": {
+        "client_id": "C0054"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Paula Padilla",
+        "tin": "981-15-4805",
+        "address": "332 Hernandez Summit Suite 687",
+        "city": "Lake Sabrinaport",
+        "state": "ME",
+        "zip": "99768"
+      },
+      "account_number": "11160",
+      "box_1_nonemployee_compensation": 47467.47,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 47467.47,
+      "_meta": {
+        "client_id": "C0054"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 113586.38
+}

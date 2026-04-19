@@ -1,0 +1,244 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-05-04",
+  "partnership": {
+    "name": "BLACKBAUD INC",
+    "ein": "99-5475434",
+    "address": "7014 Smith Ways",
+    "city": "South Samantha",
+    "state": "VI",
+    "zip": "89358",
+    "date_business_started": "2005-09-21",
+    "business_activity_code": "531110",
+    "total_assets": 5358528,
+    "number_of_partners": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 12410469,
+    "returns_and_allowances": 186157,
+    "cost_of_goods_sold": 4921280,
+    "gross_profit": 7489189
+  },
+  "deductions": {
+    "salaries_and_wages": 1968512,
+    "guaranteed_payments_to_partners": 101662,
+    "repairs_and_maintenance": 268433,
+    "rent": 805300,
+    "taxes_and_licenses": 357911,
+    "interest": 223694,
+    "depreciation": 447389,
+    "other_deductions": 3579112
+  },
+  "ordinary_business_income": 3462687,
+  "separately_stated_items": {
+    "interest_income": 5415,
+    "dividends": 896,
+    "net_long_term_capital_gain": 32374,
+    "net_rental_real_estate_income": 5750,
+    "section_179_deduction": 74503,
+    "charitable_contributions": 14832
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "BLACKBAUD INC",
+        "ein": "99-5475434"
+      },
+      "partner": {
+        "name": "Kimberly Carr",
+        "tin": "916-95-2211",
+        "partner_type": "individual",
+        "address": "8750 Lee Common Apt. 361, East Frank, ME 08738",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3184,
+        "loss_sharing_pct": 0.3184,
+        "capital_ownership_pct": 0.3184
+      },
+      "box_1_ordinary_business_income_loss": 1102519.54,
+      "box_2_net_rental_real_estate_income_loss": 1830.8,
+      "box_4_guaranteed_payments_for_services": 101662,
+      "box_5_interest_income": 1724.14,
+      "box_6a_ordinary_dividends": 285.29,
+      "box_6b_qualified_dividends": 256.76,
+      "box_9a_net_long_term_capital_gain_loss": 10307.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 23721.76,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4722.51
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1134888.72
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 452205
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1102519.54,
+          "w2_wages": 626774.23
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 402397,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1102519.54,
+        "withdrawals_and_distributions": -452205,
+        "ending_capital": 1052711
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "BLACKBAUD INC",
+        "ein": "99-5475434"
+      },
+      "partner": {
+        "name": "Garrett, Johnson and Reynolds",
+        "tin": "972-47-1590",
+        "partner_type": "individual",
+        "address": "543 Thomas Junctions, Port Matthewbury, CA 79139",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1792,
+        "loss_sharing_pct": 0.1792,
+        "capital_ownership_pct": 0.1792
+      },
+      "box_1_ordinary_business_income_loss": 620513.51,
+      "box_2_net_rental_real_estate_income_loss": 1030.4,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 970.37,
+      "box_6a_ordinary_dividends": 160.56,
+      "box_6b_qualified_dividends": 144.51,
+      "box_9a_net_long_term_capital_gain_loss": 5801.42,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 13350.94,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2657.89
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 620513.51
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 298068
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 620513.51,
+          "w2_wages": 352757.36
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 248238,
+        "capital_contributed": 1406,
+        "current_year_net_income_loss": 620513.51,
+        "withdrawals_and_distributions": -298068,
+        "ending_capital": 572089
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "BLACKBAUD INC",
+        "ein": "99-5475434"
+      },
+      "partner": {
+        "name": "Gonzales, Davis and Griffin",
+        "tin": "986-29-6775",
+        "partner_type": "individual",
+        "address": "00651 Bryan Unions, Brownchester, CA 13847",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2617,
+        "loss_sharing_pct": 0.2617,
+        "capital_ownership_pct": 0.2617
+      },
+      "box_1_ordinary_business_income_loss": 906185.19,
+      "box_2_net_rental_real_estate_income_loss": 1504.77,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1417.11,
+      "box_6a_ordinary_dividends": 234.48,
+      "box_6b_qualified_dividends": 211.03,
+      "box_9a_net_long_term_capital_gain_loss": 8472.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 19497.44,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3881.53
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 906185.19
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 442073
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 906185.19,
+          "w2_wages": 515159.6
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 161656,
+        "capital_contributed": 7404,
+        "current_year_net_income_loss": 906185.19,
+        "withdrawals_and_distributions": -442073,
+        "ending_capital": 633172
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "BLACKBAUD INC",
+        "ein": "99-5475434"
+      },
+      "partner": {
+        "name": "Kristin Phillips",
+        "tin": "989-89-5125",
+        "partner_type": "individual",
+        "address": "1963 Shawn Mountain Suite 991, Debratown, NH 68293",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2407,
+        "loss_sharing_pct": 0.2407,
+        "capital_ownership_pct": 0.2407
+      },
+      "box_1_ordinary_business_income_loss": 833468.76,
+      "box_2_net_rental_real_estate_income_loss": 1384.03,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1303.39,
+      "box_6a_ordinary_dividends": 215.67,
+      "box_6b_qualified_dividends": 194.1,
+      "box_9a_net_long_term_capital_gain_loss": 7792.42,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 17932.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3570.06
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 833468.76
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 535545
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 833468.76,
+          "w2_wages": 473820.85
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 207595,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 833468.76,
+        "withdrawals_and_distributions": -535545,
+        "ending_capital": 505518
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0102",
+    "source": "synthetic"
+  }
+}

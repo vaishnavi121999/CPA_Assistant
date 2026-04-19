@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-08-03",
+  "partnership": {
+    "name": "Amphastar Pharmaceuticals, Inc.",
+    "ein": "99-5050605",
+    "address": "216 Robert Ports Apt. 649",
+    "city": "Jeremiahmouth",
+    "state": "AK",
+    "zip": "43661",
+    "date_business_started": "2017-10-11",
+    "business_activity_code": "541512",
+    "total_assets": 3323677,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 1069146,
+    "returns_and_allowances": 16037,
+    "cost_of_goods_sold": 471715,
+    "gross_profit": 597431
+  },
+  "deductions": {
+    "salaries_and_wages": 188686,
+    "guaranteed_payments_to_partners": 136856,
+    "repairs_and_maintenance": 25729,
+    "rent": 77189,
+    "taxes_and_licenses": 34306,
+    "interest": 21441,
+    "depreciation": 42883,
+    "other_deductions": 343066
+  },
+  "ordinary_business_income": 211481,
+  "separately_stated_items": {
+    "interest_income": 4033,
+    "dividends": 2788,
+    "net_long_term_capital_gain": 10729,
+    "net_rental_real_estate_income": 2784,
+    "section_179_deduction": 17704,
+    "charitable_contributions": 9739
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Pamela Briggs",
+        "tin": "979-70-4216",
+        "partner_type": "individual",
+        "address": "3640 Lisa Alley, North Kimchester, NC 55137",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1347,
+        "loss_sharing_pct": 0.1347,
+        "capital_ownership_pct": 0.1347
+      },
+      "box_1_ordinary_business_income_loss": 28486.49,
+      "box_2_net_rental_real_estate_income_loss": 375.0,
+      "box_4_guaranteed_payments_for_services": 136856,
+      "box_5_interest_income": 543.25,
+      "box_6a_ordinary_dividends": 375.54,
+      "box_6b_qualified_dividends": 337.99,
+      "box_9a_net_long_term_capital_gain_loss": 1445.2,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2384.73,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1311.84
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 46920.99
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 10970
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 28486.49,
+          "w2_wages": 25416.04
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 162310,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 28486.49,
+        "withdrawals_and_distributions": -10970,
+        "ending_capital": 179826
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Morgan Jackson",
+        "tin": "981-65-4013",
+        "partner_type": "individual",
+        "address": "23728 Shannon Via Apt. 230, Port Katherine, KS 54082",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.133,
+        "loss_sharing_pct": 0.133,
+        "capital_ownership_pct": 0.133
+      },
+      "box_1_ordinary_business_income_loss": 28126.97,
+      "box_2_net_rental_real_estate_income_loss": 370.27,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 536.39,
+      "box_6a_ordinary_dividends": 370.8,
+      "box_6b_qualified_dividends": 333.72,
+      "box_9a_net_long_term_capital_gain_loss": 1426.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2354.63,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1295.29
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 28126.97
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 18790
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 28126.97,
+          "w2_wages": 25095.28
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 164564,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 28126.97,
+        "withdrawals_and_distributions": -18790,
+        "ending_capital": 173900
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Thomas Rodriguez",
+        "tin": "950-33-3002",
+        "partner_type": "individual",
+        "address": "41614 Matthew Prairie, South Todd, WV 13714",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2339,
+        "loss_sharing_pct": 0.2339,
+        "capital_ownership_pct": 0.2339
+      },
+      "box_1_ordinary_business_income_loss": 49465.41,
+      "box_2_net_rental_real_estate_income_loss": 651.18,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 943.32,
+      "box_6a_ordinary_dividends": 652.11,
+      "box_6b_qualified_dividends": 586.9,
+      "box_9a_net_long_term_capital_gain_loss": 2509.51,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4140.97,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2277.95
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 49465.41
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 22198
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 49465.41,
+          "w2_wages": 44133.73
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 279798,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 49465.41,
+        "withdrawals_and_distributions": -22198,
+        "ending_capital": 307065
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Derek Moses",
+        "tin": "962-51-4484",
+        "partner_type": "individual",
+        "address": "38069 Frederick Mountains, Cassandramouth, MN 89873",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2135,
+        "loss_sharing_pct": 0.2135,
+        "capital_ownership_pct": 0.2135
+      },
+      "box_1_ordinary_business_income_loss": 45151.19,
+      "box_2_net_rental_real_estate_income_loss": 594.38,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 861.05,
+      "box_6a_ordinary_dividends": 595.24,
+      "box_6b_qualified_dividends": 535.71,
+      "box_9a_net_long_term_capital_gain_loss": 2290.64,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3779.8,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2079.28
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 45151.19
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 32494
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 45151.19,
+          "w2_wages": 40284.53
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 403783,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 45151.19,
+        "withdrawals_and_distributions": -32494,
+        "ending_capital": 416440
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Key-Montoya",
+        "tin": "971-75-1819",
+        "partner_type": "individual",
+        "address": "669 Theresa Well Suite 107, Hardyberg, AK 79394",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1464,
+        "loss_sharing_pct": 0.1464,
+        "capital_ownership_pct": 0.1464
+      },
+      "box_1_ordinary_business_income_loss": 30960.82,
+      "box_2_net_rental_real_estate_income_loss": 407.58,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 590.43,
+      "box_6a_ordinary_dividends": 408.16,
+      "box_6b_qualified_dividends": 367.35,
+      "box_9a_net_long_term_capital_gain_loss": 1570.73,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2591.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1425.79
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 30960.82
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 18310
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 30960.82,
+          "w2_wages": 27623.67
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 332474,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 30960.82,
+        "withdrawals_and_distributions": -18310,
+        "ending_capital": 345124
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Joseph Tapia",
+        "tin": "923-55-7960",
+        "partner_type": "individual",
+        "address": "7978 Keller Alley, Allenstad, VI 06498",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0927,
+        "loss_sharing_pct": 0.0927,
+        "capital_ownership_pct": 0.0927
+      },
+      "box_1_ordinary_business_income_loss": 19604.29,
+      "box_2_net_rental_real_estate_income_loss": 258.08,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 373.86,
+      "box_6a_ordinary_dividends": 258.45,
+      "box_6b_qualified_dividends": 232.6,
+      "box_9a_net_long_term_capital_gain_loss": 994.58,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1641.16,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 902.81
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 19604.29
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 13957
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 19604.29,
+          "w2_wages": 17491.22
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 239659,
+        "capital_contributed": 24309,
+        "current_year_net_income_loss": 19604.29,
+        "withdrawals_and_distributions": -13957,
+        "ending_capital": 269615
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Amphastar Pharmaceuticals, Inc.",
+        "ein": "99-5050605"
+      },
+      "partner": {
+        "name": "Nancy Gregory",
+        "tin": "947-45-7250",
+        "partner_type": "individual",
+        "address": "769 Michael Mountains, Lake Paulborough, VT 19265",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0458,
+        "loss_sharing_pct": 0.0458,
+        "capital_ownership_pct": 0.0458
+      },
+      "box_1_ordinary_business_income_loss": 9685.83,
+      "box_2_net_rental_real_estate_income_loss": 127.51,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 184.71,
+      "box_6a_ordinary_dividends": 127.69,
+      "box_6b_qualified_dividends": 114.92,
+      "box_9a_net_long_term_capital_gain_loss": 491.39,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 810.84,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 446.05
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 9685.83
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 5981
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 9685.83,
+          "w2_wages": 8641.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 476528,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 9685.83,
+        "withdrawals_and_distributions": -5981,
+        "ending_capital": 480232
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0141",
+    "source": "synthetic"
+  }
+}

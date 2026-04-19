@@ -1,112 +1,28 @@
 {
   "client_id": "C0085",
   "tax_year": 2023,
-  "count": 4,
+  "count": 1,
   "forms": [
     {
       "form": "1099-INT",
       "tax_year": 2023,
       "payer": {
-        "name": "Westwind Aviation Services",
-        "ein": "99-7704473",
-        "address": "846 Johnson Camp",
-        "city": "Bushville",
-        "state": "OR",
-        "zip": "63616"
-      },
-      "recipient": {
-        "name": "John Ferguson",
-        "tin": "99-2861709",
-        "address": "2239 Drake Square Suite 905",
-        "city": "Port Wendybury",
-        "state": "WY",
-        "zip": "74904"
-      },
-      "box_1_interest_income": 395.39,
-      "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 0.0,
-      "_meta": {
-        "client_id": "C0085"
-      }
-    },
-    {
-      "form": "1099-INT",
-      "tax_year": 2023,
-      "payer": {
-        "name": "Meridian Financial Services LLC",
-        "ein": "99-8098909",
-        "address": "1735 Gallegos Hollow Apt. 842",
-        "city": "West Kristenborough",
-        "state": "PW",
-        "zip": "12638"
-      },
-      "recipient": {
-        "name": "John Ferguson",
-        "tin": "99-2861709",
-        "address": "2239 Drake Square Suite 905",
-        "city": "Port Wendybury",
-        "state": "WY",
-        "zip": "74904"
-      },
-      "box_1_interest_income": 4788.41,
-      "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 669.86,
-      "_meta": {
-        "client_id": "C0085"
-      }
-    },
-    {
-      "form": "1099-INT",
-      "tax_year": 2023,
-      "payer": {
         "name": "Ironbridge Engineering LLC",
-        "ein": "99-3790696",
-        "address": "6242 Alexander Rue Apt. 276",
-        "city": "North Derrick",
-        "state": "AS",
-        "zip": "55008"
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
       },
       "recipient": {
-        "name": "John Ferguson",
-        "tin": "99-2861709",
-        "address": "2239 Drake Square Suite 905",
-        "city": "Port Wendybury",
-        "state": "WY",
-        "zip": "74904"
+        "name": "Anthony Harper",
+        "tin": "99-7571242",
+        "address": "321 Diane Grove Apt. 396",
+        "city": "Brianfort",
+        "state": "AK",
+        "zip": "47005"
       },
-      "box_1_interest_income": 1009.56,
-      "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 0.0,
-      "_meta": {
-        "client_id": "C0085"
-      }
-    },
-    {
-      "form": "1099-INT",
-      "tax_year": 2023,
-      "payer": {
-        "name": "Copperfield Retail Holdings",
-        "ein": "99-1743175",
-        "address": "969 Shawn Manors Suite 653",
-        "city": "South Cassandra",
-        "state": "OK",
-        "zip": "65795"
-      },
-      "recipient": {
-        "name": "John Ferguson",
-        "tin": "99-2861709",
-        "address": "2239 Drake Square Suite 905",
-        "city": "Port Wendybury",
-        "state": "WY",
-        "zip": "74904"
-      },
-      "box_1_interest_income": 7411.06,
+      "box_1_interest_income": 7783.74,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,

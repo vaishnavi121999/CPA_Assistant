@@ -1,0 +1,211 @@
+{
+  "client_id": "C0107",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "49077",
+      "box_1_nonemployee_compensation": 52397.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 52397.1,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "89918",
+      "box_1_nonemployee_compensation": 28011.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 28011.1,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "18653",
+      "box_1_nonemployee_compensation": 44952.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 44952.96,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "69226",
+      "box_1_nonemployee_compensation": 23759.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 23759.93,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "14692",
+      "box_1_nonemployee_compensation": 41341.49,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 41341.49,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "33467",
+      "box_1_nonemployee_compensation": 8695.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 8695.76,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-5207244",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "62645",
+      "box_1_nonemployee_compensation": 71772.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 71772.89,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 270931.23
+}

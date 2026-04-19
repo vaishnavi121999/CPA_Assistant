@@ -1,0 +1,65 @@
+{
+  "client_id": "C0117",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "931-22-7997",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "931-22-7997",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "client_id": "C0067",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Steven Erickson",
+        "tin": "99-2468345",
+        "address": "724 Johnny Drives Suite 617",
+        "city": "Marieland",
+        "state": "NV",
+        "zip": "78873"
+      },
+      "box_1_interest_income": 894.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 79.03,
+      "_meta": {
+        "client_id": "C0067"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Steven Erickson",
+        "tin": "99-2468345",
+        "address": "724 Johnny Drives Suite 617",
+        "city": "Marieland",
+        "state": "NV",
+        "zip": "78873"
+      },
+      "box_1_interest_income": 6991.08,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 203.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0067"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Steven Erickson",
+        "tin": "99-2468345",
+        "address": "724 Johnny Drives Suite 617",
+        "city": "Marieland",
+        "state": "NV",
+        "zip": "78873"
+      },
+      "box_1_interest_income": 958.7,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0067"
+      }
+    }
+  ]
+}

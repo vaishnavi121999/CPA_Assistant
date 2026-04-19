@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-08-26",
+  "partnership": {
+    "name": "Moncler S.p.A./ADR",
+    "ein": "99-3318968",
+    "address": "5937 Thompson Locks",
+    "city": "Scottchester",
+    "state": "AS",
+    "zip": "42331",
+    "date_business_started": "2019-04-08",
+    "business_activity_code": "722410",
+    "total_assets": 7515691,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 11466376,
+    "returns_and_allowances": 171995,
+    "cost_of_goods_sold": 4725543,
+    "gross_profit": 6740833
+  },
+  "deductions": {
+    "salaries_and_wages": 1890217,
+    "guaranteed_payments_to_partners": 153512,
+    "repairs_and_maintenance": 257756,
+    "rent": 773270,
+    "taxes_and_licenses": 343675,
+    "interest": 214797,
+    "depreciation": 429594,
+    "other_deductions": 3436759
+  },
+  "ordinary_business_income": 2874478,
+  "separately_stated_items": {
+    "interest_income": 8696,
+    "dividends": 2848,
+    "net_long_term_capital_gain": 12629,
+    "net_rental_real_estate_income": 23257,
+    "section_179_deduction": 216425,
+    "charitable_contributions": 6070
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Moncler S.p.A./ADR",
+        "ein": "99-3318968"
+      },
+      "partner": {
+        "name": "Martin Oliver",
+        "tin": "983-67-3114",
+        "partner_type": "individual",
+        "address": "15940 David Inlet Suite 447, Port Douglasshire, MT 06877",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.9285,
+        "loss_sharing_pct": 0.9285,
+        "capital_ownership_pct": 0.9285
+      },
+      "box_1_ordinary_business_income_loss": 2668952.82,
+      "box_2_net_rental_real_estate_income_loss": 21594.12,
+      "box_4_guaranteed_payments_for_services": 153512,
+      "box_5_interest_income": 8074.24,
+      "box_6a_ordinary_dividends": 2644.37,
+      "box_6b_qualified_dividends": 2379.93,
+      "box_9a_net_long_term_capital_gain_loss": 11726.03,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 200950.61,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 5635.99
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 2811488.71
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 968377
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 2668952.82,
+          "w2_wages": 1755067.0
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 79159,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 2668952.82,
+        "withdrawals_and_distributions": -968377,
+        "ending_capital": 1779734
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Moncler S.p.A./ADR",
+        "ein": "99-3318968"
+      },
+      "partner": {
+        "name": "Elizabeth Campbell",
+        "tin": "924-71-1710",
+        "partner_type": "individual",
+        "address": "701 Jones Cape, Olsonport, OK 59794",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0715,
+        "loss_sharing_pct": 0.0715,
+        "capital_ownership_pct": 0.0715
+      },
+      "box_1_ordinary_business_income_loss": 205525.18,
+      "box_2_net_rental_real_estate_income_loss": 1662.88,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 621.76,
+      "box_6a_ordinary_dividends": 203.63,
+      "box_6b_qualified_dividends": 183.27,
+      "box_9a_net_long_term_capital_gain_loss": 902.97,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15474.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 434.0
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 205525.18
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 90239
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 205525.18,
+          "w2_wages": 135150.56
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 138153,
+        "capital_contributed": 19776,
+        "current_year_net_income_loss": 205525.18,
+        "withdrawals_and_distributions": -90239,
+        "ending_capital": 273215
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0066",
+    "source": "synthetic"
+  }
+}

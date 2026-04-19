@@ -1,0 +1,91 @@
+{
+  "client_id": "C0066",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Martin Oliver",
+        "tin": "99-6639011",
+        "address": "5937 Thompson Locks",
+        "city": "Scottchester",
+        "state": "AS",
+        "zip": "42331"
+      },
+      "box_1_interest_income": 3234.36,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 98.51,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0066"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Martin Oliver",
+        "tin": "99-6639011",
+        "address": "5937 Thompson Locks",
+        "city": "Scottchester",
+        "state": "AS",
+        "zip": "42331"
+      },
+      "box_1_interest_income": 1317.89,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0066"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Martin Oliver",
+        "tin": "99-6639011",
+        "address": "5937 Thompson Locks",
+        "city": "Scottchester",
+        "state": "AS",
+        "zip": "42331"
+      },
+      "box_1_interest_income": 8431.02,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 213.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1967.4,
+      "_meta": {
+        "client_id": "C0066"
+      }
+    }
+  ]
+}

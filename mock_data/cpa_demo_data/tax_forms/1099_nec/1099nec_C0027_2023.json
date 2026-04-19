@@ -1,0 +1,240 @@
+{
+  "client_id": "C0027",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "30066",
+      "box_1_nonemployee_compensation": 32217.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 32217.98,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "39522",
+      "box_1_nonemployee_compensation": 41189.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 41189.18,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "54025",
+      "box_1_nonemployee_compensation": 50736.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 50736.27,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "67741",
+      "box_1_nonemployee_compensation": 3486.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 3486.81,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "88860",
+      "box_1_nonemployee_compensation": 67708.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 67708.65,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "31115",
+      "box_1_nonemployee_compensation": 24092.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 24092.81,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "51622",
+      "box_1_nonemployee_compensation": 44449.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 44449.18,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-4366336",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "18536",
+      "box_1_nonemployee_compensation": 10242.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 10242.22,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 274123.1
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "524121-11",
+  "employer": {
+    "name": "Corebridge Financial, Inc.",
+    "ein": "99-7080036",
+    "address": "724 Johnny Drives Suite 617",
+    "city": "Marieland",
+    "state": "NV",
+    "zip": "78873"
+  },
+  "employee": {
+    "name": "Steven Erickson",
+    "ssn": "930-50-3109",
+    "address": "724 Johnny Drives Suite 617",
+    "city": "Marieland",
+    "state": "NV",
+    "zip": "78873"
+  },
+  "box_1_wages_tips_other_comp": 196876,
+  "box_2_federal_income_tax_withheld": 43435.35,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 196876,
+  "box_6_medicare_tax_withheld": 2854.7,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 7322
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NV",
+  "box_15_state_employer_id": "87132540",
+  "box_16_state_wages": 196876,
+  "box_17_state_income_tax": 9996.81,
+  "_meta": {
+    "client_id": "C0067",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-04-16",
+  "partnership": {
+    "name": "SHOREPOWER TECHNOLOGIES INC.",
+    "ein": "99-8901711",
+    "address": "5942 Young Mountains",
+    "city": "North Emilyfurt",
+    "state": "UT",
+    "zip": "80859",
+    "date_business_started": "2003-02-04",
+    "business_activity_code": "722410",
+    "total_assets": 2946563,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 13950940,
+    "returns_and_allowances": 209264,
+    "cost_of_goods_sold": 6662135,
+    "gross_profit": 7288805
+  },
+  "deductions": {
+    "salaries_and_wages": 2664854,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 363389,
+    "rent": 1090167,
+    "taxes_and_licenses": 484518,
+    "interest": 302824,
+    "depreciation": 605648,
+    "other_deductions": 4845189
+  },
+  "ordinary_business_income": 1837966,
+  "separately_stated_items": {
+    "interest_income": 6331,
+    "dividends": 1350,
+    "net_long_term_capital_gain": 19718,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 99045,
+    "charitable_contributions": 2322
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Helen Stevens",
+        "tin": "943-23-6695",
+        "partner_type": "individual",
+        "address": "131 Jennifer Cape, Huntmouth, MD 74170",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1934,
+        "loss_sharing_pct": 0.1934,
+        "capital_ownership_pct": 0.1934
+      },
+      "box_1_ordinary_business_income_loss": 355462.62,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1224.42,
+      "box_6a_ordinary_dividends": 261.09,
+      "box_6b_qualified_dividends": 234.98,
+      "box_9a_net_long_term_capital_gain_loss": 3813.46,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 19155.3,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 449.07
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 355462.62
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 215282
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 355462.62,
+          "w2_wages": 515382.82
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 76084,
+        "capital_contributed": 22557,
+        "current_year_net_income_loss": 355462.62,
+        "withdrawals_and_distributions": -215282,
+        "ending_capital": 238821
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Lopez, Clark and Weaver",
+        "tin": "940-11-3447",
+        "partner_type": "individual",
+        "address": "33155 Alexis Shoal Suite 063, Robinsonview, SD 82278",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0793,
+        "loss_sharing_pct": 0.0793,
+        "capital_ownership_pct": 0.0793
+      },
+      "box_1_ordinary_business_income_loss": 145750.7,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 502.05,
+      "box_6a_ordinary_dividends": 107.05,
+      "box_6b_qualified_dividends": 96.35,
+      "box_9a_net_long_term_capital_gain_loss": 1563.64,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7854.27,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 184.13
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 145750.7
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 53703
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 145750.7,
+          "w2_wages": 211322.94
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 238688,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 145750.7,
+        "withdrawals_and_distributions": -53703,
+        "ending_capital": 330735
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Williams-Mcclure",
+        "tin": "911-16-1010",
+        "partner_type": "individual",
+        "address": "9718 Johnathan Court Suite 625, Lake Kathleen, UT 42177",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0733,
+        "loss_sharing_pct": 0.0733,
+        "capital_ownership_pct": 0.0733
+      },
+      "box_1_ordinary_business_income_loss": 134722.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 464.06,
+      "box_6a_ordinary_dividends": 98.96,
+      "box_6b_qualified_dividends": 89.06,
+      "box_9a_net_long_term_capital_gain_loss": 1445.33,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7260.0,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 170.2
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 134722.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 52424
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 134722.91,
+          "w2_wages": 195333.82
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 498866,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 134722.91,
+        "withdrawals_and_distributions": -52424,
+        "ending_capital": 581164
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Mary Jones",
+        "tin": "954-59-7607",
+        "partner_type": "individual",
+        "address": "976 Wesley Squares, East Andrewville, ME 31485",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1958,
+        "loss_sharing_pct": 0.1958,
+        "capital_ownership_pct": 0.1958
+      },
+      "box_1_ordinary_business_income_loss": 359873.74,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1239.61,
+      "box_6a_ordinary_dividends": 264.33,
+      "box_6b_qualified_dividends": 237.9,
+      "box_9a_net_long_term_capital_gain_loss": 3860.78,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 19393.01,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 454.65
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 359873.74
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 109386
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 359873.74,
+          "w2_wages": 521778.47
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 458323,
+        "capital_contributed": 39910,
+        "current_year_net_income_loss": 359873.74,
+        "withdrawals_and_distributions": -109386,
+        "ending_capital": 748720
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Nicole Harvey",
+        "tin": "986-55-4330",
+        "partner_type": "individual",
+        "address": "57432 Harris Camp, Lake Carly, NV 97396",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1324,
+        "loss_sharing_pct": 0.1324,
+        "capital_ownership_pct": 0.1324
+      },
+      "box_1_ordinary_business_income_loss": 243346.7,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 838.22,
+      "box_6a_ordinary_dividends": 178.74,
+      "box_6b_qualified_dividends": 160.87,
+      "box_9a_net_long_term_capital_gain_loss": 2610.66,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 13113.56,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 307.43
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 243346.7
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 150291
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 243346.7,
+          "w2_wages": 352826.71
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 133685,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 243346.7,
+        "withdrawals_and_distributions": -150291,
+        "ending_capital": 226740
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Taylor-Stewart",
+        "tin": "955-59-5796",
+        "partner_type": "individual",
+        "address": "640 Melanie Isle, Johnside, AR 87664",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1487,
+        "loss_sharing_pct": 0.1487,
+        "capital_ownership_pct": 0.1487
+      },
+      "box_1_ordinary_business_income_loss": 273305.54,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 941.42,
+      "box_6a_ordinary_dividends": 200.75,
+      "box_6b_qualified_dividends": 180.67,
+      "box_9a_net_long_term_capital_gain_loss": 2932.07,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 14727.99,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 345.28
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 273305.54
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 190374
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 273305.54,
+          "w2_wages": 396263.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 355981,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 273305.54,
+        "withdrawals_and_distributions": -190374,
+        "ending_capital": 438912
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "SHOREPOWER TECHNOLOGIES INC.",
+        "ein": "99-8901711"
+      },
+      "partner": {
+        "name": "Rebecca Horton MD",
+        "tin": "982-34-8180",
+        "partner_type": "individual",
+        "address": "527 Calvin Overpass Apt. 302, East Christopher, OR 72439",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1771,
+        "loss_sharing_pct": 0.1771,
+        "capital_ownership_pct": 0.1771
+      },
+      "box_1_ordinary_business_income_loss": 325503.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1121.22,
+      "box_6a_ordinary_dividends": 239.09,
+      "box_6b_qualified_dividends": 215.18,
+      "box_9a_net_long_term_capital_gain_loss": 3492.06,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 17540.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 411.23
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 325503.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 175837
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 325503.78,
+          "w2_wages": 471945.69
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 145591,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 325503.78,
+        "withdrawals_and_distributions": -175837,
+        "ending_capital": 295257
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0124",
+    "source": "synthetic"
+  }
+}

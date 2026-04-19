@@ -1,0 +1,67 @@
+{
+  "client_id": "C0044",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "930-22-1877",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1a_total_ordinary_dividends": 13807.21,
+      "box_1b_qualified_dividends": 11527.88,
+      "box_2a_total_capital_gain_distribution": 2045.49,
+      "box_3_nondividend_distributions": 465.52,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 690.36,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "930-22-1877",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1a_total_ordinary_dividends": 1866.28,
+      "box_1b_qualified_dividends": 1541.85,
+      "box_2a_total_capital_gain_distribution": 1365.73,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 93.31,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    }
+  ]
+}

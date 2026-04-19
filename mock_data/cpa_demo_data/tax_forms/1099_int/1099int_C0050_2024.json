@@ -1,0 +1,119 @@
+{
+  "client_id": "C0050",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "John Armstrong",
+        "tin": "99-7290045",
+        "address": "63689 Salas Street Apt. 283",
+        "city": "East Andrewmouth",
+        "state": "UT",
+        "zip": "74017"
+      },
+      "box_1_interest_income": 5032.89,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "John Armstrong",
+        "tin": "99-7290045",
+        "address": "63689 Salas Street Apt. 283",
+        "city": "East Andrewmouth",
+        "state": "UT",
+        "zip": "74017"
+      },
+      "box_1_interest_income": 5788.54,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "John Armstrong",
+        "tin": "99-7290045",
+        "address": "63689 Salas Street Apt. 283",
+        "city": "East Andrewmouth",
+        "state": "UT",
+        "zip": "74017"
+      },
+      "box_1_interest_income": 312.29,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "John Armstrong",
+        "tin": "99-7290045",
+        "address": "63689 Salas Street Apt. 283",
+        "city": "East Andrewmouth",
+        "state": "UT",
+        "zip": "74017"
+      },
+      "box_1_interest_income": 6412.16,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0050"
+      }
+    }
+  ]
+}

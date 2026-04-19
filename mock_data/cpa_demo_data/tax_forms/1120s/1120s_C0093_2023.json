@@ -1,0 +1,229 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-04",
+  "corporation": {
+    "name": "ESH Acquisition Corp.",
+    "ein": "99-8202676",
+    "address": "33030 Williams Lake",
+    "city": "Taylorhaven",
+    "state": "NY",
+    "zip": "92858",
+    "date_incorporated": "2004-09-07",
+    "s_election_effective": "2011-05-26",
+    "business_activity_code": "541990",
+    "total_assets": 3910194,
+    "number_of_shareholders": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 22606145,
+    "returns_and_allowances": 452122,
+    "cost_of_goods_sold": 9578283,
+    "gross_profit": 13027862
+  },
+  "deductions": {
+    "compensation_of_officers": 2394570,
+    "salaries_and_wages": 3990951,
+    "repairs_and_maintenance": 478914,
+    "rents": 1277104,
+    "taxes_and_licenses": 638552,
+    "interest": 319276,
+    "depreciation": 798190,
+    "advertising": 478914,
+    "other_deductions": 5587331
+  },
+  "ordinary_business_income": 6642340,
+  "separately_stated_items": {
+    "interest_income": 4278,
+    "dividends": 5459,
+    "net_long_term_capital_gain": 49217,
+    "section_179_deduction": 68957,
+    "charitable_contributions": 1577
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "ESH Acquisition Corp.",
+        "ein": "99-8202676"
+      },
+      "shareholder": {
+        "name": "Erik Collins",
+        "ssn": "914-66-5628",
+        "ownership_pct": 0.2295,
+        "shares_held": 230,
+        "address": "751 Mccullough Dam, West Angelbury, NV 47345"
+      },
+      "box_1_ordinary_business_income_loss": 1524417.03,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 981.8,
+      "box_5a_ordinary_dividends": 1252.84,
+      "box_5b_qualified_dividends": 1127.56,
+      "box_8a_net_long_term_capital_gain": 11295.3,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 15825.63,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 361.92
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 8892.91
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1524417.03,
+          "w2_wages": 915923.31,
+          "uba_of_qualified_property": 1465477.3
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "ESH Acquisition Corp.",
+        "ein": "99-8202676"
+      },
+      "shareholder": {
+        "name": "Anthony Davidson",
+        "ssn": "915-73-2636",
+        "ownership_pct": 0.2407,
+        "shares_held": 241,
+        "address": "3018 Rhodes Corners, Leemouth, PA 79809"
+      },
+      "box_1_ordinary_business_income_loss": 1598811.24,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1029.71,
+      "box_5a_ordinary_dividends": 1313.98,
+      "box_5b_qualified_dividends": 1182.58,
+      "box_8a_net_long_term_capital_gain": 11846.53,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 16597.95,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 379.58
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 376683.53
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1598811.24,
+          "w2_wages": 960621.97,
+          "uba_of_qualified_property": 1536995.15
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "ESH Acquisition Corp.",
+        "ein": "99-8202676"
+      },
+      "shareholder": {
+        "name": "Amy Estrada",
+        "ssn": "966-34-3115",
+        "ownership_pct": 0.091,
+        "shares_held": 91,
+        "address": "65650 Cooper Inlet Suite 813, Figueroachester, AS 58500"
+      },
+      "box_1_ordinary_business_income_loss": 604452.94,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 389.3,
+      "box_5a_ordinary_dividends": 496.77,
+      "box_5b_qualified_dividends": 447.09,
+      "box_8a_net_long_term_capital_gain": 4478.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6275.09,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 143.51
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 347219.27
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 604452.94,
+          "w2_wages": 363176.56,
+          "uba_of_qualified_property": 581082.5
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "ESH Acquisition Corp.",
+        "ein": "99-8202676"
+      },
+      "shareholder": {
+        "name": "Robert Waller",
+        "ssn": "969-86-1811",
+        "ownership_pct": 0.2222,
+        "shares_held": 222,
+        "address": "629 Douglas Hollow Suite 851, Davischester, SC 36326"
+      },
+      "box_1_ordinary_business_income_loss": 1475927.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 950.57,
+      "box_5a_ordinary_dividends": 1212.99,
+      "box_5b_qualified_dividends": 1091.69,
+      "box_8a_net_long_term_capital_gain": 10936.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 15322.25,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 350.41
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 550852.35
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1475927.95,
+          "w2_wages": 886789.37,
+          "uba_of_qualified_property": 1418862.99
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "ESH Acquisition Corp.",
+        "ein": "99-8202676"
+      },
+      "shareholder": {
+        "name": "Justin Page",
+        "ssn": "955-85-6999",
+        "ownership_pct": 0.2166,
+        "shares_held": 217,
+        "address": "26487 Mackenzie Hollow, Troymouth, IN 04018"
+      },
+      "box_1_ordinary_business_income_loss": 1438730.84,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 926.61,
+      "box_5a_ordinary_dividends": 1182.42,
+      "box_5b_qualified_dividends": 1064.18,
+      "box_8a_net_long_term_capital_gain": 10660.4,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 14936.09,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 341.58
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 837198.68
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1438730.84,
+          "w2_wages": 864440.04,
+          "uba_of_qualified_property": 1383104.07
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0093",
+    "source": "synthetic"
+  }
+}

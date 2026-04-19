@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "124545-46",
+  "employer": {
+    "name": "Copperfield Retail Holdings",
+    "ein": "99-9338861",
+    "address": "8077 Berry Isle",
+    "city": "Gomezport",
+    "state": "LA",
+    "zip": "22456"
+  },
+  "employee": {
+    "name": "Jennifer Williams",
+    "ssn": "981-72-4845",
+    "address": "71210 Maria Forges",
+    "city": "South Melissaside",
+    "state": "HI",
+    "zip": "17634"
+  },
+  "box_1_wages_tips_other_comp": 182416,
+  "box_2_federal_income_tax_withheld": 36925.83,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 182416,
+  "box_6_medicare_tax_withheld": 2645.03,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17611
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "HI",
+  "box_15_state_employer_id": "60369810",
+  "box_16_state_wages": 182416,
+  "box_17_state_income_tax": 11655.21,
+  "_meta": {
+    "client_id": "C0083",
+    "source": "synthetic"
+  }
+}

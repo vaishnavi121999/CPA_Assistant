@@ -1,0 +1,67 @@
+{
+  "client_id": "C0097",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Melissa Taylor",
+        "tin": "99-1512046",
+        "address": "52175 Lawrence Centers Apt. 743",
+        "city": "Robertshire",
+        "state": "ID",
+        "zip": "22600"
+      },
+      "box_1a_total_ordinary_dividends": 8512.56,
+      "box_1b_qualified_dividends": 8066.6,
+      "box_2a_total_capital_gain_distribution": 684.33,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 425.63,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0097"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Melissa Taylor",
+        "tin": "99-1512046",
+        "address": "52175 Lawrence Centers Apt. 743",
+        "city": "Robertshire",
+        "state": "ID",
+        "zip": "22600"
+      },
+      "box_1a_total_ordinary_dividends": 13636.33,
+      "box_1b_qualified_dividends": 10807.95,
+      "box_2a_total_capital_gain_distribution": 2695.57,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 681.82,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0097"
+      }
+    }
+  ]
+}

@@ -1,79 +1,115 @@
 {
   "form": "1120-S",
   "tax_year": 2023,
-  "filed_date": "2024-04-21",
+  "filed_date": "2024-06-23",
   "corporation": {
-    "name": "Granite State Construction LLC",
-    "ein": "99-9825812",
-    "address": "8300 Jeremy Wells",
-    "city": "Lake Nathan",
-    "state": "AZ",
-    "zip": "45635",
-    "date_incorporated": "2003-04-03",
-    "s_election_effective": "2012-07-19",
+    "name": "CARPENTER TECHNOLOGY CORP",
+    "ein": "99-1082902",
+    "address": "54216 Jackson View",
+    "city": "North Erica",
+    "state": "WV",
+    "zip": "06493",
+    "date_incorporated": "2019-05-30",
+    "s_election_effective": "2006-07-08",
     "business_activity_code": "238210",
-    "total_assets": 4220771,
-    "number_of_shareholders": 1
+    "total_assets": 4154144,
+    "number_of_shareholders": 2
   },
   "income": {
-    "gross_receipts_or_sales": 21685212,
-    "returns_and_allowances": 433704,
-    "cost_of_goods_sold": 9679257,
-    "gross_profit": 12005955
+    "gross_receipts_or_sales": 19345393,
+    "returns_and_allowances": 386907,
+    "cost_of_goods_sold": 9112940,
+    "gross_profit": 10232453
   },
   "deductions": {
-    "compensation_of_officers": 2419814,
-    "salaries_and_wages": 4033024,
-    "repairs_and_maintenance": 483962,
-    "rents": 1290567,
-    "taxes_and_licenses": 645283,
-    "interest": 322641,
-    "depreciation": 806604,
-    "advertising": 483962,
-    "other_deductions": 5646233
+    "compensation_of_officers": 2278235,
+    "salaries_and_wages": 3797058,
+    "repairs_and_maintenance": 455647,
+    "rents": 1215058,
+    "taxes_and_licenses": 607529,
+    "interest": 303764,
+    "depreciation": 759411,
+    "advertising": 455647,
+    "other_deductions": 5315881
   },
-  "ordinary_business_income": 5553116,
+  "ordinary_business_income": 4157159,
   "separately_stated_items": {
-    "interest_income": 14661,
-    "dividends": 417,
-    "net_long_term_capital_gain": 24926,
-    "section_179_deduction": 427082,
-    "charitable_contributions": 17202
+    "interest_income": 7696,
+    "dividends": 3911,
+    "net_long_term_capital_gain": 17220,
+    "section_179_deduction": 23115,
+    "charitable_contributions": 7917
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2023,
       "corporation": {
-        "name": "Granite State Construction LLC",
-        "ein": "99-9825812"
+        "name": "CARPENTER TECHNOLOGY CORP",
+        "ein": "99-1082902"
       },
       "shareholder": {
-        "name": "Tammy Reyes",
-        "ssn": "928-64-1289",
-        "ownership_pct": 1.0,
-        "shares_held": 1000,
-        "address": "08931 Gonzalez Squares, North Richard, NE 79195"
+        "name": "Stephanie Mcclain",
+        "ssn": "960-83-8020",
+        "ownership_pct": 0.4728,
+        "shares_held": 473,
+        "address": "025 Johns Dale, Frankview, MN 55487"
       },
-      "box_1_ordinary_business_income_loss": 5553116.0,
+      "box_1_ordinary_business_income_loss": 1965504.78,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 14661.0,
-      "box_5a_ordinary_dividends": 417.0,
-      "box_5b_qualified_dividends": 375.3,
-      "box_8a_net_long_term_capital_gain": 24926.0,
+      "box_4_interest_income": 3638.67,
+      "box_5a_ordinary_dividends": 1849.12,
+      "box_5b_qualified_dividends": 1664.21,
+      "box_8a_net_long_term_capital_gain": 8141.62,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 427082.0,
+      "box_11_section_179_deduction": 10928.77,
       "box_12_other_deductions": {
-        "A_cash_contributions": 17202.0
+        "A_cash_contributions": 3743.16
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 1021037.93
+        "D_distributions": 1174722.36
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 5553116.0,
-          "w2_wages": 4033024.0,
-          "uba_of_qualified_property": 6452838.4
+          "qbi": 1965504.78,
+          "w2_wages": 1795249.26,
+          "uba_of_qualified_property": 2872398.81
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "CARPENTER TECHNOLOGY CORP",
+        "ein": "99-1082902"
+      },
+      "shareholder": {
+        "name": "Tina Williams",
+        "ssn": "980-17-2207",
+        "ownership_pct": 0.5272,
+        "shares_held": 527,
+        "address": "183 Kathy Rapid Apt. 855, Josephstad, CT 70548"
+      },
+      "box_1_ordinary_business_income_loss": 2191654.22,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4057.33,
+      "box_5a_ordinary_dividends": 2061.88,
+      "box_5b_qualified_dividends": 1855.69,
+      "box_8a_net_long_term_capital_gain": 9078.38,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 12186.23,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4173.84
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 658750.56
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2191654.22,
+          "w2_wages": 2001809.24,
+          "uba_of_qualified_property": 3202894.79
         }
       }
     }

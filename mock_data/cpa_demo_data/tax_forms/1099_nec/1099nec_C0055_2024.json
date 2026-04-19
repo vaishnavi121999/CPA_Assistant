@@ -1,0 +1,182 @@
+{
+  "client_id": "C0055",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "39454",
+      "box_1_nonemployee_compensation": 49105.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 49105.27,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "76787",
+      "box_1_nonemployee_compensation": 39130.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 39130.22,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "93275",
+      "box_1_nonemployee_compensation": 52214.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 52214.22,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "78322",
+      "box_1_nonemployee_compensation": 20445.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 20445.24,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "19837",
+      "box_1_nonemployee_compensation": 40524.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 40524.98,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "934-95-7122",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "64698",
+      "box_1_nonemployee_compensation": 48586.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 48586.01,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 250005.94
+}

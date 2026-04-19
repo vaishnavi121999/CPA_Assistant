@@ -1,115 +1,79 @@
 {
   "form": "1120-S",
   "tax_year": 2023,
-  "filed_date": "2024-04-14",
+  "filed_date": "2024-07-31",
   "corporation": {
-    "name": "Fairway Benefits Group",
-    "ein": "99-4240708",
-    "address": "979 Mills Route",
-    "city": "Amyberg",
-    "state": "VI",
-    "zip": "70465",
-    "date_incorporated": "2013-08-28",
-    "s_election_effective": "2014-07-24",
-    "business_activity_code": "722511",
-    "total_assets": 5312480,
-    "number_of_shareholders": 2
+    "name": "SHIONOGI & CO LTD",
+    "ein": "99-9157211",
+    "address": "41638 Mitchell Summit Suite 631",
+    "city": "Wrightfurt",
+    "state": "NE",
+    "zip": "24409",
+    "date_incorporated": "2003-09-04",
+    "s_election_effective": "2010-07-23",
+    "business_activity_code": "238210",
+    "total_assets": 1632884,
+    "number_of_shareholders": 1
   },
   "income": {
-    "gross_receipts_or_sales": 18164515,
-    "returns_and_allowances": 363290,
-    "cost_of_goods_sold": 9754567,
-    "gross_profit": 8409948
+    "gross_receipts_or_sales": 15477028,
+    "returns_and_allowances": 309540,
+    "cost_of_goods_sold": 7931295,
+    "gross_profit": 7545733
   },
   "deductions": {
-    "compensation_of_officers": 2438641,
-    "salaries_and_wages": 4064403,
-    "repairs_and_maintenance": 487728,
-    "rents": 1300609,
-    "taxes_and_licenses": 650304,
-    "interest": 325152,
-    "depreciation": 812880,
-    "advertising": 487728,
-    "other_deductions": 5690164
+    "compensation_of_officers": 1982823,
+    "salaries_and_wages": 3304706,
+    "repairs_and_maintenance": 396564,
+    "rents": 1057506,
+    "taxes_and_licenses": 528753,
+    "interest": 264376,
+    "depreciation": 660941,
+    "advertising": 396564,
+    "other_deductions": 4626588
   },
-  "ordinary_business_income": 1906902,
+  "ordinary_business_income": 2258203,
   "separately_stated_items": {
-    "interest_income": 7304,
-    "dividends": 1161,
-    "net_long_term_capital_gain": 79,
-    "section_179_deduction": 58802,
-    "charitable_contributions": 786
+    "interest_income": 3256,
+    "dividends": 810,
+    "net_long_term_capital_gain": 42404,
+    "section_179_deduction": 208473,
+    "charitable_contributions": 19922
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2023,
       "corporation": {
-        "name": "Fairway Benefits Group",
-        "ein": "99-4240708"
+        "name": "SHIONOGI & CO LTD",
+        "ein": "99-9157211"
       },
       "shareholder": {
-        "name": "Mark Alvarez",
-        "ssn": "912-15-2684",
-        "ownership_pct": 0.3298,
-        "shares_held": 330,
-        "address": "665 Marsh Vista Apt. 934, Lake Timothyburgh, ID 20989"
+        "name": "Jacob Khan",
+        "ssn": "910-33-4097",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "36749 Avila Unions Suite 579, Archerhaven, KY 19817"
       },
-      "box_1_ordinary_business_income_loss": 628896.28,
+      "box_1_ordinary_business_income_loss": 2258203.0,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 2408.86,
-      "box_5a_ordinary_dividends": 382.9,
-      "box_5b_qualified_dividends": 344.61,
-      "box_8a_net_long_term_capital_gain": 26.05,
+      "box_4_interest_income": 3256.0,
+      "box_5a_ordinary_dividends": 810.0,
+      "box_5b_qualified_dividends": 729.0,
+      "box_8a_net_long_term_capital_gain": 42404.0,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 19392.9,
+      "box_11_section_179_deduction": 208473.0,
       "box_12_other_deductions": {
-        "A_cash_contributions": 259.22
+        "A_cash_contributions": 19922.0
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 85533.09
+        "D_distributions": 983073.2
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 628896.28,
-          "w2_wages": 1340440.19,
-          "uba_of_qualified_property": 2144704.31
-        }
-      }
-    },
-    {
-      "form": "Schedule K-1 (1120-S)",
-      "tax_year": 2023,
-      "corporation": {
-        "name": "Fairway Benefits Group",
-        "ein": "99-4240708"
-      },
-      "shareholder": {
-        "name": "Ashlee Perry",
-        "ssn": "979-47-2680",
-        "ownership_pct": 0.6702,
-        "shares_held": 670,
-        "address": "3380 Michael Green Suite 228, Port Brycechester, DE 81446"
-      },
-      "box_1_ordinary_business_income_loss": 1278005.72,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 4895.14,
-      "box_5a_ordinary_dividends": 778.1,
-      "box_5b_qualified_dividends": 700.29,
-      "box_8a_net_long_term_capital_gain": 52.95,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 39409.1,
-      "box_12_other_deductions": {
-        "A_cash_contributions": 526.78
-      },
-      "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 295513.05
-      },
-      "box_17_other_information": {
-        "V_section_199A_info": {
-          "qbi": 1278005.72,
-          "w2_wages": 2723963.06,
-          "uba_of_qualified_property": 4358340.89
+          "qbi": 2258203.0,
+          "w2_wages": 3304706.25,
+          "uba_of_qualified_property": 5287530.0
         }
       }
     }

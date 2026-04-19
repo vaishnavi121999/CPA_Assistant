@@ -1,0 +1,97 @@
+{
+  "client_id": "C0011",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "947-38-9566",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1a_total_ordinary_dividends": 13066.55,
+      "box_1b_qualified_dividends": 10442.91,
+      "box_2a_total_capital_gain_distribution": 2510.13,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 653.33,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "947-38-9566",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1a_total_ordinary_dividends": 13004.48,
+      "box_1b_qualified_dividends": 8142.0,
+      "box_2a_total_capital_gain_distribution": 2172.16,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 650.22,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "947-38-9566",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1a_total_ordinary_dividends": 5066.68,
+      "box_1b_qualified_dividends": 4054.05,
+      "box_2a_total_capital_gain_distribution": 753.75,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 253.33,
+      "box_7_foreign_tax_paid": 213.93,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    }
+  ]
+}

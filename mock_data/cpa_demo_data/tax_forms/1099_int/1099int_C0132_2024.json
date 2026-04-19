@@ -1,88 +1,32 @@
 {
   "client_id": "C0132",
   "tax_year": 2024,
-  "count": 3,
+  "count": 1,
   "forms": [
     {
       "form": "1099-INT",
       "tax_year": 2024,
       "payer": {
-        "name": "Horizon Software Group Inc",
-        "ein": "99-9499549",
-        "address": "6255 Freeman Circles Suite 157",
-        "city": "Singletonport",
-        "state": "WI",
-        "zip": "46194"
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
       },
       "recipient": {
-        "name": "John James",
-        "tin": "99-5194038",
-        "address": "03718 Thomas Springs Suite 520",
-        "city": "Port Jenniferfurt",
-        "state": "AL",
-        "zip": "98113"
+        "name": "Christopher Davis",
+        "tin": "953-17-8593",
+        "address": "73585 Quinn Brooks",
+        "city": "North Michaelberg",
+        "state": "WV",
+        "zip": "90842"
       },
-      "box_1_interest_income": 581.03,
+      "box_1_interest_income": 4345.67,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 863.9,
-      "_meta": {
-        "client_id": "C0132"
-      }
-    },
-    {
-      "form": "1099-INT",
-      "tax_year": 2024,
-      "payer": {
-        "name": "Atlas Consulting Group Inc",
-        "ein": "99-5239295",
-        "address": "6084 Peters Brook Apt. 955",
-        "city": "East Juantown",
-        "state": "MA",
-        "zip": "49684"
-      },
-      "recipient": {
-        "name": "John James",
-        "tin": "99-5194038",
-        "address": "03718 Thomas Springs Suite 520",
-        "city": "Port Jenniferfurt",
-        "state": "AL",
-        "zip": "98113"
-      },
-      "box_1_interest_income": 5056.89,
-      "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 0.0,
-      "_meta": {
-        "client_id": "C0132"
-      }
-    },
-    {
-      "form": "1099-INT",
-      "tax_year": 2024,
-      "payer": {
-        "name": "Summit Research Laboratories",
-        "ein": "99-9965197",
-        "address": "9217 Stanley Spur",
-        "city": "Ruizbury",
-        "state": "FL",
-        "zip": "81364"
-      },
-      "recipient": {
-        "name": "John James",
-        "tin": "99-5194038",
-        "address": "03718 Thomas Springs Suite 520",
-        "city": "Port Jenniferfurt",
-        "state": "AL",
-        "zip": "98113"
-      },
-      "box_1_interest_income": 2138.45,
-      "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
-      "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 0.0,
+      "box_8_tax_exempt_interest": 107.77,
       "_meta": {
         "client_id": "C0132"
       }

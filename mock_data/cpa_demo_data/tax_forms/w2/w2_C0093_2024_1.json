@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "690016-22",
+  "control_number": "978576-52",
   "employer": {
-    "name": "Cascade Medical Systems Inc",
-    "ein": "99-2240929",
-    "address": "40915 Small Cove",
-    "city": "Andrewport",
-    "state": "SC",
-    "zip": "28005"
+    "name": "ESH Acquisition Corp.",
+    "ein": "99-8202676",
+    "address": "33030 Williams Lake",
+    "city": "Taylorhaven",
+    "state": "NY",
+    "zip": "92858"
   },
   "employee": {
-    "name": "Eric Hunter",
-    "ssn": "946-78-6633",
-    "address": "07053 Richardson Mountain",
-    "city": "East Jamesborough",
-    "state": "FM",
-    "zip": "66708"
+    "name": "Erik Collins",
+    "ssn": "930-41-8572",
+    "address": "33030 Williams Lake",
+    "city": "Taylorhaven",
+    "state": "NY",
+    "zip": "92858"
   },
-  "box_1_wages_tips_other_comp": 172699,
-  "box_2_federal_income_tax_withheld": 33962.88,
-  "box_3_social_security_wages": 168600,
-  "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 172699,
-  "box_6_medicare_tax_withheld": 2504.14,
+  "box_1_wages_tips_other_comp": 121367,
+  "box_2_federal_income_tax_withheld": 28798.03,
+  "box_3_social_security_wages": 121367,
+  "box_4_social_security_tax_withheld": 7524.75,
+  "box_5_medicare_wages_tips": 121367,
+  "box_6_medicare_tax_withheld": 1759.82,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 7283
+      "amount": 7642
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "FM",
-  "box_15_state_employer_id": "65148727",
-  "box_16_state_wages": 172699,
-  "box_17_state_income_tax": 11218.64,
+  "box_15_state": "NY",
+  "box_15_state_employer_id": "19374071",
+  "box_16_state_wages": 121367,
+  "box_17_state_income_tax": 7283.59,
   "_meta": {
     "client_id": "C0093",
     "source": "synthetic"

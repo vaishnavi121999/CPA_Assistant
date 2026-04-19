@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "492073-17",
+  "control_number": "502890-42",
   "employer": {
-    "name": "Granite State Construction LLC",
-    "ein": "99-9825812",
-    "address": "8300 Jeremy Wells",
-    "city": "Lake Nathan",
-    "state": "AZ",
-    "zip": "45635"
+    "name": "CARPENTER TECHNOLOGY CORP",
+    "ein": "99-1082902",
+    "address": "54216 Jackson View",
+    "city": "North Erica",
+    "state": "WV",
+    "zip": "06493"
   },
   "employee": {
-    "name": "Tammy Reyes",
-    "ssn": "975-30-2075",
-    "address": "8300 Jeremy Wells",
-    "city": "Lake Nathan",
-    "state": "AZ",
-    "zip": "45635"
+    "name": "Stephanie Mcclain",
+    "ssn": "991-39-1458",
+    "address": "54216 Jackson View",
+    "city": "North Erica",
+    "state": "WV",
+    "zip": "06493"
   },
-  "box_1_wages_tips_other_comp": 190793,
-  "box_2_federal_income_tax_withheld": 30744.2,
+  "box_1_wages_tips_other_comp": 190307,
+  "box_2_federal_income_tax_withheld": 39455.95,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 190793,
-  "box_6_medicare_tax_withheld": 2766.5,
+  "box_5_medicare_wages_tips": 190307,
+  "box_6_medicare_tax_withheld": 2759.45,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 19874
+      "amount": 8212
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2197
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "AZ",
-  "box_15_state_employer_id": "51758234",
-  "box_16_state_wages": 190793,
-  "box_17_state_income_tax": 15156.25,
+  "box_15_state": "WV",
+  "box_15_state_employer_id": "38408798",
+  "box_16_state_wages": 190307,
+  "box_17_state_income_tax": 7472.69,
   "_meta": {
     "client_id": "C0098",
     "source": "synthetic"

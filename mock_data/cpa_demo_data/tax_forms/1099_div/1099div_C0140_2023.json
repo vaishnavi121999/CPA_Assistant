@@ -1,0 +1,37 @@
+{
+  "client_id": "C0140",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Andrea Guerrero",
+        "tin": "929-77-8293",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
+      },
+      "box_1a_total_ordinary_dividends": 13461.68,
+      "box_1b_qualified_dividends": 12753.59,
+      "box_2a_total_capital_gain_distribution": 744.86,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 673.08,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0140"
+      }
+    }
+  ]
+}

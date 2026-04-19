@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-15",
+  "partnership": {
+    "name": "nCino, Inc.",
+    "ein": "99-7930088",
+    "address": "9216 Perez Street",
+    "city": "Warrenland",
+    "state": "WI",
+    "zip": "37748",
+    "date_business_started": "2021-08-25",
+    "business_activity_code": "722410",
+    "total_assets": 4549454,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 12166814,
+    "returns_and_allowances": 182502,
+    "cost_of_goods_sold": 4886160,
+    "gross_profit": 7280654
+  },
+  "deductions": {
+    "salaries_and_wages": 1954464,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 266517,
+    "rent": 799553,
+    "taxes_and_licenses": 355357,
+    "interest": 222098,
+    "depreciation": 444196,
+    "other_deductions": 3553571
+  },
+  "ordinary_business_income": 3282885,
+  "separately_stated_items": {
+    "interest_income": 2923,
+    "dividends": 4881,
+    "net_long_term_capital_gain": 3693,
+    "net_rental_real_estate_income": 8163,
+    "section_179_deduction": 206772,
+    "charitable_contributions": 2092
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "nCino, Inc.",
+        "ein": "99-7930088"
+      },
+      "partner": {
+        "name": "Thomas Brown",
+        "tin": "986-65-6345",
+        "partner_type": "individual",
+        "address": "2336 Catherine Hollow Suite 973, Michellefort, CO 47632",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.4259,
+        "loss_sharing_pct": 0.4259,
+        "capital_ownership_pct": 0.4259
+      },
+      "box_1_ordinary_business_income_loss": 1398180.72,
+      "box_2_net_rental_real_estate_income_loss": 3476.62,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1244.91,
+      "box_6a_ordinary_dividends": 2078.82,
+      "box_6b_qualified_dividends": 1870.94,
+      "box_9a_net_long_term_capital_gain_loss": 1572.85,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 88064.19,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 890.98
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1398180.72
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 466984
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1398180.72,
+          "w2_wages": 832406.38
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 57922,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1398180.72,
+        "withdrawals_and_distributions": -466984,
+        "ending_capital": 989118
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "nCino, Inc.",
+        "ein": "99-7930088"
+      },
+      "partner": {
+        "name": "Christopher Alexander",
+        "tin": "939-78-4690",
+        "partner_type": "individual",
+        "address": "70661 Larson Drives Apt. 467, Shawnfurt, OH 79933",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2026,
+        "loss_sharing_pct": 0.2026,
+        "capital_ownership_pct": 0.2026
+      },
+      "box_1_ordinary_business_income_loss": 665112.5,
+      "box_2_net_rental_real_estate_income_loss": 1653.82,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 592.2,
+      "box_6a_ordinary_dividends": 988.89,
+      "box_6b_qualified_dividends": 890.0,
+      "box_9a_net_long_term_capital_gain_loss": 748.2,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 41892.01,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 423.84
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 665112.5
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 278292
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 665112.5,
+          "w2_wages": 395974.48
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 385983,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 665112.5,
+        "withdrawals_and_distributions": -278292,
+        "ending_capital": 772803
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "nCino, Inc.",
+        "ein": "99-7930088"
+      },
+      "partner": {
+        "name": "Mr. Miguel Gonzalez",
+        "tin": "920-27-5709",
+        "partner_type": "individual",
+        "address": "08576 Bentley Summit, Patrickport, SD 77611",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3715,
+        "loss_sharing_pct": 0.3715,
+        "capital_ownership_pct": 0.3715
+      },
+      "box_1_ordinary_business_income_loss": 1219591.78,
+      "box_2_net_rental_real_estate_income_loss": 3032.55,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1085.89,
+      "box_6a_ordinary_dividends": 1813.29,
+      "box_6b_qualified_dividends": 1631.96,
+      "box_9a_net_long_term_capital_gain_loss": 1371.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 76815.8,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 777.18
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1219591.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 752065
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1219591.78,
+          "w2_wages": 726083.52
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 418315,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1219591.78,
+        "withdrawals_and_distributions": -752065,
+        "ending_capital": 885841
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0127",
+    "source": "synthetic"
+  }
+}

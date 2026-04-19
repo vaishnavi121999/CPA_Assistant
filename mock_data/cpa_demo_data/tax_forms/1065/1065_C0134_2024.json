@@ -1,190 +1,190 @@
 {
   "form": "1065",
   "tax_year": 2024,
-  "filed_date": "2025-05-30",
+  "filed_date": "2025-06-22",
   "partnership": {
-    "name": "Maplewood Care Partners Inc",
-    "ein": "99-7642917",
-    "address": "82744 Gibson Trail",
-    "city": "Hillside",
-    "state": "VA",
-    "zip": "84128",
-    "date_business_started": "2023-01-08",
-    "business_activity_code": "236220",
-    "total_assets": 2496586,
+    "name": "Invesco Galaxy Ethereum ETF",
+    "ein": "99-6268490",
+    "address": "71705 Short Underpass",
+    "city": "New Jennifer",
+    "state": "MN",
+    "zip": "93356",
+    "date_business_started": "2019-08-22",
+    "business_activity_code": "541330",
+    "total_assets": 3982975,
     "number_of_partners": 3
   },
   "income": {
-    "gross_receipts_or_sales": 4164486,
-    "returns_and_allowances": 62467,
-    "cost_of_goods_sold": 1848997,
-    "gross_profit": 2315489
+    "gross_receipts_or_sales": 7192055,
+    "returns_and_allowances": 107880,
+    "cost_of_goods_sold": 2926336,
+    "gross_profit": 4265719
   },
   "deductions": {
-    "salaries_and_wages": 739598,
-    "guaranteed_payments_to_partners": 0,
-    "repairs_and_maintenance": 100854,
-    "rent": 302563,
-    "taxes_and_licenses": 134472,
-    "interest": 84045,
-    "depreciation": 168090,
-    "other_deductions": 1344725
+    "salaries_and_wages": 1170534,
+    "guaranteed_payments_to_partners": 32718,
+    "repairs_and_maintenance": 159618,
+    "rent": 478854,
+    "taxes_and_licenses": 212824,
+    "interest": 133015,
+    "depreciation": 266030,
+    "other_deductions": 2128244
   },
-  "ordinary_business_income": 802673,
+  "ordinary_business_income": 1871444,
   "separately_stated_items": {
-    "interest_income": 4909,
-    "dividends": 4380,
-    "net_long_term_capital_gain": 30376,
-    "net_rental_real_estate_income": 0,
-    "section_179_deduction": 74488,
-    "charitable_contributions": 12599
+    "interest_income": 3528,
+    "dividends": 300,
+    "net_long_term_capital_gain": 21847,
+    "net_rental_real_estate_income": 16729,
+    "section_179_deduction": 140067,
+    "charitable_contributions": 496
   },
   "partners_and_k1s": [
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2024,
       "partnership": {
-        "name": "Maplewood Care Partners Inc",
-        "ein": "99-7642917"
+        "name": "Invesco Galaxy Ethereum ETF",
+        "ein": "99-6268490"
       },
       "partner": {
-        "name": "Jacob Bailey",
-        "tin": "959-73-1308",
+        "name": "Jacqueline Scott",
+        "tin": "920-67-2090",
         "partner_type": "individual",
-        "address": "93218 York Bypass, North Williamstad, ND 22993",
-        "partner_classification": "limited",
-        "profit_sharing_pct": 0.5135,
-        "loss_sharing_pct": 0.5135,
-        "capital_ownership_pct": 0.5135
+        "address": "64587 Horton Run, Housebury, IA 63117",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.5841,
+        "loss_sharing_pct": 0.5841,
+        "capital_ownership_pct": 0.5841
       },
-      "box_1_ordinary_business_income_loss": 412172.59,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 2520.77,
-      "box_6a_ordinary_dividends": 2249.13,
-      "box_6b_qualified_dividends": 2024.22,
-      "box_9a_net_long_term_capital_gain_loss": 15598.08,
+      "box_1_ordinary_business_income_loss": 1093110.44,
+      "box_2_net_rental_real_estate_income_loss": 9771.41,
+      "box_4_guaranteed_payments_for_services": 32718,
+      "box_5_interest_income": 2060.7,
+      "box_6a_ordinary_dividends": 175.23,
+      "box_6b_qualified_dividends": 157.71,
+      "box_9a_net_long_term_capital_gain_loss": 12760.83,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 38249.59,
+      "box_12_section_179_deduction": 81813.13,
       "box_13_other_deductions": {
-        "A_cash_contributions": 6469.59
+        "A_cash_contributions": 289.71
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 412172.59
+        "A_net_earnings_from_self_employment": 1112221.02
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 219962
+        "A_cash_and_marketable_securities": 373376
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 412172.59,
-          "w2_wages": 379784.01
+          "qbi": 1093110.44,
+          "w2_wages": 683709.15
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 95222,
+        "beginning_capital": 287794,
         "capital_contributed": 0,
-        "current_year_net_income_loss": 412172.59,
-        "withdrawals_and_distributions": -219962,
-        "ending_capital": 287432
+        "current_year_net_income_loss": 1093110.44,
+        "withdrawals_and_distributions": -373376,
+        "ending_capital": 1007528
       }
     },
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2024,
       "partnership": {
-        "name": "Maplewood Care Partners Inc",
-        "ein": "99-7642917"
+        "name": "Invesco Galaxy Ethereum ETF",
+        "ein": "99-6268490"
       },
       "partner": {
-        "name": "Tony Smith",
-        "tin": "915-38-4370",
+        "name": "Robert Mccoy",
+        "tin": "916-77-1772",
         "partner_type": "individual",
-        "address": "84872 Neal Pike Suite 988, Lake Corey, GU 06364",
+        "address": "249 Blackburn Drive, Johnshire, TN 21659",
         "partner_classification": "limited",
-        "profit_sharing_pct": 0.0318,
-        "loss_sharing_pct": 0.0318,
-        "capital_ownership_pct": 0.0318
+        "profit_sharing_pct": 0.1958,
+        "loss_sharing_pct": 0.1958,
+        "capital_ownership_pct": 0.1958
       },
-      "box_1_ordinary_business_income_loss": 25525.0,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_1_ordinary_business_income_loss": 366428.74,
+      "box_2_net_rental_real_estate_income_loss": 3275.54,
       "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 156.11,
-      "box_6a_ordinary_dividends": 139.28,
-      "box_6b_qualified_dividends": 125.36,
-      "box_9a_net_long_term_capital_gain_loss": 965.96,
+      "box_5_interest_income": 690.78,
+      "box_6a_ordinary_dividends": 58.74,
+      "box_6b_qualified_dividends": 52.87,
+      "box_9a_net_long_term_capital_gain_loss": 4277.64,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 2368.72,
+      "box_12_section_179_deduction": 27425.12,
       "box_13_other_deductions": {
-        "A_cash_contributions": 400.65
+        "A_cash_contributions": 97.12
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 25525.0
+        "A_net_earnings_from_self_employment": 366428.74
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 19242
+        "A_cash_and_marketable_securities": 153835
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 25525.0,
-          "w2_wages": 23519.24
+          "qbi": 366428.74,
+          "w2_wages": 229190.64
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 494788,
-        "capital_contributed": 0,
-        "current_year_net_income_loss": 25525.0,
-        "withdrawals_and_distributions": -19242,
-        "ending_capital": 501071
+        "beginning_capital": 422884,
+        "capital_contributed": 13175,
+        "current_year_net_income_loss": 366428.74,
+        "withdrawals_and_distributions": -153835,
+        "ending_capital": 648652
       }
     },
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2024,
       "partnership": {
-        "name": "Maplewood Care Partners Inc",
-        "ein": "99-7642917"
+        "name": "Invesco Galaxy Ethereum ETF",
+        "ein": "99-6268490"
       },
       "partner": {
-        "name": "Cole Evans",
-        "tin": "965-78-1856",
+        "name": "Ray Newman",
+        "tin": "921-43-8343",
         "partner_type": "individual",
-        "address": "98395 Anderson Road, Jonesview, KS 50541",
-        "partner_classification": "LLC member",
-        "profit_sharing_pct": 0.4547,
-        "loss_sharing_pct": 0.4547,
-        "capital_ownership_pct": 0.4547
+        "address": "9183 Martin Meadow Suite 488, Willischester, WV 95875",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2201,
+        "loss_sharing_pct": 0.2201,
+        "capital_ownership_pct": 0.2201
       },
-      "box_1_ordinary_business_income_loss": 364975.41,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_1_ordinary_business_income_loss": 411904.82,
+      "box_2_net_rental_real_estate_income_loss": 3682.05,
       "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 2232.12,
-      "box_6a_ordinary_dividends": 1991.59,
-      "box_6b_qualified_dividends": 1792.43,
-      "box_9a_net_long_term_capital_gain_loss": 13811.97,
+      "box_5_interest_income": 776.51,
+      "box_6a_ordinary_dividends": 66.03,
+      "box_6b_qualified_dividends": 59.43,
+      "box_9a_net_long_term_capital_gain_loss": 4808.52,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 33869.69,
+      "box_12_section_179_deduction": 30828.75,
       "box_13_other_deductions": {
-        "A_cash_contributions": 5728.77
+        "A_cash_contributions": 109.17
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 364975.41
+        "A_net_earnings_from_self_employment": 411904.82
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 283032
+        "A_cash_and_marketable_securities": 247323
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 364975.41,
-          "w2_wages": 336295.6
+          "qbi": 411904.82,
+          "w2_wages": 257634.63
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 157167,
+        "beginning_capital": 347803,
         "capital_contributed": 0,
-        "current_year_net_income_loss": 364975.41,
-        "withdrawals_and_distributions": -283032,
-        "ending_capital": 239110
+        "current_year_net_income_loss": 411904.82,
+        "withdrawals_and_distributions": -247323,
+        "ending_capital": 512384
       }
     }
   ],

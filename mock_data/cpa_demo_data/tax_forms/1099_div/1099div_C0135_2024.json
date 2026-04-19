@@ -1,0 +1,127 @@
+{
+  "client_id": "C0135",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1a_total_ordinary_dividends": 8031.98,
+      "box_1b_qualified_dividends": 5797.25,
+      "box_2a_total_capital_gain_distribution": 671.04,
+      "box_3_nondividend_distributions": 231.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 401.6,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1a_total_ordinary_dividends": 12242.25,
+      "box_1b_qualified_dividends": 8226.79,
+      "box_2a_total_capital_gain_distribution": 1669.63,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 612.11,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1a_total_ordinary_dividends": 14340.69,
+      "box_1b_qualified_dividends": 8128.27,
+      "box_2a_total_capital_gain_distribution": 1454.87,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 717.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "944-83-1049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1a_total_ordinary_dividends": 4139.38,
+      "box_1b_qualified_dividends": 2504.26,
+      "box_2a_total_capital_gain_distribution": 522.59,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 206.97,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    }
+  ]
+}

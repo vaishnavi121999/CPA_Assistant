@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "849631-83",
+  "employer": {
+    "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+    "ein": "99-8924368",
+    "address": "227 Tony Run Apt. 898",
+    "city": "Bakerfurt",
+    "state": "AR",
+    "zip": "32776"
+  },
+  "employee": {
+    "name": "Christopher Duncan",
+    "ssn": "929-34-3429",
+    "address": "227 Tony Run Apt. 898",
+    "city": "Bakerfurt",
+    "state": "AR",
+    "zip": "32776"
+  },
+  "box_1_wages_tips_other_comp": 127515,
+  "box_2_federal_income_tax_withheld": 27669.83,
+  "box_3_social_security_wages": 127515,
+  "box_4_social_security_tax_withheld": 7905.93,
+  "box_5_medicare_wages_tips": 127515,
+  "box_6_medicare_tax_withheld": 1848.97,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 15621
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AR",
+  "box_15_state_employer_id": "37668202",
+  "box_16_state_wages": 127515,
+  "box_17_state_income_tax": 8220.42,
+  "_meta": {
+    "client_id": "C0138",
+    "source": "synthetic"
+  }
+}

@@ -1,39 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "718213-59",
+  "control_number": "467719-25",
   "employer": {
-    "name": "Redwood Labs LLC",
-    "ein": "99-6294016",
-    "address": "0165 Stephanie Divide Suite 021",
-    "city": "Williamsstad",
-    "state": "MI",
-    "zip": "31433"
+    "name": "Westwind Aviation Services",
+    "ein": "99-7604270",
+    "address": "949 Brown Mountains",
+    "city": "New Brett",
+    "state": "LA",
+    "zip": "97150"
   },
   "employee": {
-    "name": "Ronald Norris",
-    "ssn": "954-64-6152",
-    "address": "0165 Stephanie Divide Suite 021",
-    "city": "Williamsstad",
-    "state": "MI",
-    "zip": "31433"
+    "name": "Dawn Mullins",
+    "ssn": "953-69-2410",
+    "address": "6676 Beltran Parks",
+    "city": "Port Dianaview",
+    "state": "WI",
+    "zip": "91211"
   },
-  "box_1_wages_tips_other_comp": 190968,
-  "box_2_federal_income_tax_withheld": 43158.05,
+  "box_1_wages_tips_other_comp": 199167,
+  "box_2_federal_income_tax_withheld": 41600.34,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 190968,
-  "box_6_medicare_tax_withheld": 2769.04,
+  "box_5_medicare_wages_tips": 199167,
+  "box_6_medicare_tax_withheld": 2887.92,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 7292
+      "amount": 4105
     },
     {
       "code": "W",
       "label": "HSA contributions",
-      "amount": 1504
+      "amount": 3296
     }
   ],
   "box_13": {
@@ -42,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "MI",
-  "box_15_state_employer_id": "28767690",
-  "box_16_state_wages": 190968,
-  "box_17_state_income_tax": 6722.32,
+  "box_15_state": "WI",
+  "box_15_state_employer_id": "85992639",
+  "box_16_state_wages": 199167,
+  "box_17_state_income_tax": 10865.57,
   "_meta": {
     "client_id": "C0042",
     "source": "synthetic"

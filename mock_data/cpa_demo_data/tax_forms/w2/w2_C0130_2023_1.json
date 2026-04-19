@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "224473-73",
+  "control_number": "886249-19",
   "employer": {
-    "name": "Evergreen Pharmaceuticals Inc",
-    "ein": "99-2834914",
-    "address": "27846 Gonzalez Springs",
-    "city": "Kevinport",
-    "state": "PW",
-    "zip": "57481"
+    "name": "Anghami Inc",
+    "ein": "99-5534857",
+    "address": "56475 Terry Bypass Suite 120",
+    "city": "North Edward",
+    "state": "AL",
+    "zip": "35432"
   },
   "employee": {
-    "name": "Adam Weeks",
-    "ssn": "993-12-2681",
-    "address": "536 Foster Estates",
-    "city": "Yatesbury",
+    "name": "David Gonzales",
+    "ssn": "951-62-3486",
+    "address": "56475 Terry Bypass Suite 120",
+    "city": "North Edward",
     "state": "AL",
-    "zip": "94209"
+    "zip": "35432"
   },
-  "box_1_wages_tips_other_comp": 236441,
-  "box_2_federal_income_tax_withheld": 52046.84,
+  "box_1_wages_tips_other_comp": 164834,
+  "box_2_federal_income_tax_withheld": 27626.94,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 236441,
-  "box_6_medicare_tax_withheld": 3428.39,
+  "box_5_medicare_wages_tips": 164834,
+  "box_6_medicare_tax_withheld": 2390.09,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 20333
+      "amount": 13313
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1550
     }
   ],
   "box_13": {
@@ -36,16 +41,11 @@
     "retirement_plan": true,
     "third_party_sick_pay": false
   },
-  "box_14_other": [
-    {
-      "label": "Foreign Assignment Allowance",
-      "amount": 35466.15
-    }
-  ],
+  "box_14_other": [],
   "box_15_state": "AL",
-  "box_15_state_employer_id": "64148754",
-  "box_16_state_wages": 236441,
-  "box_17_state_income_tax": 13450.16,
+  "box_15_state_employer_id": "30188973",
+  "box_16_state_wages": 164834,
+  "box_17_state_income_tax": 8598.88,
   "_meta": {
     "client_id": "C0130",
     "source": "synthetic"

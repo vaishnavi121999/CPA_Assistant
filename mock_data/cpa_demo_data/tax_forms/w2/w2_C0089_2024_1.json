@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "347088-70",
+  "control_number": "274544-82",
   "employer": {
-    "name": "Velocity Athletics Group",
-    "ein": "99-3144023",
-    "address": "06987 Brian Alley",
-    "city": "Donnaport",
-    "state": "UT",
-    "zip": "56548"
+    "name": "MOVADO GROUP INC",
+    "ein": "99-3379602",
+    "address": "68844 Young Causeway",
+    "city": "North Craig",
+    "state": "NE",
+    "zip": "51999"
   },
   "employee": {
-    "name": "Jamie Lee",
-    "ssn": "948-20-7468",
-    "address": "06987 Brian Alley",
-    "city": "Donnaport",
-    "state": "UT",
-    "zip": "56548"
+    "name": "Desiree Lawson",
+    "ssn": "990-70-2490",
+    "address": "68844 Young Causeway",
+    "city": "North Craig",
+    "state": "NE",
+    "zip": "51999"
   },
-  "box_1_wages_tips_other_comp": 184741,
-  "box_2_federal_income_tax_withheld": 43702.84,
+  "box_1_wages_tips_other_comp": 224575,
+  "box_2_federal_income_tax_withheld": 47882.71,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 184741,
-  "box_6_medicare_tax_withheld": 2678.74,
+  "box_5_medicare_wages_tips": 224575,
+  "box_6_medicare_tax_withheld": 3256.34,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 19559
+      "amount": 14650
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "UT",
-  "box_15_state_employer_id": "14661179",
-  "box_16_state_wages": 184741,
-  "box_17_state_income_tax": 13158.01,
+  "box_15_state": "NE",
+  "box_15_state_employer_id": "59700276",
+  "box_16_state_wages": 224575,
+  "box_17_state_income_tax": 19477.24,
   "_meta": {
     "client_id": "C0089",
     "source": "synthetic"

@@ -1,0 +1,65 @@
+{
+  "client_id": "C0112",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Cheyenne White",
+        "tin": "923-46-2427",
+        "address": "141 Jessica Oval Suite 523",
+        "city": "Newmanland",
+        "state": "PR",
+        "zip": "13614"
+      },
+      "box_1_rents": 52111.95,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Cheyenne White",
+        "tin": "923-46-2427",
+        "address": "141 Jessica Oval Suite 523",
+        "city": "Newmanland",
+        "state": "PR",
+        "zip": "13614"
+      },
+      "box_1_rents": 22674.28,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0112"
+      }
+    }
+  ]
+}

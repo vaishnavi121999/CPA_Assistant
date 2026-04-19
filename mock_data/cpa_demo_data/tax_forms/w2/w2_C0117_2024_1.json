@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "120700-16",
+  "control_number": "271055-32",
   "employer": {
-    "name": "Gulfstream Freight LLC",
-    "ein": "99-2993318",
-    "address": "86990 Valentine Forge Suite 977",
-    "city": "New Dylanburgh",
-    "state": "DC",
-    "zip": "22857"
+    "name": "Bluewater Holdings LLC",
+    "ein": "99-5886173",
+    "address": "545 Jennifer Skyway Apt. 792",
+    "city": "Port Leahmouth",
+    "state": "CT",
+    "zip": "60215"
   },
   "employee": {
-    "name": "David Vargas",
-    "ssn": "998-24-7828",
-    "address": "86990 Valentine Forge Suite 977",
-    "city": "New Dylanburgh",
-    "state": "DC",
-    "zip": "22857"
+    "name": "Catherine Keller",
+    "ssn": "918-65-5991",
+    "address": "6210 Alexandra Parkways",
+    "city": "Carlsonland",
+    "state": "MA",
+    "zip": "90202"
   },
-  "box_1_wages_tips_other_comp": 238351,
-  "box_2_federal_income_tax_withheld": 34527.22,
+  "box_1_wages_tips_other_comp": 350632,
+  "box_2_federal_income_tax_withheld": 49317.0,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 238351,
-  "box_6_medicare_tax_withheld": 3456.09,
+  "box_5_medicare_wages_tips": 350632,
+  "box_6_medicare_tax_withheld": 5084.16,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 7542
+      "amount": 20696
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "DC",
-  "box_15_state_employer_id": "69634854",
-  "box_16_state_wages": 238351,
-  "box_17_state_income_tax": 21375.51,
+  "box_15_state": "MA",
+  "box_15_state_employer_id": "22692698",
+  "box_16_state_wages": 350632,
+  "box_17_state_income_tax": 29313.55,
   "_meta": {
     "client_id": "C0117",
     "source": "synthetic"

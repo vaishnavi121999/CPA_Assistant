@@ -1,0 +1,37 @@
+{
+  "client_id": "C0090",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Deborah May",
+        "tin": "942-85-6162",
+        "address": "7434 Edward Square Apt. 158",
+        "city": "Jacobton",
+        "state": "MS",
+        "zip": "54763"
+      },
+      "box_1a_total_ordinary_dividends": 10727.32,
+      "box_1b_qualified_dividends": 7558.84,
+      "box_2a_total_capital_gain_distribution": 1399.35,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 536.37,
+      "box_7_foreign_tax_paid": 14.5,
+      "_meta": {
+        "client_id": "C0090"
+      }
+    }
+  ]
+}

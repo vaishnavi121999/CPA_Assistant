@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "320507-83",
+  "employer": {
+    "name": "TGE Value Creative Solutions Corp",
+    "ein": "99-8689839",
+    "address": "916 Jonathan Trafficway Apt. 149",
+    "city": "Clarkefurt",
+    "state": "IN",
+    "zip": "71768"
+  },
+  "employee": {
+    "name": "Bradley Moreno",
+    "ssn": "996-29-6304",
+    "address": "916 Jonathan Trafficway Apt. 149",
+    "city": "Clarkefurt",
+    "state": "IN",
+    "zip": "71768"
+  },
+  "box_1_wages_tips_other_comp": 158890,
+  "box_2_federal_income_tax_withheld": 34422.26,
+  "box_3_social_security_wages": 158890,
+  "box_4_social_security_tax_withheld": 9851.18,
+  "box_5_medicare_wages_tips": 158890,
+  "box_6_medicare_tax_withheld": 2303.91,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 13832
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "IN",
+  "box_15_state_employer_id": "30990005",
+  "box_16_state_wages": 158890,
+  "box_17_state_income_tax": 9265.28,
+  "_meta": {
+    "client_id": "C0118",
+    "source": "synthetic"
+  }
+}

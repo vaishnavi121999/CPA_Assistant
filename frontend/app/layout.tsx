@@ -1,24 +1,19 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "CPA Assistant",
-  description: "Compliance → advisory.",
+  title: "Firm-Brain OS",
+  description: "The cognitive layer for the modern CPA firm.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased">
-        <nav className="bg-white border-b border-slate-200 px-6 py-3 flex items-center gap-6">
-          <span className="font-bold text-slate-800">CPA Assistant</span>
-          <Link href="/intake" className="text-sm text-slate-600 hover:text-slate-900">Intake</Link>
-          <Link href="/dependencies" className="text-sm text-slate-600 hover:text-slate-900">Dependencies</Link>
-          <Link href="/reports" className="text-sm text-slate-600 hover:text-slate-900">Reports</Link>
-        </nav>
-        {children}
-      </body>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }

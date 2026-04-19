@@ -1,0 +1,124 @@
+{
+  "client_id": "C0024",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Dustin Schmidt",
+        "tin": "99-2934050",
+        "address": "379 Jesse Route Suite 740",
+        "city": "East Gregory",
+        "state": "OK",
+        "zip": "61482"
+      },
+      "account_number": "80377",
+      "box_1_nonemployee_compensation": 6720.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 6720.27,
+      "_meta": {
+        "client_id": "C0024"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Dustin Schmidt",
+        "tin": "99-2934050",
+        "address": "379 Jesse Route Suite 740",
+        "city": "East Gregory",
+        "state": "OK",
+        "zip": "61482"
+      },
+      "account_number": "43619",
+      "box_1_nonemployee_compensation": 14638.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 14638.29,
+      "_meta": {
+        "client_id": "C0024"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Dustin Schmidt",
+        "tin": "99-2934050",
+        "address": "379 Jesse Route Suite 740",
+        "city": "East Gregory",
+        "state": "OK",
+        "zip": "61482"
+      },
+      "account_number": "47544",
+      "box_1_nonemployee_compensation": 23857.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 23857.33,
+      "_meta": {
+        "client_id": "C0024"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Dustin Schmidt",
+        "tin": "99-2934050",
+        "address": "379 Jesse Route Suite 740",
+        "city": "East Gregory",
+        "state": "OK",
+        "zip": "61482"
+      },
+      "account_number": "44275",
+      "box_1_nonemployee_compensation": 68657.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 68657.39,
+      "_meta": {
+        "client_id": "C0024"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 113873.28
+}

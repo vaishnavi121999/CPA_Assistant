@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "307356-92",
+  "control_number": "740225-86",
   "employer": {
-    "name": "Carbon Forge Metalworks",
-    "ein": "99-6481437",
-    "address": "42939 Rhodes Plains Suite 621",
-    "city": "Port Lori",
-    "state": "OR",
-    "zip": "66140"
+    "name": "Maris Tech Ltd.",
+    "ein": "99-3379596",
+    "address": "92614 Anne Port",
+    "city": "East Sarahmouth",
+    "state": "TN",
+    "zip": "51508"
   },
   "employee": {
-    "name": "Leonard Ali",
-    "ssn": "966-26-2506",
-    "address": "42939 Rhodes Plains Suite 621",
-    "city": "Port Lori",
-    "state": "OR",
-    "zip": "66140"
+    "name": "Juan Daniels",
+    "ssn": "960-19-4769",
+    "address": "92614 Anne Port",
+    "city": "East Sarahmouth",
+    "state": "TN",
+    "zip": "51508"
   },
-  "box_1_wages_tips_other_comp": 814590,
-  "box_2_federal_income_tax_withheld": 135125.87,
+  "box_1_wages_tips_other_comp": 838081,
+  "box_2_federal_income_tax_withheld": 132262.59,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 814590,
-  "box_6_medicare_tax_withheld": 11811.56,
+  "box_5_medicare_wages_tips": 838081,
+  "box_6_medicare_tax_withheld": 12152.17,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 4714
+      "amount": 15871
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1006
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "OR",
-  "box_15_state_employer_id": "54499873",
-  "box_16_state_wages": 814590,
-  "box_17_state_income_tax": 64161.04,
+  "box_15_state": "TN",
+  "box_15_state_employer_id": "28532770",
+  "box_16_state_wages": 838081,
+  "box_17_state_income_tax": 36967.3,
   "_meta": {
     "client_id": "C0063",
     "source": "synthetic"

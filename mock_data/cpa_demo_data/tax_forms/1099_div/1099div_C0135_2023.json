@@ -1,0 +1,37 @@
+{
+  "client_id": "C0135",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Laura Meza",
+        "tin": "920-55-2049",
+        "address": "612 Andrea Parkways Suite 289",
+        "city": "Port Daniellestad",
+        "state": "WA",
+        "zip": "58567"
+      },
+      "box_1a_total_ordinary_dividends": 11967.53,
+      "box_1b_qualified_dividends": 6256.14,
+      "box_2a_total_capital_gain_distribution": 1765.54,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 598.38,
+      "box_7_foreign_tax_paid": 75.69,
+      "_meta": {
+        "client_id": "C0135"
+      }
+    }
+  ]
+}

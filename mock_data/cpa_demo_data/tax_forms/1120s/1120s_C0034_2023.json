@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-07-14",
+  "corporation": {
+    "name": "Brookfield Wealth Solutions Ltd.",
+    "ein": "99-8779155",
+    "address": "1369 Warren Locks",
+    "city": "Collierstad",
+    "state": "AS",
+    "zip": "41169",
+    "date_incorporated": "2022-08-09",
+    "s_election_effective": "2014-05-12",
+    "business_activity_code": "722511",
+    "total_assets": 6647865,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 6940012,
+    "returns_and_allowances": 138800,
+    "cost_of_goods_sold": 3063868,
+    "gross_profit": 3876144
+  },
+  "deductions": {
+    "compensation_of_officers": 765967,
+    "salaries_and_wages": 1276611,
+    "repairs_and_maintenance": 153193,
+    "rents": 408515,
+    "taxes_and_licenses": 204257,
+    "interest": 102128,
+    "depreciation": 255322,
+    "advertising": 153193,
+    "other_deductions": 1787256
+  },
+  "ordinary_business_income": 1833565,
+  "separately_stated_items": {
+    "interest_income": 10382,
+    "dividends": 7725,
+    "net_long_term_capital_gain": 31295,
+    "section_179_deduction": 87626,
+    "charitable_contributions": 16784
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Brookfield Wealth Solutions Ltd.",
+        "ein": "99-8779155"
+      },
+      "shareholder": {
+        "name": "Andrew Nguyen",
+        "ssn": "980-28-5592",
+        "ownership_pct": 0.0602,
+        "shares_held": 60,
+        "address": "62582 Sanchez Prairie Apt. 219, Stricklandtown, FM 64328"
+      },
+      "box_1_ordinary_business_income_loss": 110380.61,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 625.0,
+      "box_5a_ordinary_dividends": 465.04,
+      "box_5b_qualified_dividends": 418.54,
+      "box_8a_net_long_term_capital_gain": 1883.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 5275.09,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1010.4
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 38918.1
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 110380.61,
+          "w2_wages": 76852.03,
+          "uba_of_qualified_property": 122963.24
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Brookfield Wealth Solutions Ltd.",
+        "ein": "99-8779155"
+      },
+      "shareholder": {
+        "name": "Adam Howe",
+        "ssn": "921-87-7599",
+        "ownership_pct": 0.4195,
+        "shares_held": 420,
+        "address": "7232 Mills Loop Apt. 290, Lake Vincent, CO 82708"
+      },
+      "box_1_ordinary_business_income_loss": 769180.52,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4355.25,
+      "box_5a_ordinary_dividends": 3240.64,
+      "box_5b_qualified_dividends": 2916.57,
+      "box_8a_net_long_term_capital_gain": 13128.25,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 36759.11,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 7040.89
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 207346.04
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 769180.52,
+          "w2_wages": 535538.63,
+          "uba_of_qualified_property": 856861.81
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Brookfield Wealth Solutions Ltd.",
+        "ein": "99-8779155"
+      },
+      "shareholder": {
+        "name": "Elizabeth Barnes",
+        "ssn": "927-65-5362",
+        "ownership_pct": 0.5203,
+        "shares_held": 520,
+        "address": "18195 Steven Road, West Brian, DE 20059"
+      },
+      "box_1_ordinary_business_income_loss": 954003.87,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 5401.75,
+      "box_5a_ordinary_dividends": 4019.32,
+      "box_5b_qualified_dividends": 3617.39,
+      "box_8a_net_long_term_capital_gain": 16282.79,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 45591.81,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 8732.72
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 464311.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 954003.87,
+          "w2_wages": 664221.09,
+          "uba_of_qualified_property": 1062753.75
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0034",
+    "source": "synthetic"
+  }
+}

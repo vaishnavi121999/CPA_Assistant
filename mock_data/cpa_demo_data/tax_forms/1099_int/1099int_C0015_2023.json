@@ -1,0 +1,63 @@
+{
+  "client_id": "C0015",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Matthew Atkinson",
+        "tin": "99-1684054",
+        "address": "262 Gilbert Plain Suite 769",
+        "city": "Garciastad",
+        "state": "GU",
+        "zip": "35680"
+      },
+      "box_1_interest_income": 272.74,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 834.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1750.27,
+      "_meta": {
+        "client_id": "C0015"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Matthew Atkinson",
+        "tin": "99-1684054",
+        "address": "262 Gilbert Plain Suite 769",
+        "city": "Garciastad",
+        "state": "GU",
+        "zip": "35680"
+      },
+      "box_1_interest_income": 5524.71,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 14.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 41.55,
+      "_meta": {
+        "client_id": "C0015"
+      }
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-09-08",
+  "partnership": {
+    "name": "LXP Industrial Trust",
+    "ein": "99-1616293",
+    "address": "706 Rhodes Freeway",
+    "city": "East Marie",
+    "state": "FL",
+    "zip": "58723",
+    "date_business_started": "2018-12-27",
+    "business_activity_code": "541512",
+    "total_assets": 7950663,
+    "number_of_partners": 10
+  },
+  "income": {
+    "gross_receipts_or_sales": 17147374,
+    "returns_and_allowances": 257210,
+    "cost_of_goods_sold": 6621558,
+    "gross_profit": 10525816
+  },
+  "deductions": {
+    "salaries_and_wages": 2648623,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 361175,
+    "rent": 1083527,
+    "taxes_and_licenses": 481567,
+    "interest": 300979,
+    "depreciation": 601959,
+    "other_deductions": 4815679
+  },
+  "ordinary_business_income": 5108176,
+  "separately_stated_items": {
+    "interest_income": 1671,
+    "dividends": 1226,
+    "net_long_term_capital_gain": 20151,
+    "net_rental_real_estate_income": 6612,
+    "section_179_deduction": 299669,
+    "charitable_contributions": 3991
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Christine Harper",
+        "tin": "961-17-7177",
+        "partner_type": "individual",
+        "address": "16459 Todd Mission Suite 523, North Julie, PA 34490",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0508,
+        "loss_sharing_pct": 0.0508,
+        "capital_ownership_pct": 0.0508
+      },
+      "box_1_ordinary_business_income_loss": 259495.34,
+      "box_2_net_rental_real_estate_income_loss": 335.89,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 84.89,
+      "box_6a_ordinary_dividends": 62.28,
+      "box_6b_qualified_dividends": 56.05,
+      "box_9a_net_long_term_capital_gain_loss": 1023.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 15223.19,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 202.74
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 259495.34
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 158331
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 259495.34,
+          "w2_wages": 134550.08
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 235441,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 259495.34,
+        "withdrawals_and_distributions": -158331,
+        "ending_capital": 336605
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Rodriguez, Ferguson and Smith",
+        "tin": "989-53-4458",
+        "partner_type": "individual",
+        "address": "27769 Turner Via, Hannahfurt, AS 40170",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1451,
+        "loss_sharing_pct": 0.1451,
+        "capital_ownership_pct": 0.1451
+      },
+      "box_1_ordinary_business_income_loss": 741196.34,
+      "box_2_net_rental_real_estate_income_loss": 959.4,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 242.46,
+      "box_6a_ordinary_dividends": 177.89,
+      "box_6b_qualified_dividends": 160.1,
+      "box_9a_net_long_term_capital_gain_loss": 2923.91,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 43481.97,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 579.09
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 741196.34
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 462234
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 741196.34,
+          "w2_wages": 384315.28
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 252618,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 741196.34,
+        "withdrawals_and_distributions": -462234,
+        "ending_capital": 531580
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Chad Lee",
+        "tin": "959-41-8844",
+        "partner_type": "individual",
+        "address": "303 Wong Run, South Megan, PR 71094",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1257,
+        "loss_sharing_pct": 0.1257,
+        "capital_ownership_pct": 0.1257
+      },
+      "box_1_ordinary_business_income_loss": 642097.72,
+      "box_2_net_rental_real_estate_income_loss": 831.13,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 210.04,
+      "box_6a_ordinary_dividends": 154.11,
+      "box_6b_qualified_dividends": 138.7,
+      "box_9a_net_long_term_capital_gain_loss": 2532.98,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 37668.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 501.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 642097.72
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 344988
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 642097.72,
+          "w2_wages": 332931.98
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 222852,
+        "capital_contributed": 34289,
+        "current_year_net_income_loss": 642097.72,
+        "withdrawals_and_distributions": -344988,
+        "ending_capital": 554250
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Eric Ford",
+        "tin": "992-24-9709",
+        "partner_type": "individual",
+        "address": "0122 Maynard Mountains Apt. 793, West Ashley, MP 51846",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0829,
+        "loss_sharing_pct": 0.0829,
+        "capital_ownership_pct": 0.0829
+      },
+      "box_1_ordinary_business_income_loss": 423467.79,
+      "box_2_net_rental_real_estate_income_loss": 548.13,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 138.53,
+      "box_6a_ordinary_dividends": 101.64,
+      "box_6b_qualified_dividends": 91.47,
+      "box_9a_net_long_term_capital_gain_loss": 1670.52,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 24842.56,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 330.85
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 423467.79
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 316160
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 423467.79,
+          "w2_wages": 219570.89
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 48898,
+        "capital_contributed": 32148,
+        "current_year_net_income_loss": 423467.79,
+        "withdrawals_and_distributions": -316160,
+        "ending_capital": 188353
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Adam Mccoy",
+        "tin": "997-72-5518",
+        "partner_type": "individual",
+        "address": "7998 Johnson Locks Suite 899, Hallton, NC 02993",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1051,
+        "loss_sharing_pct": 0.1051,
+        "capital_ownership_pct": 0.1051
+      },
+      "box_1_ordinary_business_income_loss": 536869.3,
+      "box_2_net_rental_real_estate_income_loss": 694.92,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 175.62,
+      "box_6a_ordinary_dividends": 128.85,
+      "box_6b_qualified_dividends": 115.97,
+      "box_9a_net_long_term_capital_gain_loss": 2117.87,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 31495.21,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 419.45
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 536869.3
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 425493
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 536869.3,
+          "w2_wages": 278370.34
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 131280,
+        "capital_contributed": 39448,
+        "current_year_net_income_loss": 536869.3,
+        "withdrawals_and_distributions": -425493,
+        "ending_capital": 282104
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Ray-Tran",
+        "tin": "910-72-6165",
+        "partner_type": "individual",
+        "address": "671 Dean Rue Suite 760, West Jessica, NJ 45569",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0974,
+        "loss_sharing_pct": 0.0974,
+        "capital_ownership_pct": 0.0974
+      },
+      "box_1_ordinary_business_income_loss": 497536.34,
+      "box_2_net_rental_real_estate_income_loss": 644.01,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 162.76,
+      "box_6a_ordinary_dividends": 119.41,
+      "box_6b_qualified_dividends": 107.47,
+      "box_9a_net_long_term_capital_gain_loss": 1962.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 29187.76,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 388.72
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 497536.34
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 246132
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 497536.34,
+          "w2_wages": 257975.93
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 107189,
+        "capital_contributed": 42731,
+        "current_year_net_income_loss": 497536.34,
+        "withdrawals_and_distributions": -246132,
+        "ending_capital": 401324
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Hall-Robinson",
+        "tin": "949-25-6307",
+        "partner_type": "individual",
+        "address": "724 Moyer Village Suite 729, West Hannah, CO 87933",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1004,
+        "loss_sharing_pct": 0.1004,
+        "capital_ownership_pct": 0.1004
+      },
+      "box_1_ordinary_business_income_loss": 512860.87,
+      "box_2_net_rental_real_estate_income_loss": 663.84,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 167.77,
+      "box_6a_ordinary_dividends": 123.09,
+      "box_6b_qualified_dividends": 110.78,
+      "box_9a_net_long_term_capital_gain_loss": 2023.16,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 30086.77,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 400.7
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 512860.87
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 332193
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 512860.87,
+          "w2_wages": 265921.81
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 410891,
+        "capital_contributed": 22224,
+        "current_year_net_income_loss": 512860.87,
+        "withdrawals_and_distributions": -332193,
+        "ending_capital": 613782
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Mr. Christopher Vasquez",
+        "tin": "994-19-4600",
+        "partner_type": "individual",
+        "address": "4338 Yvette Knolls Suite 522, Port Brycechester, DE 81446",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.126,
+        "loss_sharing_pct": 0.126,
+        "capital_ownership_pct": 0.126
+      },
+      "box_1_ordinary_business_income_loss": 643630.18,
+      "box_2_net_rental_real_estate_income_loss": 833.11,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 210.55,
+      "box_6a_ordinary_dividends": 154.48,
+      "box_6b_qualified_dividends": 139.03,
+      "box_9a_net_long_term_capital_gain_loss": 2539.03,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 37758.29,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 502.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 643630.18
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 346000
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 643630.18,
+          "w2_wages": 333726.57
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 288091,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 643630.18,
+        "withdrawals_and_distributions": -346000,
+        "ending_capital": 585721
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Justin Tucker",
+        "tin": "994-17-9334",
+        "partner_type": "individual",
+        "address": "0842 Jasmine Mill Suite 119, Port Annahaven, CT 22396",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0262,
+        "loss_sharing_pct": 0.0262,
+        "capital_ownership_pct": 0.0262
+      },
+      "box_1_ordinary_business_income_loss": 133834.21,
+      "box_2_net_rental_real_estate_income_loss": 173.23,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 43.78,
+      "box_6a_ordinary_dividends": 32.12,
+      "box_6b_qualified_dividends": 28.91,
+      "box_9a_net_long_term_capital_gain_loss": 527.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 7851.33,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 104.56
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 133834.21
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 56025
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 133834.21,
+          "w2_wages": 69393.94
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 295577,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 133834.21,
+        "withdrawals_and_distributions": -56025,
+        "ending_capital": 373386
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LXP Industrial Trust",
+        "ein": "99-1616293"
+      },
+      "partner": {
+        "name": "Shelby Bartlett",
+        "tin": "939-83-8758",
+        "partner_type": "individual",
+        "address": "478 Oconnor Courts, Lake Michael, GU 18559",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1404,
+        "loss_sharing_pct": 0.1404,
+        "capital_ownership_pct": 0.1404
+      },
+      "box_1_ordinary_business_income_loss": 717187.91,
+      "box_2_net_rental_real_estate_income_loss": 928.32,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 234.61,
+      "box_6a_ordinary_dividends": 172.13,
+      "box_6b_qualified_dividends": 154.92,
+      "box_9a_net_long_term_capital_gain_loss": 2829.2,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 42073.53,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 560.34
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 717187.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 552487
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 717187.91,
+          "w2_wages": 371866.75
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 344182,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 717187.91,
+        "withdrawals_and_distributions": -552487,
+        "ending_capital": 508882
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0038",
+    "source": "synthetic"
+  }
+}

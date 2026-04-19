@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-05-07",
+  "corporation": {
+    "name": "Adeia Inc.",
+    "ein": "99-3980239",
+    "address": "718 David Mountains",
+    "city": "New Stacey",
+    "state": "AR",
+    "zip": "72564",
+    "date_incorporated": "2003-02-26",
+    "s_election_effective": "2008-10-05",
+    "business_activity_code": "238210",
+    "total_assets": 3314935,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 20011311,
+    "returns_and_allowances": 400226,
+    "cost_of_goods_sold": 8959702,
+    "gross_profit": 11051609
+  },
+  "deductions": {
+    "compensation_of_officers": 2239925,
+    "salaries_and_wages": 3733209,
+    "repairs_and_maintenance": 447985,
+    "rents": 1194626,
+    "taxes_and_licenses": 597313,
+    "interest": 298656,
+    "depreciation": 746641,
+    "advertising": 447985,
+    "other_deductions": 5226492
+  },
+  "ordinary_business_income": 5078474,
+  "separately_stated_items": {
+    "interest_income": 3324,
+    "dividends": 4235,
+    "net_long_term_capital_gain": 33730,
+    "section_179_deduction": 484522,
+    "charitable_contributions": 1617
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Adeia Inc.",
+        "ein": "99-3980239"
+      },
+      "shareholder": {
+        "name": "Marie Parker",
+        "ssn": "929-24-9191",
+        "ownership_pct": 0.2312,
+        "shares_held": 231,
+        "address": "7128 Melissa Harbors, Davidview, KY 34180"
+      },
+      "box_1_ordinary_business_income_loss": 1174143.19,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 768.51,
+      "box_5a_ordinary_dividends": 979.13,
+      "box_5b_qualified_dividends": 881.22,
+      "box_8a_net_long_term_capital_gain": 7798.38,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 112021.49,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 373.85
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 501376.06
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1174143.19,
+          "w2_wages": 863117.98,
+          "uba_of_qualified_property": 1380988.77
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "Adeia Inc.",
+        "ein": "99-3980239"
+      },
+      "shareholder": {
+        "name": "Brian Thompson",
+        "ssn": "913-60-3574",
+        "ownership_pct": 0.7688,
+        "shares_held": 769,
+        "address": "752 Patton Freeway, Whitehaven, VI 04838"
+      },
+      "box_1_ordinary_business_income_loss": 3904330.81,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2555.49,
+      "box_5a_ordinary_dividends": 3255.87,
+      "box_5b_qualified_dividends": 2930.28,
+      "box_8a_net_long_term_capital_gain": 25931.62,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 372500.51,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1243.15
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1304934.76
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 3904330.81,
+          "w2_wages": 2870091.27,
+          "uba_of_qualified_property": 4592146.03
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0002",
+    "source": "synthetic"
+  }
+}

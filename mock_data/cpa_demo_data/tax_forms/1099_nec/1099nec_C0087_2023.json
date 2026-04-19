@@ -1,0 +1,182 @@
+{
+  "client_id": "C0087",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "98211",
+      "box_1_nonemployee_compensation": 20514.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 20514.83,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "62439",
+      "box_1_nonemployee_compensation": 12607.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 12607.82,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "32396",
+      "box_1_nonemployee_compensation": 54715.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 54715.39,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "97752",
+      "box_1_nonemployee_compensation": 46356.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 46356.5,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "30787",
+      "box_1_nonemployee_compensation": 33499.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 33499.84,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Nicholas Gross",
+        "tin": "934-77-2051",
+        "address": "029 Mccall Ridge Apt. 917",
+        "city": "East Jessica",
+        "state": "LA",
+        "zip": "18935"
+      },
+      "account_number": "65023",
+      "box_1_nonemployee_compensation": 20553.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 20553.22,
+      "_meta": {
+        "client_id": "C0087"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 188247.6
+}

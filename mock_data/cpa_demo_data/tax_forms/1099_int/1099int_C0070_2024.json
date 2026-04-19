@@ -7,22 +7,22 @@
       "form": "1099-INT",
       "tax_year": 2024,
       "payer": {
-        "name": "Crossroads Media Group",
-        "ein": "99-7031903",
-        "address": "321 Wilson Ranch Suite 581",
-        "city": "Thompsonfurt",
-        "state": "CA",
-        "zip": "78916"
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
       },
       "recipient": {
-        "name": "Brittany Powers",
-        "tin": "99-7551231",
-        "address": "286 Carlson Ports Suite 627",
-        "city": "East Kevinburgh",
-        "state": "MD",
-        "zip": "83797"
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
       },
-      "box_1_interest_income": 4905.71,
+      "box_1_interest_income": 837.68,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
@@ -35,24 +35,24 @@
       "form": "1099-INT",
       "tax_year": 2024,
       "payer": {
-        "name": "Mapletree Automotive Group",
-        "ein": "99-5164624",
-        "address": "90986 Melissa Circle Suite 800",
-        "city": "Danielport",
-        "state": "VI",
-        "zip": "04588"
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
       },
       "recipient": {
-        "name": "Brittany Powers",
-        "tin": "99-7551231",
-        "address": "286 Carlson Ports Suite 627",
-        "city": "East Kevinburgh",
-        "state": "MD",
-        "zip": "83797"
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
       },
-      "box_1_interest_income": 4090.28,
+      "box_1_interest_income": 7521.65,
       "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 0.0,
+      "box_3_interest_on_us_treasury": 724.71,
       "box_4_federal_income_tax_withheld": 0.0,
       "box_8_tax_exempt_interest": 0.0,
       "_meta": {
@@ -63,24 +63,24 @@
       "form": "1099-INT",
       "tax_year": 2024,
       "payer": {
-        "name": "Meridian Financial Services LLC",
-        "ein": "99-8098909",
-        "address": "1735 Gallegos Hollow Apt. 842",
-        "city": "West Kristenborough",
-        "state": "PW",
-        "zip": "12638"
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
       },
       "recipient": {
-        "name": "Brittany Powers",
-        "tin": "99-7551231",
-        "address": "286 Carlson Ports Suite 627",
-        "city": "East Kevinburgh",
-        "state": "MD",
-        "zip": "83797"
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
       },
-      "box_1_interest_income": 4614.09,
+      "box_1_interest_income": 6140.63,
       "box_2_early_withdrawal_penalty": 0.0,
-      "box_3_interest_on_us_treasury": 1144.99,
+      "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
       "box_8_tax_exempt_interest": 0.0,
       "_meta": {

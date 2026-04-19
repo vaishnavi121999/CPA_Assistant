@@ -1,0 +1,211 @@
+{
+  "client_id": "C0149",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "40083",
+      "box_1_nonemployee_compensation": 27485.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 27485.39,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "93148",
+      "box_1_nonemployee_compensation": 2427.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 2427.5,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "61948",
+      "box_1_nonemployee_compensation": 41904.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 41904.12,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "47565",
+      "box_1_nonemployee_compensation": 38722.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 38722.39,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "65703",
+      "box_1_nonemployee_compensation": 72542.73,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 72542.73,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "46549",
+      "box_1_nonemployee_compensation": 79128.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 79128.54,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "974-28-5370",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "97821",
+      "box_1_nonemployee_compensation": 21469.87,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 21469.87,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 283680.54
+}

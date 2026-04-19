@@ -1,0 +1,95 @@
+{
+  "client_id": "C0084",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Patrick Simmons",
+        "tin": "968-89-6817",
+        "address": "09993 Porter Plaza Suite 014",
+        "city": "East Joshua",
+        "state": "MI",
+        "zip": "50703"
+      },
+      "account_number": "78920",
+      "box_1_nonemployee_compensation": 62621.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 62621.18,
+      "_meta": {
+        "client_id": "C0084"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Patrick Simmons",
+        "tin": "968-89-6817",
+        "address": "09993 Porter Plaza Suite 014",
+        "city": "East Joshua",
+        "state": "MI",
+        "zip": "50703"
+      },
+      "account_number": "17957",
+      "box_1_nonemployee_compensation": 11372.68,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 11372.68,
+      "_meta": {
+        "client_id": "C0084"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Patrick Simmons",
+        "tin": "968-89-6817",
+        "address": "09993 Porter Plaza Suite 014",
+        "city": "East Joshua",
+        "state": "MI",
+        "zip": "50703"
+      },
+      "account_number": "26044",
+      "box_1_nonemployee_compensation": 64456.51,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 64456.51,
+      "_meta": {
+        "client_id": "C0084"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 138450.37
+}

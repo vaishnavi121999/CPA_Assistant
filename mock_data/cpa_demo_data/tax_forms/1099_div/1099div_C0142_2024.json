@@ -1,0 +1,37 @@
+{
+  "client_id": "C0142",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Amanda Ball",
+        "tin": "99-8387790",
+        "address": "6647 Hernandez Field",
+        "city": "Maryberg",
+        "state": "HI",
+        "zip": "14495"
+      },
+      "box_1a_total_ordinary_dividends": 7222.32,
+      "box_1b_qualified_dividends": 4984.25,
+      "box_2a_total_capital_gain_distribution": 2184.59,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 361.12,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0142"
+      }
+    }
+  ]
+}

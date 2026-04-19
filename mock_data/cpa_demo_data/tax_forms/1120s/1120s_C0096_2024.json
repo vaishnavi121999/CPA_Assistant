@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-06-10",
+  "corporation": {
+    "name": "WELLS FARGO & COMPANY/MN",
+    "ein": "99-1077963",
+    "address": "825 Jeffrey Fork Suite 655",
+    "city": "Connorberg",
+    "state": "HI",
+    "zip": "34653",
+    "date_incorporated": "2013-12-14",
+    "s_election_effective": "2020-08-31",
+    "business_activity_code": "561320",
+    "total_assets": 8668705,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 24019168,
+    "returns_and_allowances": 480383,
+    "cost_of_goods_sold": 11886001,
+    "gross_profit": 12133167
+  },
+  "deductions": {
+    "compensation_of_officers": 2971500,
+    "salaries_and_wages": 4952500,
+    "repairs_and_maintenance": 594300,
+    "rents": 1584800,
+    "taxes_and_licenses": 792400,
+    "interest": 396200,
+    "depreciation": 990500,
+    "advertising": 594300,
+    "other_deductions": 6933501
+  },
+  "ordinary_business_income": 4209165,
+  "separately_stated_items": {
+    "interest_income": 2900,
+    "dividends": 374,
+    "net_long_term_capital_gain": 23681,
+    "section_179_deduction": 203383,
+    "charitable_contributions": 2315
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "WELLS FARGO & COMPANY/MN",
+        "ein": "99-1077963"
+      },
+      "shareholder": {
+        "name": "Mary Walter",
+        "ssn": "988-22-4627",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "2730 Kathy Park Apt. 959, Cunninghamview, SC 90404"
+      },
+      "box_1_ordinary_business_income_loss": 4209165.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2900.0,
+      "box_5a_ordinary_dividends": 374.0,
+      "box_5b_qualified_dividends": 336.6,
+      "box_8a_net_long_term_capital_gain": 23681.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 203383.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2315.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 83992.2
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 4209165.0,
+          "w2_wages": 4952500.75,
+          "uba_of_qualified_property": 7924001.2
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0096",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "client_id": "C0058",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1_rents": 19828.6,
+      "box_2_royalties": 10830.16,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 3825.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    }
+  ]
+}

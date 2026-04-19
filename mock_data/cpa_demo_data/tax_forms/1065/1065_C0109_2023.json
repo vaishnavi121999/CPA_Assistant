@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-09-02",
+  "partnership": {
+    "name": "urban-gro, Inc.",
+    "ein": "99-2848691",
+    "address": "015 Allen Row Apt. 056",
+    "city": "Kellyhaven",
+    "state": "MA",
+    "zip": "15361",
+    "date_business_started": "2009-11-25",
+    "business_activity_code": "236220",
+    "total_assets": 5397876,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 13528083,
+    "returns_and_allowances": 202921,
+    "cost_of_goods_sold": 5363535,
+    "gross_profit": 8164548
+  },
+  "deductions": {
+    "salaries_and_wages": 2145414,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 292556,
+    "rent": 877669,
+    "taxes_and_licenses": 390075,
+    "interest": 243797,
+    "depreciation": 487594,
+    "other_deductions": 3900752
+  },
+  "ordinary_business_income": 3776201,
+  "separately_stated_items": {
+    "interest_income": 8432,
+    "dividends": 4078,
+    "net_long_term_capital_gain": 28982,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 251889,
+    "charitable_contributions": 4006
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "urban-gro, Inc.",
+        "ein": "99-2848691"
+      },
+      "partner": {
+        "name": "Nicole Alvarado",
+        "tin": "923-84-2797",
+        "partner_type": "individual",
+        "address": "938 Clarke Islands, North Crystal, KY 17076",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2783,
+        "loss_sharing_pct": 0.2783,
+        "capital_ownership_pct": 0.2783
+      },
+      "box_1_ordinary_business_income_loss": 1050916.74,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2346.63,
+      "box_6a_ordinary_dividends": 1134.91,
+      "box_6b_qualified_dividends": 1021.42,
+      "box_9a_net_long_term_capital_gain_loss": 8065.69,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 70100.71,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1114.87
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1050916.74
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 702405
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1050916.74,
+          "w2_wages": 597068.73
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 283039,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1050916.74,
+        "withdrawals_and_distributions": -702405,
+        "ending_capital": 631550
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "urban-gro, Inc.",
+        "ein": "99-2848691"
+      },
+      "partner": {
+        "name": "Tracy Blackwell",
+        "tin": "981-78-1958",
+        "partner_type": "individual",
+        "address": "179 Gary Loaf, Victormouth, HI 42683",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2237,
+        "loss_sharing_pct": 0.2237,
+        "capital_ownership_pct": 0.2237
+      },
+      "box_1_ordinary_business_income_loss": 844736.16,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1886.24,
+      "box_6a_ordinary_dividends": 912.25,
+      "box_6b_qualified_dividends": 821.02,
+      "box_9a_net_long_term_capital_gain_loss": 6483.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 56347.57,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 896.14
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 844736.16
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 372431
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 844736.16,
+          "w2_wages": 479929.12
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 213275,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 844736.16,
+        "withdrawals_and_distributions": -372431,
+        "ending_capital": 685580
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "urban-gro, Inc.",
+        "ein": "99-2848691"
+      },
+      "partner": {
+        "name": "Kelly Webb",
+        "tin": "949-27-1015",
+        "partner_type": "individual",
+        "address": "4969 Jamie Flats Suite 363, Ronaldfurt, OK 21106",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.498,
+        "loss_sharing_pct": 0.498,
+        "capital_ownership_pct": 0.498
+      },
+      "box_1_ordinary_business_income_loss": 1880548.1,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 4199.14,
+      "box_6a_ordinary_dividends": 2030.84,
+      "box_6b_qualified_dividends": 1827.76,
+      "box_9a_net_long_term_capital_gain_loss": 14433.04,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 125440.72,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1994.99
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1880548.1
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 856394
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1880548.1,
+          "w2_wages": 1068416.19
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 466243,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1880548.1,
+        "withdrawals_and_distributions": -856394,
+        "ending_capital": 1490397
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0109",
+    "source": "synthetic"
+  }
+}

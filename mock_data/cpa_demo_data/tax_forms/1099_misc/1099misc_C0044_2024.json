@@ -1,0 +1,36 @@
+{
+  "client_id": "C0044",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "930-22-1877",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1_rents": 69051.85,
+      "box_2_royalties": 1444.79,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    }
+  ]
+}

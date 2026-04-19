@@ -1,0 +1,36 @@
+{
+  "client_id": "C0043",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "984-72-1117",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_rents": 20324.91,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    }
+  ]
+}

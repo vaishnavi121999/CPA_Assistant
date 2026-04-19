@@ -1,0 +1,35 @@
+{
+  "client_id": "C0140",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Andrea Guerrero",
+        "tin": "929-77-8293",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
+      },
+      "box_1_interest_income": 236.36,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 147.71,
+      "_meta": {
+        "client_id": "C0140"
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "client_id": "C0137",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "913-19-9955",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 12466.4,
+      "box_1b_qualified_dividends": 7242.02,
+      "box_2a_total_capital_gain_distribution": 566.74,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 623.32,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "913-19-9955",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 1554.25,
+      "box_1b_qualified_dividends": 1230.31,
+      "box_2a_total_capital_gain_distribution": 252.1,
+      "box_3_nondividend_distributions": 445.49,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 77.71,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "913-19-9955",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 4202.16,
+      "box_1b_qualified_dividends": 2413.75,
+      "box_2a_total_capital_gain_distribution": 2011.24,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 210.11,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "913-19-9955",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 10947.84,
+      "box_1b_qualified_dividends": 7405.63,
+      "box_2a_total_capital_gain_distribution": 2829.81,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 547.39,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    }
+  ]
+}

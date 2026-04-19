@@ -1,0 +1,240 @@
+{
+  "client_id": "C0049",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "53895",
+      "box_1_nonemployee_compensation": 55194.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 55194.84,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "58932",
+      "box_1_nonemployee_compensation": 10678.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 10678.33,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "78566",
+      "box_1_nonemployee_compensation": 75048.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 75048.85,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "56023",
+      "box_1_nonemployee_compensation": 18697.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 18697.11,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "23949",
+      "box_1_nonemployee_compensation": 55492.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 55492.37,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "69461",
+      "box_1_nonemployee_compensation": 51776.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 51776.84,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "34684",
+      "box_1_nonemployee_compensation": 66996.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 66996.42,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "910-42-3698",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "76127",
+      "box_1_nonemployee_compensation": 71614.91,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 71614.91,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 405499.67
+}

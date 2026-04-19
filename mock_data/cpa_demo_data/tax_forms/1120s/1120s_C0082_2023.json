@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-05-21",
+  "corporation": {
+    "name": "VanEck Ethereum ETF",
+    "ein": "99-2634873",
+    "address": "4313 Kimberly Prairie Apt. 212",
+    "city": "Haynesmouth",
+    "state": "AS",
+    "zip": "59426",
+    "date_incorporated": "2008-11-02",
+    "s_election_effective": "2017-04-12",
+    "business_activity_code": "238210",
+    "total_assets": 3955938,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 14202781,
+    "returns_and_allowances": 284055,
+    "cost_of_goods_sold": 6640282,
+    "gross_profit": 7562499
+  },
+  "deductions": {
+    "compensation_of_officers": 1660070,
+    "salaries_and_wages": 2766784,
+    "repairs_and_maintenance": 332014,
+    "rents": 885371,
+    "taxes_and_licenses": 442685,
+    "interest": 221342,
+    "depreciation": 553356,
+    "advertising": 332014,
+    "other_deductions": 3873498
+  },
+  "ordinary_business_income": 3135643,
+  "separately_stated_items": {
+    "interest_income": 10656,
+    "dividends": 2748,
+    "net_long_term_capital_gain": 23097,
+    "section_179_deduction": 41975,
+    "charitable_contributions": 11934
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "VanEck Ethereum ETF",
+        "ein": "99-2634873"
+      },
+      "shareholder": {
+        "name": "Jose Edwards",
+        "ssn": "966-45-1821",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "5670 Lopez Brooks, Port Stacey, SD 44525"
+      },
+      "box_1_ordinary_business_income_loss": 3135643.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 10656.0,
+      "box_5a_ordinary_dividends": 2748.0,
+      "box_5b_qualified_dividends": 2473.2,
+      "box_8a_net_long_term_capital_gain": 23097.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 41975.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 11934.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1807863.0
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 3135643.0,
+          "w2_wages": 2766784.5,
+          "uba_of_qualified_property": 4426855.2
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0082",
+    "source": "synthetic"
+  }
+}

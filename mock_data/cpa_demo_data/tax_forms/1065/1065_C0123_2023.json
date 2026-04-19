@@ -1,0 +1,244 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-19",
+  "partnership": {
+    "name": "Root, Inc.",
+    "ein": "99-6551912",
+    "address": "5957 Henry Track",
+    "city": "Austinside",
+    "state": "TN",
+    "zip": "67496",
+    "date_business_started": "2010-12-30",
+    "business_activity_code": "531110",
+    "total_assets": 1833624,
+    "number_of_partners": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 17914332,
+    "returns_and_allowances": 268714,
+    "cost_of_goods_sold": 8838591,
+    "gross_profit": 9075741
+  },
+  "deductions": {
+    "salaries_and_wages": 3535436,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 482105,
+    "rent": 1446315,
+    "taxes_and_licenses": 642806,
+    "interest": 401754,
+    "depreciation": 803508,
+    "other_deductions": 6428066
+  },
+  "ordinary_business_income": 1844165,
+  "separately_stated_items": {
+    "interest_income": 5825,
+    "dividends": 1689,
+    "net_long_term_capital_gain": 26127,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 140623,
+    "charitable_contributions": 13245
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Root, Inc.",
+        "ein": "99-6551912"
+      },
+      "partner": {
+        "name": "David Miller",
+        "tin": "949-97-9159",
+        "partner_type": "individual",
+        "address": "76563 Johnson Glen, Lake Sallymouth, TN 98631",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2206,
+        "loss_sharing_pct": 0.2206,
+        "capital_ownership_pct": 0.2206
+      },
+      "box_1_ordinary_business_income_loss": 406822.8,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1284.99,
+      "box_6a_ordinary_dividends": 372.59,
+      "box_6b_qualified_dividends": 335.33,
+      "box_9a_net_long_term_capital_gain_loss": 5763.62,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 31021.43,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2921.85
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 406822.8
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 240896
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 406822.8,
+          "w2_wages": 779917.34
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 209659,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 406822.8,
+        "withdrawals_and_distributions": -240896,
+        "ending_capital": 375585
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Root, Inc.",
+        "ein": "99-6551912"
+      },
+      "partner": {
+        "name": "Joel Miller",
+        "tin": "997-89-5656",
+        "partner_type": "individual",
+        "address": "727 Skinner Extension, New Craigport, DE 70579",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2562,
+        "loss_sharing_pct": 0.2562,
+        "capital_ownership_pct": 0.2562
+      },
+      "box_1_ordinary_business_income_loss": 472475.07,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1492.37,
+      "box_6a_ordinary_dividends": 432.72,
+      "box_6b_qualified_dividends": 389.45,
+      "box_9a_net_long_term_capital_gain_loss": 6693.74,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 36027.61,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3393.37
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 472475.07
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 216402
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 472475.07,
+          "w2_wages": 905778.89
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 24656,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 472475.07,
+        "withdrawals_and_distributions": -216402,
+        "ending_capital": 280729
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Root, Inc.",
+        "ein": "99-6551912"
+      },
+      "partner": {
+        "name": "Caroline Powers",
+        "tin": "975-34-9258",
+        "partner_type": "individual",
+        "address": "427 Thompson Station, Lake Amandamouth, UT 06760",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.252,
+        "loss_sharing_pct": 0.252,
+        "capital_ownership_pct": 0.252
+      },
+      "box_1_ordinary_business_income_loss": 464729.58,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1467.9,
+      "box_6a_ordinary_dividends": 425.63,
+      "box_6b_qualified_dividends": 383.07,
+      "box_9a_net_long_term_capital_gain_loss": 6584.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 35437.0,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3337.74
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 464729.58
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 293449
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 464729.58,
+          "w2_wages": 890930.06
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 425411,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 464729.58,
+        "withdrawals_and_distributions": -293449,
+        "ending_capital": 596691
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Root, Inc.",
+        "ein": "99-6551912"
+      },
+      "partner": {
+        "name": "Robin Davidson",
+        "tin": "969-41-5734",
+        "partner_type": "individual",
+        "address": "4709 Brandon Lane, East Nicholas, IA 26713",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2712,
+        "loss_sharing_pct": 0.2712,
+        "capital_ownership_pct": 0.2712
+      },
+      "box_1_ordinary_business_income_loss": 500137.55,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1579.74,
+      "box_6a_ordinary_dividends": 458.06,
+      "box_6b_qualified_dividends": 412.25,
+      "box_9a_net_long_term_capital_gain_loss": 7085.64,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 38136.96,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3592.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 500137.55
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 369061
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 500137.55,
+          "w2_wages": 958810.44
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 279887,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 500137.55,
+        "withdrawals_and_distributions": -369061,
+        "ending_capital": 410963
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0123",
+    "source": "synthetic"
+  }
+}

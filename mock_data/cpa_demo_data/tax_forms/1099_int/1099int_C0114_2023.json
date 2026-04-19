@@ -1,0 +1,119 @@
+{
+  "client_id": "C0114",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1_interest_income": 3786.6,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 201.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1_interest_income": 4361.26,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1_interest_income": 4624.4,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1_interest_income": 6781.29,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    }
+  ]
+}

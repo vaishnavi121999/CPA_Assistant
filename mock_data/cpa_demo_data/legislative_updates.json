@@ -121,6 +121,101 @@
     "affects_forms": [
       "BOI Report"
     ],
-    "affects_industries": []
+    "affects_industries": [],
+    "complexity": "medium",
+    "advisory_hours_estimate": 3
+  },
+  {
+    "update_id": "LEG009",
+    "date": "2026-03-10",
+    "source": "New York Department of Taxation and Finance",
+    "title": "NY Pass-Through Entity Tax (PTET) Estimated Payment Deadline",
+    "summary": "New York PTET estimated tax payment due March 15, 2026 for partnerships and S-corps electing into the NY PTET regime for tax year 2025.",
+    "affects_forms": ["1065", "1120-S"],
+    "affects_industries": [],
+    "affects_states": ["NY"],
+    "complexity": "medium",
+    "advisory_hours_estimate": 3
+  },
+  {
+    "update_id": "LEG010",
+    "date": "2026-02-28",
+    "source": "Texas Comptroller of Public Accounts",
+    "title": "Texas Franchise Tax No-Tax-Due Threshold Increase",
+    "summary": "Texas raises the no-tax-due revenue threshold for franchise tax to $2.47M for reports due May 15, 2026, affecting small business filers.",
+    "affects_forms": ["1120", "1120-S", "1065"],
+    "affects_industries": [],
+    "affects_states": ["TX"],
+    "complexity": "low",
+    "advisory_hours_estimate": 1
+  },
+  {
+    "update_id": "LEG011",
+    "date": "2026-03-15",
+    "source": "California Franchise Tax Board Notice 2026-03",
+    "title": "CA AB 150 PTET Election — 2025 Tax Year Filing Reminder",
+    "summary": "California reminds S-corps and partnerships that the AB 150 PTET election for 2025 must be made by the original due date of the return; no late elections permitted.",
+    "affects_forms": ["1065", "1120-S"],
+    "affects_industries": [],
+    "affects_states": ["CA"],
+    "complexity": "medium",
+    "advisory_hours_estimate": 4
+  },
+  {
+    "update_id": "LEG012",
+    "date": "2026-01-30",
+    "source": "IRS Rev. Proc. 2026-08",
+    "title": "Section 199A QBI Deduction — Updated Safe Harbor for Rental Real Estate",
+    "summary": "IRS expands the Sec. 199A rental real estate safe harbor to include triple-net leases held through a pass-through, if the taxpayer materially participates across aggregated properties.",
+    "affects_forms": ["1065", "1120-S", "1040"],
+    "affects_industries": ["Real Estate"],
+    "complexity": "high",
+    "advisory_hours_estimate": 6
+  },
+  {
+    "update_id": "LEG013",
+    "date": "2026-02-14",
+    "source": "IRS Notice 2026-22",
+    "title": "Corporate Alternative Minimum Tax (CAMT) Proposed Regulations Finalized",
+    "summary": "Treasury finalizes regulations under the 15% Corporate AMT applicable to C-corporations with average annual adjusted financial statement income exceeding $1 billion.",
+    "affects_forms": ["1120"],
+    "affects_industries": ["Financial Services", "Manufacturing", "Technology / SaaS"],
+    "complexity": "high",
+    "advisory_hours_estimate": 10
+  },
+  {
+    "update_id": "LEG014",
+    "date": "2026-03-20",
+    "source": "Georgia Department of Revenue Notice 2026-04",
+    "title": "Georgia Flat Income Tax Rate Reduction to 5.39%",
+    "summary": "Georgia's individual and pass-through income tax rate decreases from 5.49% to 5.39% for tax year 2026, with further reductions scheduled through 2029.",
+    "affects_forms": ["1065", "1120-S", "1040"],
+    "affects_industries": [],
+    "affects_states": ["GA"],
+    "complexity": "low",
+    "advisory_hours_estimate": 2
+  },
+  {
+    "update_id": "LEG015",
+    "date": "2026-04-01",
+    "source": "IRS IR-2026-41",
+    "title": "Gig Economy & Third-Party Network Reporting — $600 Threshold Now Effective",
+    "summary": "Form 1099-K reporting threshold drops permanently to $600 for third-party payment networks (PayPal, Venmo, Square) for calendar year 2025 returns, after multi-year transition relief expires.",
+    "affects_forms": ["1040", "1040 + Sch C", "1120-S", "1065"],
+    "affects_industries": ["Retail / E-commerce", "Restaurant / Hospitality", "Professional Services"],
+    "complexity": "medium",
+    "advisory_hours_estimate": 3
+  },
+  {
+    "update_id": "LEG016",
+    "date": "2026-03-28",
+    "source": "Wisconsin Department of Revenue",
+    "title": "Wisconsin Manufacturing & Agriculture Credit (MAC) Rate Update",
+    "summary": "Wisconsin increases the Manufacturing and Agriculture Credit rate from 7.5% to 8.0% for qualified production activities in 2026, with new guidance on pass-through entity application.",
+    "affects_forms": ["1065", "1120-S", "1120"],
+    "affects_industries": ["Manufacturing", "Agriculture"],
+    "affects_states": ["WI"],
+    "complexity": "medium",
+    "advisory_hours_estimate": 4
   }
 ]

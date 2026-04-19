@@ -1,0 +1,124 @@
+{
+  "client_id": "C0065",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-6167506",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "74469",
+      "box_1_nonemployee_compensation": 70509.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 70509.81,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-6167506",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "63125",
+      "box_1_nonemployee_compensation": 47691.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 47691.22,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-6167506",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "47547",
+      "box_1_nonemployee_compensation": 68181.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 68181.83,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-6167506",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "31613",
+      "box_1_nonemployee_compensation": 49429.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 49429.96,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 235812.82
+}

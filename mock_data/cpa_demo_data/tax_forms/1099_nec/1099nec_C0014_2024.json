@@ -1,0 +1,211 @@
+{
+  "client_id": "C0014",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "21867",
+      "box_1_nonemployee_compensation": 17091.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 17091.64,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "96925",
+      "box_1_nonemployee_compensation": 73303.74,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 73303.74,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "29105",
+      "box_1_nonemployee_compensation": 68398.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 68398.39,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "62003",
+      "box_1_nonemployee_compensation": 43326.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 43326.98,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "23582",
+      "box_1_nonemployee_compensation": 73818.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 73818.78,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "20775",
+      "box_1_nonemployee_compensation": 49653.47,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 49653.47,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Holly Wang",
+        "tin": "978-32-7520",
+        "address": "049 Sanders Stravenue",
+        "city": "Port Loriport",
+        "state": "GA",
+        "zip": "26496"
+      },
+      "account_number": "68004",
+      "box_1_nonemployee_compensation": 79955.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 79955.95,
+      "_meta": {
+        "client_id": "C0014"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 405548.95
+}

@@ -1,0 +1,67 @@
+{
+  "client_id": "C0100",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Diane Glover",
+        "tin": "987-18-5317",
+        "address": "642 Amy Fords Suite 530",
+        "city": "Marieborough",
+        "state": "WI",
+        "zip": "02172"
+      },
+      "box_1a_total_ordinary_dividends": 3199.46,
+      "box_1b_qualified_dividends": 1933.92,
+      "box_2a_total_capital_gain_distribution": 2811.73,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 159.97,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0100"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Diane Glover",
+        "tin": "987-18-5317",
+        "address": "642 Amy Fords Suite 530",
+        "city": "Marieborough",
+        "state": "WI",
+        "zip": "02172"
+      },
+      "box_1a_total_ordinary_dividends": 3198.75,
+      "box_1b_qualified_dividends": 2917.64,
+      "box_2a_total_capital_gain_distribution": 1203.94,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 159.94,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0100"
+      }
+    }
+  ]
+}

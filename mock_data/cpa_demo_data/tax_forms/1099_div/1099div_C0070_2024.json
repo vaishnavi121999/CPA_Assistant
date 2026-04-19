@@ -1,0 +1,97 @@
+{
+  "client_id": "C0070",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
+      },
+      "box_1a_total_ordinary_dividends": 12043.09,
+      "box_1b_qualified_dividends": 8043.11,
+      "box_2a_total_capital_gain_distribution": 8.21,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 602.15,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0070"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
+      },
+      "box_1a_total_ordinary_dividends": 3185.36,
+      "box_1b_qualified_dividends": 1804.55,
+      "box_2a_total_capital_gain_distribution": 2041.07,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 159.27,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0070"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Laura Ray",
+        "tin": "933-10-3689",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
+      },
+      "box_1a_total_ordinary_dividends": 8056.86,
+      "box_1b_qualified_dividends": 7253.7,
+      "box_2a_total_capital_gain_distribution": 2980.89,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 402.84,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0070"
+      }
+    }
+  ]
+}

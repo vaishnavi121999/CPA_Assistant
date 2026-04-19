@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-05-25",
+  "partnership": {
+    "name": "LEGEND POWER SYSTEMS INC.",
+    "ein": "99-5876441",
+    "address": "158 Aguilar Shores Suite 846",
+    "city": "New Amy",
+    "state": "VT",
+    "zip": "02174",
+    "date_business_started": "2015-12-05",
+    "business_activity_code": "722410",
+    "total_assets": 4958704,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 17759462,
+    "returns_and_allowances": 266391,
+    "cost_of_goods_sold": 6702848,
+    "gross_profit": 11056614
+  },
+  "deductions": {
+    "salaries_and_wages": 2681139,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 365609,
+    "rent": 1096829,
+    "taxes_and_licenses": 487479,
+    "interest": 304674,
+    "depreciation": 609349,
+    "other_deductions": 4874798
+  },
+  "ordinary_business_income": 5572465,
+  "separately_stated_items": {
+    "interest_income": 9231,
+    "dividends": 2782,
+    "net_long_term_capital_gain": 6363,
+    "net_rental_real_estate_income": 23719,
+    "section_179_deduction": 112165,
+    "charitable_contributions": 3654
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Samantha Anderson",
+        "tin": "997-67-9140",
+        "partner_type": "individual",
+        "address": "392 Kelly Orchard, Lopezberg, AS 06277",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1741,
+        "loss_sharing_pct": 0.1741,
+        "capital_ownership_pct": 0.1741
+      },
+      "box_1_ordinary_business_income_loss": 970166.16,
+      "box_2_net_rental_real_estate_income_loss": 4129.48,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1607.12,
+      "box_6a_ordinary_dividends": 484.35,
+      "box_6b_qualified_dividends": 435.91,
+      "box_9a_net_long_term_capital_gain_loss": 1107.8,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 19527.93,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 636.16
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 970166.16
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 312204
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 970166.16,
+          "w2_wages": 466786.36
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 408607,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 970166.16,
+        "withdrawals_and_distributions": -312204,
+        "ending_capital": 1066569
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Eric Graham",
+        "tin": "933-60-7998",
+        "partner_type": "individual",
+        "address": "9822 Parker Junctions Suite 508, North John, GU 73829",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1071,
+        "loss_sharing_pct": 0.1071,
+        "capital_ownership_pct": 0.1071
+      },
+      "box_1_ordinary_business_income_loss": 596811.0,
+      "box_2_net_rental_real_estate_income_loss": 2540.3,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 988.64,
+      "box_6a_ordinary_dividends": 297.95,
+      "box_6b_qualified_dividends": 268.16,
+      "box_9a_net_long_term_capital_gain_loss": 681.48,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 12012.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 391.34
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 596811.0
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 432983
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 596811.0,
+          "w2_wages": 287150.02
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 310887,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 596811.0,
+        "withdrawals_and_distributions": -432983,
+        "ending_capital": 474715
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Jennifer Gonzalez",
+        "tin": "930-86-6186",
+        "partner_type": "individual",
+        "address": "315 Elizabeth Square, Greenemouth, PR 76314",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.144,
+        "loss_sharing_pct": 0.144,
+        "capital_ownership_pct": 0.144
+      },
+      "box_1_ordinary_business_income_loss": 802434.96,
+      "box_2_net_rental_real_estate_income_loss": 3415.54,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1329.26,
+      "box_6a_ordinary_dividends": 400.61,
+      "box_6b_qualified_dividends": 360.55,
+      "box_9a_net_long_term_capital_gain_loss": 916.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 16151.76,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 526.18
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 802434.96
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 266501
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 802434.96,
+          "w2_wages": 386084.06
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 379294,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 802434.96,
+        "withdrawals_and_distributions": -266501,
+        "ending_capital": 915227
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Gabriela Evans",
+        "tin": "933-67-9159",
+        "partner_type": "individual",
+        "address": "17073 Danielle Square Apt. 793, South Jessica, GU 43953",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0991,
+        "loss_sharing_pct": 0.0991,
+        "capital_ownership_pct": 0.0991
+      },
+      "box_1_ordinary_business_income_loss": 552231.28,
+      "box_2_net_rental_real_estate_income_loss": 2350.55,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 914.79,
+      "box_6a_ordinary_dividends": 275.7,
+      "box_6b_qualified_dividends": 248.13,
+      "box_9a_net_long_term_capital_gain_loss": 630.57,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 11115.55,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 362.11
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 552231.28
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 191723
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 552231.28,
+          "w2_wages": 265700.91
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 346784,
+        "capital_contributed": 9950,
+        "current_year_net_income_loss": 552231.28,
+        "withdrawals_and_distributions": -191723,
+        "ending_capital": 717242
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Jamie Ross",
+        "tin": "931-30-6876",
+        "partner_type": "individual",
+        "address": "0150 Douglas Mill, Lake Brenda, WV 47675",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1737,
+        "loss_sharing_pct": 0.1737,
+        "capital_ownership_pct": 0.1737
+      },
+      "box_1_ordinary_business_income_loss": 967937.17,
+      "box_2_net_rental_real_estate_income_loss": 4119.99,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1603.42,
+      "box_6a_ordinary_dividends": 483.23,
+      "box_6b_qualified_dividends": 434.91,
+      "box_9a_net_long_term_capital_gain_loss": 1105.25,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 19483.06,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 634.7
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 967937.17
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 470472
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 967937.17,
+          "w2_wages": 465713.9
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 444548,
+        "capital_contributed": 4998,
+        "current_year_net_income_loss": 967937.17,
+        "withdrawals_and_distributions": -470472,
+        "ending_capital": 947011
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Allen Gonzalez",
+        "tin": "963-20-7543",
+        "partner_type": "individual",
+        "address": "42583 James Fall, Reneetown, MP 89296",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2482,
+        "loss_sharing_pct": 0.2482,
+        "capital_ownership_pct": 0.2482
+      },
+      "box_1_ordinary_business_income_loss": 1383085.81,
+      "box_2_net_rental_real_estate_income_loss": 5887.06,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2291.13,
+      "box_6a_ordinary_dividends": 690.49,
+      "box_6b_qualified_dividends": 621.44,
+      "box_9a_net_long_term_capital_gain_loss": 1579.3,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 27839.35,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 906.92
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1383085.81
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 1045403
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1383085.81,
+          "w2_wages": 665458.78
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 165227,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1383085.81,
+        "withdrawals_and_distributions": -1045403,
+        "ending_capital": 502909
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "LEGEND POWER SYSTEMS INC.",
+        "ein": "99-5876441"
+      },
+      "partner": {
+        "name": "Matthew Dyer",
+        "tin": "928-87-3192",
+        "partner_type": "individual",
+        "address": "47355 Shelley Union Suite 112, Port Jake, ND 50071",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0538,
+        "loss_sharing_pct": 0.0538,
+        "capital_ownership_pct": 0.0538
+      },
+      "box_1_ordinary_business_income_loss": 299798.62,
+      "box_2_net_rental_real_estate_income_loss": 1276.08,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 496.63,
+      "box_6a_ordinary_dividends": 149.67,
+      "box_6b_qualified_dividends": 134.7,
+      "box_9a_net_long_term_capital_gain_loss": 342.33,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 6034.48,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 196.59
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 299798.62
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 170634
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 299798.62,
+          "w2_wages": 144245.3
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 69062,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 299798.62,
+        "withdrawals_and_distributions": -170634,
+        "ending_capital": 198226
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0106",
+    "source": "synthetic"
+  }
+}

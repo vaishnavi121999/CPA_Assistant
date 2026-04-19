@@ -1,0 +1,36 @@
+{
+  "client_id": "C0099",
+  "tax_year": 2024,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "934-77-6139",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1_rents": 43807.7,
+      "box_2_royalties": 9628.29,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    }
+  ]
+}

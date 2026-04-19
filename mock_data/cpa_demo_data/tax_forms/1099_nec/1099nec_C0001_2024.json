@@ -1,0 +1,182 @@
+{
+  "client_id": "C0001",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "77973",
+      "box_1_nonemployee_compensation": 15209.04,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 15209.04,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "97643",
+      "box_1_nonemployee_compensation": 59744.38,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 59744.38,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "24338",
+      "box_1_nonemployee_compensation": 30157.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 30157.84,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "36748",
+      "box_1_nonemployee_compensation": 3853.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 3853.44,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "58913",
+      "box_1_nonemployee_compensation": 33186.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 33186.86,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Jennifer Maldonado",
+        "tin": "99-3642121",
+        "address": "6270 Stanton Track",
+        "city": "Kaylamouth",
+        "state": "ND",
+        "zip": "23917"
+      },
+      "account_number": "13732",
+      "box_1_nonemployee_compensation": 50320.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 50320.22,
+      "_meta": {
+        "client_id": "C0001"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 192471.78
+}

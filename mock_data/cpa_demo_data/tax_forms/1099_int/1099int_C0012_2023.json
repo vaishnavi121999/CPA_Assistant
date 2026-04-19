@@ -1,0 +1,91 @@
+{
+  "client_id": "C0012",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Christopher Hernandez",
+        "tin": "99-3694288",
+        "address": "5876 Jamie Manor Suite 909",
+        "city": "Lake Jason",
+        "state": "MS",
+        "zip": "50358"
+      },
+      "box_1_interest_income": 6415.55,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 999.67,
+      "_meta": {
+        "client_id": "C0012"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Christopher Hernandez",
+        "tin": "99-3694288",
+        "address": "5876 Jamie Manor Suite 909",
+        "city": "Lake Jason",
+        "state": "MS",
+        "zip": "50358"
+      },
+      "box_1_interest_income": 2870.3,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0012"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Christopher Hernandez",
+        "tin": "99-3694288",
+        "address": "5876 Jamie Manor Suite 909",
+        "city": "Lake Jason",
+        "state": "MS",
+        "zip": "50358"
+      },
+      "box_1_interest_income": 2724.71,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0012"
+      }
+    }
+  ]
+}

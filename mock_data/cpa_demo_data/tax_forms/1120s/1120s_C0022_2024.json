@@ -1,0 +1,157 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-08-13",
+  "corporation": {
+    "name": "AIxCrypto Holdings, Inc.",
+    "ein": "99-6740356",
+    "address": "396 Melissa Loop",
+    "city": "Gibsonmouth",
+    "state": "ND",
+    "zip": "06221",
+    "date_incorporated": "2002-09-14",
+    "s_election_effective": "2020-03-11",
+    "business_activity_code": "238210",
+    "total_assets": 6877698,
+    "number_of_shareholders": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 5244776,
+    "returns_and_allowances": 104895,
+    "cost_of_goods_sold": 2218228,
+    "gross_profit": 3026548
+  },
+  "deductions": {
+    "compensation_of_officers": 554557,
+    "salaries_and_wages": 924261,
+    "repairs_and_maintenance": 110911,
+    "rents": 295763,
+    "taxes_and_licenses": 147881,
+    "interest": 73940,
+    "depreciation": 184852,
+    "advertising": 110911,
+    "other_deductions": 1293966
+  },
+  "ordinary_business_income": 1547729,
+  "separately_stated_items": {
+    "interest_income": 1925,
+    "dividends": 1087,
+    "net_long_term_capital_gain": 28286,
+    "section_179_deduction": 93980,
+    "charitable_contributions": 14894
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "AIxCrypto Holdings, Inc.",
+        "ein": "99-6740356"
+      },
+      "shareholder": {
+        "name": "Michael Arnold",
+        "ssn": "976-91-2938",
+        "ownership_pct": 0.3247,
+        "shares_held": 325,
+        "address": "3280 Guerrero Hills Suite 157, Lake Samuelborough, DC 05180"
+      },
+      "box_1_ordinary_business_income_loss": 502547.61,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 625.05,
+      "box_5a_ordinary_dividends": 352.95,
+      "box_5b_qualified_dividends": 317.65,
+      "box_8a_net_long_term_capital_gain": 9184.46,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 30515.31,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4836.08
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 256079.2
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 502547.61,
+          "w2_wages": 300107.79,
+          "uba_of_qualified_property": 480172.46
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "AIxCrypto Holdings, Inc.",
+        "ein": "99-6740356"
+      },
+      "shareholder": {
+        "name": "Nathan Watkins",
+        "ssn": "970-77-8951",
+        "ownership_pct": 0.3321,
+        "shares_held": 332,
+        "address": "1847 Levy Brook Apt. 505, South Davidhaven, NH 89378"
+      },
+      "box_1_ordinary_business_income_loss": 514000.8,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 639.29,
+      "box_5a_ordinary_dividends": 360.99,
+      "box_5b_qualified_dividends": 324.89,
+      "box_8a_net_long_term_capital_gain": 9393.78,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 31210.76,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 4946.3
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 194619.13
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 514000.8,
+          "w2_wages": 306947.33,
+          "uba_of_qualified_property": 491115.72
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "AIxCrypto Holdings, Inc.",
+        "ein": "99-6740356"
+      },
+      "shareholder": {
+        "name": "Kimberly Figueroa",
+        "ssn": "988-19-6965",
+        "ownership_pct": 0.3432,
+        "shares_held": 343,
+        "address": "02707 John Run, North Gerald, AR 40784"
+      },
+      "box_1_ordinary_business_income_loss": 531180.59,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 660.66,
+      "box_5a_ordinary_dividends": 373.06,
+      "box_5b_qualified_dividends": 335.75,
+      "box_8a_net_long_term_capital_gain": 9707.76,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 32253.94,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 5111.62
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 183994.23
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 531180.59,
+          "w2_wages": 317206.63,
+          "uba_of_qualified_property": 507530.61
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0022",
+    "source": "synthetic"
+  }
+}

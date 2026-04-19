@@ -1,0 +1,193 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-06-03",
+  "corporation": {
+    "name": "MasterCraft Boat Holdings, Inc.",
+    "ein": "99-4776024",
+    "address": "114 Key Stravenue",
+    "city": "Tannerside",
+    "state": "OK",
+    "zip": "63240",
+    "date_incorporated": "2018-11-08",
+    "s_election_effective": "2020-04-04",
+    "business_activity_code": "541990",
+    "total_assets": 1945753,
+    "number_of_shareholders": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 19872967,
+    "returns_and_allowances": 397459,
+    "cost_of_goods_sold": 10029397,
+    "gross_profit": 9843570
+  },
+  "deductions": {
+    "compensation_of_officers": 2507349,
+    "salaries_and_wages": 4178915,
+    "repairs_and_maintenance": 501469,
+    "rents": 1337253,
+    "taxes_and_licenses": 668626,
+    "interest": 334313,
+    "depreciation": 835783,
+    "advertising": 501469,
+    "other_deductions": 5850482
+  },
+  "ordinary_business_income": 3157304,
+  "separately_stated_items": {
+    "interest_income": 12838,
+    "dividends": 7772,
+    "net_long_term_capital_gain": 3866,
+    "section_179_deduction": 47954,
+    "charitable_contributions": 3806
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "MasterCraft Boat Holdings, Inc.",
+        "ein": "99-4776024"
+      },
+      "shareholder": {
+        "name": "Troy Ward",
+        "ssn": "951-45-1082",
+        "ownership_pct": 0.3429,
+        "shares_held": 343,
+        "address": "3136 Nicholas Forges, South Brendaton, FM 57630"
+      },
+      "box_1_ordinary_business_income_loss": 1082639.54,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 4402.15,
+      "box_5a_ordinary_dividends": 2665.02,
+      "box_5b_qualified_dividends": 2398.52,
+      "box_8a_net_long_term_capital_gain": 1325.65,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 16443.43,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1305.08
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 373095.52
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1082639.54,
+          "w2_wages": 1432950.21,
+          "uba_of_qualified_property": 2292720.34
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "MasterCraft Boat Holdings, Inc.",
+        "ein": "99-4776024"
+      },
+      "shareholder": {
+        "name": "Timothy Gibson",
+        "ssn": "917-21-8954",
+        "ownership_pct": 0.1296,
+        "shares_held": 130,
+        "address": "2735 Harris Crossroad Apt. 904, North Melissa, NH 55318"
+      },
+      "box_1_ordinary_business_income_loss": 409186.6,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1663.8,
+      "box_5a_ordinary_dividends": 1007.25,
+      "box_5b_qualified_dividends": 906.53,
+      "box_8a_net_long_term_capital_gain": 501.03,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 6214.84,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 493.26
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 239306.54
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 409186.6,
+          "w2_wages": 541587.48,
+          "uba_of_qualified_property": 866539.97
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "MasterCraft Boat Holdings, Inc.",
+        "ein": "99-4776024"
+      },
+      "shareholder": {
+        "name": "Greg Tanner",
+        "ssn": "976-93-9465",
+        "ownership_pct": 0.1189,
+        "shares_held": 119,
+        "address": "929 Christopher Walks, Atkinsborough, OR 62562"
+      },
+      "box_1_ordinary_business_income_loss": 375403.45,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1526.44,
+      "box_5a_ordinary_dividends": 924.09,
+      "box_5b_qualified_dividends": 831.68,
+      "box_8a_net_long_term_capital_gain": 459.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 5701.73,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 452.53
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 137491.9
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 375403.45,
+          "w2_wages": 496873.08,
+          "uba_of_qualified_property": 794996.93
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "MasterCraft Boat Holdings, Inc.",
+        "ein": "99-4776024"
+      },
+      "shareholder": {
+        "name": "Diana Blair",
+        "ssn": "933-30-5289",
+        "ownership_pct": 0.4086,
+        "shares_held": 409,
+        "address": "56939 Robin Avenue, Bairdton, NJ 96639"
+      },
+      "box_1_ordinary_business_income_loss": 1290074.41,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 5245.61,
+      "box_5a_ordinary_dividends": 3175.64,
+      "box_5b_qualified_dividends": 2858.08,
+      "box_8a_net_long_term_capital_gain": 1579.65,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 19594.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1555.13
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 653170.23
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1290074.41,
+          "w2_wages": 1707504.98,
+          "uba_of_qualified_property": 2732007.96
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0045",
+    "source": "synthetic"
+  }
+}

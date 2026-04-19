@@ -1,0 +1,124 @@
+{
+  "client_id": "C0105",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5504975",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "81022",
+      "box_1_nonemployee_compensation": 50439.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 50439.8,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5504975",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "12118",
+      "box_1_nonemployee_compensation": 62992.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 62992.92,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5504975",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "14952",
+      "box_1_nonemployee_compensation": 11459.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 11459.62,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Brandon Mcconnell",
+        "tin": "99-5504975",
+        "address": "216 Gordon Lights",
+        "city": "Glassburgh",
+        "state": "MP",
+        "zip": "55376"
+      },
+      "account_number": "89320",
+      "box_1_nonemployee_compensation": 64173.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 64173.23,
+      "_meta": {
+        "client_id": "C0105"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 189065.57
+}

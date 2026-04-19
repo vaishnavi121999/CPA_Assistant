@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-04-12",
+  "corporation": {
+    "name": "TGE Value Creative Solutions Corp",
+    "ein": "99-8689839",
+    "address": "916 Jonathan Trafficway Apt. 149",
+    "city": "Clarkefurt",
+    "state": "IN",
+    "zip": "71768",
+    "date_incorporated": "2006-04-21",
+    "s_election_effective": "2008-03-19",
+    "business_activity_code": "541990",
+    "total_assets": 5224294,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 1467899,
+    "returns_and_allowances": 29357,
+    "cost_of_goods_sold": 645865,
+    "gross_profit": 822034
+  },
+  "deductions": {
+    "compensation_of_officers": 161466,
+    "salaries_and_wages": 269110,
+    "repairs_and_maintenance": 32293,
+    "rents": 86115,
+    "taxes_and_licenses": 43057,
+    "interest": 21528,
+    "depreciation": 53822,
+    "advertising": 32293,
+    "other_deductions": 376755
+  },
+  "ordinary_business_income": 391456,
+  "separately_stated_items": {
+    "interest_income": 2411,
+    "dividends": 724,
+    "net_long_term_capital_gain": 25167,
+    "section_179_deduction": 25728,
+    "charitable_contributions": 14551
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "TGE Value Creative Solutions Corp",
+        "ein": "99-8689839"
+      },
+      "shareholder": {
+        "name": "Bradley Moreno",
+        "ssn": "979-81-7783",
+        "ownership_pct": 0.0073,
+        "shares_held": 7,
+        "address": "552 William Cliff Apt. 908, Lake James, LA 23015"
+      },
+      "box_1_ordinary_business_income_loss": 2857.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 17.6,
+      "box_5a_ordinary_dividends": 5.29,
+      "box_5b_qualified_dividends": 4.76,
+      "box_8a_net_long_term_capital_gain": 183.72,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 187.81,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 106.22
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 377.11
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2857.63,
+          "w2_wages": 1964.51,
+          "uba_of_qualified_property": 3143.21
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "TGE Value Creative Solutions Corp",
+        "ein": "99-8689839"
+      },
+      "shareholder": {
+        "name": "Kimberly Beltran",
+        "ssn": "975-42-4980",
+        "ownership_pct": 0.9927,
+        "shares_held": 993,
+        "address": "87592 Nunez Coves, Port Michael, MS 56087"
+      },
+      "box_1_ordinary_business_income_loss": 388598.37,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2393.4,
+      "box_5a_ordinary_dividends": 718.71,
+      "box_5b_qualified_dividends": 646.84,
+      "box_8a_net_long_term_capital_gain": 24983.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 25540.19,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 14444.78
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 31728.53
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 388598.37,
+          "w2_wages": 267146.24,
+          "uba_of_qualified_property": 427433.99
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0118",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-04-05",
+  "partnership": {
+    "name": "Kairos Pharma, LTD.",
+    "ein": "99-4331501",
+    "address": "9501 Morris Light",
+    "city": "Lake Justin",
+    "state": "HI",
+    "zip": "09370",
+    "date_business_started": "2012-06-07",
+    "business_activity_code": "541330",
+    "total_assets": 7098128,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 4627763,
+    "returns_and_allowances": 69416,
+    "cost_of_goods_sold": 1755789,
+    "gross_profit": 2871974
+  },
+  "deductions": {
+    "salaries_and_wages": 702315,
+    "guaranteed_payments_to_partners": 89981,
+    "repairs_and_maintenance": 95770,
+    "rent": 287311,
+    "taxes_and_licenses": 127693,
+    "interest": 79808,
+    "depreciation": 159617,
+    "other_deductions": 1276938
+  },
+  "ordinary_business_income": 1435418,
+  "separately_stated_items": {
+    "interest_income": 5569,
+    "dividends": 499,
+    "net_long_term_capital_gain": 8888,
+    "net_rental_real_estate_income": 23417,
+    "section_179_deduction": 120858,
+    "charitable_contributions": 3384
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Kairos Pharma, LTD.",
+        "ein": "99-4331501"
+      },
+      "partner": {
+        "name": "Brandon Butler",
+        "tin": "983-40-2307",
+        "partner_type": "individual",
+        "address": "52330 Melissa Stream Suite 420, Rogersfort, MI 99816",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1865,
+        "loss_sharing_pct": 0.1865,
+        "capital_ownership_pct": 0.1865
+      },
+      "box_1_ordinary_business_income_loss": 267705.46,
+      "box_2_net_rental_real_estate_income_loss": 4367.27,
+      "box_4_guaranteed_payments_for_services": 89981,
+      "box_5_interest_income": 1038.62,
+      "box_6a_ordinary_dividends": 93.06,
+      "box_6b_qualified_dividends": 83.76,
+      "box_9a_net_long_term_capital_gain_loss": 1657.61,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 22540.02,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 631.12
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 284486.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 185656
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 267705.46,
+          "w2_wages": 130981.92
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 498985,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 267705.46,
+        "withdrawals_and_distributions": -185656,
+        "ending_capital": 581034
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Kairos Pharma, LTD.",
+        "ein": "99-4331501"
+      },
+      "partner": {
+        "name": "Benjamin Acosta",
+        "tin": "978-26-8771",
+        "partner_type": "individual",
+        "address": "386 David Terrace Apt. 472, South Heather, LA 19483",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0741,
+        "loss_sharing_pct": 0.0741,
+        "capital_ownership_pct": 0.0741
+      },
+      "box_1_ordinary_business_income_loss": 106364.47,
+      "box_2_net_rental_real_estate_income_loss": 1735.2,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 412.66,
+      "box_6a_ordinary_dividends": 36.98,
+      "box_6b_qualified_dividends": 33.28,
+      "box_9a_net_long_term_capital_gain_loss": 658.6,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 8955.58,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 250.75
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 106364.47
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 72196
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 106364.47,
+          "w2_wages": 52041.61
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 270146,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 106364.47,
+        "withdrawals_and_distributions": -72196,
+        "ending_capital": 304314
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Kairos Pharma, LTD.",
+        "ein": "99-4331501"
+      },
+      "partner": {
+        "name": "Robert Gonzalez",
+        "tin": "950-54-2986",
+        "partner_type": "individual",
+        "address": "9126 Shelton Extension, North Michaelfort, HI 07378",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2311,
+        "loss_sharing_pct": 0.2311,
+        "capital_ownership_pct": 0.2311
+      },
+      "box_1_ordinary_business_income_loss": 331725.1,
+      "box_2_net_rental_real_estate_income_loss": 5411.67,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1287.0,
+      "box_6a_ordinary_dividends": 115.32,
+      "box_6b_qualified_dividends": 103.79,
+      "box_9a_net_long_term_capital_gain_loss": 2054.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 27930.28,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 782.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 331725.1
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 112598
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 331725.1,
+          "w2_wages": 162305.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 83327,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 331725.1,
+        "withdrawals_and_distributions": -112598,
+        "ending_capital": 302454
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Kairos Pharma, LTD.",
+        "ein": "99-4331501"
+      },
+      "partner": {
+        "name": "Baird Ltd",
+        "tin": "915-83-1967",
+        "partner_type": "individual",
+        "address": "626 Austin Garden Suite 749, Lake Julie, WI 91175",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.4371,
+        "loss_sharing_pct": 0.4371,
+        "capital_ownership_pct": 0.4371
+      },
+      "box_1_ordinary_business_income_loss": 627421.21,
+      "box_2_net_rental_real_estate_income_loss": 10235.57,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2434.21,
+      "box_6a_ordinary_dividends": 218.11,
+      "box_6b_qualified_dividends": 196.3,
+      "box_9a_net_long_term_capital_gain_loss": 3884.94,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 52827.03,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1479.15
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 627421.21
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 414293
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 627421.21,
+          "w2_wages": 306982.28
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 371867,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 627421.21,
+        "withdrawals_and_distributions": -414293,
+        "ending_capital": 584995
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Kairos Pharma, LTD.",
+        "ein": "99-4331501"
+      },
+      "partner": {
+        "name": "Megan Davis DDS",
+        "tin": "978-22-9229",
+        "partner_type": "individual",
+        "address": "7501 Christopher Overpass Apt. 099, Hillville, WY 78210",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0712,
+        "loss_sharing_pct": 0.0712,
+        "capital_ownership_pct": 0.0712
+      },
+      "box_1_ordinary_business_income_loss": 102201.76,
+      "box_2_net_rental_real_estate_income_loss": 1667.29,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 396.51,
+      "box_6a_ordinary_dividends": 35.53,
+      "box_6b_qualified_dividends": 31.98,
+      "box_9a_net_long_term_capital_gain_loss": 632.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 8605.09,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 240.94
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 102201.76
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 41339
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 102201.76,
+          "w2_wages": 50004.89
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 220209,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 102201.76,
+        "withdrawals_and_distributions": -41339,
+        "ending_capital": 281071
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0147",
+    "source": "synthetic"
+  }
+}

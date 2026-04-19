@@ -1,0 +1,240 @@
+{
+  "client_id": "C0065",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "64086",
+      "box_1_nonemployee_compensation": 41208.73,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 41208.73,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "53412",
+      "box_1_nonemployee_compensation": 34414.39,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 34414.39,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "31292",
+      "box_1_nonemployee_compensation": 7868.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 7868.64,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "96885",
+      "box_1_nonemployee_compensation": 39272.13,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 39272.13,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "17458",
+      "box_1_nonemployee_compensation": 62334.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 62334.83,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "66645",
+      "box_1_nonemployee_compensation": 33365.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 33365.09,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "14010",
+      "box_1_nonemployee_compensation": 34016.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 34016.5,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Angela Carlson",
+        "tin": "99-2654187",
+        "address": "6183 Gina Extension Apt. 444",
+        "city": "Michelletown",
+        "state": "WY",
+        "zip": "65135"
+      },
+      "account_number": "25496",
+      "box_1_nonemployee_compensation": 75101.13,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 75101.13,
+      "_meta": {
+        "client_id": "C0065"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 327581.44
+}

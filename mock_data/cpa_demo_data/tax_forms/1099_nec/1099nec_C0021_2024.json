@@ -1,0 +1,240 @@
+{
+  "client_id": "C0021",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "22930",
+      "box_1_nonemployee_compensation": 72986.97,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 72986.97,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "39041",
+      "box_1_nonemployee_compensation": 76072.2,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 76072.2,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "36687",
+      "box_1_nonemployee_compensation": 7227.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 7227.63,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "93941",
+      "box_1_nonemployee_compensation": 17728.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 17728.85,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "60002",
+      "box_1_nonemployee_compensation": 2724.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 2724.03,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "25247",
+      "box_1_nonemployee_compensation": 72175.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 72175.17,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "41508",
+      "box_1_nonemployee_compensation": 1871.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 1871.99,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "932-75-7075",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "61107",
+      "box_1_nonemployee_compensation": 78775.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 78775.55,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 329562.39
+}

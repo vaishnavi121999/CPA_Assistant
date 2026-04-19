@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "466749-54",
+  "control_number": "641922-61",
   "employer": {
-    "name": "Coastal Breeze Renewables Inc",
-    "ein": "99-5923149",
-    "address": "926 William River Apt. 411",
-    "city": "Robertville",
-    "state": "AL",
-    "zip": "65740"
+    "name": "Cascade Medical Systems Inc",
+    "ein": "99-7317976",
+    "address": "702 Thomas Spring Apt. 160",
+    "city": "South Philipshire",
+    "state": "SC",
+    "zip": "90957"
   },
   "employee": {
-    "name": "Jamie Jennings",
-    "ssn": "930-43-2480",
-    "address": "926 William River Apt. 411",
-    "city": "Robertville",
-    "state": "AL",
-    "zip": "65740"
+    "name": "Diane Glover",
+    "ssn": "971-89-3791",
+    "address": "642 Amy Fords Suite 530",
+    "city": "Marieborough",
+    "state": "WI",
+    "zip": "02172"
   },
-  "box_1_wages_tips_other_comp": 172639,
-  "box_2_federal_income_tax_withheld": 32607.83,
+  "box_1_wages_tips_other_comp": 401307,
+  "box_2_federal_income_tax_withheld": 56667.23,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 172639,
-  "box_6_medicare_tax_withheld": 2503.27,
+  "box_5_medicare_wages_tips": 401307,
+  "box_6_medicare_tax_withheld": 5818.95,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 19551
+      "amount": 20665
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "AL",
-  "box_15_state_employer_id": "48261364",
-  "box_16_state_wages": 172639,
-  "box_17_state_income_tax": 9800.06,
+  "box_15_state": "WI",
+  "box_15_state_employer_id": "56199559",
+  "box_16_state_wages": 401307,
+  "box_17_state_income_tax": 20807.65,
   "_meta": {
     "client_id": "C0100",
     "source": "synthetic"

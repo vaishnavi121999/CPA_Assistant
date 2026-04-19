@@ -1,0 +1,97 @@
+{
+  "client_id": "C0044",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "982-48-4511",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1a_total_ordinary_dividends": 14766.6,
+      "box_1b_qualified_dividends": 11382.33,
+      "box_2a_total_capital_gain_distribution": 495.77,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 738.33,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "982-48-4511",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1a_total_ordinary_dividends": 11966.05,
+      "box_1b_qualified_dividends": 9574.77,
+      "box_2a_total_capital_gain_distribution": 2813.48,
+      "box_3_nondividend_distributions": 53.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 598.3,
+      "box_7_foreign_tax_paid": 9.36,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Tyler Johnson",
+        "tin": "982-48-4511",
+        "address": "473 Derek Cliffs",
+        "city": "West Kimberlymouth",
+        "state": "PW",
+        "zip": "59751"
+      },
+      "box_1a_total_ordinary_dividends": 12886.06,
+      "box_1b_qualified_dividends": 11933.19,
+      "box_2a_total_capital_gain_distribution": 2790.48,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 644.3,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0044"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0088",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Jennifer Williams",
+        "tin": "99-7191591",
+        "address": "5861 Kramer Ports Apt. 271",
+        "city": "Costachester",
+        "state": "NV",
+        "zip": "04880"
+      },
+      "box_1_interest_income": 1669.63,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0088"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Jennifer Williams",
+        "tin": "99-7191591",
+        "address": "5861 Kramer Ports Apt. 271",
+        "city": "Costachester",
+        "state": "NV",
+        "zip": "04880"
+      },
+      "box_1_interest_income": 4020.08,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0088"
+      }
+    }
+  ]
+}

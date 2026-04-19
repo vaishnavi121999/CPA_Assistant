@@ -1,0 +1,240 @@
+{
+  "client_id": "C0033",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "51761",
+      "box_1_nonemployee_compensation": 64729.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 64729.8,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "13015",
+      "box_1_nonemployee_compensation": 71821.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 71821.8,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "24031",
+      "box_1_nonemployee_compensation": 64788.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 64788.79,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "58940",
+      "box_1_nonemployee_compensation": 7341.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 7341.55,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "41056",
+      "box_1_nonemployee_compensation": 13589.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 13589.48,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "11264",
+      "box_1_nonemployee_compensation": 69299.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 69299.7,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "54713",
+      "box_1_nonemployee_compensation": 59315.53,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 59315.53,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Randall Greene",
+        "tin": "99-8547636",
+        "address": "4510 Burgess Extensions",
+        "city": "West Sierra",
+        "state": "AL",
+        "zip": "17433"
+      },
+      "account_number": "86382",
+      "box_1_nonemployee_compensation": 7025.05,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 7025.05,
+      "_meta": {
+        "client_id": "C0033"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 357911.7
+}

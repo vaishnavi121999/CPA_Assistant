@@ -1,0 +1,157 @@
+{
+  "client_id": "C0058",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 4405.98,
+      "box_1b_qualified_dividends": 2680.18,
+      "box_2a_total_capital_gain_distribution": 661.31,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 220.3,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 5432.56,
+      "box_1b_qualified_dividends": 3294.1,
+      "box_2a_total_capital_gain_distribution": 68.86,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 271.63,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 12124.51,
+      "box_1b_qualified_dividends": 10564.13,
+      "box_2a_total_capital_gain_distribution": 609.42,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 606.23,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 8654.36,
+      "box_1b_qualified_dividends": 6718.89,
+      "box_2a_total_capital_gain_distribution": 2922.26,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 432.72,
+      "box_7_foreign_tax_paid": 73.86,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "972-86-2770",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 3470.41,
+      "box_1b_qualified_dividends": 2452.81,
+      "box_2a_total_capital_gain_distribution": 496.93,
+      "box_3_nondividend_distributions": 110.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 173.52,
+      "box_7_foreign_tax_paid": 71.63,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    }
+  ]
+}

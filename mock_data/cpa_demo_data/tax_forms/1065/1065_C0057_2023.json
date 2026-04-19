@@ -1,0 +1,146 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-04-01",
+  "partnership": {
+    "name": "Cabaletta Bio, Inc.",
+    "ein": "99-5972157",
+    "address": "83028 Young Street Suite 995",
+    "city": "East Joyfurt",
+    "state": "PA",
+    "zip": "31552",
+    "date_business_started": "2014-02-25",
+    "business_activity_code": "541512",
+    "total_assets": 1837281,
+    "number_of_partners": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 19605406,
+    "returns_and_allowances": 294081,
+    "cost_of_goods_sold": 9633946,
+    "gross_profit": 9971460
+  },
+  "deductions": {
+    "salaries_and_wages": 3853578,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 525488,
+    "rent": 1576464,
+    "taxes_and_licenses": 700650,
+    "interest": 437906,
+    "depreciation": 875813,
+    "other_deductions": 7006506
+  },
+  "ordinary_business_income": 2089139,
+  "separately_stated_items": {
+    "interest_income": 9851,
+    "dividends": 2003,
+    "net_long_term_capital_gain": 39810,
+    "net_rental_real_estate_income": 23123,
+    "section_179_deduction": 67758,
+    "charitable_contributions": 4518
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cabaletta Bio, Inc.",
+        "ein": "99-5972157"
+      },
+      "partner": {
+        "name": "Craig Johnson",
+        "tin": "938-49-5217",
+        "partner_type": "individual",
+        "address": "62737 Mike Pine, Chapmanhaven, WI 52245",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.4939,
+        "loss_sharing_pct": 0.4939,
+        "capital_ownership_pct": 0.4939
+      },
+      "box_1_ordinary_business_income_loss": 1031825.75,
+      "box_2_net_rental_real_estate_income_loss": 11420.45,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 4865.41,
+      "box_6a_ordinary_dividends": 989.28,
+      "box_6b_qualified_dividends": 890.35,
+      "box_9a_net_long_term_capital_gain_loss": 19662.16,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 33465.68,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2231.44
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1031825.75
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 764024
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1031825.75,
+          "w2_wages": 1903282.54
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 159468,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1031825.75,
+        "withdrawals_and_distributions": -764024,
+        "ending_capital": 427269
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "Cabaletta Bio, Inc.",
+        "ein": "99-5972157"
+      },
+      "partner": {
+        "name": "Silva-Fields",
+        "tin": "949-88-2987",
+        "partner_type": "individual",
+        "address": "762 William Oval Suite 288, Lake Jasonfort, AZ 98345",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.5061,
+        "loss_sharing_pct": 0.5061,
+        "capital_ownership_pct": 0.5061
+      },
+      "box_1_ordinary_business_income_loss": 1057313.25,
+      "box_2_net_rental_real_estate_income_loss": 11702.55,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 4985.59,
+      "box_6a_ordinary_dividends": 1013.72,
+      "box_6b_qualified_dividends": 912.35,
+      "box_9a_net_long_term_capital_gain_loss": 20147.84,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 34292.32,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2286.56
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1057313.25
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 326274
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1057313.25,
+          "w2_wages": 1950296.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 469839,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1057313.25,
+        "withdrawals_and_distributions": -326274,
+        "ending_capital": 1200878
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0057",
+    "source": "synthetic"
+  }
+}

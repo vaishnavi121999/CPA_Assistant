@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "227615-30",
+  "employer": {
+    "name": "West Red Lake Gold Mines Ltd.",
+    "ein": "99-9545877",
+    "address": "6647 Hernandez Field",
+    "city": "Maryberg",
+    "state": "HI",
+    "zip": "14495"
+  },
+  "employee": {
+    "name": "Amanda Ball",
+    "ssn": "936-25-9013",
+    "address": "6647 Hernandez Field",
+    "city": "Maryberg",
+    "state": "HI",
+    "zip": "14495"
+  },
+  "box_1_wages_tips_other_comp": 330704,
+  "box_2_federal_income_tax_withheld": 49369.21,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 330704,
+  "box_6_medicare_tax_withheld": 4795.21,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 22949
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "HI",
+  "box_15_state_employer_id": "91181379",
+  "box_16_state_wages": 330704,
+  "box_17_state_income_tax": 13395.43,
+  "_meta": {
+    "client_id": "C0142",
+    "source": "synthetic"
+  }
+}

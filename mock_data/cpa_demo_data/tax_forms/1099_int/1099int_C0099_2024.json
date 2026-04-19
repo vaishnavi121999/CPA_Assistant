@@ -1,0 +1,91 @@
+{
+  "client_id": "C0099",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "934-77-6139",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1_interest_income": 2178.81,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 320.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "934-77-6139",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1_interest_income": 5015.31,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "934-77-6139",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1_interest_income": 5340.05,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 35.34,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    }
+  ]
+}

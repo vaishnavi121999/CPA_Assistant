@@ -1,0 +1,211 @@
+{
+  "client_id": "C0120",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "76311",
+      "box_1_nonemployee_compensation": 42211.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 42211.98,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "99600",
+      "box_1_nonemployee_compensation": 35912.04,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 35912.04,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "58784",
+      "box_1_nonemployee_compensation": 55925.59,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 55925.59,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "41037",
+      "box_1_nonemployee_compensation": 29553.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 29553.1,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "17979",
+      "box_1_nonemployee_compensation": 32456.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 32456.14,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "46455",
+      "box_1_nonemployee_compensation": 17356.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 17356.62,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "915-43-9010",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "60836",
+      "box_1_nonemployee_compensation": 20048.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 20048.56,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 233464.03
+}

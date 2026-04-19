@@ -1,0 +1,153 @@
+{
+  "client_id": "C0116",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Daniel Leonard",
+        "tin": "936-80-8588",
+        "address": "30299 Dennis Passage Apt. 920",
+        "city": "New Evan",
+        "state": "NJ",
+        "zip": "22303"
+      },
+      "account_number": "71821",
+      "box_1_nonemployee_compensation": 43302.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 43302.28,
+      "_meta": {
+        "client_id": "C0116"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Daniel Leonard",
+        "tin": "936-80-8588",
+        "address": "30299 Dennis Passage Apt. 920",
+        "city": "New Evan",
+        "state": "NJ",
+        "zip": "22303"
+      },
+      "account_number": "21415",
+      "box_1_nonemployee_compensation": 42216.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 42216.48,
+      "_meta": {
+        "client_id": "C0116"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Daniel Leonard",
+        "tin": "936-80-8588",
+        "address": "30299 Dennis Passage Apt. 920",
+        "city": "New Evan",
+        "state": "NJ",
+        "zip": "22303"
+      },
+      "account_number": "33680",
+      "box_1_nonemployee_compensation": 15389.88,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 15389.88,
+      "_meta": {
+        "client_id": "C0116"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Daniel Leonard",
+        "tin": "936-80-8588",
+        "address": "30299 Dennis Passage Apt. 920",
+        "city": "New Evan",
+        "state": "NJ",
+        "zip": "22303"
+      },
+      "account_number": "52054",
+      "box_1_nonemployee_compensation": 39186.25,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 39186.25,
+      "_meta": {
+        "client_id": "C0116"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Daniel Leonard",
+        "tin": "936-80-8588",
+        "address": "30299 Dennis Passage Apt. 920",
+        "city": "New Evan",
+        "state": "NJ",
+        "zip": "22303"
+      },
+      "account_number": "57603",
+      "box_1_nonemployee_compensation": 60125.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 60125.89,
+      "_meta": {
+        "client_id": "C0116"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 200220.78
+}

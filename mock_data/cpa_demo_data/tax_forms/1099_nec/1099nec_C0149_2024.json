@@ -1,0 +1,182 @@
+{
+  "client_id": "C0149",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "37559",
+      "box_1_nonemployee_compensation": 66329.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 66329.37,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "18645",
+      "box_1_nonemployee_compensation": 70502.14,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 70502.14,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "38500",
+      "box_1_nonemployee_compensation": 48817.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 48817.24,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "82413",
+      "box_1_nonemployee_compensation": 56809.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 56809.28,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "99946",
+      "box_1_nonemployee_compensation": 2722.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 2722.21,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Adam Jennings",
+        "tin": "956-43-5290",
+        "address": "55770 Timothy Road",
+        "city": "Ramseytown",
+        "state": "MA",
+        "zip": "60875"
+      },
+      "account_number": "88086",
+      "box_1_nonemployee_compensation": 20412.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 20412.5,
+      "_meta": {
+        "client_id": "C0149"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 265592.74
+}

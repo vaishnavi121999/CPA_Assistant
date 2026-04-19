@@ -1,39 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "865416-40",
+  "control_number": "370756-37",
   "employer": {
-    "name": "Fieldtown Family Practice PC",
-    "ein": "99-2259379",
-    "address": "8447 Linda Spur",
-    "city": "Port Ashley",
-    "state": "SD",
-    "zip": "53728"
+    "name": "SPDR S&P 500 ETF TRUST",
+    "ein": "99-1037485",
+    "address": "43842 Mendez Course Apt. 992",
+    "city": "Staceyhaven",
+    "state": "IN",
+    "zip": "22940"
   },
   "employee": {
-    "name": "Darlene Ray",
-    "ssn": "917-41-2412",
-    "address": "8447 Linda Spur",
-    "city": "Port Ashley",
-    "state": "SD",
-    "zip": "53728"
+    "name": "Fernando Donovan",
+    "ssn": "969-43-1515",
+    "address": "43842 Mendez Course Apt. 992",
+    "city": "Staceyhaven",
+    "state": "IN",
+    "zip": "22940"
   },
-  "box_1_wages_tips_other_comp": 228730,
-  "box_2_federal_income_tax_withheld": 46530.41,
+  "box_1_wages_tips_other_comp": 558802,
+  "box_2_federal_income_tax_withheld": 117329.08,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 228730,
-  "box_6_medicare_tax_withheld": 3316.59,
+  "box_5_medicare_wages_tips": 558802,
+  "box_6_medicare_tax_withheld": 8102.63,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 6166
+      "amount": 12812
     },
     {
       "code": "W",
       "label": "HSA contributions",
-      "amount": 2791
+      "amount": 1863
     }
   ],
   "box_13": {
@@ -42,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "SD",
-  "box_15_state_employer_id": "68315400",
-  "box_16_state_wages": 228730,
-  "box_17_state_income_tax": 18314.77,
+  "box_15_state": "IN",
+  "box_15_state_employer_id": "25475060",
+  "box_16_state_wages": 558802,
+  "box_17_state_income_tax": 33654.36,
   "_meta": {
     "client_id": "C0046",
     "source": "synthetic"

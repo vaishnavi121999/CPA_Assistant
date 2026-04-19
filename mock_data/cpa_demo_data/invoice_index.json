@@ -1,252 +1,252 @@
 [
   {
-    "invoice_id": "INV-2025-7471",
-    "client_id": "C0011",
-    "client_name": "Santana Family Foundation",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-02-17",
-    "amount": 5905.12,
-    "expense_category": "Legal",
-    "file": "documents/invoices/invoice_001_C0011.pdf"
+    "invoice_id": "INV-2025-7444",
+    "client_id": "C0020",
+    "client_name": "Port Katelynfort Health Initiative",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-12-11",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_001_C0020.pdf"
   },
   {
-    "invoice_id": "INV-2025-5769",
-    "client_id": "C0103",
-    "client_name": "Meadow Brook Equine Services",
+    "invoice_id": "INV-2025-1115",
+    "client_id": "C0063",
+    "client_name": "Maris Tech Ltd.",
     "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-02-16",
-    "amount": 9847.31,
-    "expense_category": "IT",
-    "file": "documents/invoices/invoice_002_C0103.pdf"
+    "date": "2025-11-19",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_002_C0063.pdf"
   },
   {
-    "invoice_id": "INV-2025-3907",
-    "client_id": "C0129",
-    "client_name": "Fairway Benefits Group",
+    "invoice_id": "INV-2025-8247",
+    "client_id": "C0038",
+    "client_name": "LXP Industrial Trust",
     "vendor": "Summit Office Supply Co.",
-    "date": "2026-03-19",
+    "date": "2025-12-31",
     "amount": 44478.75,
     "expense_category": "Construction",
-    "file": "documents/invoices/invoice_003_C0129.pdf"
+    "file": "documents/invoices/invoice_003_C0038.pdf"
   },
   {
-    "invoice_id": "INV-2025-1745",
-    "client_id": "C0012",
-    "client_name": "Milestone Developmental Group",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-01-15",
-    "amount": 22630.88,
-    "expense_category": "Marketing",
-    "file": "documents/invoices/invoice_004_C0012.pdf"
+    "invoice_id": "INV-2025-8661",
+    "client_id": "C0145",
+    "client_name": "Alphabet Inc.",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2026-01-30",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_004_C0145.pdf"
   },
   {
-    "invoice_id": "INV-2025-9999",
-    "client_id": "C0028",
-    "client_name": "Cherry Lane Catering Co",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-01-11",
-    "amount": 9847.31,
-    "expense_category": "IT",
-    "file": "documents/invoices/invoice_005_C0028.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-4068",
-    "client_id": "C0097",
-    "client_name": "Timberline Builders Inc",
-    "vendor": "Marigold Marketing Agency",
-    "date": "2025-12-28",
-    "amount": 22630.88,
-    "expense_category": "Marketing",
-    "file": "documents/invoices/invoice_006_C0097.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-6696",
-    "client_id": "C0005",
-    "client_name": "Hillside Homes Inc",
-    "vendor": "Summit Office Supply Co.",
-    "date": "2026-02-25",
+    "invoice_id": "INV-2025-3114",
+    "client_id": "C0066",
+    "client_name": "Moncler S.p.A./ADR",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2025-12-03",
     "amount": 5905.12,
     "expense_category": "Legal",
-    "file": "documents/invoices/invoice_007_C0005.pdf"
+    "file": "documents/invoices/invoice_005_C0066.pdf"
   },
   {
-    "invoice_id": "INV-2025-2600",
-    "client_id": "C0098",
-    "client_name": "Granite State Construction LLC",
-    "vendor": "Summit Office Supply Co.",
-    "date": "2025-12-13",
-    "amount": 5905.12,
-    "expense_category": "Legal",
-    "file": "documents/invoices/invoice_008_C0098.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-6246",
-    "client_id": "C0106",
-    "client_name": "Pine Valley Optometry LLC",
+    "invoice_id": "INV-2025-7571",
+    "client_id": "C0048",
+    "client_name": "Williams Photography",
     "vendor": "Marigold Marketing Agency",
-    "date": "2026-04-10",
-    "amount": 22630.88,
-    "expense_category": "Marketing",
-    "file": "documents/invoices/invoice_009_C0106.pdf"
+    "date": "2025-11-21",
+    "amount": 44478.75,
+    "expense_category": "Construction",
+    "file": "documents/invoices/invoice_006_C0048.pdf"
   },
   {
-    "invoice_id": "INV-2025-1127",
-    "client_id": "C0063",
-    "client_name": "Carbon Forge Metalworks",
-    "vendor": "Cedarwood Construction LLC",
-    "date": "2025-12-14",
-    "amount": 9847.31,
-    "expense_category": "IT",
-    "file": "documents/invoices/invoice_010_C0063.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-2297",
-    "client_id": "C0114",
-    "client_name": "Howard Consulting",
-    "vendor": "Summit Office Supply Co.",
+    "invoice_id": "INV-2025-7753",
+    "client_id": "C0085",
+    "client_name": "Maase Inc.",
+    "vendor": "Bluestream IT Solutions",
     "date": "2025-10-23",
     "amount": 9847.31,
     "expense_category": "IT",
-    "file": "documents/invoices/invoice_011_C0114.pdf"
+    "file": "documents/invoices/invoice_007_C0085.pdf"
   },
   {
-    "invoice_id": "INV-2025-4482",
-    "client_id": "C0073",
-    "client_name": "Oak & Ivy Outdoor Services",
-    "vendor": "Marigold Marketing Agency",
-    "date": "2026-02-13",
-    "amount": 2289.19,
-    "expense_category": "Office",
-    "file": "documents/invoices/invoice_012_C0073.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-6061",
-    "client_id": "C0137",
-    "client_name": "Bayshore Wealth Management LLC",
+    "invoice_id": "INV-2025-8809",
+    "client_id": "C0097",
+    "client_name": "Avalyn Pharma Inc.",
     "vendor": "Northgate Legal Services PLLC",
-    "date": "2025-12-11",
-    "amount": 2289.19,
-    "expense_category": "Office",
-    "file": "documents/invoices/invoice_013_C0137.pdf"
+    "date": "2026-03-17",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_008_C0097.pdf"
   },
   {
-    "invoice_id": "INV-2025-4583",
-    "client_id": "C0081",
-    "client_name": "South Travis Community Foundation",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2025-11-12",
-    "amount": 2289.19,
-    "expense_category": "Office",
-    "file": "documents/invoices/invoice_014_C0081.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-2863",
-    "client_id": "C0132",
-    "client_name": "Cornerstone Insurance Brokers",
-    "vendor": "Cedarwood Construction LLC",
-    "date": "2026-03-12",
+    "invoice_id": "INV-2025-2709",
+    "client_id": "C0057",
+    "client_name": "Cabaletta Bio, Inc.",
+    "vendor": "Summit Office Supply Co.",
+    "date": "2025-11-19",
     "amount": 22630.88,
     "expense_category": "Marketing",
-    "file": "documents/invoices/invoice_015_C0132.pdf"
+    "file": "documents/invoices/invoice_009_C0057.pdf"
   },
   {
-    "invoice_id": "INV-2025-5664",
-    "client_id": "C0058",
-    "client_name": "Sapphire Hotels Group",
-    "vendor": "Summit Office Supply Co.",
+    "invoice_id": "INV-2025-5867",
+    "client_id": "C0037",
+    "client_name": "PC Partner Group Ltd/ADR",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2025-11-18",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_010_C0037.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-1477",
+    "client_id": "C0051",
+    "client_name": "LQR House Inc.",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2026-03-29",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_011_C0051.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-1376",
+    "client_id": "C0120",
+    "client_name": "Johnson & Associates",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2025-11-05",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_012_C0120.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-6448",
+    "client_id": "C0055",
+    "client_name": "Nolan Design Studio",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2026-01-27",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_013_C0055.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-8941",
+    "client_id": "C0119",
+    "client_name": "Friends of Cherylfurt Parks",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-11-20",
+    "amount": 9847.31,
+    "expense_category": "IT",
+    "file": "documents/invoices/invoice_014_C0119.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-9760",
+    "client_id": "C0065",
+    "client_name": "ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi/ADR",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2025-10-22",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_015_C0065.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2884",
+    "client_id": "C0071",
+    "client_name": "PLAYSTUDIOS, Inc.",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-10-23",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_016_C0071.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-2948",
+    "client_id": "C0034",
+    "client_name": "Brookfield Wealth Solutions Ltd.",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2026-02-19",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_017_C0034.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-1761",
+    "client_id": "C0026",
+    "client_name": "Juliemouth Literacy Initiative",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2026-01-01",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_018_C0026.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4219",
+    "client_id": "C0081",
+    "client_name": "Relativity Holdings Inc.",
+    "vendor": "Cedarwood Construction LLC",
+    "date": "2025-11-19",
+    "amount": 5905.12,
+    "expense_category": "Legal",
+    "file": "documents/invoices/invoice_019_C0081.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-9858",
+    "client_id": "C0054",
+    "client_name": "David Parker DDS",
+    "vendor": "Cedarwood Construction LLC",
     "date": "2026-02-17",
     "amount": 2289.19,
     "expense_category": "Office",
-    "file": "documents/invoices/invoice_016_C0058.pdf"
+    "file": "documents/invoices/invoice_020_C0054.pdf"
   },
   {
-    "invoice_id": "INV-2025-8132",
-    "client_id": "C0117",
-    "client_name": "Gulfstream Freight LLC",
+    "invoice_id": "INV-2025-6936",
+    "client_id": "C0026",
+    "client_name": "Juliemouth Literacy Initiative",
+    "vendor": "Northgate Legal Services PLLC",
+    "date": "2025-10-27",
+    "amount": 2289.19,
+    "expense_category": "Office",
+    "file": "documents/invoices/invoice_021_C0026.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-9794",
+    "client_id": "C0020",
+    "client_name": "Port Katelynfort Health Initiative",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2025-12-30",
+    "amount": 44478.75,
+    "expense_category": "Construction",
+    "file": "documents/invoices/invoice_022_C0020.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-4096",
+    "client_id": "C0018",
+    "client_name": "Julong Holding Ltd",
     "vendor": "Marigold Marketing Agency",
-    "date": "2025-10-30",
-    "amount": 2289.19,
-    "expense_category": "Office",
-    "file": "documents/invoices/invoice_017_C0117.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-8621",
-    "client_id": "C0100",
-    "client_name": "Coastal Breeze Renewables Inc",
-    "vendor": "Summit Office Supply Co.",
-    "date": "2026-02-09",
+    "date": "2025-10-21",
     "amount": 9847.31,
     "expense_category": "IT",
-    "file": "documents/invoices/invoice_018_C0100.pdf"
+    "file": "documents/invoices/invoice_023_C0018.pdf"
   },
   {
-    "invoice_id": "INV-2025-8408",
-    "client_id": "C0102",
-    "client_name": "Prairie Wind Solar LLC",
-    "vendor": "Summit Office Supply Co.",
-    "date": "2026-01-25",
-    "amount": 44478.75,
-    "expense_category": "Construction",
-    "file": "documents/invoices/invoice_019_C0102.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-3304",
-    "client_id": "C0002",
-    "client_name": "Riverfront Litigation Group LLP",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-03-01",
-    "amount": 22630.88,
-    "expense_category": "Marketing",
-    "file": "documents/invoices/invoice_020_C0002.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-5169",
-    "client_id": "C0082",
-    "client_name": "Fieldstone Investment Group",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-03-01",
-    "amount": 9847.31,
-    "expense_category": "IT",
-    "file": "documents/invoices/invoice_021_C0082.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-4889",
-    "client_id": "C0007",
-    "client_name": "Estate Brokers of the Bay Area LLC",
-    "vendor": "Summit Office Supply Co.",
-    "date": "2026-01-22",
-    "amount": 44478.75,
-    "expense_category": "Construction",
-    "file": "documents/invoices/invoice_022_C0007.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-9934",
-    "client_id": "C0106",
-    "client_name": "Pine Valley Optometry LLC",
-    "vendor": "Cedarwood Construction LLC",
-    "date": "2025-12-28",
-    "amount": 9847.31,
-    "expense_category": "IT",
-    "file": "documents/invoices/invoice_023_C0106.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-2868",
-    "client_id": "C0118",
-    "client_name": "Portside Marine Holdings",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2026-02-22",
-    "amount": 2289.19,
-    "expense_category": "Office",
-    "file": "documents/invoices/invoice_024_C0118.pdf"
-  },
-  {
-    "invoice_id": "INV-2025-2855",
-    "client_id": "C0027",
-    "client_name": "Trellis Farms Organic Co-op",
-    "vendor": "Northgate Legal Services PLLC",
-    "date": "2025-10-25",
+    "invoice_id": "INV-2025-6066",
+    "client_id": "C0147",
+    "client_name": "Kairos Pharma, LTD.",
+    "vendor": "Bluestream IT Solutions",
+    "date": "2026-03-28",
     "amount": 5905.12,
     "expense_category": "Legal",
-    "file": "documents/invoices/invoice_025_C0027.pdf"
+    "file": "documents/invoices/invoice_024_C0147.pdf"
+  },
+  {
+    "invoice_id": "INV-2025-6781",
+    "client_id": "C0015",
+    "client_name": "REINSURANCE GROUP OF AMERICA INC",
+    "vendor": "Marigold Marketing Agency",
+    "date": "2026-03-24",
+    "amount": 22630.88,
+    "expense_category": "Marketing",
+    "file": "documents/invoices/invoice_025_C0015.pdf"
   }
 ]

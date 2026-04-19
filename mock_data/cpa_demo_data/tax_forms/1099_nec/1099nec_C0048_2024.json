@@ -1,0 +1,240 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "55017",
+      "box_1_nonemployee_compensation": 71344.66,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 71344.66,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "91928",
+      "box_1_nonemployee_compensation": 73586.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 73586.45,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "80806",
+      "box_1_nonemployee_compensation": 48505.22,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 48505.22,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "85195",
+      "box_1_nonemployee_compensation": 68311.18,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 68311.18,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "36976",
+      "box_1_nonemployee_compensation": 78212.71,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 78212.71,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "64916",
+      "box_1_nonemployee_compensation": 7916.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 7916.86,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "81302",
+      "box_1_nonemployee_compensation": 79254.56,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 79254.56,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "969-67-9834",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "85427",
+      "box_1_nonemployee_compensation": 42286.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 42286.15,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 469417.79
+}

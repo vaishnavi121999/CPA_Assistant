@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "932196-34",
+  "employer": {
+    "name": "Summit Research Laboratories",
+    "ein": "99-4728785",
+    "address": "8148 Morales Loop",
+    "city": "New John",
+    "state": "GA",
+    "zip": "63726"
+  },
+  "employee": {
+    "name": "Melissa Wiley",
+    "ssn": "983-43-5967",
+    "address": "518 Robinson Meadow Apt. 745",
+    "city": "Port Kimland",
+    "state": "OR",
+    "zip": "37672"
+  },
+  "box_1_wages_tips_other_comp": 437305,
+  "box_2_federal_income_tax_withheld": 93700.68,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 437305,
+  "box_6_medicare_tax_withheld": 6340.92,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18202
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "OR",
+  "box_15_state_employer_id": "92621946",
+  "box_16_state_wages": 437305,
+  "box_17_state_income_tax": 15199.41,
+  "_meta": {
+    "client_id": "C0074",
+    "source": "synthetic"
+  }
+}

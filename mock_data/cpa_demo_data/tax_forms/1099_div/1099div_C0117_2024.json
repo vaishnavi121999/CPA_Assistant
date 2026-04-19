@@ -1,0 +1,97 @@
+{
+  "client_id": "C0117",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "931-22-7997",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1a_total_ordinary_dividends": 14107.5,
+      "box_1b_qualified_dividends": 8747.36,
+      "box_2a_total_capital_gain_distribution": 366.47,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 705.38,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "931-22-7997",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1a_total_ordinary_dividends": 3439.22,
+      "box_1b_qualified_dividends": 2970.48,
+      "box_2a_total_capital_gain_distribution": 869.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 171.96,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "931-22-7997",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1a_total_ordinary_dividends": 13008.41,
+      "box_1b_qualified_dividends": 9885.4,
+      "box_2a_total_capital_gain_distribution": 2859.23,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 650.42,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    }
+  ]
+}

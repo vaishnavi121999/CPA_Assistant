@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-04-28",
+  "corporation": {
+    "name": "Relativity Holdings Inc.",
+    "ein": "99-2305413",
+    "address": "38367 Teresa Divide Suite 103",
+    "city": "West Aaronfurt",
+    "state": "MI",
+    "zip": "68626",
+    "date_incorporated": "2022-08-17",
+    "s_election_effective": "2015-07-02",
+    "business_activity_code": "541511",
+    "total_assets": 1295791,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 8645427,
+    "returns_and_allowances": 172908,
+    "cost_of_goods_sold": 4067729,
+    "gross_profit": 4577698
+  },
+  "deductions": {
+    "compensation_of_officers": 1016932,
+    "salaries_and_wages": 1694887,
+    "repairs_and_maintenance": 203386,
+    "rents": 542363,
+    "taxes_and_licenses": 271181,
+    "interest": 135590,
+    "depreciation": 338977,
+    "advertising": 203386,
+    "other_deductions": 2372842
+  },
+  "ordinary_business_income": 1865878,
+  "separately_stated_items": {
+    "interest_income": 13571,
+    "dividends": 7436,
+    "net_long_term_capital_gain": 41328,
+    "section_179_deduction": 78096,
+    "charitable_contributions": 13300
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Relativity Holdings Inc.",
+        "ein": "99-2305413"
+      },
+      "shareholder": {
+        "name": "Robert Hall",
+        "ssn": "934-85-9977",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "1162 Mullen Club, East Joshuaberg, NM 20227"
+      },
+      "box_1_ordinary_business_income_loss": 1865878.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 13571.0,
+      "box_5a_ordinary_dividends": 7436.0,
+      "box_5b_qualified_dividends": 6692.4,
+      "box_8a_net_long_term_capital_gain": 41328.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 78096.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 13300.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1024372.06
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1865878.0,
+          "w2_wages": 1694887.25,
+          "uba_of_qualified_property": 2711819.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0081",
+    "source": "synthetic"
+  }
+}

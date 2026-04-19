@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "253607-28",
+  "employer": {
+    "name": "Mapletree Automotive Group",
+    "ein": "99-5103942",
+    "address": "9692 Hicks Plaza Suite 653",
+    "city": "South Cassandra",
+    "state": "OK",
+    "zip": "65795"
+  },
+  "employee": {
+    "name": "William Buchanan",
+    "ssn": "931-70-1004",
+    "address": "2904 Vanessa Plains",
+    "city": "New Jason",
+    "state": "OH",
+    "zip": "33354"
+  },
+  "box_1_wages_tips_other_comp": 174868,
+  "box_2_federal_income_tax_withheld": 27421.04,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 174868,
+  "box_6_medicare_tax_withheld": 2535.59,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 11092
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3518
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 26230.2
+    }
+  ],
+  "box_15_state": "OH",
+  "box_15_state_employer_id": "53397675",
+  "box_16_state_wages": 174868,
+  "box_17_state_income_tax": 13465.17,
+  "_meta": {
+    "client_id": "C0028",
+    "source": "synthetic"
+  }
+}

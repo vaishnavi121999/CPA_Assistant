@@ -1,0 +1,240 @@
+{
+  "client_id": "C0064",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "42151",
+      "box_1_nonemployee_compensation": 64785.83,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 64785.83,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "66868",
+      "box_1_nonemployee_compensation": 65472.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 65472.15,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "76694",
+      "box_1_nonemployee_compensation": 22866.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 22866.8,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "63046",
+      "box_1_nonemployee_compensation": 40661.64,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 40661.64,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "49366",
+      "box_1_nonemployee_compensation": 76239.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 76239.89,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "29394",
+      "box_1_nonemployee_compensation": 9860.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 9860.0,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "38698",
+      "box_1_nonemployee_compensation": 19054.58,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 19054.58,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "997-85-9520",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "30087",
+      "box_1_nonemployee_compensation": 37951.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 37951.28,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 336892.17
+}

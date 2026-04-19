@@ -1,0 +1,153 @@
+{
+  "client_id": "C0018",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-4802391",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "22324",
+      "box_1_nonemployee_compensation": 28168.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 28168.03,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-4802391",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "89450",
+      "box_1_nonemployee_compensation": 21734.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 21734.77,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-4802391",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "17752",
+      "box_1_nonemployee_compensation": 78587.79,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 78587.79,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-4802391",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "10226",
+      "box_1_nonemployee_compensation": 8995.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 8995.99,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-4802391",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "52842",
+      "box_1_nonemployee_compensation": 2487.41,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 2487.41,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 139973.99
+}

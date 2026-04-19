@@ -1,0 +1,63 @@
+{
+  "client_id": "C0078",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1_interest_income": 1797.3,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1_interest_income": 4189.77,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    }
+  ]
+}

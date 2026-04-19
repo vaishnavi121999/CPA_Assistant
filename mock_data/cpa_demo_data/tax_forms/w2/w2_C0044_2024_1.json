@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "907788-19",
+  "control_number": "285715-47",
   "employer": {
-    "name": "Westside Urgent Care Inc",
-    "ein": "99-9014965",
-    "address": "37058 Mcdonald Plaza",
-    "city": "Williamville",
-    "state": "WY",
-    "zip": "17510"
+    "name": "Cascade Medical Systems Inc",
+    "ein": "99-7317976",
+    "address": "702 Thomas Spring Apt. 160",
+    "city": "South Philipshire",
+    "state": "SC",
+    "zip": "90957"
   },
   "employee": {
-    "name": "Sara Little",
-    "ssn": "912-85-2106",
-    "address": "37058 Mcdonald Plaza",
-    "city": "Williamville",
-    "state": "WY",
-    "zip": "17510"
+    "name": "Tyler Johnson",
+    "ssn": "943-99-8202",
+    "address": "473 Derek Cliffs",
+    "city": "West Kimberlymouth",
+    "state": "PW",
+    "zip": "59751"
   },
-  "box_1_wages_tips_other_comp": 185326,
-  "box_2_federal_income_tax_withheld": 32717.68,
+  "box_1_wages_tips_other_comp": 391243,
+  "box_2_federal_income_tax_withheld": 67119.34,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 185326,
-  "box_6_medicare_tax_withheld": 2687.23,
+  "box_5_medicare_wages_tips": 391243,
+  "box_6_medicare_tax_withheld": 5673.02,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 19434
+      "amount": 10168
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1816
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "WY",
-  "box_15_state_employer_id": "11851322",
-  "box_16_state_wages": 185326,
-  "box_17_state_income_tax": 13153.8,
+  "box_15_state": "PW",
+  "box_15_state_employer_id": "45506648",
+  "box_16_state_wages": 391243,
+  "box_17_state_income_tax": 17041.62,
   "_meta": {
     "client_id": "C0044",
     "source": "synthetic"

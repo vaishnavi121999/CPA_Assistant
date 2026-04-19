@@ -67,3 +67,5 @@ Thumbs.db
 
 # Graphify artifacts
 graphify-out/
+
+.playwright-mcp/

@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-24",
+  "partnership": {
+    "name": "REINSURANCE GROUP OF AMERICA INC",
+    "ein": "99-6225481",
+    "address": "262 Gilbert Plain Suite 769",
+    "city": "Garciastad",
+    "state": "GU",
+    "zip": "35680",
+    "date_business_started": "2017-10-28",
+    "business_activity_code": "541512",
+    "total_assets": 6917283,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 14111952,
+    "returns_and_allowances": 211679,
+    "cost_of_goods_sold": 5327835,
+    "gross_profit": 8784117
+  },
+  "deductions": {
+    "salaries_and_wages": 2131134,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 290609,
+    "rent": 871827,
+    "taxes_and_licenses": 387478,
+    "interest": 242174,
+    "depreciation": 484348,
+    "other_deductions": 3874789
+  },
+  "ordinary_business_income": 4424979,
+  "separately_stated_items": {
+    "interest_income": 4575,
+    "dividends": 3029,
+    "net_long_term_capital_gain": 30599,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 204684,
+    "charitable_contributions": 11302
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Matthew Atkinson",
+        "tin": "962-28-4933",
+        "partner_type": "individual",
+        "address": "12347 King Radial, South Amandaville, MD 72032",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0104,
+        "loss_sharing_pct": 0.0104,
+        "capital_ownership_pct": 0.0104
+      },
+      "box_1_ordinary_business_income_loss": 46019.78,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 47.58,
+      "box_6a_ordinary_dividends": 31.5,
+      "box_6b_qualified_dividends": 28.35,
+      "box_9a_net_long_term_capital_gain_loss": 318.23,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2128.71,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 117.54
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 46019.78
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 32123
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 46019.78,
+          "w2_wages": 22163.79
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 150804,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 46019.78,
+        "withdrawals_and_distributions": -32123,
+        "ending_capital": 164700
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Michael Richmond",
+        "tin": "920-94-7230",
+        "partner_type": "individual",
+        "address": "7540 Mckenzie Shore, Lake Samanthabury, KS 72948",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1973,
+        "loss_sharing_pct": 0.1973,
+        "capital_ownership_pct": 0.1973
+      },
+      "box_1_ordinary_business_income_loss": 873048.36,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 902.65,
+      "box_6a_ordinary_dividends": 597.62,
+      "box_6b_qualified_dividends": 537.86,
+      "box_9a_net_long_term_capital_gain_loss": 6037.18,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 40384.15,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2229.88
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 873048.36
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 652566
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 873048.36,
+          "w2_wages": 420472.75
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 220436,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 873048.36,
+        "withdrawals_and_distributions": -652566,
+        "ending_capital": 440918
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Mark Haynes",
+        "tin": "981-53-4922",
+        "partner_type": "individual",
+        "address": "376 Renee Lock, Kevinbury, ME 28076",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2548,
+        "loss_sharing_pct": 0.2548,
+        "capital_ownership_pct": 0.2548
+      },
+      "box_1_ordinary_business_income_loss": 1127484.65,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1165.71,
+      "box_6a_ordinary_dividends": 771.79,
+      "box_6b_qualified_dividends": 694.61,
+      "box_9a_net_long_term_capital_gain_loss": 7796.63,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 52153.48,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2879.75
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1127484.65
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 745123
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1127484.65,
+          "w2_wages": 543012.96
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 428113,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1127484.65,
+        "withdrawals_and_distributions": -745123,
+        "ending_capital": 810474
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Moon Ltd",
+        "tin": "946-68-4058",
+        "partner_type": "individual",
+        "address": "604 Madeline Overpass Suite 656, Port Ethanview, NY 09199",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1595,
+        "loss_sharing_pct": 0.1595,
+        "capital_ownership_pct": 0.1595
+      },
+      "box_1_ordinary_business_income_loss": 705784.15,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 729.71,
+      "box_6a_ordinary_dividends": 483.13,
+      "box_6b_qualified_dividends": 434.81,
+      "box_9a_net_long_term_capital_gain_loss": 4880.54,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 32647.1,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1802.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 705784.15
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 330131
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 705784.15,
+          "w2_wages": 339915.88
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 482639,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 705784.15,
+        "withdrawals_and_distributions": -330131,
+        "ending_capital": 858292
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Lance Li",
+        "tin": "956-78-4864",
+        "partner_type": "individual",
+        "address": "0027 Aaron Flats Suite 591, East Johnberg, PR 78359",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1845,
+        "loss_sharing_pct": 0.1845,
+        "capital_ownership_pct": 0.1845
+      },
+      "box_1_ordinary_business_income_loss": 816408.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 844.09,
+      "box_6a_ordinary_dividends": 558.85,
+      "box_6b_qualified_dividends": 502.97,
+      "box_9a_net_long_term_capital_gain_loss": 5645.52,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 37764.2,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2085.22
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 816408.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 342862
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 816408.63,
+          "w2_wages": 393194.23
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 114526,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 816408.63,
+        "withdrawals_and_distributions": -342862,
+        "ending_capital": 588072
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Rebecca Flores",
+        "tin": "935-14-4946",
+        "partner_type": "individual",
+        "address": "242 Marsh Flat Apt. 652, Waltershire, IN 03218",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0263,
+        "loss_sharing_pct": 0.0263,
+        "capital_ownership_pct": 0.0263
+      },
+      "box_1_ordinary_business_income_loss": 116376.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 120.32,
+      "box_6a_ordinary_dividends": 79.66,
+      "box_6b_qualified_dividends": 71.7,
+      "box_9a_net_long_term_capital_gain_loss": 804.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 5383.19,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 297.24
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 116376.95
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 92585
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 116376.95,
+          "w2_wages": 56048.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 204363,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 116376.95,
+        "withdrawals_and_distributions": -92585,
+        "ending_capital": 228154
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "REINSURANCE GROUP OF AMERICA INC",
+        "ein": "99-6225481"
+      },
+      "partner": {
+        "name": "Tammy Holland",
+        "tin": "956-95-9667",
+        "partner_type": "individual",
+        "address": "73420 Williamson Rapid, Edwardstad, GA 74850",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1672,
+        "loss_sharing_pct": 0.1672,
+        "capital_ownership_pct": 0.1672
+      },
+      "box_1_ordinary_business_income_loss": 739856.49,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 764.94,
+      "box_6a_ordinary_dividends": 506.45,
+      "box_6b_qualified_dividends": 455.8,
+      "box_9a_net_long_term_capital_gain_loss": 5116.15,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 34223.16,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1889.69
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 739856.49
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 566431
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 739856.49,
+          "w2_wages": 356325.61
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 152005,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 739856.49,
+        "withdrawals_and_distributions": -566431,
+        "ending_capital": 325430
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0015",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-07-21",
+  "corporation": {
+    "name": "BANK OF AMERICA CORP /DE/",
+    "ein": "99-7441777",
+    "address": "995 Hernandez Cliff Suite 744",
+    "city": "Marshallshire",
+    "state": "WI",
+    "zip": "78019",
+    "date_incorporated": "2014-05-03",
+    "s_election_effective": "2011-11-02",
+    "business_activity_code": "561320",
+    "total_assets": 4183560,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 17674705,
+    "returns_and_allowances": 353494,
+    "cost_of_goods_sold": 9360993,
+    "gross_profit": 8313712
+  },
+  "deductions": {
+    "compensation_of_officers": 2340248,
+    "salaries_and_wages": 3900414,
+    "repairs_and_maintenance": 468049,
+    "rents": 1248132,
+    "taxes_and_licenses": 624066,
+    "interest": 312033,
+    "depreciation": 780082,
+    "advertising": 468049,
+    "other_deductions": 5460579
+  },
+  "ordinary_business_income": 2073049,
+  "separately_stated_items": {
+    "interest_income": 12137,
+    "dividends": 4706,
+    "net_long_term_capital_gain": 1183,
+    "section_179_deduction": 192496,
+    "charitable_contributions": 1631
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "BANK OF AMERICA CORP /DE/",
+        "ein": "99-7441777"
+      },
+      "shareholder": {
+        "name": "Diana Thompson",
+        "ssn": "928-26-7015",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "3645 Williams Streets Apt. 822, South Zacharyland, MH 31342"
+      },
+      "box_1_ordinary_business_income_loss": 2073049.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 12137.0,
+      "box_5a_ordinary_dividends": 4706.0,
+      "box_5b_qualified_dividends": 4235.4,
+      "box_8a_net_long_term_capital_gain": 1183.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 192496.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1631.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 78820.64
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2073049.0,
+          "w2_wages": 3900414.0,
+          "uba_of_qualified_property": 6240662.4
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0035",
+    "source": "synthetic"
+  }
+}

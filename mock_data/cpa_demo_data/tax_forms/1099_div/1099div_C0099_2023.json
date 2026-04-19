@@ -1,0 +1,67 @@
+{
+  "client_id": "C0099",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "954-62-2930",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1a_total_ordinary_dividends": 9981.6,
+      "box_1b_qualified_dividends": 5410.76,
+      "box_2a_total_capital_gain_distribution": 1651.84,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 499.08,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Jessica Lawrence",
+        "tin": "954-62-2930",
+        "address": "489 Brittney Causeway Apt. 001",
+        "city": "West Jenniferton",
+        "state": "GA",
+        "zip": "55128"
+      },
+      "box_1a_total_ordinary_dividends": 13867.23,
+      "box_1b_qualified_dividends": 8285.45,
+      "box_2a_total_capital_gain_distribution": 1685.38,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 693.36,
+      "box_7_foreign_tax_paid": 249.18,
+      "_meta": {
+        "client_id": "C0099"
+      }
+    }
+  ]
+}

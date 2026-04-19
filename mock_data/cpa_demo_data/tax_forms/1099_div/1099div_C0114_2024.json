@@ -1,0 +1,127 @@
+{
+  "client_id": "C0114",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "933-97-2644",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 13503.26,
+      "box_1b_qualified_dividends": 11544.92,
+      "box_2a_total_capital_gain_distribution": 2158.08,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 675.16,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "933-97-2644",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 2120.1,
+      "box_1b_qualified_dividends": 1867.14,
+      "box_2a_total_capital_gain_distribution": 2954.37,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 106.0,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "933-97-2644",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 3295.43,
+      "box_1b_qualified_dividends": 3069.4,
+      "box_2a_total_capital_gain_distribution": 1577.48,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 164.77,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "933-97-2644",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 12154.39,
+      "box_1b_qualified_dividends": 6656.2,
+      "box_2a_total_capital_gain_distribution": 401.18,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 607.72,
+      "box_7_foreign_tax_paid": 181.97,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    }
+  ]
+}

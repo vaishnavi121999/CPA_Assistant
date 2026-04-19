@@ -1,39 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "427252-26",
+  "control_number": "782420-41",
   "employer": {
-    "name": "Riverstone Dental Group",
-    "ein": "99-9692311",
-    "address": "588 Tucker Hill",
-    "city": "Scottport",
-    "state": "DE",
-    "zip": "85898"
+    "name": "Serina Therapeutics, Inc.",
+    "ein": "99-1010766",
+    "address": "120 Love Camp Apt. 102",
+    "city": "Houstonborough",
+    "state": "TX",
+    "zip": "33519"
   },
   "employee": {
-    "name": "Manuel Moon",
-    "ssn": "923-59-9246",
-    "address": "588 Tucker Hill",
-    "city": "Scottport",
-    "state": "DE",
-    "zip": "85898"
+    "name": "Crystal Lewis",
+    "ssn": "939-98-8472",
+    "address": "120 Love Camp Apt. 102",
+    "city": "Houstonborough",
+    "state": "TX",
+    "zip": "33519"
   },
-  "box_1_wages_tips_other_comp": 218786,
-  "box_2_federal_income_tax_withheld": 45436.34,
+  "box_1_wages_tips_other_comp": 748351,
+  "box_2_federal_income_tax_withheld": 123326.15,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 218786,
-  "box_6_medicare_tax_withheld": 3172.4,
+  "box_5_medicare_wages_tips": 748351,
+  "box_6_medicare_tax_withheld": 10851.09,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 12153
-    },
-    {
-      "code": "W",
-      "label": "HSA contributions",
-      "amount": 2410
+      "amount": 9986
     }
   ],
   "box_13": {
@@ -42,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "DE",
-  "box_15_state_employer_id": "89010042",
-  "box_16_state_wages": 218786,
-  "box_17_state_income_tax": 14790.2,
+  "box_15_state": "TX",
+  "box_15_state_employer_id": "33814342",
+  "box_16_state_wages": 748351,
+  "box_17_state_income_tax": 33948.44,
   "_meta": {
     "client_id": "C0110",
     "source": "synthetic"

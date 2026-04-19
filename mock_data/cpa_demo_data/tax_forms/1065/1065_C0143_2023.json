@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-06-22",
+  "partnership": {
+    "name": "PTC INC.",
+    "ein": "99-3402439",
+    "address": "60463 Katherine Circles",
+    "city": "Taylorborough",
+    "state": "NM",
+    "zip": "23710",
+    "date_business_started": "2015-10-24",
+    "business_activity_code": "236220",
+    "total_assets": 6589857,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 7415926,
+    "returns_and_allowances": 111238,
+    "cost_of_goods_sold": 3172680,
+    "gross_profit": 4243246
+  },
+  "deductions": {
+    "salaries_and_wages": 1269072,
+    "guaranteed_payments_to_partners": 57052,
+    "repairs_and_maintenance": 173055,
+    "rent": 519165,
+    "taxes_and_licenses": 230740,
+    "interest": 144212,
+    "depreciation": 288425,
+    "other_deductions": 2307404
+  },
+  "ordinary_business_income": 1647416,
+  "separately_stated_items": {
+    "interest_income": 2819,
+    "dividends": 4285,
+    "net_long_term_capital_gain": 25638,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 27475,
+    "charitable_contributions": 1359
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "PTC INC.",
+        "ein": "99-3402439"
+      },
+      "partner": {
+        "name": "Nathaniel Christian",
+        "tin": "919-66-8581",
+        "partner_type": "individual",
+        "address": "71487 Peggy Crescent, Batesbury, IA 28241",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0828,
+        "loss_sharing_pct": 0.0828,
+        "capital_ownership_pct": 0.0828
+      },
+      "box_1_ordinary_business_income_loss": 136406.04,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 57052,
+      "box_5_interest_income": 233.41,
+      "box_6a_ordinary_dividends": 354.8,
+      "box_6b_qualified_dividends": 319.32,
+      "box_9a_net_long_term_capital_gain_loss": 2122.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2274.93,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 112.53
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 141129.95
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 75212
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 136406.04,
+          "w2_wages": 105079.18
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 344598,
+        "capital_contributed": 34613,
+        "current_year_net_income_loss": 136406.04,
+        "withdrawals_and_distributions": -75212,
+        "ending_capital": 440405
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "PTC INC.",
+        "ein": "99-3402439"
+      },
+      "partner": {
+        "name": "Tony Graves",
+        "tin": "994-94-2212",
+        "partner_type": "individual",
+        "address": "0256 Robinson Glens, Lynnville, TN 18294",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3393,
+        "loss_sharing_pct": 0.3393,
+        "capital_ownership_pct": 0.3393
+      },
+      "box_1_ordinary_business_income_loss": 558968.25,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 956.49,
+      "box_6a_ordinary_dividends": 1453.9,
+      "box_6b_qualified_dividends": 1308.51,
+      "box_9a_net_long_term_capital_gain_loss": 8698.97,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 9322.27,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 461.11
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 558968.25
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 317599
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 558968.25,
+          "w2_wages": 430596.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 404256,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 558968.25,
+        "withdrawals_and_distributions": -317599,
+        "ending_capital": 645625
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "PTC INC.",
+        "ein": "99-3402439"
+      },
+      "partner": {
+        "name": "Madeline Vasquez",
+        "tin": "979-34-8403",
+        "partner_type": "individual",
+        "address": "99156 Valdez Tunnel Suite 334, West Christopherland, MA 97570",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0728,
+        "loss_sharing_pct": 0.0728,
+        "capital_ownership_pct": 0.0728
+      },
+      "box_1_ordinary_business_income_loss": 119931.88,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 205.22,
+      "box_6a_ordinary_dividends": 311.95,
+      "box_6b_qualified_dividends": 280.75,
+      "box_9a_net_long_term_capital_gain_loss": 1866.45,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2000.18,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 98.94
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 119931.88
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 72544
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 119931.88,
+          "w2_wages": 92388.46
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 416512,
+        "capital_contributed": 16106,
+        "current_year_net_income_loss": 119931.88,
+        "withdrawals_and_distributions": -72544,
+        "ending_capital": 480005
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "PTC INC.",
+        "ein": "99-3402439"
+      },
+      "partner": {
+        "name": "Chelsea Mcmahon",
+        "tin": "952-84-9669",
+        "partner_type": "individual",
+        "address": "56904 Brittany Field Suite 655, New Elizabeth, OR 29617",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3878,
+        "loss_sharing_pct": 0.3878,
+        "capital_ownership_pct": 0.3878
+      },
+      "box_1_ordinary_business_income_loss": 638867.92,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1093.21,
+      "box_6a_ordinary_dividends": 1661.72,
+      "box_6b_qualified_dividends": 1495.55,
+      "box_9a_net_long_term_capital_gain_loss": 9942.42,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 10654.81,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 527.02
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 638867.92
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 217146
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 638867.92,
+          "w2_wages": 492146.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 267784,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 638867.92,
+        "withdrawals_and_distributions": -217146,
+        "ending_capital": 689505
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "PTC INC.",
+        "ein": "99-3402439"
+      },
+      "partner": {
+        "name": "Foster PLC",
+        "tin": "943-52-2620",
+        "partner_type": "individual",
+        "address": "2437 Hernandez Haven Apt. 095, Wayneville, KY 93106",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1173,
+        "loss_sharing_pct": 0.1173,
+        "capital_ownership_pct": 0.1173
+      },
+      "box_1_ordinary_business_income_loss": 193241.9,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 330.67,
+      "box_6a_ordinary_dividends": 502.63,
+      "box_6b_qualified_dividends": 452.37,
+      "box_9a_net_long_term_capital_gain_loss": 3007.34,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 3222.82,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 159.41
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 193241.9
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 59069
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 193241.9,
+          "w2_wages": 148862.17
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 490476,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 193241.9,
+        "withdrawals_and_distributions": -59069,
+        "ending_capital": 624648
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0143",
+    "source": "synthetic"
+  }
+}

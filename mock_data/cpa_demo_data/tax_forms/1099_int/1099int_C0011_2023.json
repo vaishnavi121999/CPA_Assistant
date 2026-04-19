@@ -1,0 +1,35 @@
+{
+  "client_id": "C0011",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "947-38-9566",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1_interest_income": 8479.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    }
+  ]
+}

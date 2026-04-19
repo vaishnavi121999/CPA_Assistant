@@ -1,0 +1,153 @@
+{
+  "client_id": "C0009",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-8352983",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "89958",
+      "box_1_nonemployee_compensation": 43988.87,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 43988.87,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-8352983",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "54744",
+      "box_1_nonemployee_compensation": 13563.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 13563.61,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-8352983",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "15370",
+      "box_1_nonemployee_compensation": 76034.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 76034.8,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-8352983",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "43482",
+      "box_1_nonemployee_compensation": 67281.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 67281.23,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-8352983",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "65824",
+      "box_1_nonemployee_compensation": 50711.52,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 50711.52,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 251580.03
+}

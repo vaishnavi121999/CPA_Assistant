@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-08-22",
+  "partnership": {
+    "name": "Zapata Quantum, Inc.",
+    "ein": "99-8611927",
+    "address": "5861 Kramer Ports Apt. 271",
+    "city": "Costachester",
+    "state": "NV",
+    "zip": "04880",
+    "date_business_started": "2006-06-18",
+    "business_activity_code": "236220",
+    "total_assets": 2377246,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 5477395,
+    "returns_and_allowances": 82160,
+    "cost_of_goods_sold": 2283766,
+    "gross_profit": 3193629
+  },
+  "deductions": {
+    "salaries_and_wages": 913506,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 124569,
+    "rent": 373707,
+    "taxes_and_licenses": 166092,
+    "interest": 103807,
+    "depreciation": 207615,
+    "other_deductions": 1660921
+  },
+  "ordinary_business_income": 1325092,
+  "separately_stated_items": {
+    "interest_income": 1250,
+    "dividends": 1473,
+    "net_long_term_capital_gain": 10194,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 10512,
+    "charitable_contributions": 13150
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Jennifer Williams",
+        "tin": "917-32-5554",
+        "partner_type": "individual",
+        "address": "9465 Brenda Pass Suite 028, West Christopherville, MP 18805",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0035,
+        "loss_sharing_pct": 0.0035,
+        "capital_ownership_pct": 0.0035
+      },
+      "box_1_ordinary_business_income_loss": 4637.82,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 4.38,
+      "box_6a_ordinary_dividends": 5.16,
+      "box_6b_qualified_dividends": 4.64,
+      "box_9a_net_long_term_capital_gain_loss": 35.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 36.79,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 46.02
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 4637.82
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 2284
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 4637.82,
+          "w2_wages": 3197.27
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 419962,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 4637.82,
+        "withdrawals_and_distributions": -2284,
+        "ending_capital": 422315
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Yvonne Johns",
+        "tin": "917-20-3835",
+        "partner_type": "individual",
+        "address": "855 Petty Station, Nelsonmouth, MA 28107",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2706,
+        "loss_sharing_pct": 0.2706,
+        "capital_ownership_pct": 0.2706
+      },
+      "box_1_ordinary_business_income_loss": 358569.9,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 338.25,
+      "box_6a_ordinary_dividends": 398.59,
+      "box_6b_qualified_dividends": 358.73,
+      "box_9a_net_long_term_capital_gain_loss": 2758.5,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2844.55,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3558.39
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 358569.9
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 235331
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 358569.9,
+          "w2_wages": 247194.9
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 407541,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 358569.9,
+        "withdrawals_and_distributions": -235331,
+        "ending_capital": 530779
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Haley-Murphy",
+        "tin": "981-43-8989",
+        "partner_type": "individual",
+        "address": "097 Rachel Spring, South Angela, UT 92683",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0449,
+        "loss_sharing_pct": 0.0449,
+        "capital_ownership_pct": 0.0449
+      },
+      "box_1_ordinary_business_income_loss": 59496.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 56.12,
+      "box_6a_ordinary_dividends": 66.14,
+      "box_6b_qualified_dividends": 59.52,
+      "box_9a_net_long_term_capital_gain_loss": 457.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 471.99,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 590.44
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 59496.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 39847
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 59496.63,
+          "w2_wages": 41016.45
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 489649,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 59496.63,
+        "withdrawals_and_distributions": -39847,
+        "ending_capital": 509298
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "James Miller PhD",
+        "tin": "937-44-3159",
+        "partner_type": "individual",
+        "address": "071 Stanton Lane, Paultown, DE 61147",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.1512,
+        "loss_sharing_pct": 0.1512,
+        "capital_ownership_pct": 0.1512
+      },
+      "box_1_ordinary_business_income_loss": 200353.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 189.0,
+      "box_6a_ordinary_dividends": 222.72,
+      "box_6b_qualified_dividends": 200.45,
+      "box_9a_net_long_term_capital_gain_loss": 1541.33,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1589.41,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1988.28
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 200353.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 122937
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 200353.91,
+          "w2_wages": 138122.21
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 139711,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 200353.91,
+        "withdrawals_and_distributions": -122937,
+        "ending_capital": 217127
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Corey Smith",
+        "tin": "947-68-2115",
+        "partner_type": "individual",
+        "address": "5319 Stokes Forges, South Tammy, AZ 37300",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1928,
+        "loss_sharing_pct": 0.1928,
+        "capital_ownership_pct": 0.1928
+      },
+      "box_1_ordinary_business_income_loss": 255477.74,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 241.0,
+      "box_6a_ordinary_dividends": 283.99,
+      "box_6b_qualified_dividends": 255.59,
+      "box_9a_net_long_term_capital_gain_loss": 1965.4,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2026.71,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2535.32
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 255477.74
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 196780
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 255477.74,
+          "w2_wages": 176124.08
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 246647,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 255477.74,
+        "withdrawals_and_distributions": -196780,
+        "ending_capital": 305344
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Conway-Mann",
+        "tin": "912-21-8441",
+        "partner_type": "individual",
+        "address": "36149 Jackson Fields, North Brianna, WA 09027",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2374,
+        "loss_sharing_pct": 0.2374,
+        "capital_ownership_pct": 0.2374
+      },
+      "box_1_ordinary_business_income_loss": 314576.84,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 296.75,
+      "box_6a_ordinary_dividends": 349.69,
+      "box_6b_qualified_dividends": 314.72,
+      "box_9a_net_long_term_capital_gain_loss": 2420.06,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2495.55,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3121.81
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 314576.84
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 107669
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 314576.84,
+          "w2_wages": 216866.48
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 426509,
+        "capital_contributed": 8519,
+        "current_year_net_income_loss": 314576.84,
+        "withdrawals_and_distributions": -107669,
+        "ending_capital": 641935
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Zapata Quantum, Inc.",
+        "ein": "99-8611927"
+      },
+      "partner": {
+        "name": "Timothy Foley",
+        "tin": "930-94-3169",
+        "partner_type": "individual",
+        "address": "08948 Smith Meadow Apt. 566, Davidhaven, NH 65456",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0996,
+        "loss_sharing_pct": 0.0996,
+        "capital_ownership_pct": 0.0996
+      },
+      "box_1_ordinary_business_income_loss": 131979.16,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 124.5,
+      "box_6a_ordinary_dividends": 146.71,
+      "box_6b_qualified_dividends": 132.04,
+      "box_9a_net_long_term_capital_gain_loss": 1015.32,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1047.0,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1309.74
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 131979.16
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 103340
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 131979.16,
+          "w2_wages": 90985.26
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 34718,
+        "capital_contributed": 30008,
+        "current_year_net_income_loss": 131979.16,
+        "withdrawals_and_distributions": -103340,
+        "ending_capital": 93365
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0088",
+    "source": "synthetic"
+  }
+}

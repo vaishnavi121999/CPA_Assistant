@@ -1,0 +1,91 @@
+{
+  "client_id": "C0079",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Alexandra Logan",
+        "tin": "988-25-2532",
+        "address": "105 Nelson Circles Suite 917",
+        "city": "Garyberg",
+        "state": "VA",
+        "zip": "60164"
+      },
+      "box_1_interest_income": 4586.73,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Alexandra Logan",
+        "tin": "988-25-2532",
+        "address": "105 Nelson Circles Suite 917",
+        "city": "Garyberg",
+        "state": "VA",
+        "zip": "60164"
+      },
+      "box_1_interest_income": 4072.31,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 200.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Alexandra Logan",
+        "tin": "988-25-2532",
+        "address": "105 Nelson Circles Suite 917",
+        "city": "Garyberg",
+        "state": "VA",
+        "zip": "60164"
+      },
+      "box_1_interest_income": 7876.63,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0079"
+      }
+    }
+  ]
+}

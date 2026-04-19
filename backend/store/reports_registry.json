@@ -1,0 +1,315 @@
+[
+  {
+    "report_id": "RPT-35694176",
+    "client_id": "C0001",
+    "tax_year": 2024,
+    "generated_at": "2026-04-19T14:11:15.742442",
+    "status": "pending_review",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_notes": null,
+    "content": {
+      "executive_summary": "Engagement for Xponential Fitness, Inc. (TY2024, 1040 + Sch C) is fully documented with 100% PBC completion and is ready for preparation. However, total hours (117.21) have significantly exceeded the budget proxy (34.6), indicating a material realization gap despite a LOW margin-at-risk classification.",
+      "engagement_status": {
+        "pbc_narrative": "All 7 expected documents have been received (100% PBC completion). No outstanding items remain on the document request list.",
+        "readiness_to_prepare": "READY",
+        "blocking_items": []
+      },
+      "client_relationship": {
+        "responsiveness_assessment": "Client (Jennifer) has been responsive, providing documents in batches via the portal across multiple communications. No signs of delay or friction based on available email excerpts.",
+        "open_questions": [
+          "Confirm that the TY2025 documents referenced in the 2026-02-16 email (remaining items after Prior Year Return, Business Bank Statements, and Asset Purchase Records) have since been received, as that pertains to a future engagement cycle."
+        ]
+      },
+      "margin_insight": {
+        "narrative": "Total hours of 117.21 substantially exceed the budget proxy of 34.6, producing an 82.61-hour realization gap; however, chasing hours are zero and the system classifies margin-at-risk as LOW given the $6,700 fee is being retained.",
+        "flag_for_partner": true
+      },
+      "recommended_actions": [
+        {
+          "priority": "HIGH",
+          "action": "Begin preparation of the 1040 + Sch C for TY2024 immediately, as all PBC items are received."
+        },
+        {
+          "priority": "HIGH",
+          "action": "Escalate the 82.61-hour realization gap to the engagement partner (S001) to evaluate scope creep, pricing adjustment, or process improvements for this cannabis-industry client."
+        },
+        {
+          "priority": "MEDIUM",
+          "action": "Review preparer S009's time detail to identify drivers of hours overrun (e.g., cannabis 280E complexity, SALT work, audit support) before finalizing the engagement."
+        },
+        {
+          "priority": "LOW",
+          "action": "Confirm status of TY2025 outstanding documents referenced in the February 2026 client email and update the TY2025 PBC tracker."
+        }
+      ],
+      "flags_for_review": [
+        "Margin-at-risk is labeled LOW despite hours being ~3.4x the budget proxy \u2014 verify the risk classification logic before relying on it.",
+        "Client name in margin_data (Xponential Fitness, Inc.) should be reconciled with the Cannabis industry designation in the client profile to ensure records are not crossed.",
+        "Second email is dated 2026-02-16, which is a future date relative to the TY2024 engagement \u2014 confirm this is a TY2025 communication and not a data entry issue."
+      ],
+      "source_data": {
+        "client_profile": {
+          "client_id": "C0001",
+          "entity_type": "Single-Member LLC",
+          "primary_form": "1040 + Sch C",
+          "industry": "Cannabis",
+          "services": [
+            "Audit",
+            "State & Local Tax"
+          ],
+          "annual_fee": 6700.0,
+          "engagement_partner": "S001"
+        },
+        "tax_year": 2024,
+        "pbc_status": {
+          "pbc_completion_pct": 100.0,
+          "total_documents_expected": 7,
+          "documents_received": 7,
+          "outstanding_documents": []
+        },
+        "margin_data": {
+          "client_id": "C0001",
+          "client_name": "Xponential Fitness, Inc.",
+          "entity_type": "Single-Member LLC",
+          "preparer": "S009",
+          "annual_fee": 6700.0,
+          "budget_hours_proxy": 34.6,
+          "total_hours": 117.21,
+          "productive_hours": 117.21,
+          "chasing_hours": 0.0,
+          "chasing_pct_of_total": 0.0,
+          "chasing_cost": 0.0,
+          "realization_gap_hours": 82.61,
+          "net_margin_after_chasing": 6700.0,
+          "margin_at_risk": "LOW"
+        },
+        "recent_client_emails": [
+          {
+            "date": "2025-02-26",
+            "subject": "Re: Tax Year 2024 \u2014 Documents needed for your 1040 + Sch C",
+            "excerpt": "Hi Valerie,\n\nUploaded P&L Summary and Prior Year Return to the portal. Working on the rest.\n\nThanks,\nJennifer"
+          },
+          {
+            "date": "2026-02-16",
+            "subject": "Re: Tax Year 2025 \u2014 Documents needed for your 1040 + Sch C",
+            "excerpt": "Hi Valerie,\n\nUploaded Prior Year Return, Business Bank Statements, Asset Purchase Records to the portal. Rest coming sho"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "report_id": "RPT-72BFD5F2",
+    "client_id": "C0013",
+    "tax_year": 2025,
+    "generated_at": "2026-04-19T14:55:34.320954",
+    "status": "pending_review",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_notes": null,
+    "content": {
+      "executive_summary": "The 2025 1120-S engagement for Viper Energy, Inc. is in the early PBC stage, with the client having recently uploaded a partial set of documents but no formal PBC tracking data yet populated. Margin risk is currently LOW, though a sizable realization gap exists relative to the budgeted hours proxy.",
+      "engagement_status": {
+        "pbc_narrative": "PBC tracking shows 0% completion with no expected document list populated in the system. However, the client indicated on 2026-03-02 that they uploaded the Payroll Summary (941s), Owner W-2, and Prior Year Return (1120-S), with remaining items to follow. The PBC checklist appears to be out of sync with actual portal activity.",
+        "readiness_to_prepare": "PARTIAL",
+        "blocking_items": [
+          "Complete PBC checklist not available \u2014 specific outstanding documents not defined in system",
+          "Remaining documents beyond Payroll Summary, Owner W-2, and Prior Year Return (client indicated 'rest coming shortly')"
+        ]
+      },
+      "client_relationship": {
+        "responsiveness_assessment": "Responsiveness is mixed. The 2024 cycle showed delay signals ('swamped, will try to get these over soon'), while the 2025 cycle shows improved engagement with a partial upload and commitment to send the remainder.",
+        "open_questions": [
+          "What is the expected timing for the remaining 2025 documents the client said are 'coming shortly'?",
+          "Confirmation of the full PBC list with the client since the system shows 0 documents expected"
+        ]
+      },
+      "margin_insight": {
+        "narrative": "Total hours of 91.14 significantly exceed the 22.1 budget-hours proxy, producing a 69.04-hour realization gap, though chasing hours remain low at 3.27 (3.6% of total) and net margin after chasing is $5,742.20. Margin at risk is flagged LOW.",
+        "flag_for_partner": false
+      },
+      "recommended_actions": [
+        {
+          "priority": "HIGH",
+          "action": "Populate the PBC checklist in the system for TY2025 so expected vs. received documents can be tracked accurately."
+        },
+        {
+          "priority": "HIGH",
+          "action": "Acknowledge receipt of the three uploaded documents (Payroll Summary/941s, Owner W-2, Prior Year 1120-S) and request a specific delivery date for the remaining items."
+        },
+        {
+          "priority": "MEDIUM",
+          "action": "Review the large realization gap (69.04 hours over the 22.1 budget proxy) with the engagement partner (S001) to validate scope and fee alignment for TY2025."
+        },
+        {
+          "priority": "LOW",
+          "action": "Document the improved client responsiveness trend from TY2024 to TY2025 in the client file."
+        }
+      ],
+      "flags_for_review": [
+        "PBC data shows 0 expected documents \u2014 likely a data entry gap, not actual scope",
+        "Email dated 2026-03-02 appears to reference TY2025 work; verify date accuracy",
+        "Preparer on margin data (S022) differs from engagement partner (S001) \u2014 confirm roles",
+        "Annual fee of $6,200 against 91.14 hours incurred should be validated for scope creep or unbilled services"
+      ],
+      "source_data": {
+        "client_profile": {
+          "client_id": "C0013",
+          "entity_type": "S-Corporation",
+          "primary_form": "1120-S",
+          "industry": "Technology / SaaS",
+          "services": [
+            "Audit",
+            "R&D Credit Study",
+            "State & Local Tax"
+          ],
+          "annual_fee": 6200.0,
+          "engagement_partner": "S001"
+        },
+        "tax_year": 2025,
+        "pbc_status": {
+          "pbc_completion_pct": 0,
+          "total_documents_expected": 0,
+          "documents_received": 0,
+          "outstanding_documents": []
+        },
+        "margin_data": {
+          "client_id": "C0013",
+          "client_name": "Viper Energy, Inc.",
+          "entity_type": "S-Corporation",
+          "preparer": "S022",
+          "annual_fee": 6200.0,
+          "budget_hours_proxy": 22.1,
+          "total_hours": 91.14,
+          "productive_hours": 87.87,
+          "chasing_hours": 3.27,
+          "chasing_pct_of_total": 3.6,
+          "chasing_cost": 457.8,
+          "realization_gap_hours": 69.04,
+          "net_margin_after_chasing": 5742.2,
+          "margin_at_risk": "LOW"
+        },
+        "recent_client_emails": [
+          {
+            "date": "2025-02-23",
+            "subject": "Re: Tax Year 2024 \u2014 Documents needed for your 1120-S",
+            "excerpt": "Hi,\n\nSwamped over here. Will try to get these over soon.\n\nTina"
+          },
+          {
+            "date": "2026-03-02",
+            "subject": "Re: Tax Year 2025 \u2014 Documents needed for your 1120-S",
+            "excerpt": "Hi Zachary,\n\nUploaded Payroll Summary (941s), Owner W-2, Prior Year Return (1120-S) to the portal. Rest coming shortly.\n"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "report_id": "RPT-6D59E161",
+    "client_id": "C0124",
+    "tax_year": 2025,
+    "generated_at": "2026-04-19T15:30:21.848443",
+    "status": "pending_review",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_notes": null,
+    "content": {
+      "executive_summary": "SHOREPOWER TECHNOLOGIES INC. (C0124), a Partnership/LLC in Construction, is in the early stages of its 2025 1065 engagement with no PBC documents formally tracked as received yet. The client has begun uploading items (Trial Balance, P&L, Bank Statements) per a 2026-02-27 email, but the PBC tracker shows 0% completion, indicating a reconciliation gap between portal activity and internal tracking. Margin risk is LOW with strong productive-hour utilization.",
+      "engagement_status": {
+        "pbc_narrative": "The PBC tracker shows 0 documents expected and 0 received (0% completion), yet the client indicated on 2026-02-27 that Trial Balance, P&L Statement, and Business Bank Statements were uploaded to the portal with more to follow. The expected document list appears not to have been populated for TY2025.",
+        "readiness_to_prepare": "BLOCKED",
+        "blocking_items": [
+          "PBC request list for TY2025 has not been set up (0 documents expected)",
+          "Remaining documents referenced by client as 'coming shortly' not yet identified or received"
+        ]
+      },
+      "client_relationship": {
+        "responsiveness_assessment": "Client contact (Helen) appears responsive and proactive, providing document uploads and status updates for both TY2024 and TY2025 engagements without apparent prompting issues.",
+        "open_questions": [
+          "What specific remaining documents does the client intend to send following the 2026-02-27 upload?",
+          "Confirmation of receipt and completeness of the Trial Balance, P&L Statement, and Business Bank Statements uploaded on 2026-02-27"
+        ]
+      },
+      "margin_insight": {
+        "narrative": "Engagement is running efficiently with 103.38 productive hours out of 106.3 total (chasing only 2.7% / $408.80), tracking under the 120.2 budget-hour proxy and preserving a net margin of $38,191.20. Margin at risk is LOW.",
+        "flag_for_partner": false
+      },
+      "recommended_actions": [
+        {
+          "priority": "HIGH",
+          "action": "Populate the TY2025 PBC request list in the tracker and reconcile it against the items Helen uploaded on 2026-02-27 (Trial Balance, P&L, Bank Statements)."
+        },
+        {
+          "priority": "HIGH",
+          "action": "Reply to Helen to acknowledge receipt and request a specific list and ETA for the remaining documents she indicated were 'coming shortly'."
+        },
+        {
+          "priority": "MEDIUM",
+          "action": "Verify uploaded documents in the portal, log them as received, and update PBC completion percentage."
+        },
+        {
+          "priority": "LOW",
+          "action": "Continue monitoring hours; current utilization is well within budget with no intervention needed."
+        }
+      ],
+      "flags_for_review": [
+        "PBC tracker shows 0 documents expected \u2014 confirm whether the request list was never set up or whether data did not sync.",
+        "Email dates span TY2024 (2025-03-05) and TY2025 (2026-02-27); confirm the current engagement scope and that the TY2024 return is closed.",
+        "Preparer on record is S018 while recent emails are addressed to 'Daniel' \u2014 verify the correct preparer/point of contact.",
+        "Annual fee ($38,600) and net margin after chasing ($38,191.20) should be validated against the billing system."
+      ],
+      "source_data": {
+        "client_profile": {
+          "client_id": "C0124",
+          "entity_type": "Partnership / LLC",
+          "primary_form": "1065",
+          "industry": "Construction",
+          "services": [
+            "Audit",
+            "Bookkeeping",
+            "Tax Planning",
+            "Tax Prep"
+          ],
+          "annual_fee": 38600.0,
+          "engagement_partner": "S001"
+        },
+        "tax_year": 2025,
+        "pbc_status": {
+          "pbc_completion_pct": 0,
+          "total_documents_expected": 0,
+          "documents_received": 0,
+          "outstanding_documents": []
+        },
+        "margin_data": {
+          "client_id": "C0124",
+          "client_name": "SHOREPOWER TECHNOLOGIES INC.",
+          "entity_type": "Partnership / LLC",
+          "preparer": "S018",
+          "annual_fee": 38600.0,
+          "budget_hours_proxy": 120.2,
+          "total_hours": 106.3,
+          "productive_hours": 103.38,
+          "chasing_hours": 2.92,
+          "chasing_pct_of_total": 2.7,
+          "chasing_cost": 408.8,
+          "realization_gap_hours": 0.0,
+          "net_margin_after_chasing": 38191.2,
+          "margin_at_risk": "LOW"
+        },
+        "recent_client_emails": [
+          {
+            "date": "2025-03-05",
+            "subject": "Re: Tax Year 2024 \u2014 Documents needed for your 1065",
+            "excerpt": "Hi Daniel,\n\nUploaded Payroll Summary, Prior Year Return (1065), Year-End Balance Sheet and Fixed Asset Schedule to the p"
+          },
+          {
+            "date": "2026-02-27",
+            "subject": "Re: Tax Year 2025 \u2014 Documents needed for your 1065",
+            "excerpt": "Hi Daniel,\n\nUploaded Trial Balance, P&L Statement, Business Bank Statements to the portal. Rest coming shortly.\n\nHelen"
+          }
+        ]
+      }
+    }
+  }
+]

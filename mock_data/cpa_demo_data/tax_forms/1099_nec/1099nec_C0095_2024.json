@@ -1,0 +1,95 @@
+{
+  "client_id": "C0095",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Mary Hoffman",
+        "tin": "982-23-5823",
+        "address": "54544 Lopez Path Apt. 096",
+        "city": "Kennethville",
+        "state": "PA",
+        "zip": "87078"
+      },
+      "account_number": "84643",
+      "box_1_nonemployee_compensation": 71156.07,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 71156.07,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Mary Hoffman",
+        "tin": "982-23-5823",
+        "address": "54544 Lopez Path Apt. 096",
+        "city": "Kennethville",
+        "state": "PA",
+        "zip": "87078"
+      },
+      "account_number": "35487",
+      "box_1_nonemployee_compensation": 63695.44,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 63695.44,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Mary Hoffman",
+        "tin": "982-23-5823",
+        "address": "54544 Lopez Path Apt. 096",
+        "city": "Kennethville",
+        "state": "PA",
+        "zip": "87078"
+      },
+      "account_number": "24202",
+      "box_1_nonemployee_compensation": 71407.36,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 71407.36,
+      "_meta": {
+        "client_id": "C0095"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 206258.87
+}

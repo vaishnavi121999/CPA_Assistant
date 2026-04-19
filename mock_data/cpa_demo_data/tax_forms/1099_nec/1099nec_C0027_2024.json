@@ -1,0 +1,211 @@
+{
+  "client_id": "C0027",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "32271",
+      "box_1_nonemployee_compensation": 2870.75,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 2870.75,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "28807",
+      "box_1_nonemployee_compensation": 30574.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 30574.21,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "10773",
+      "box_1_nonemployee_compensation": 55218.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 55218.85,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "17656",
+      "box_1_nonemployee_compensation": 1768.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 1768.54,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "25681",
+      "box_1_nonemployee_compensation": 61842.59,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 61842.59,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "14613",
+      "box_1_nonemployee_compensation": 61330.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 61330.84,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Darren Young",
+        "tin": "99-7877386",
+        "address": "261 Gilbert Harbors Apt. 537",
+        "city": "South Shawn",
+        "state": "ND",
+        "zip": "58788"
+      },
+      "account_number": "12594",
+      "box_1_nonemployee_compensation": 44328.23,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 44328.23,
+      "_meta": {
+        "client_id": "C0027"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 257934.01
+}

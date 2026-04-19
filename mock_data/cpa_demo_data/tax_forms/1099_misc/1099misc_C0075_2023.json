@@ -1,0 +1,36 @@
+{
+  "client_id": "C0075",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1_rents": 68842.4,
+      "box_2_royalties": 11198.99,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    }
+  ]
+}

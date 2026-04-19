@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-03-05",
+  "partnership": {
+    "name": "Central Retail Corp Public Co Limited/ADR",
+    "ein": "99-3079808",
+    "address": "9731 Donald Crossing",
+    "city": "Bellborough",
+    "state": "GA",
+    "zip": "77777",
+    "date_business_started": "2013-06-09",
+    "business_activity_code": "236220",
+    "total_assets": 674051,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 8843679,
+    "returns_and_allowances": 132655,
+    "cost_of_goods_sold": 3525578,
+    "gross_profit": 5318101
+  },
+  "deductions": {
+    "salaries_and_wages": 1410231,
+    "guaranteed_payments_to_partners": 60814,
+    "repairs_and_maintenance": 192304,
+    "rent": 576912,
+    "taxes_and_licenses": 256405,
+    "interest": 160253,
+    "depreciation": 320507,
+    "other_deductions": 2564057
+  },
+  "ordinary_business_income": 2433536,
+  "separately_stated_items": {
+    "interest_income": 7695,
+    "dividends": 2398,
+    "net_long_term_capital_gain": 12000,
+    "net_rental_real_estate_income": 6812,
+    "section_179_deduction": 171972,
+    "charitable_contributions": 1765
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Central Retail Corp Public Co Limited/ADR",
+        "ein": "99-3079808"
+      },
+      "partner": {
+        "name": "Anna Bishop",
+        "tin": "952-84-6527",
+        "partner_type": "individual",
+        "address": "87772 Davis Road, Hughesfurt, MA 71410",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2448,
+        "loss_sharing_pct": 0.2448,
+        "capital_ownership_pct": 0.2448
+      },
+      "box_1_ordinary_business_income_loss": 595729.61,
+      "box_2_net_rental_real_estate_income_loss": 1667.58,
+      "box_4_guaranteed_payments_for_services": 60814,
+      "box_5_interest_income": 1883.74,
+      "box_6a_ordinary_dividends": 587.03,
+      "box_6b_qualified_dividends": 528.33,
+      "box_9a_net_long_term_capital_gain_loss": 2937.6,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 42098.75,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 432.07
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 610616.88
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 351315
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 595729.61,
+          "w2_wages": 345224.66
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 357752,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 595729.61,
+        "withdrawals_and_distributions": -351315,
+        "ending_capital": 602166
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Central Retail Corp Public Co Limited/ADR",
+        "ein": "99-3079808"
+      },
+      "partner": {
+        "name": "Michael Ramos",
+        "tin": "970-10-8049",
+        "partner_type": "individual",
+        "address": "120 Hoffman Crossing Apt. 398, New Aimeefort, NY 02947",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.486,
+        "loss_sharing_pct": 0.486,
+        "capital_ownership_pct": 0.486
+      },
+      "box_1_ordinary_business_income_loss": 1182698.5,
+      "box_2_net_rental_real_estate_income_loss": 3310.63,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 3739.77,
+      "box_6a_ordinary_dividends": 1165.43,
+      "box_6b_qualified_dividends": 1048.89,
+      "box_9a_net_long_term_capital_gain_loss": 5832.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 83578.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 857.79
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1182698.5
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 753850
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1182698.5,
+          "w2_wages": 685372.49
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 274469,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1182698.5,
+        "withdrawals_and_distributions": -753850,
+        "ending_capital": 703317
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Central Retail Corp Public Co Limited/ADR",
+        "ein": "99-3079808"
+      },
+      "partner": {
+        "name": "Barrett PLC",
+        "tin": "988-37-2126",
+        "partner_type": "individual",
+        "address": "43397 Lindsay Rest, Richardton, NM 03550",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2692,
+        "loss_sharing_pct": 0.2692,
+        "capital_ownership_pct": 0.2692
+      },
+      "box_1_ordinary_business_income_loss": 655107.89,
+      "box_2_net_rental_real_estate_income_loss": 1833.79,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2071.49,
+      "box_6a_ordinary_dividends": 645.54,
+      "box_6b_qualified_dividends": 580.99,
+      "box_9a_net_long_term_capital_gain_loss": 3230.4,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 46294.86,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 475.14
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 655107.89
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 465635
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 655107.89,
+          "w2_wages": 379634.31
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 354998,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 655107.89,
+        "withdrawals_and_distributions": -465635,
+        "ending_capital": 544470
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0076",
+    "source": "synthetic"
+  }
+}

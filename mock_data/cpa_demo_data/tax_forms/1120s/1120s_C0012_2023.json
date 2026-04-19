@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-03-26",
+  "corporation": {
+    "name": "PARK OHIO HOLDINGS CORP",
+    "ein": "99-9088805",
+    "address": "5876 Jamie Manor Suite 909",
+    "city": "Lake Jason",
+    "state": "MS",
+    "zip": "50358",
+    "date_incorporated": "2015-09-27",
+    "s_election_effective": "2021-08-05",
+    "business_activity_code": "541990",
+    "total_assets": 8167926,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 20753547,
+    "returns_and_allowances": 415070,
+    "cost_of_goods_sold": 9583236,
+    "gross_profit": 11170311
+  },
+  "deductions": {
+    "compensation_of_officers": 2395809,
+    "salaries_and_wages": 3993015,
+    "repairs_and_maintenance": 479161,
+    "rents": 1277764,
+    "taxes_and_licenses": 638882,
+    "interest": 319441,
+    "depreciation": 798603,
+    "advertising": 479161,
+    "other_deductions": 5590221
+  },
+  "ordinary_business_income": 4781487,
+  "separately_stated_items": {
+    "interest_income": 11580,
+    "dividends": 6472,
+    "net_long_term_capital_gain": 6400,
+    "section_179_deduction": 18281,
+    "charitable_contributions": 119
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "PARK OHIO HOLDINGS CORP",
+        "ein": "99-9088805"
+      },
+      "shareholder": {
+        "name": "Christopher Hernandez",
+        "ssn": "992-27-4194",
+        "ownership_pct": 0.4673,
+        "shares_held": 467,
+        "address": "3938 Byrd Falls Suite 800, North Roberthaven, CT 90350"
+      },
+      "box_1_ordinary_business_income_loss": 2234388.88,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 5411.33,
+      "box_5a_ordinary_dividends": 3024.37,
+      "box_5b_qualified_dividends": 2721.93,
+      "box_8a_net_long_term_capital_gain": 2990.72,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 8542.71,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 55.61
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 266190.45
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2234388.88,
+          "w2_wages": 1865935.91,
+          "uba_of_qualified_property": 2985497.46
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "PARK OHIO HOLDINGS CORP",
+        "ein": "99-9088805"
+      },
+      "shareholder": {
+        "name": "Daniel Campbell",
+        "ssn": "950-49-7695",
+        "ownership_pct": 0.5327,
+        "shares_held": 533,
+        "address": "09109 Stephanie Route, Lake Susanland, PR 79758"
+      },
+      "box_1_ordinary_business_income_loss": 2547098.12,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 6168.67,
+      "box_5a_ordinary_dividends": 3447.63,
+      "box_5b_qualified_dividends": 3102.87,
+      "box_8a_net_long_term_capital_gain": 3409.28,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 9738.29,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 63.39
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1181488.81
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 2547098.12,
+          "w2_wages": 2127079.09,
+          "uba_of_qualified_property": 3403326.54
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0012",
+    "source": "synthetic"
+  }
+}

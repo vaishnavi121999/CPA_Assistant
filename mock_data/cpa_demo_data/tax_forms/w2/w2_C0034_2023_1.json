@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "651553-34",
+  "employer": {
+    "name": "Brookfield Wealth Solutions Ltd.",
+    "ein": "99-8779155",
+    "address": "1369 Warren Locks",
+    "city": "Collierstad",
+    "state": "AS",
+    "zip": "41169"
+  },
+  "employee": {
+    "name": "Andrew Nguyen",
+    "ssn": "910-85-6085",
+    "address": "1369 Warren Locks",
+    "city": "Collierstad",
+    "state": "AS",
+    "zip": "41169"
+  },
+  "box_1_wages_tips_other_comp": 121925,
+  "box_2_federal_income_tax_withheld": 28447.45,
+  "box_3_social_security_wages": 121925,
+  "box_4_social_security_tax_withheld": 7559.35,
+  "box_5_medicare_wages_tips": 121925,
+  "box_6_medicare_tax_withheld": 1767.91,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 10417
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AS",
+  "box_15_state_employer_id": "54084020",
+  "box_16_state_wages": 121925,
+  "box_17_state_income_tax": 10939.88,
+  "_meta": {
+    "client_id": "C0034",
+    "source": "synthetic"
+  }
+}

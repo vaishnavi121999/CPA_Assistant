@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "712763-96",
+  "employer": {
+    "name": "Westwind Aviation Services",
+    "ein": "99-7604270",
+    "address": "949 Brown Mountains",
+    "city": "New Brett",
+    "state": "LA",
+    "zip": "97150"
+  },
+  "employee": {
+    "name": "Billy Nguyen",
+    "ssn": "951-78-8499",
+    "address": "05566 Molly Forks Apt. 604",
+    "city": "New Dawnton",
+    "state": "MH",
+    "zip": "69232"
+  },
+  "box_1_wages_tips_other_comp": 299444,
+  "box_2_federal_income_tax_withheld": 42487.26,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 299444,
+  "box_6_medicare_tax_withheld": 4341.94,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 17996
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1912
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MH",
+  "box_15_state_employer_id": "97726411",
+  "box_16_state_wages": 299444,
+  "box_17_state_income_tax": 13029.95,
+  "_meta": {
+    "client_id": "C0137",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "200479-59",
+  "employer": {
+    "name": "Ucore Rare Metals Inc.",
+    "ein": "99-2784071",
+    "address": "101 Gray Plaza Suite 002",
+    "city": "Cunninghambury",
+    "state": "MO",
+    "zip": "11338"
+  },
+  "employee": {
+    "name": "Randy Watson",
+    "ssn": "926-50-3187",
+    "address": "101 Gray Plaza Suite 002",
+    "city": "Cunninghambury",
+    "state": "MO",
+    "zip": "11338"
+  },
+  "box_1_wages_tips_other_comp": 900906,
+  "box_2_federal_income_tax_withheld": 160027.17,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 900906,
+  "box_6_medicare_tax_withheld": 13063.14,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 11954
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "MO",
+  "box_15_state_employer_id": "63671462",
+  "box_16_state_wages": 900906,
+  "box_17_state_income_tax": 52080.51,
+  "_meta": {
+    "client_id": "C0062",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "client_id": "C0043",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "984-72-1117",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_interest_income": 4964.38,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "984-72-1117",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_interest_income": 3406.18,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 8.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "984-72-1117",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_interest_income": 2427.97,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    }
+  ]
+}

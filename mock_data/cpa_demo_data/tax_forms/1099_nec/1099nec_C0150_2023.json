@@ -1,0 +1,182 @@
+{
+  "client_id": "C0150",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "43483",
+      "box_1_nonemployee_compensation": 41730.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 41730.65,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "91539",
+      "box_1_nonemployee_compensation": 59224.28,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 59224.28,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "86850",
+      "box_1_nonemployee_compensation": 46973.46,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 46973.46,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "30316",
+      "box_1_nonemployee_compensation": 41887.66,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 41887.66,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "51222",
+      "box_1_nonemployee_compensation": 6282.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 6282.29,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "925-28-9792",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "27412",
+      "box_1_nonemployee_compensation": 46933.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 46933.85,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 243032.19
+}

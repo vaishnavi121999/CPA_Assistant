@@ -1,0 +1,63 @@
+{
+  "client_id": "C0070",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Laura Ray",
+        "tin": "995-95-5956",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
+      },
+      "box_1_interest_income": 5594.74,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0070"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Laura Ray",
+        "tin": "995-95-5956",
+        "address": "47859 Carr Radial Apt. 557",
+        "city": "West Mark",
+        "state": "AS",
+        "zip": "81419"
+      },
+      "box_1_interest_income": 608.17,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1023.68,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0070"
+      }
+    }
+  ]
+}

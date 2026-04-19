@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "218710-83",
+  "control_number": "715846-92",
   "employer": {
-    "name": "Ironbridge Engineering LLC",
-    "ein": "99-3790696",
-    "address": "6242 Alexander Rue Apt. 276",
-    "city": "North Derrick",
-    "state": "AS",
-    "zip": "55008"
+    "name": "Louis Hachette Group/ADR",
+    "ein": "99-4918463",
+    "address": "743 Robinson Field",
+    "city": "Hillshire",
+    "state": "MP",
+    "zip": "81882"
   },
   "employee": {
-    "name": "Victoria Evans",
-    "ssn": "924-44-9898",
-    "address": "36959 Haney Hill Apt. 640",
-    "city": "Jamesfurt",
-    "state": "NH",
-    "zip": "74678"
+    "name": "Victoria Phillips",
+    "ssn": "959-52-5542",
+    "address": "743 Robinson Field",
+    "city": "Hillshire",
+    "state": "MP",
+    "zip": "81882"
   },
-  "box_1_wages_tips_other_comp": 246346,
-  "box_2_federal_income_tax_withheld": 38632.2,
-  "box_3_social_security_wages": 168600,
-  "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 246346,
-  "box_6_medicare_tax_withheld": 3572.02,
+  "box_1_wages_tips_other_comp": 131738,
+  "box_2_federal_income_tax_withheld": 22131.79,
+  "box_3_social_security_wages": 131738,
+  "box_4_social_security_tax_withheld": 8167.76,
+  "box_5_medicare_wages_tips": 131738,
+  "box_6_medicare_tax_withheld": 1910.2,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 20230
+      "amount": 7352
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3139
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "NH",
-  "box_15_state_employer_id": "59239353",
-  "box_16_state_wages": 246346,
-  "box_17_state_income_tax": 14149.94,
+  "box_15_state": "MP",
+  "box_15_state_employer_id": "92662979",
+  "box_16_state_wages": 131738,
+  "box_17_state_income_tax": 6030.47,
   "_meta": {
     "client_id": "C0025",
     "source": "synthetic"

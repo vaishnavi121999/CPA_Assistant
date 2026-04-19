@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "606458-75",
+  "employer": {
+    "name": "Viper Energy, Inc.",
+    "ein": "99-7304004",
+    "address": "627 Brent Light",
+    "city": "Vargastown",
+    "state": "PW",
+    "zip": "43407"
+  },
+  "employee": {
+    "name": "Tina Ferguson",
+    "ssn": "981-20-2721",
+    "address": "627 Brent Light",
+    "city": "Vargastown",
+    "state": "PW",
+    "zip": "43407"
+  },
+  "box_1_wages_tips_other_comp": 206023,
+  "box_2_federal_income_tax_withheld": 35292.07,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 206023,
+  "box_6_medicare_tax_withheld": 2987.33,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 14545
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "PW",
+  "box_15_state_employer_id": "67136758",
+  "box_16_state_wages": 206023,
+  "box_17_state_income_tax": 14240.42,
+  "_meta": {
+    "client_id": "C0013",
+    "source": "synthetic"
+  }
+}

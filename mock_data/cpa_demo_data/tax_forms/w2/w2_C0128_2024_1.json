@@ -1,0 +1,58 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "929339-58",
+  "employer": {
+    "name": "Redstone Industries Inc",
+    "ein": "99-8206394",
+    "address": "773 Douglas Ridges Suite 562",
+    "city": "Kristinamouth",
+    "state": "NH",
+    "zip": "64399"
+  },
+  "employee": {
+    "name": "Cassandra Harper",
+    "ssn": "951-81-4267",
+    "address": "7831 Parker Loop Suite 240",
+    "city": "Millsside",
+    "state": "OK",
+    "zip": "00513"
+  },
+  "box_1_wages_tips_other_comp": 174685,
+  "box_2_federal_income_tax_withheld": 36021.0,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 174685,
+  "box_6_medicare_tax_withheld": 2532.93,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 16238
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2751
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [
+    {
+      "label": "Foreign Assignment Allowance",
+      "amount": 26202.75
+    }
+  ],
+  "box_15_state": "OK",
+  "box_15_state_employer_id": "38854107",
+  "box_16_state_wages": 174685,
+  "box_17_state_income_tax": 7922.97,
+  "_meta": {
+    "client_id": "C0128",
+    "source": "synthetic"
+  }
+}

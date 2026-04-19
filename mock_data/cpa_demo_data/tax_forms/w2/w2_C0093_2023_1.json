@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "112964-99",
+  "control_number": "581498-41",
   "employer": {
-    "name": "Ironbridge Engineering LLC",
-    "ein": "99-3790696",
-    "address": "6242 Alexander Rue Apt. 276",
-    "city": "North Derrick",
-    "state": "AS",
-    "zip": "55008"
+    "name": "ESH Acquisition Corp.",
+    "ein": "99-8202676",
+    "address": "33030 Williams Lake",
+    "city": "Taylorhaven",
+    "state": "NY",
+    "zip": "92858"
   },
   "employee": {
-    "name": "Eric Hunter",
-    "ssn": "989-85-9561",
-    "address": "07053 Richardson Mountain",
-    "city": "East Jamesborough",
-    "state": "FM",
-    "zip": "66708"
+    "name": "Erik Collins",
+    "ssn": "997-87-8268",
+    "address": "33030 Williams Lake",
+    "city": "Taylorhaven",
+    "state": "NY",
+    "zip": "92858"
   },
-  "box_1_wages_tips_other_comp": 303328,
-  "box_2_federal_income_tax_withheld": 59211.27,
-  "box_3_social_security_wages": 160200,
-  "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 303328,
-  "box_6_medicare_tax_withheld": 4398.26,
+  "box_1_wages_tips_other_comp": 127372,
+  "box_2_federal_income_tax_withheld": 21942.68,
+  "box_3_social_security_wages": 127372,
+  "box_4_social_security_tax_withheld": 7897.06,
+  "box_5_medicare_wages_tips": 127372,
+  "box_6_medicare_tax_withheld": 1846.89,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 21029
+      "amount": 5012
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2888
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "FM",
-  "box_15_state_employer_id": "66316931",
-  "box_16_state_wages": 303328,
-  "box_17_state_income_tax": 24690.13,
+  "box_15_state": "NY",
+  "box_15_state_employer_id": "42465073",
+  "box_16_state_wages": 127372,
+  "box_17_state_income_tax": 6060.22,
   "_meta": {
     "client_id": "C0093",
     "source": "synthetic"

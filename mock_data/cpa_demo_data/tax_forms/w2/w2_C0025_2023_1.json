@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "186686-82",
+  "control_number": "791397-35",
   "employer": {
-    "name": "Mapletree Automotive Group",
-    "ein": "99-5164624",
-    "address": "90986 Melissa Circle Suite 800",
-    "city": "Danielport",
-    "state": "VI",
-    "zip": "04588"
+    "name": "Louis Hachette Group/ADR",
+    "ein": "99-4918463",
+    "address": "743 Robinson Field",
+    "city": "Hillshire",
+    "state": "MP",
+    "zip": "81882"
   },
   "employee": {
-    "name": "Victoria Evans",
-    "ssn": "913-38-5785",
-    "address": "36959 Haney Hill Apt. 640",
-    "city": "Jamesfurt",
-    "state": "NH",
-    "zip": "74678"
+    "name": "Victoria Phillips",
+    "ssn": "919-85-3497",
+    "address": "743 Robinson Field",
+    "city": "Hillshire",
+    "state": "MP",
+    "zip": "81882"
   },
-  "box_1_wages_tips_other_comp": 309504,
-  "box_2_federal_income_tax_withheld": 64522.2,
+  "box_1_wages_tips_other_comp": 238709,
+  "box_2_federal_income_tax_withheld": 51727.97,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 309504,
-  "box_6_medicare_tax_withheld": 4487.81,
+  "box_5_medicare_wages_tips": 238709,
+  "box_6_medicare_tax_withheld": 3461.28,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 18544
+      "amount": 22386
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "NH",
-  "box_15_state_employer_id": "14388260",
-  "box_16_state_wages": 309504,
-  "box_17_state_income_tax": 17003.48,
+  "box_15_state": "MP",
+  "box_15_state_employer_id": "23821242",
+  "box_16_state_wages": 238709,
+  "box_17_state_income_tax": 20542.93,
   "_meta": {
     "client_id": "C0025",
     "source": "synthetic"

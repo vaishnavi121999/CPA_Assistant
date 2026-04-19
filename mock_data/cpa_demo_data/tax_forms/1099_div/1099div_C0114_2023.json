@@ -1,0 +1,157 @@
+{
+  "client_id": "C0114",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 2831.07,
+      "box_1b_qualified_dividends": 1579.75,
+      "box_2a_total_capital_gain_distribution": 2874.02,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 141.55,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 14783.71,
+      "box_1b_qualified_dividends": 7560.8,
+      "box_2a_total_capital_gain_distribution": 2797.72,
+      "box_3_nondividend_distributions": 19.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 739.19,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 5713.05,
+      "box_1b_qualified_dividends": 3446.73,
+      "box_2a_total_capital_gain_distribution": 1942.02,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 285.65,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 9711.23,
+      "box_1b_qualified_dividends": 8464.48,
+      "box_2a_total_capital_gain_distribution": 2973.6,
+      "box_3_nondividend_distributions": 162.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 485.56,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "James Vance",
+        "tin": "984-74-7807",
+        "address": "8039 Katherine Dam Suite 229",
+        "city": "Masonland",
+        "state": "DC",
+        "zip": "74663"
+      },
+      "box_1a_total_ordinary_dividends": 282.43,
+      "box_1b_qualified_dividends": 184.42,
+      "box_2a_total_capital_gain_distribution": 101.37,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 14.12,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0114"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-05-06",
+  "corporation": {
+    "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+    "ein": "99-8924368",
+    "address": "227 Tony Run Apt. 898",
+    "city": "Bakerfurt",
+    "state": "AR",
+    "zip": "32776",
+    "date_incorporated": "2001-09-24",
+    "s_election_effective": "2011-11-03",
+    "business_activity_code": "722511",
+    "total_assets": 3793083,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 5418417,
+    "returns_and_allowances": 108368,
+    "cost_of_goods_sold": 2937005,
+    "gross_profit": 2481412
+  },
+  "deductions": {
+    "compensation_of_officers": 734251,
+    "salaries_and_wages": 1223752,
+    "repairs_and_maintenance": 146850,
+    "rents": 391600,
+    "taxes_and_licenses": 195800,
+    "interest": 97900,
+    "depreciation": 244750,
+    "advertising": 146850,
+    "other_deductions": 1713253
+  },
+  "ordinary_business_income": 523408,
+  "separately_stated_items": {
+    "interest_income": 14594,
+    "dividends": 4299,
+    "net_long_term_capital_gain": 49006,
+    "section_179_deduction": 7189,
+    "charitable_contributions": 2163
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+        "ein": "99-8924368"
+      },
+      "shareholder": {
+        "name": "Christopher Duncan",
+        "ssn": "926-90-4746",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "9056 Ronnie Knolls Suite 503, East Deborah, OR 11634"
+      },
+      "box_1_ordinary_business_income_loss": 523408.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 14594.0,
+      "box_5a_ordinary_dividends": 4299.0,
+      "box_5b_qualified_dividends": 3869.1,
+      "box_8a_net_long_term_capital_gain": 49006.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 7189.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 2163.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 132357.38
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 523408.0,
+          "w2_wages": 1223752.25,
+          "uba_of_qualified_property": 1958003.6
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0138",
+    "source": "synthetic"
+  }
+}

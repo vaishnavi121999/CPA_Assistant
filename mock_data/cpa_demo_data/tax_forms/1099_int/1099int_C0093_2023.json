@@ -1,28 +1,28 @@
 {
   "client_id": "C0093",
   "tax_year": 2023,
-  "count": 3,
+  "count": 4,
   "forms": [
     {
       "form": "1099-INT",
       "tax_year": 2023,
       "payer": {
-        "name": "Cascade Medical Systems Inc",
-        "ein": "99-2240929",
-        "address": "40915 Small Cove",
-        "city": "Andrewport",
-        "state": "SC",
-        "zip": "28005"
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
       },
       "recipient": {
-        "name": "Eric Hunter",
-        "tin": "971-54-6104",
-        "address": "07053 Richardson Mountain",
-        "city": "East Jamesborough",
-        "state": "FM",
-        "zip": "66708"
+        "name": "Erik Collins",
+        "tin": "99-5931635",
+        "address": "33030 Williams Lake",
+        "city": "Taylorhaven",
+        "state": "NY",
+        "zip": "92858"
       },
-      "box_1_interest_income": 6953.98,
+      "box_1_interest_income": 7059.98,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
@@ -36,21 +36,21 @@
       "tax_year": 2023,
       "payer": {
         "name": "Sterling & Main Capital LLC",
-        "ein": "99-8017921",
-        "address": "161 Hawkins Cliffs",
-        "city": "Amandafurt",
-        "state": "OR",
-        "zip": "54691"
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
       },
       "recipient": {
-        "name": "Eric Hunter",
-        "tin": "971-54-6104",
-        "address": "07053 Richardson Mountain",
-        "city": "East Jamesborough",
-        "state": "FM",
-        "zip": "66708"
+        "name": "Erik Collins",
+        "tin": "99-5931635",
+        "address": "33030 Williams Lake",
+        "city": "Taylorhaven",
+        "state": "NY",
+        "zip": "92858"
       },
-      "box_1_interest_income": 1505.15,
+      "box_1_interest_income": 2058.13,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
@@ -63,26 +63,54 @@
       "form": "1099-INT",
       "tax_year": 2023,
       "payer": {
-        "name": "Northwind Logistics Corp",
-        "ein": "99-7324856",
-        "address": "078 James Orchard Suite 521",
-        "city": "East Jenny",
-        "state": "NH",
-        "zip": "51302"
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
       },
       "recipient": {
-        "name": "Eric Hunter",
-        "tin": "971-54-6104",
-        "address": "07053 Richardson Mountain",
-        "city": "East Jamesborough",
-        "state": "FM",
-        "zip": "66708"
+        "name": "Erik Collins",
+        "tin": "99-5931635",
+        "address": "33030 Williams Lake",
+        "city": "Taylorhaven",
+        "state": "NY",
+        "zip": "92858"
       },
-      "box_1_interest_income": 1928.92,
+      "box_1_interest_income": 4438.42,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 895.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0093"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Erik Collins",
+        "tin": "99-5931635",
+        "address": "33030 Williams Lake",
+        "city": "Taylorhaven",
+        "state": "NY",
+        "zip": "92858"
+      },
+      "box_1_interest_income": 7983.24,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,
-      "box_8_tax_exempt_interest": 453.15,
+      "box_8_tax_exempt_interest": 0.0,
       "_meta": {
         "client_id": "C0093"
       }

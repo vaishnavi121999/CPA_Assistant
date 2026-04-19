@@ -1,0 +1,127 @@
+{
+  "client_id": "C0030",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Jody Jacobs",
+        "tin": "955-36-7648",
+        "address": "5766 Larry Island",
+        "city": "South Shannon",
+        "state": "PR",
+        "zip": "87678"
+      },
+      "box_1a_total_ordinary_dividends": 9731.2,
+      "box_1b_qualified_dividends": 5800.58,
+      "box_2a_total_capital_gain_distribution": 423.99,
+      "box_3_nondividend_distributions": 326.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 486.56,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0030"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Jody Jacobs",
+        "tin": "955-36-7648",
+        "address": "5766 Larry Island",
+        "city": "South Shannon",
+        "state": "PR",
+        "zip": "87678"
+      },
+      "box_1a_total_ordinary_dividends": 6299.34,
+      "box_1b_qualified_dividends": 3714.94,
+      "box_2a_total_capital_gain_distribution": 1013.05,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 314.97,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0030"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Jody Jacobs",
+        "tin": "955-36-7648",
+        "address": "5766 Larry Island",
+        "city": "South Shannon",
+        "state": "PR",
+        "zip": "87678"
+      },
+      "box_1a_total_ordinary_dividends": 6590.4,
+      "box_1b_qualified_dividends": 6092.43,
+      "box_2a_total_capital_gain_distribution": 71.51,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 329.52,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0030"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jody Jacobs",
+        "tin": "955-36-7648",
+        "address": "5766 Larry Island",
+        "city": "South Shannon",
+        "state": "PR",
+        "zip": "87678"
+      },
+      "box_1a_total_ordinary_dividends": 4245.14,
+      "box_1b_qualified_dividends": 3547.61,
+      "box_2a_total_capital_gain_distribution": 1690.09,
+      "box_3_nondividend_distributions": 200.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 212.26,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0030"
+      }
+    }
+  ]
+}

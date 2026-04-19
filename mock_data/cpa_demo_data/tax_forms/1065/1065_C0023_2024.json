@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-03-09",
+  "partnership": {
+    "name": "Dragonfly Energy Holdings Corp.",
+    "ein": "99-9152488",
+    "address": "8657 Christina Freeway",
+    "city": "Matthewfurt",
+    "state": "NJ",
+    "zip": "83228",
+    "date_business_started": "2005-06-03",
+    "business_activity_code": "531110",
+    "total_assets": 2640255,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 18311707,
+    "returns_and_allowances": 274675,
+    "cost_of_goods_sold": 8752572,
+    "gross_profit": 9559135
+  },
+  "deductions": {
+    "salaries_and_wages": 3501028,
+    "guaranteed_payments_to_partners": 146009,
+    "repairs_and_maintenance": 477413,
+    "rent": 1432239,
+    "taxes_and_licenses": 636550,
+    "interest": 397844,
+    "depreciation": 795688,
+    "other_deductions": 6365507
+  },
+  "ordinary_business_income": 2397939,
+  "separately_stated_items": {
+    "interest_income": 2936,
+    "dividends": 1163,
+    "net_long_term_capital_gain": 7880,
+    "net_rental_real_estate_income": 23917,
+    "section_179_deduction": 143912,
+    "charitable_contributions": 7317
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Dragonfly Energy Holdings Corp.",
+        "ein": "99-9152488"
+      },
+      "partner": {
+        "name": "Diana Moore",
+        "tin": "985-25-5353",
+        "partner_type": "individual",
+        "address": "713 James Wall Suite 476, South Melissa, PA 28755",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.6603,
+        "loss_sharing_pct": 0.6603,
+        "capital_ownership_pct": 0.6603
+      },
+      "box_1_ordinary_business_income_loss": 1583359.12,
+      "box_2_net_rental_real_estate_income_loss": 15792.4,
+      "box_4_guaranteed_payments_for_services": 146009,
+      "box_5_interest_income": 1938.64,
+      "box_6a_ordinary_dividends": 767.93,
+      "box_6b_qualified_dividends": 691.14,
+      "box_9a_net_long_term_capital_gain_loss": 5203.16,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 95025.09,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4831.42
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1679768.86
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 640560
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1583359.12,
+          "w2_wages": 2311729.42
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 157246,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1583359.12,
+        "withdrawals_and_distributions": -640560,
+        "ending_capital": 1100045
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Dragonfly Energy Holdings Corp.",
+        "ein": "99-9152488"
+      },
+      "partner": {
+        "name": "Diane Byrd MD",
+        "tin": "946-16-5338",
+        "partner_type": "individual",
+        "address": "04439 Solomon Land Suite 107, Port Marcus, UT 52609",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.092,
+        "loss_sharing_pct": 0.092,
+        "capital_ownership_pct": 0.092
+      },
+      "box_1_ordinary_business_income_loss": 220610.39,
+      "box_2_net_rental_real_estate_income_loss": 2200.36,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 270.11,
+      "box_6a_ordinary_dividends": 107.0,
+      "box_6b_qualified_dividends": 96.3,
+      "box_9a_net_long_term_capital_gain_loss": 724.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 13239.9,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 673.16
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 220610.39
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 96997
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 220610.39,
+          "w2_wages": 322094.66
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 437633,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 220610.39,
+        "withdrawals_and_distributions": -96997,
+        "ending_capital": 561246
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Dragonfly Energy Holdings Corp.",
+        "ein": "99-9152488"
+      },
+      "partner": {
+        "name": "Michelle Erickson",
+        "tin": "935-41-3579",
+        "partner_type": "individual",
+        "address": "18005 Thomas Knoll Apt. 048, Turnerfurt, TN 49115",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2477,
+        "loss_sharing_pct": 0.2477,
+        "capital_ownership_pct": 0.2477
+      },
+      "box_1_ordinary_business_income_loss": 593969.49,
+      "box_2_net_rental_real_estate_income_loss": 5924.24,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 727.25,
+      "box_6a_ordinary_dividends": 288.08,
+      "box_6b_qualified_dividends": 259.27,
+      "box_9a_net_long_term_capital_gain_loss": 1951.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 35647.0,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1812.42
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 593969.49
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 415039
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 593969.49,
+          "w2_wages": 867204.87
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 479898,
+        "capital_contributed": 33127,
+        "current_year_net_income_loss": 593969.49,
+        "withdrawals_and_distributions": -415039,
+        "ending_capital": 691955
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0023",
+    "source": "synthetic"
+  }
+}

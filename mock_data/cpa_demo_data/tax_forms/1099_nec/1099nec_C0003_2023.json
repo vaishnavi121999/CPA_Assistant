@@ -1,0 +1,124 @@
+{
+  "client_id": "C0003",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "946-88-2724",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "96424",
+      "box_1_nonemployee_compensation": 21177.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 21177.65,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "946-88-2724",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "70574",
+      "box_1_nonemployee_compensation": 27297.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 27297.12,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "946-88-2724",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "85650",
+      "box_1_nonemployee_compensation": 42313.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 42313.48,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "946-88-2724",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "27263",
+      "box_1_nonemployee_compensation": 61151.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 61151.65,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 151939.9
+}

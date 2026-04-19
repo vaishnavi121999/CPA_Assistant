@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "311469-55",
+  "control_number": "264765-51",
   "employer": {
-    "name": "Westfield Education Partners",
-    "ein": "99-3540594",
-    "address": "902 Gonzales Flats Suite 309",
-    "city": "Mendezhaven",
-    "state": "MS",
-    "zip": "67419"
+    "name": "VS MEDIA Holdings Ltd",
+    "ein": "99-4783204",
+    "address": "376 Jose Lodge",
+    "city": "Michaelview",
+    "state": "OH",
+    "zip": "66854"
   },
   "employee": {
-    "name": "Christopher Johnson",
-    "ssn": "962-47-3627",
-    "address": "902 Gonzales Flats Suite 309",
-    "city": "Mendezhaven",
-    "state": "MS",
-    "zip": "67419"
+    "name": "Andrea Barber",
+    "ssn": "976-70-7830",
+    "address": "376 Jose Lodge",
+    "city": "Michaelview",
+    "state": "OH",
+    "zip": "66854"
   },
-  "box_1_wages_tips_other_comp": 102856,
-  "box_2_federal_income_tax_withheld": 19519.38,
-  "box_3_social_security_wages": 102856,
-  "box_4_social_security_tax_withheld": 6377.07,
-  "box_5_medicare_wages_tips": 102856,
-  "box_6_medicare_tax_withheld": 1491.41,
+  "box_1_wages_tips_other_comp": 125306,
+  "box_2_federal_income_tax_withheld": 27146.26,
+  "box_3_social_security_wages": 125306,
+  "box_4_social_security_tax_withheld": 7768.97,
+  "box_5_medicare_wages_tips": 125306,
+  "box_6_medicare_tax_withheld": 1816.94,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 12617
+      "amount": 9175
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "MS",
-  "box_15_state_employer_id": "15288944",
-  "box_16_state_wages": 102856,
-  "box_17_state_income_tax": 6844.05,
+  "box_15_state": "OH",
+  "box_15_state_employer_id": "46155999",
+  "box_16_state_wages": 125306,
+  "box_17_state_income_tax": 9667.19,
   "_meta": {
     "client_id": "C0121",
     "source": "synthetic"

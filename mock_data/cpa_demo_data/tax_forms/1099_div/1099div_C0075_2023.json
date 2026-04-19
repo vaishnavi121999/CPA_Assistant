@@ -1,0 +1,157 @@
+{
+  "client_id": "C0075",
+  "tax_year": 2023,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 12211.34,
+      "box_1b_qualified_dividends": 9122.13,
+      "box_2a_total_capital_gain_distribution": 1732.09,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 610.57,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 9936.92,
+      "box_1b_qualified_dividends": 5417.57,
+      "box_2a_total_capital_gain_distribution": 1210.95,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 496.85,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 1575.92,
+      "box_1b_qualified_dividends": 1024.3,
+      "box_2a_total_capital_gain_distribution": 2223.28,
+      "box_3_nondividend_distributions": 47.16,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 78.8,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 1781.06,
+      "box_1b_qualified_dividends": 1272.82,
+      "box_2a_total_capital_gain_distribution": 1407.67,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 89.05,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Anna Ward",
+        "tin": "933-83-4478",
+        "address": "361 Aaron Neck Apt. 293",
+        "city": "North Randy",
+        "state": "SD",
+        "zip": "68585"
+      },
+      "box_1a_total_ordinary_dividends": 2550.34,
+      "box_1b_qualified_dividends": 2353.57,
+      "box_2a_total_capital_gain_distribution": 2685.07,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 127.52,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0075"
+      }
+    }
+  ]
+}

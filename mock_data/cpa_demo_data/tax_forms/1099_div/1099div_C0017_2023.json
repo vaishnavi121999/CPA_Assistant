@@ -1,0 +1,97 @@
+{
+  "client_id": "C0017",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "912-81-8347",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 3929.78,
+      "box_1b_qualified_dividends": 3550.31,
+      "box_2a_total_capital_gain_distribution": 82.73,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 196.49,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "912-81-8347",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 14795.86,
+      "box_1b_qualified_dividends": 8830.79,
+      "box_2a_total_capital_gain_distribution": 1356.34,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 739.79,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "912-81-8347",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 3641.95,
+      "box_1b_qualified_dividends": 3129.48,
+      "box_2a_total_capital_gain_distribution": 1523.86,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 182.1,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    }
+  ]
+}

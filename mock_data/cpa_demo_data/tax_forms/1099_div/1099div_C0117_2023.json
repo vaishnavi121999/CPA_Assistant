@@ -1,0 +1,37 @@
+{
+  "client_id": "C0117",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Catherine Keller",
+        "tin": "966-25-8680",
+        "address": "6210 Alexandra Parkways",
+        "city": "Carlsonland",
+        "state": "MA",
+        "zip": "90202"
+      },
+      "box_1a_total_ordinary_dividends": 2890.48,
+      "box_1b_qualified_dividends": 1647.1,
+      "box_2a_total_capital_gain_distribution": 2865.58,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 144.52,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0117"
+      }
+    }
+  ]
+}

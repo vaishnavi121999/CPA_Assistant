@@ -1,0 +1,841 @@
+{
+  "C00": {
+    "communication_preferences": "Unknown - no communication history, emails, or meeting transcripts are available for this client. The new accountant should proactively reach out to establish preferred channels (email, phone, in-person) and cadence.",
+    "recent_firm_changes": [
+      "Senior accountant previously assigned to this client departed abruptly",
+      "Client is being reassigned to a new accountant with no handoff documentation"
+    ],
+    "red_flags": [
+      "Complete absence of communication records (zero inbound and zero outbound emails) suggests either a dormant relationship, off-system communication, or missing/lost records",
+      "Zero documents uploaded year-to-date indicates no active engagement workflow is underway",
+      "No meeting transcripts or email correspondence on file creates a total knowledge vacuum for the incoming accountant"
+    ],
+    "flight_risk_score": 50,
+    "flight_risk_rationale": "Insufficient data to assess true sentiment, but the combination of an abrupt senior departure, zero engagement activity, and no documented relationship history creates meaningful transition risk. Score reflects uncertainty rather than confirmed dissatisfaction.",
+    "key_relationships": "Unknown - the departed senior accountant appears to have been the sole or primary point of contact, and no secondary firm relationships are documented. This single-threaded relationship is itself a risk factor.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Conduct an immediate introductory outreach call within 48 hours to notify the client of the transition, introduce the new accountant, and reassure continuity of service"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Audit internal systems (billing, document management, prior-year workpapers, CRM notes) to reconstruct the engagement scope, services provided, and any in-flight deadlines"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Attempt to debrief the departed senior accountant or their direct manager/admin for any verbal context, client personality notes, or pending commitments"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a 30-minute discovery meeting with the client to confirm current needs, upcoming filing obligations, and preferred communication style"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Check whether communication may have occurred on personal channels or outside firm systems, which could explain the zero-activity metrics"
+      },
+      {
+        "priority": "LOW",
+        "action": "Establish a documented communication cadence and log all future interactions in the firm system to prevent recurrence of this intelligence gap"
+      }
+    ],
+    "quirks_and_sensitivities": "The client ID 'C00' and completely empty data profile is anomalous - this may be a placeholder, test record, or a client whose prior accountant deliberately kept communications off-system. Verify the client is active and legitimate before outreach, and approach the first conversation with humility: assume the client may have had a deep personal rapport with the prior accountant and will be sensitive to being treated as a stranger. Do not reference metrics or imply the relationship was inactive.",
+    "generated_at": "2026-04-19T14:49:10.348545",
+    "client_id": "C00"
+  },
+  "C0001": {
+    "communication_preferences": "Email-based communication, responsive to portal-based document uploads. Prefers concise, itemized requests. Addresses prior accountant (Valerie) by first name, suggesting comfort with informal but professional tone.",
+    "recent_firm_changes": [
+      "Senior accountant Valerie departed abruptly; Jennifer has not yet been notified of the transition",
+      "Client handoff to new accountant mid-engagement during active TY 2025 document collection"
+    ],
+    "red_flags": [
+      "Incomplete document submission for TY 2024 (still missing 1099-NEC Received, Business Bank Statements, Asset Purchase Records per last reminder)",
+      "Pattern of partial uploads with 'rest coming shortly' promises that may not be fulfilled without follow-up",
+      "TY 2024 return may not be finalized while TY 2025 collection has already begun \u2014 potential overlap/backlog risk"
+    ],
+    "flight_risk_score": 25,
+    "flight_risk_rationale": "Client is actively engaged, responsive (0.67 ratio), and uploading documents to the portal. Low flight risk, but the abrupt departure of Valerie \u2014 her established point of contact \u2014 introduces moderate relationship risk if the transition is handled poorly.",
+    "key_relationships": "Primary trusted contact was Valerie (the departed senior accountant). Jennifer addresses her by first name and responds directly to her requests, indicating an established working rapport. No other firm relationships are evidenced in the record.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a warm transition email introducing the new accountant, explaining Valerie's departure professionally, and reassuring continuity of service"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Reconcile TY 2024 status: confirm whether the 1040 + Sch C was filed or is still pending the missing 1099-NEC, bank statements, and asset purchase records"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Follow up on outstanding TY 2025 items (1099-NEC Received, P&L Summary) with a specific deadline"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review prior year workpapers and Valerie's notes for any undocumented context about Jennifer's Schedule C business"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Verify portal uploads match what Jennifer claims she submitted; reconcile the 13 YTD documents against the request lists"
+      }
+    ],
+    "quirks_and_sensitivities": "Jennifer tends to upload documents in batches and promises 'the rest shortly' \u2014 historically this requires at least one reminder to close out. She is not unresponsive, just paced. Given Valerie was her sole known contact, the transition message should be personal and explicit \u2014 avoid a generic firm-wide announcement. Also confirm TY 2024 completion status before pushing TY 2025, as the prior engagement may still have loose ends.",
+    "generated_at": "2026-04-19T14:49:44.847189",
+    "client_id": "C0001"
+  },
+  "C0002": {
+    "communication_preferences": "Client (Marie) communicates via email and uses the document portal for uploads. Responses are brief and transactional. Prefers concise, itemized document requests.",
+    "recent_firm_changes": [
+      "Senior accountant Holly Wood departed abruptly",
+      "New accountant taking over mid-engagement on both TY2024 and TY2025 1120-S filings"
+    ],
+    "red_flags": [
+      "Two consecutive ignored reminders across TY2024 and TY2025",
+      "Partial document submissions \u2014 outstanding items from TY2024 (Fixed Asset Schedule, Owner W-2, Business Bank Statements) may still be missing",
+      "Overlapping open tax years (2024 and 2025) suggest prior year filing may not be complete",
+      "Responsiveness ratio of 0.5 indicates client only replies to half of outreach"
+    ],
+    "flight_risk_score": 45,
+    "flight_risk_rationale": "Client is still engaging and uploading documents, but slow responsiveness combined with the abrupt loss of their known contact (Holly) creates moderate risk of disengagement or shopping for a new firm.",
+    "key_relationships": "Primary relationship was with Holly Wood, the departed senior accountant. Marie is the client-side contact. No other firm relationships are evident, making continuity of service critical.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email to Marie acknowledging Holly's departure, introducing the new accountant, and reaffirming commitment to TY2024 and TY2025 deadlines"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Confirm status of TY2024 1120-S \u2014 verify whether Fixed Asset Schedule, Owner W-2, and Business Bank Statements were ever received; prior year must be closed before TY2025"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Consolidate outstanding TY2025 document requests (Shareholder Health Insurance, 941s, Year-End Balance Sheet) into a single clear checklist to avoid overwhelming client"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a brief introductory call with Marie to rebuild trust and reduce flight risk"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review portal uploads against requested items to confirm nothing was missed during transition"
+      }
+    ],
+    "quirks_and_sensitivities": "Marie responds in very short, informal emails and tends to upload documents in batches rather than all at once \u2014 expect a trickle, not a flood. She signs off with just her first name, suggesting a casual rapport with Holly that the new accountant must rebuild carefully. Do not assume TY2024 is finalized; verify before advancing TY2025 work.",
+    "generated_at": "2026-04-19T14:51:06.583186",
+    "client_id": "C0002"
+  },
+  "C0003": {
+    "communication_preferences": "Client Jeremy communicates via email and uploads documents to the client portal. Responsiveness is low (0.2 ratio) \u2014 prefers minimal back-and-forth and tends to send partial document batches rather than complete packages.",
+    "recent_firm_changes": [
+      "Senior accountant Timothy Wong departed abruptly",
+      "New accountant assuming ownership of C0003 mid-engagement across TY2024 (incomplete) and TY2025"
+    ],
+    "red_flags": [
+      "TY2024 return still not filed \u2014 missing Bank Statements, Credit Card Statements, Prior Year Return, and 1099-NEC after multiple reminders",
+      "3 consecutive ignored reminders indicating disengagement",
+      "TY2025 document request already issued with no response \u2014 compounding backlog",
+      "Responsiveness ratio of 0.2 (1 inbound vs 5 outbound) signals communication breakdown",
+      "Prior Year Return never provided \u2014 suggests possible issue with prior filing or change of preparer history"
+    ],
+    "flight_risk_score": 70,
+    "flight_risk_rationale": "Client has gone silent after a single partial document upload and is ignoring reminders across two tax years. Combined with the abrupt loss of their known contact (Timothy), the relationship is fragile and the client may disengage or switch firms.",
+    "key_relationships": "Primary relationship was with Timothy Wong (departed). No other firm relationships evident in the record \u2014 client has no anchor contact remaining, which heightens transition risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email from the new accountant acknowledging Timothy's departure, reassuring continuity, and restating outstanding TY2024 items"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Place a direct phone call to Jeremy to re-establish rapport and confirm he still intends to file with the firm"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Assess TY2024 filing deadline exposure (likely on extension) and confirm extension status / balance due risk"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate TY2024 and TY2025 outstanding document lists into a single prioritized checklist to reduce client friction"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Retrieve Prior Year Return from IRS transcript if client cannot produce it, to unblock TY2024 preparation"
+      },
+      {
+        "priority": "LOW",
+        "action": "Document Schedule C business type and recurring 1099-K/1099-NEC sources in client file for future reference"
+      }
+    ],
+    "quirks_and_sensitivities": "Client uploads documents piecemeal and may perceive repeated reminders as nagging \u2014 the new accountant should lead with empathy about the transition before pushing on documents. The sole inbound reply was prompt and cooperative in tone, suggesting Jeremy is not hostile, just passive; a human touch (call, not email) is likely to unlock movement. Do not assume prior preparer notes are complete given Timothy's abrupt exit.",
+    "generated_at": "2026-04-19T14:51:37.617543",
+    "client_id": "C0003"
+  },
+  "C000": {
+    "communication_preferences": "Unknown - no communication history available in the system for this client. New accountant should proactively reach out to establish preferred contact method (email, phone, or in-person).",
+    "recent_firm_changes": [
+      "Senior accountant previously handling this account departed abruptly",
+      "Client is being reassigned to a new accountant with no transition handoff"
+    ],
+    "red_flags": [
+      "Complete absence of communication records (zero inbound and outbound emails) suggests either a dormant client, off-system communication, or lost/missing records",
+      "Zero documents uploaded year-to-date raises questions about engagement status and whether work is actually being performed",
+      "No meeting transcripts or sentiment data available, creating a total intelligence blackout for the incoming accountant"
+    ],
+    "flight_risk_score": 50,
+    "flight_risk_rationale": "Without any communication or engagement data, risk cannot be precisely assessed, but the combination of a sudden senior departure and no digital footprint creates meaningful uncertainty that warrants a neutral-to-elevated score until contact is re-established.",
+    "key_relationships": "Unknown - the departed senior accountant appears to have been the sole or primary relationship owner, and no secondary firm contacts are documented. This is a single-point-of-failure relationship that must be rebuilt.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Immediately place a personal introduction call to the client to announce the transition, acknowledge the senior accountant's departure, and reassure continuity of service"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Review engagement letter, prior year tax returns, and billing history offline to reconstruct the client's service scope, entity structure, and deadlines"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Check with firm leadership and the departed accountant's assistant/paralegal for off-system notes, paper files, or verbal context that never entered the CRM"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Confirm upcoming filing deadlines and extension statuses to prevent any compliance lapses during the transition"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Establish documented communication preferences and a recurring check-in cadence during the first 60 days to rebuild trust"
+      }
+    ],
+    "quirks_and_sensitivities": "The total absence of digital records is itself the most important signal - this client may have been handled informally (phone calls, in-person meetings, texts) by the departed senior, meaning institutional knowledge walked out the door. Approach the first contact with humility, do not pretend to know their history, and expect the client may be unsettled by the abrupt departure. Avoid asking the client to re-explain basics that should be reconstructable from internal files.",
+    "generated_at": "2026-04-19T14:54:20.284616",
+    "client_id": "C000"
+  },
+  "C0037": {
+    "communication_preferences": "Client contact Diana communicates exclusively via email/portal. She responds to initial document requests but ignores follow-up reminders. Prefers portal uploads for document submission. No meeting history on file \u2014 relationship appears transactional and email-driven.",
+    "recent_firm_changes": [
+      "Senior accountant Crystal Johnson departed abruptly; new accountant is taking over the relationship",
+      "Transition occurring mid-engagement with TY 2025 1120 documentation still outstanding"
+    ],
+    "red_flags": [
+      "4 consecutive ignored reminders \u2014 pattern of non-response to follow-ups",
+      "TY 2024 1120 still has outstanding items (Prior Year Return, GL Detail, Tax Provision Workpapers, Trial Balance) suggesting prior year may be incomplete or delayed",
+      "Low responsiveness ratio of 0.33 \u2014 client responds to only 1 in 3 communications",
+      "Pattern of partial document delivery with 'rest coming shortly' promises that aren't fulfilled"
+    ],
+    "flight_risk_score": 45,
+    "flight_risk_rationale": "Moderate risk: client remains engaged enough to respond and upload some documents (20 YTD), but chronic non-responsiveness to reminders and an abrupt accountant departure create vulnerability. Disengagement appears to be workflow-driven rather than dissatisfaction-driven.",
+    "key_relationships": "Primary contact Diana worked with Crystal Johnson (departed). No other firm relationships are evident in the record, which heightens transition risk \u2014 there is no backup rapport to leverage.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email to Diana announcing the transition, acknowledging Crystal's departure, and requesting a brief 15-minute intro call to rebuild rapport"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Audit TY 2024 1120 status immediately \u2014 determine whether return was filed, extended, or is still in progress given 4 ignored reminders for core documents (Prior Year Return, GL Detail, Tax Provision WPs, Trial Balance)"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Consolidate all outstanding TY 2025 document requests (Depreciation Schedule, Trial Balance, GL Detail) into a single clear request with a firm deadline"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Verify filing deadlines and extension status for both TY 2024 and TY 2025 1120 to assess penalty exposure"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review portal to confirm what Diana has actually uploaded (Audited Financials, M-1 Adjustments, Tax Provision WPs, Executive W-2) vs. what the firm has logged"
+      },
+      {
+        "priority": "LOW",
+        "action": "Document Diana's communication patterns in CRM so future team members understand the responsiveness profile"
+      }
+    ],
+    "quirks_and_sensitivities": "Diana reliably responds to the first request with partial documents and a promise to send the rest, but then goes silent on reminders. Do not interpret silence as disengagement \u2014 it appears to be her working style. Batch requests rather than drip-feeding reminders, and be explicit about what is still missing versus already received. Also note: Crystal sent identical reminder emails three times in a row for TY 2024, which did not work \u2014 a new approach (phone call or consolidated deadline email) is warranted.",
+    "generated_at": "2026-04-19T17:27:16.292143",
+    "client_id": "C0037"
+  },
+  "C0013": {
+    "communication_preferences": "Email-based communication via the client portal for document uploads. Client is time-constrained ('swamped') and responds tersely; prefers concise, bulleted requests with clear deadlines. Addressed as Tina.",
+    "recent_firm_changes": [
+      "Senior accountant (Po) who initiated TY2024 1120-S engagement departed abruptly",
+      "Zachary Hicks took over correspondence mid-engagement for TY2025",
+      "New accountant now being assigned after Zachary's departure"
+    ],
+    "red_flags": [
+      "TY2024 1120-S documents (Fixed Asset Schedule, P&L, Trial Balance, 941s) were never delivered after 2 reminders \u2014 return status unclear",
+      "3 consecutive ignored reminders indicate deteriorating responsiveness",
+      "Responsiveness ratio of 0.4 \u2014 client replies to less than half of outreach",
+      "Shareholder Basis Records still outstanding for TY2025",
+      "Client has cycled through at least two preparers (Po, then Zachary) in a short window"
+    ],
+    "flight_risk_score": 65,
+    "flight_risk_rationale": "Multiple preparer handoffs combined with low responsiveness and an unresolved TY2024 filing create meaningful churn risk; however, the client is still actively uploading TY2025 documents, indicating continued engagement.",
+    "key_relationships": "No strong internal champion remains. Original relationship was with Po (departed); Zachary Hicks was a transitional contact. The new accountant is effectively starting the trust relationship from scratch.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Immediately verify TY2024 1120-S filing status \u2014 determine if return was filed, extended, or is delinquent, and confirm with Tina in writing"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email to Tina acknowledging staff transitions, reaffirming continuity, and consolidating all outstanding document requests (TY2024 items + Shareholder Basis Records + Business Bank Statements) into one clear list"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Schedule a brief 15-minute intro call to rebuild rapport and surface any concerns about the staff turnover"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Internally audit the portal to confirm what was actually uploaded (30 YTD docs) vs. what remains missing before pinging the client again"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "If TY2024 is unfiled, evaluate extension status and penalty exposure; prepare a remediation plan before raising with client"
+      },
+      {
+        "priority": "LOW",
+        "action": "Flag account in CRM for quarterly check-ins to proactively manage responsiveness"
+      }
+    ],
+    "quirks_and_sensitivities": "Tina is perpetually 'swamped' and responds in very short sentences \u2014 do not interpret brevity as disengagement. She uploads documents in batches and promises 'rest coming shortly' but often doesn't follow through without a nudge. She was addressed as 'Tina' by Po but Zachary signed formally \u2014 match a warm, first-name tone. Critically, she may not realize TY2024 documents were never completed; approach that topic carefully to avoid implying firm-side failure while still getting resolution.",
+    "generated_at": "2026-04-19T17:30:20.273458",
+    "client_id": "C0013"
+  },
+  "C0023": {
+    "communication_preferences": "Client Diana communicates via email and uploads documents through the client portal. Responses are brief and transactional. She acknowledges requests but only partially fulfills them, requiring multiple follow-ups.",
+    "recent_firm_changes": [
+      "Senior accountant Kevin Hurst (primary point of contact) departed the firm abruptly",
+      "New accountant being assigned mid-engagement during active TY 2025 1065 document collection"
+    ],
+    "red_flags": [
+      "4 consecutive ignored reminders with no response",
+      "Responsiveness ratio of 0.33 (2 inbound vs 6 outbound emails)",
+      "Chronic pattern of partial document submission across both TY 2024 and TY 2025",
+      "TY 2024 1065 documents (1099s Issued, Balance Sheet, Partner Distribution Records, Payroll Summary) appear to have never been fully delivered despite three reminders",
+      "TY 2025 uploads do not match what was requested \u2014 Diana uploaded Loan Statements (not requested) and Partner Distribution Records, but missed Partner Capital Records, Bank Statements, Trial Balance, Payroll Summary"
+    ],
+    "flight_risk_score": 55,
+    "flight_risk_rationale": "Client shows disengagement through ignored reminders and slow response patterns, but 27 YTD document uploads and continued (if partial) engagement suggest the relationship is still active. The abrupt loss of Kevin, her established contact, elevates risk significantly if not handled proactively.",
+    "key_relationships": "Diana's primary trusted contact was Kevin Hurst, the departed senior accountant. All email correspondence in the record flows through him. There is no evidence of a secondary relationship at the firm, which heightens transition risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Call Diana directly (not email) within 48 hours to introduce the new accountant, acknowledge Kevin's departure, and rebuild rapport before requesting anything"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Audit TY 2024 1065 status \u2014 confirm whether it was filed, extended, or is still pending; the missing docs (1099s, Balance Sheet, Partner Distributions, Payroll Summary) were never confirmed received"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Reconcile portal uploads against outstanding TY 2025 request list; Diana uploaded items not asked for (Loan Statements) and may be confused about what's needed"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Send a consolidated, simplified outstanding-items checklist for TY 2025: Partner Capital Records, Business Bank Statements, Trial Balance, Payroll Summary"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Document Diana's partnership structure and partners' contact info in case direct partner outreach becomes necessary"
+      }
+    ],
+    "quirks_and_sensitivities": "Diana tends to upload whatever is on hand rather than the specific items requested \u2014 assume any document list she sees will be interpreted loosely. She goes silent after initial acknowledgment, so reminders via email alone are ineffective. A phone touchpoint is likely required to move things forward. Also be aware there may be an unresolved TY 2024 filing issue that predates the new accountant; tread carefully and verify status before making assumptions.",
+    "generated_at": "2026-04-19T18:15:01.438379",
+    "client_id": "C0023"
+  },
+  "C0036": {
+    "communication_preferences": "Client communicates primarily via email with CFO Lisa Pearson as the main point of contact. Responses are terse and partial. Complex structural matters (e.g., partnership restructuring) are handled in scheduled meetings with multiple stakeholders including Megan Mcclain and Holly Wood.",
+    "recent_firm_changes": [
+      "Two partners are exiting the partnership by year-end 2026, potentially triggering Section 708 technical termination",
+      "Operating agreement is being updated; capital account structure for remaining partners will change",
+      "Senior accountant Holly Wood departed abruptly, leaving TY2024 1065 incomplete and TY2025 documents outstanding"
+    ],
+    "red_flags": [
+      "TY2024 1065 still missing Fixed Asset Schedule, Partner Distribution Records, Business Bank Statements, and Loan Statements despite multiple reminders",
+      "TY2025 missing P&L, Year-End Balance Sheet, Partner Capital Records, and Partner Distribution Records",
+      "3 consecutive ignored reminders; responsiveness ratio only 0.4",
+      "Client uploads mismatched documents (e.g., sent Loan Statements and Prior Year Return for TY2025 when P&L was requested) suggesting disorganization or miscommunication",
+      "Potential Section 708 technical termination exposure with short-period return risk if >50% interests transfer by year-end"
+    ],
+    "flight_risk_score": 6,
+    "flight_risk_rationale": "Moderate-to-elevated risk: client is non-responsive on document requests and is undergoing a major partnership restructuring \u2014 a natural inflection point to reassess advisors, especially with the departure of the trusted senior accountant Holly Wood.",
+    "key_relationships": "Lisa Pearson (CFO) was the primary client contact and dealt almost exclusively with Holly Wood (now departed). Megan Mcclain has relationship equity from the restructuring meeting and is the warmest remaining handoff point.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Have Megan Mcclain personally call Lisa Pearson to introduce the new accountant and reassure continuity given Holly's departure and the active 708 analysis"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Model both Section 708 scenarios (buyout before vs. after year-end) and deliver a written memo on short-period return implications before any buyout is executed"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Obtain the updated operating agreement and buyout terms to assess capital account adjustments for remaining partners"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Escalate the TY2024 1065 document gap \u2014 Fixed Asset Schedule, Partner Distribution Records, Bank Statements, Loan Statements \u2014 the return cannot be completed without these"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate TY2024 and TY2025 document requests into a single tracked checklist to reduce client confusion and mis-uploads"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a recurring monthly touchpoint with Lisa through the restructuring window"
+      }
+    ],
+    "quirks_and_sensitivities": "Lisa tends to upload whatever is convenient rather than what was asked \u2014 verify each upload against the request list. The partnership is in the middle of a sensitive two-partner exit; avoid copying departing partners on communications and confirm the distribution list before sending anything related to restructuring, capital accounts, or buyout modeling. Holly's abrupt departure may not yet be known to the client \u2014 coordinate messaging before first outreach.",
+    "generated_at": "2026-04-19T18:43:07.533276",
+    "client_id": "C0036"
+  },
+  "C9999": {
+    "communication_preferences": "Unknown - no communication history, emails, or meeting transcripts are available in the system for this client. New accountant should proactively reach out to establish preferred contact method (phone, email, or in-person).",
+    "recent_firm_changes": [
+      "Senior accountant previously assigned to this client left the firm abruptly",
+      "Client is being reassigned to a new accountant with no handoff documentation"
+    ],
+    "red_flags": [
+      "Complete absence of communication records (0 inbound, 0 outbound emails) - either a data gap or a dormant/neglected relationship",
+      "Zero documents uploaded year-to-date, suggesting possible disengagement or work being handled outside standard channels",
+      "No meeting transcripts or notes on file, creating total institutional knowledge loss after senior accountant's departure",
+      "Client may be unaware of the staffing change, risking a poor first impression if not addressed proactively"
+    ],
+    "flight_risk_score": 50,
+    "flight_risk_rationale": "Without any communication or engagement data, flight risk cannot be precisely assessed, but the abrupt departure of the senior accountant combined with zero recent activity creates meaningful uncertainty. A neutral-to-elevated score reflects the transition vulnerability.",
+    "key_relationships": "Unknown - the departed senior accountant appears to have been the primary or sole relationship owner. No secondary relationships at the firm are documented, which is itself a concentration risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Verify data integrity - confirm whether the zero-activity metrics reflect reality or a data migration/logging issue before engaging the client"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Have a partner or managing principal make a personal introductory call to the client within 48 hours announcing the transition and introducing the new accountant"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Review client's engagement letter, prior year tax returns, and workpapers to reconstruct scope of services and upcoming deadlines"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a 30-minute discovery meeting with the client to re-establish the relationship, confirm service expectations, and identify any pending items"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Interview other firm staff (admin, billing, adjacent team members) for any informal knowledge about this client's history or preferences"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Check billing and AR records for payment history and any unbilled WIP that may indicate active but undocumented work"
+      }
+    ],
+    "quirks_and_sensitivities": "The new accountant is effectively starting from zero institutional knowledge. Do not assume the silence in the record reflects client satisfaction - it may equally indicate a neglected account, an off-system communication pattern (phone-only client), or a data gap. Treat the first client interaction as both a relationship rescue and a discovery exercise, and avoid making commitments until prior-year files are fully reviewed.",
+    "generated_at": "2026-04-19T18:27:27.640033",
+    "client_id": "C9999"
+  },
+  "C0050": {
+    "communication_preferences": "Client John communicates via email and uses the document portal for uploads. Responses are brief and transactional. He tends to partially fulfill document requests and promises the rest 'shortly' without follow-through.",
+    "recent_firm_changes": [
+      "Senior accountant David Garcia (primary contact) departed abruptly",
+      "New accountant taking over mid-engagement during active TY2025 1065 document collection"
+    ],
+    "red_flags": [
+      "4 consecutive ignored reminders \u2014 pattern of non-responsiveness",
+      "TY2024 1065 still missing Year-End Balance Sheet and Partner Distribution Records (prior year incomplete)",
+      "TY2025 outstanding items: 1099s Issued, Payroll Summary, Business Bank Statements",
+      "Responsiveness ratio of 0.33 \u2014 client responds to only 1 of 3 outreaches",
+      "Pattern of promising 'rest coming shortly' without delivery"
+    ],
+    "flight_risk_score": 55,
+    "flight_risk_rationale": "Client is disengaged rather than dissatisfied \u2014 the non-responsiveness suggests inattention more than intent to leave, but the abrupt departure of their primary contact David creates real transition risk if not handled proactively.",
+    "key_relationships": "Primary relationship was with David Garcia (departed). No evidence of other firm contacts. Client has no established trust anchor remaining at the firm, which elevates transition risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email immediately announcing the transition, acknowledging David's departure, and reassuring continuity on both TY2024 and TY2025 engagements"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Schedule a 15-minute intro call with John to rebuild the relationship and verbally confirm outstanding document list"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Resolve TY2024 1065 completion by obtaining Year-End Balance Sheet and Partner Distribution Records \u2014 this is blocking prior-year filing"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate a single outstanding-documents list covering both TY2024 and TY2025 to avoid confusion"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Offer to pull bank statements directly if John grants read-only access, reducing friction on TY2025 items"
+      },
+      {
+        "priority": "LOW",
+        "action": "Document John's communication pattern in CRM and set structured follow-up cadence (weekly, not repeated identical reminders)"
+      }
+    ],
+    "quirks_and_sensitivities": "John uploads documents in partial batches and rarely circles back on the remainder \u2014 reminders sent in identical language have been ignored 4 times, so varying the message and escalation channel (phone call) is essential. He is a 1065 partnership filer, so Partner Distribution Records are sensitive; pushback may indicate unresolved internal partner issues. Avoid mentioning David's departure negatively \u2014 keep the transition framed as routine continuity.",
+    "generated_at": "2026-04-19T18:28:30.922632",
+    "client_id": "C0050"
+  },
+  "CXXX": {
+    "communication_preferences": "Unknown - no communication history, emails, or meeting transcripts are available in the system for this client. New accountant should make initial contact to establish preferred channel (phone, email, portal) and cadence.",
+    "recent_firm_changes": [
+      "Senior accountant handling this account departed abruptly, leaving no documented handoff notes",
+      "Client is being reassigned to a new accountant with no prior relationship history"
+    ],
+    "red_flags": [
+      "Complete absence of communication records (zero inbound and zero outbound emails) suggests either off-system communication by the departed accountant or a dormant/neglected relationship",
+      "Zero documents uploaded year-to-date indicates either engagement has not commenced, client is non-responsive, or document intake is occurring outside standard channels",
+      "No meeting transcripts on file despite active client status raises concerns about undocumented verbal commitments or handshake arrangements made by the prior accountant"
+    ],
+    "flight_risk_score": 55,
+    "flight_risk_rationale": "Moderate-to-elevated risk driven primarily by the abrupt departure of the relationship owner combined with zero documented engagement history, meaning there is no institutional memory to preserve continuity. However, there are no explicit negative signals (complaints, ignored reminders) to push the score higher.",
+    "key_relationships": "Unknown - the departed senior accountant appears to have been the sole touchpoint, and no secondary firm relationships are documented. This single-threaded relationship is itself a significant retention risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Partner or practice leader (not the new accountant alone) should make a personal outreach call within 48 hours to acknowledge the transition, reassure continuity of service, and introduce the new accountant"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Audit the departed accountant's physical files, local drives, personal email archives, and voicemail for any off-system client communications, commitments, or work-in-progress"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Review engagement letter, billing history, and prior-year workpapers to reconstruct scope of services, deadlines, and recurring deliverables before the client call"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a 30-minute discovery meeting with the client to re-establish communication preferences, confirm current-year scope, and document expectations in writing"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Check upcoming filing deadlines (income tax, payroll, sales tax, extensions) to ensure nothing is at risk of being missed during the transition"
+      },
+      {
+        "priority": "LOW",
+        "action": "Set up proactive 60/90-day check-in cadence to rebuild trust and generate a documentation trail going forward"
+      }
+    ],
+    "quirks_and_sensitivities": "The new accountant is walking in blind - assume the client may have had informal arrangements, fee concessions, or service expectations known only to the departed accountant. Do not make assumptions on the first call; listen more than you speak, avoid over-promising, and explicitly ask 'what did [prior accountant] typically handle for you and how?' Clients in this situation often feel abandoned and may test the new accountant's competence early, so preparation before first contact is critical.",
+    "generated_at": "2026-04-19T18:28:53.144207",
+    "client_id": "CXXX"
+  },
+  "C0066": {
+    "communication_preferences": "Martin Oliver prefers concise email communication with clear document checklists. He responds to initial requests but tends to ignore follow-up reminders, uploading documents in batches via the client portal rather than all at once.",
+    "recent_firm_changes": [
+      "Senior accountant Tricia Valencia (primary contact) departed abruptly",
+      "Partnership restructuring under discussion with Cristian Santos advising on Section 708 implications"
+    ],
+    "red_flags": [
+      "3 consecutive ignored reminders for TY 2024 and TY 2025 documents",
+      "TY 2024 1065 still incomplete while TY 2025 documents are already being requested \u2014 prior year return may be delinquent or on extension",
+      "Potential technical termination under Section 708 if >50% partnership interest changes hands by year-end, which could trigger short-period return",
+      "Responsiveness ratio of 0.4 \u2014 client responds to less than half of outbound communications"
+    ],
+    "flight_risk_score": 45,
+    "flight_risk_rationale": "Client is engaged on the strategic partnership restructuring work and trusts Cristian Santos, but document delinquency and the abrupt loss of Tricia (his primary contact) create meaningful transition risk if not handled proactively.",
+    "key_relationships": "Tricia Valencia handled day-to-day tax compliance and document collection (now departed). Cristian Santos is the trusted strategic advisor on the partnership restructuring and Section 708 analysis \u2014 he is the anchor relationship to leverage during transition.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Have Cristian Santos introduce the new accountant to Martin immediately to preserve continuity on the partnership buyout work"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Confirm TY 2024 1065 filing status \u2014 determine if return was filed, extended, or is overdue, and escalate if delinquent"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Obtain outstanding TY 2024 docs (P&L, Year-End Balance Sheet, Fixed Asset Schedule) and TY 2025 docs (Partner Capital Records, Prior Year Return, Trial Balance)"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Model both partnership buyout scenarios (pre-year-end vs. post-year-end) for Section 708 technical termination and short-period return implications"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Request updated operating agreement reflecting departing partners and capital account adjustments for remaining partners"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate document requests into a single checklist to reduce reminder fatigue given client's batch-upload behavior"
+      }
+    ],
+    "quirks_and_sensitivities": "Martin is an owner juggling a live partnership dispute \u2014 two partners want out by year-end while he and others want to continue. He is likely distracted by partner negotiations, which explains document delays rather than disengagement. Tone should be patient and strategic, not chasing. Timing of the buyout is tax-sensitive (Section 708 / short-period return), so any advice must coordinate the legal buyout timeline with tax filing implications. Note the inbound email references 'Partner Distribution Records' being uploaded for TY 2025 even though that wasn't on the TY 2025 request list \u2014 verify what was actually received vs. requested to avoid confusion.",
+    "generated_at": "2026-04-19T18:35:51.555614",
+    "client_id": "C0066"
+  },
+  "C0099": {
+    "communication_preferences": "Client communicates via email and uses the client portal for document uploads. Responds minimally \u2014 only one reply in the recent thread. Prefers concise, itemized document requests.",
+    "recent_firm_changes": [
+      "Senior accountant Amber Perez (primary contact) departed abruptly",
+      "New accountant assigned to take over engagement mid-cycle across TY2024 and TY2025 1041 filings"
+    ],
+    "red_flags": [
+      "3 consecutive ignored reminders across two tax years",
+      "Responsiveness ratio of 0.2 (1 inbound vs 5 outbound)",
+      "TY2024 1041 still missing Prior Year 1041, 1099-MISC, Fiduciary Fee Records, and 1099-DIV \u2014 suggesting prior year filing may be incomplete or delinquent",
+      "TY2025 request already issued with most items outstanding, compounding backlog",
+      "No prior year 1041 on file indicates possible first-year engagement with the firm or gap in records"
+    ],
+    "flight_risk_score": 60,
+    "flight_risk_rationale": "Low responsiveness and multiple ignored reminders indicate disengagement, and the abrupt loss of their relationship accountant (Amber) significantly elevates risk that the client disengages entirely or shops for a new preparer.",
+    "key_relationships": "Primary trusted contact was Amber Perez, who handled all outbound correspondence. With Amber gone, there is no remaining relationship anchor at the firm \u2014 the new accountant starts from zero trust.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email from the new accountant acknowledging Amber's departure, reassuring continuity, and re-establishing the point of contact"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Schedule a brief intro call with The (trustee) to review outstanding items for both TY2024 and TY2025 1041s in one consolidated conversation"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Confirm TY2024 1041 filing status \u2014 determine if an extension was filed and whether the return is currently delinquent"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate outstanding document request into a single checklist covering both tax years to reduce client friction"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Verify whether Prior Year 1041 is missing because client is new to firm or because records were not transferred"
+      }
+    ],
+    "quirks_and_sensitivities": "Client is a trustee (fiduciary) filing Form 1041, so communications should be directed to them in their fiduciary capacity, not personal. The client did upload Trust Instrument and Beneficiary Distribution Records promptly when first asked \u2014 they respond to initial requests but not reminders, suggesting reminder fatigue or competing demands. Avoid duplicate/templated reminder emails (two identical reminders were sent back-to-back, which may have eroded goodwill). A warmer, consolidated outreach is likely to re-engage them.",
+    "generated_at": "2026-04-19T18:36:21.763062",
+    "client_id": "C0099"
+  },
+  "C0056": {
+    "communication_preferences": "Rebecca Bennett (CFO) is the primary contact. Communicates via email and portal uploads. Responsive but delivers documents in batches rather than all at once. Prefers concise, itemized document requests.",
+    "recent_firm_changes": [
+      "New revenue recognition policy effective Jan 1 \u2014 moved 40% of contracts to over-time recognition under ASC 606, with Q1 catch-up entry and restated comparatives",
+      "New $5M line of credit obtained in June with covenants: 2.0x DSCR and 3.5x leverage ratio",
+      "Audited financials required by April 15 to satisfy lender requirements"
+    ],
+    "red_flags": [
+      "ASC 606 transition with restated comparatives requires careful audit testing of transition adjustments",
+      "New debt covenants (DSCR and leverage) create covenant compliance testing requirements and heightened financial reporting pressure",
+      "Historical pattern of partial document delivery \u2014 TY2024 still missing Prior Year Return and State Apportionment Data after a reminder; TY2025 request already has outstanding items",
+      "Hard external deadline (April 15 lender deadline) leaves little slack for delays"
+    ],
+    "flight_risk_score": 25,
+    "flight_risk_rationale": "Client is actively engaged, responsive (0.67 ratio), and uploading documents with zero staff hours wasted chasing. Only minor risk stems from the abrupt departure of the prior senior accountant and relationship transition, not client dissatisfaction.",
+    "key_relationships": "Rebecca Bennett (CFO) is the main client-side contact. On the firm side, Arthur James handled tax (1120) correspondence and covenant testing, while Megan Mcclain led audit planning and PBC/timeline discussions. The new accountant must quickly establish continuity with Rebecca since both firm-side contacts were involved.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Introduce new accountant to Rebecca Bennett immediately and confirm continuity on April 15 audited financials deadline"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Follow up on outstanding TY2025 items: GL Detail, Trial Balance, Prior Year Return, and State Apportionment Data"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Close out TY2024 1120 gaps \u2014 still missing Prior Year Return and State Apportionment Data"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Build ASC 606 transition testing workpapers covering the Q1 catch-up entry and restated comparatives for the 40% of contracts moved to over-time recognition"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Design covenant compliance testing procedures for the new $5M LOC (2.0x DSCR, 3.5x leverage)"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Reconfirm PBC list and audit timeline with Rebecca to ensure no items were lost in the transition"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review meeting notes from 2025-11-09 kickoff and document any verbal commitments made by prior staff"
+      }
+    ],
+    "quirks_and_sensitivities": "Rebecca tends to upload documents in waves with 'rest coming shortly' promises \u2014 plan to send structured reminders rather than assuming full delivery. The April 15 lender deadline is non-negotiable because audited financials are a covenant requirement, so any slippage directly impacts the client's financing. The ASC 606 transition and new covenants are both first-year items \u2014 there is no prior-year template to lean on, and the prior senior accountant's departure means institutional knowledge of the transition adjustment logic may be lost; reconstruct it early from workpapers.",
+    "generated_at": "2026-04-19T18:42:44.342322",
+    "client_id": "C0056"
+  },
+  "C0106": {
+    "communication_preferences": "Client (Samantha) communicates via email and portal uploads. Historically slow to respond \u2014 only 1 inbound email against 6 outbound. Prefers brief, itemized document requests and uses the portal for deliverables.",
+    "recent_firm_changes": [
+      "Senior accountant David Garcia (prior point of contact) departed abruptly",
+      "Client is being reassigned to a new accountant mid-engagement across two open tax years (2024 and 2025 1065s)"
+    ],
+    "red_flags": [
+      "4 consecutive ignored reminders with no response",
+      "TY 2024 1065 still has outstanding documents (Fixed Asset Schedule, 1099s Issued, Partner Distribution Records, Prior Year Return) \u2014 potentially overdue or on extension",
+      "TY 2025 document request already issued with follow-up ignored \u2014 pattern of non-responsiveness compounding",
+      "Responsiveness ratio of 0.17 indicates chronic engagement issues",
+      "Only one partial document delivery (Loan Statements, Payroll Summary) despite multiple requests"
+    ],
+    "flight_risk_score": 65,
+    "flight_risk_rationale": "Client is disengaged rather than actively dissatisfied \u2014 sustained non-response plus the sudden loss of their known contact David creates meaningful risk they drift or leave, though 22 YTD uploads suggest the relationship isn't fully severed.",
+    "key_relationships": "Primary trusted contact was David Garcia, the departed senior accountant. Samantha is the client-side point of contact. No other firm relationships are evident in the record, making the handoff especially fragile.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Place a personal introduction phone call to Samantha \u2014 do not rely on email \u2014 to announce David's departure, introduce the new accountant, and reset the relationship"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Immediately assess TY 2024 1065 filing status/extension deadline and escalate the four outstanding documents (Fixed Asset Schedule, 1099s Issued, Partner Distribution Records, Prior Year Return)"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Confirm whether a TY 2024 extension was filed and document the current filing posture in the client file"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consolidate TY 2024 and TY 2025 outstanding document lists into a single clear request to avoid overwhelming the client with parallel threads"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review the 22 YTD portal uploads to verify what has actually been received vs. what emails claim is missing \u2014 there may be reconciliation gaps from David's workflow"
+      },
+      {
+        "priority": "LOW",
+        "action": "Set up a recurring check-in cadence (monthly) to prevent another 4-reminder silence cycle"
+      }
+    ],
+    "quirks_and_sensitivities": "Client responds once then goes silent \u2014 do not interpret silence as consent or progress. The abrupt loss of David is a trust event; leading with empathy and continuity rather than a document demand is critical on first contact. Also note staff_hours_wasted_chasing_docs is logged as 0.0, which likely reflects poor time tracking by the prior accountant rather than reality \u2014 the new accountant should track chase time accurately going forward.",
+    "generated_at": "2026-04-19T18:46:41.699614",
+    "client_id": "C0106"
+  },
+  "C0004": {
+    "communication_preferences": "Client Steven communicates primarily via email and portal uploads. Responses are brief and transactional when they occur. No evidence of phone or meeting preference.",
+    "recent_firm_changes": [
+      "Senior accountant Zachary Hicks (primary contact) left the firm abruptly",
+      "New accountant being assigned to take over the 1065 engagement"
+    ],
+    "red_flags": [
+      "TY 2024 1065 documents still outstanding (Partner Distribution Records, Fixed Asset Schedule, Prior Year Return, Partner Capital Records) while TY 2025 season has already begun",
+      "3 consecutive ignored reminders with a responsiveness ratio of only 0.2 (1 inbound vs 5 outbound)",
+      "Prior year return for the 1065 has not been provided, suggesting possible prior preparer issues or disorganized records",
+      "Partner capital and distribution records missing \u2014 critical for 1065 accuracy and partner K-1s"
+    ],
+    "flight_risk_score": 65,
+    "flight_risk_rationale": "Poor responsiveness and multiple ignored reminders combined with the sudden loss of their primary firm contact (Zachary) create elevated churn risk. However, the client has uploaded 22 documents YTD and partially responded, indicating ongoing engagement.",
+    "key_relationships": "Primary trusted contact was Zachary Hicks, the departing senior accountant who handled all correspondence. No other firm relationships are documented, which amplifies transition risk.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a personal introduction email (and follow up with a phone call) from the new accountant announcing Zachary's departure and establishing a direct relationship with Steven"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Consolidate outstanding document requests for both TY 2024 and TY 2025 into a single prioritized checklist to reduce client fatigue"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Escalate the TY 2024 1065 status \u2014 confirm whether an extension was filed and assess any late-filing exposure for the partnership and its partners"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Review the 22 documents already uploaded YTD to determine exactly what is still missing before re-requesting items"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Schedule a kickoff call to rebuild trust, understand partnership structure, and identify the correct point of contact for partner-level records"
+      }
+    ],
+    "quirks_and_sensitivities": "Client is a partnership (Form 1065) with multiple partners \u2014 be careful when requesting partner capital and distribution records as these may require coordination with other partners. Steven responds sparingly and tends to upload easy items (Loan Statements, Trial Balance) while deferring harder ones; the new accountant should not interpret silence as disengagement but should proactively narrow requests to one or two items at a time. The abrupt loss of Zachary is a sensitive moment \u2014 avoid technical demands in the first outreach.",
+    "generated_at": "2026-04-19T20:49:54.695342",
+    "client_id": "C0004"
+  },
+  "C0009": {
+    "communication_preferences": "Email-based communication; client is busy and responds tersely. Prefers portal uploads for document delivery. Responds to first-name basis (signs as 'Tammy', addresses accountant as 'Tim' or 'Timothy').",
+    "recent_firm_changes": [
+      "Senior accountant (Timothy Wong) departed abruptly mid-engagement",
+      "New accountant assuming client relationship mid-TY2025 filing cycle with prior year TY2024 still potentially incomplete"
+    ],
+    "red_flags": [
+      "TY2024 documents were requested but no confirmation all items were received \u2014 prior year return may be unfiled or on extension",
+      "Chronic slow document delivery: 2 consecutive ignored reminders across two tax years",
+      "Still missing 1099-NEC, Asset Purchase Records, and P&L Summary for TY2025",
+      "Client self-describes as 'swamped' \u2014 bandwidth is a recurring obstacle"
+    ],
+    "flight_risk_score": 35,
+    "flight_risk_rationale": "Client is slow but still engaged \u2014 she uploaded partial docs for TY2025 and maintains polite tone. The accountant departure is the primary risk vector; if transition is handled poorly, a disorganized client may drift.",
+    "key_relationships": "Primary relationship was with Timothy Wong ('Tim'), the departed senior accountant. Tammy addressed him by first name, suggesting a cordial but transactional rapport. No other firm contacts are referenced.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Send a warm transition email introducing the new accountant, explaining Timothy's departure, and reassuring continuity on her 1040 + Sch C"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Verify TY2024 return status internally \u2014 confirm whether it was filed, extended, or still open, and communicate clearly to Tammy"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Re-request the outstanding TY2025 items (1099-NEC, Asset Purchase Records, P&L Summary) with a specific deadline"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Offer a short 15-min call to reduce friction given her 'swamped' status and build trust with the new preparer"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Consider filing a TY2025 extension proactively if documents aren't received within 2 weeks"
+      }
+    ],
+    "quirks_and_sensitivities": "Tammy is chronically time-starved, not disengaged \u2014 brevity is a feature, not hostility. Do not over-email; consolidate requests into single checklists. She responds better when given a concrete short list and a portal link. Be sensitive that she built rapport with Tim specifically; the transition needs a personal touch, not a form letter.",
+    "generated_at": "2026-04-19T23:35:32.478862",
+    "client_id": "C0009"
+  },
+  "C0077": {
+    "communication_preferences": "Catherine Lopez (Controller) is the primary contact. She responds to email and uses the client portal for document uploads. Communication is professional, concise, and business-focused. She prefers direct, itemized requests and responds partially as documents become ready.",
+    "recent_firm_changes": [
+      "New revenue recognition policy effective Jan 1 \u2014 moved 40% of contracts to over-time recognition under ASC 606, with Q1 catch-up entry and restated comparatives",
+      "New $5M line of credit obtained in June with covenants: 2.0x DSCR and 3.5x leverage ratio",
+      "Audited financials required by April 15 for lender compliance"
+    ],
+    "red_flags": [
+      "ASC 606 transition adjustment and restated comparatives require careful audit testing",
+      "New debt covenants (DSCR and leverage) require ongoing covenant testing and compliance monitoring",
+      "Hard April 15 deadline for lender-required audited financials creates tight timeline",
+      "TY 2024 1065 document requests went partially unfulfilled (Loan Statements, Trial Balance, Bank Statements, P&L) \u2014 pattern of incomplete initial responses",
+      "TY 2025 documents also only partially delivered; 1 consecutive ignored reminder"
+    ],
+    "flight_risk_score": 25,
+    "flight_risk_rationale": "Client is engaged, responsive (0.67 ratio), and actively uploading documents with no staff hours wasted chasing. The relationship appears stable, though partial document delivery patterns warrant light monitoring.",
+    "key_relationships": "Catherine Lopez (Controller) is the main client-side relationship holder. On the firm side, Derek Wright handles tax (1065 engagements) and Allison Hill leads the audit engagement. Catherine has established working rapport with both through the recent audit planning meeting.",
+    "recommended_actions": [
+      {
+        "priority": "HIGH",
+        "action": "Introduce yourself to Catherine Lopez immediately and acknowledge the April 15 audited financials deadline for the lender"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Follow up on outstanding TY 2025 1065 documents: Payroll Summary, Partner Distribution Records, Prior Year Return"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Review ASC 606 transition memo and Q1 catch-up entry; plan testing of over-time recognition for 40% of contracts"
+      },
+      {
+        "priority": "HIGH",
+        "action": "Build covenant compliance testing workpaper for new $5M LOC (2.0x DSCR, 3.5x leverage)"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Reconcile TY 2024 1065 file \u2014 confirm whether Loan Statements, Trial Balance, and Bank Statements were ever received"
+      },
+      {
+        "priority": "MEDIUM",
+        "action": "Confirm PBC list status and timeline with Catherine to keep April 15 wrap date on track"
+      }
+    ],
+    "quirks_and_sensitivities": "Catherine tends to upload documents in batches as she completes them rather than all at once \u2014 expect partial responses and plan gentle follow-ups. She is technically fluent (understands ASC 606, covenant mechanics) so communications can be substantive rather than basic. The audit and tax engagements run in parallel with shared documentation; coordinate with Allison Hill and Derek Wright to avoid duplicate requests.",
+    "generated_at": "2026-04-19T23:41:58.436323",
+    "client_id": "C0077"
+  }
+}

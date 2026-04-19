@@ -1,0 +1,240 @@
+{
+  "client_id": "C0041",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "42649",
+      "box_1_nonemployee_compensation": 49336.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 49336.89,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "12542",
+      "box_1_nonemployee_compensation": 45718.89,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 45718.89,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "22528",
+      "box_1_nonemployee_compensation": 41610.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 41610.4,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "91737",
+      "box_1_nonemployee_compensation": 60390.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 60390.1,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "74348",
+      "box_1_nonemployee_compensation": 7882.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 7882.65,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "44866",
+      "box_1_nonemployee_compensation": 48804.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 48804.08,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "35320",
+      "box_1_nonemployee_compensation": 36784.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 36784.57,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "990-83-4750",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "57681",
+      "box_1_nonemployee_compensation": 57384.75,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 57384.75,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 347912.33
+}

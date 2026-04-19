@@ -1,115 +1,79 @@
 {
   "form": "1120-S",
   "tax_year": 2023,
-  "filed_date": "2024-03-27",
+  "filed_date": "2024-08-30",
   "corporation": {
-    "name": "Peak Performance Training Inc",
-    "ein": "99-6394323",
-    "address": "02921 Yu Landing Suite 915",
-    "city": "West Jennifer",
-    "state": "ID",
-    "zip": "40053",
-    "date_incorporated": "2010-02-09",
-    "s_election_effective": "2016-12-22",
-    "business_activity_code": "238210",
-    "total_assets": 1373083,
-    "number_of_shareholders": 2
+    "name": "Subversive Bitcoin Acquisition Corp.",
+    "ein": "99-3573211",
+    "address": "2500 Brenda Divide",
+    "city": "Smithborough",
+    "state": "AK",
+    "zip": "15039",
+    "date_incorporated": "2016-12-15",
+    "s_election_effective": "2011-02-23",
+    "business_activity_code": "541990",
+    "total_assets": 820387,
+    "number_of_shareholders": 1
   },
   "income": {
-    "gross_receipts_or_sales": 4682021,
-    "returns_and_allowances": 93640,
-    "cost_of_goods_sold": 2558319,
-    "gross_profit": 2123702
+    "gross_receipts_or_sales": 8837342,
+    "returns_and_allowances": 176746,
+    "cost_of_goods_sold": 3828021,
+    "gross_profit": 5009321
   },
   "deductions": {
-    "compensation_of_officers": 639579,
-    "salaries_and_wages": 1065966,
-    "repairs_and_maintenance": 127915,
-    "rents": 341109,
-    "taxes_and_licenses": 170554,
-    "interest": 85277,
-    "depreciation": 213193,
-    "advertising": 127915,
-    "other_deductions": 1492353
+    "compensation_of_officers": 957005,
+    "salaries_and_wages": 1595008,
+    "repairs_and_maintenance": 191401,
+    "rents": 510402,
+    "taxes_and_licenses": 255201,
+    "interest": 127600,
+    "depreciation": 319001,
+    "advertising": 191401,
+    "other_deductions": 2233012
   },
-  "ordinary_business_income": 418155,
+  "ordinary_business_income": 2457307,
   "separately_stated_items": {
-    "interest_income": 13487,
-    "dividends": 173,
-    "net_long_term_capital_gain": 8265,
-    "section_179_deduction": 10193,
-    "charitable_contributions": 11276
+    "interest_income": 1865,
+    "dividends": 820,
+    "net_long_term_capital_gain": 30323,
+    "section_179_deduction": 204186,
+    "charitable_contributions": 16630
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2023,
       "corporation": {
-        "name": "Peak Performance Training Inc",
-        "ein": "99-6394323"
+        "name": "Subversive Bitcoin Acquisition Corp.",
+        "ein": "99-3573211"
       },
       "shareholder": {
-        "name": "Aaron Hardin",
-        "ssn": "926-51-7551",
-        "ownership_pct": 0.4209,
-        "shares_held": 421,
-        "address": "1343 Ruth Roads Suite 604, Port Kimberlyfort, NJ 97093"
+        "name": "Brian Guzman",
+        "ssn": "949-13-2666",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "4924 Kristina Forks Suite 540, West Justin, GA 81586"
       },
-      "box_1_ordinary_business_income_loss": 176001.44,
+      "box_1_ordinary_business_income_loss": 2457307.0,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 5676.68,
-      "box_5a_ordinary_dividends": 72.82,
-      "box_5b_qualified_dividends": 65.53,
-      "box_8a_net_long_term_capital_gain": 3478.74,
+      "box_4_interest_income": 1865.0,
+      "box_5a_ordinary_dividends": 820.0,
+      "box_5b_qualified_dividends": 738.0,
+      "box_8a_net_long_term_capital_gain": 30323.0,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 4290.23,
+      "box_11_section_179_deduction": 204186.0,
       "box_12_other_deductions": {
-        "A_cash_contributions": 4746.07
+        "A_cash_contributions": 16630.0
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 52800.53
+        "D_distributions": 1387990.87
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 176001.44,
-          "w2_wages": 448665.3,
-          "uba_of_qualified_property": 717864.48
-        }
-      }
-    },
-    {
-      "form": "Schedule K-1 (1120-S)",
-      "tax_year": 2023,
-      "corporation": {
-        "name": "Peak Performance Training Inc",
-        "ein": "99-6394323"
-      },
-      "shareholder": {
-        "name": "Ryan Love",
-        "ssn": "974-59-3153",
-        "ownership_pct": 0.5791,
-        "shares_held": 579,
-        "address": "48156 Chavez Burgs, Lake Darlenemouth, WY 84531"
-      },
-      "box_1_ordinary_business_income_loss": 242153.56,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 7810.32,
-      "box_5a_ordinary_dividends": 100.18,
-      "box_5b_qualified_dividends": 90.17,
-      "box_8a_net_long_term_capital_gain": 4786.26,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 5902.77,
-      "box_12_other_deductions": {
-        "A_cash_contributions": 6529.93
-      },
-      "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 111495.0
-      },
-      "box_17_other_information": {
-        "V_section_199A_info": {
-          "qbi": 242153.56,
-          "w2_wages": 617301.2,
-          "uba_of_qualified_property": 987681.92
+          "qbi": 2457307.0,
+          "w2_wages": 1595008.75,
+          "uba_of_qualified_property": 2552014.0
         }
       }
     }

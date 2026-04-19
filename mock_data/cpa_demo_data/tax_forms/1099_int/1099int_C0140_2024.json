@@ -7,22 +7,22 @@
       "form": "1099-INT",
       "tax_year": 2024,
       "payer": {
-        "name": "Evergreen Pharmaceuticals Inc",
-        "ein": "99-2834914",
-        "address": "27846 Gonzalez Springs",
-        "city": "Kevinport",
-        "state": "PW",
-        "zip": "57481"
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
       },
       "recipient": {
-        "name": "Brandon Ross",
-        "tin": "99-8024541",
-        "address": "8376 Ann Street",
-        "city": "Shawberg",
-        "state": "CO",
-        "zip": "69215"
+        "name": "Andrea Guerrero",
+        "tin": "930-36-7674",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
       },
-      "box_1_interest_income": 7453.09,
+      "box_1_interest_income": 1852.76,
       "box_2_early_withdrawal_penalty": 0.0,
       "box_3_interest_on_us_treasury": 0.0,
       "box_4_federal_income_tax_withheld": 0.0,

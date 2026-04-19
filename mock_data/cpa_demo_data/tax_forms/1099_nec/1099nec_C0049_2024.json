@@ -1,0 +1,95 @@
+{
+  "client_id": "C0049",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "923-73-3365",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "63230",
+      "box_1_nonemployee_compensation": 20483.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 20483.92,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "923-73-3365",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "81036",
+      "box_1_nonemployee_compensation": 66280.71,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 66280.71,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Mark Austin",
+        "tin": "923-73-3365",
+        "address": "887 Wells Brook Suite 516",
+        "city": "Ewingport",
+        "state": "GA",
+        "zip": "77008"
+      },
+      "account_number": "35035",
+      "box_1_nonemployee_compensation": 76196.72,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 76196.72,
+      "_meta": {
+        "client_id": "C0049"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 162961.35
+}

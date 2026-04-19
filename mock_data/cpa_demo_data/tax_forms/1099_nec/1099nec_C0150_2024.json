@@ -1,0 +1,182 @@
+{
+  "client_id": "C0150",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "40480",
+      "box_1_nonemployee_compensation": 21422.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 21422.76,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "88409",
+      "box_1_nonemployee_compensation": 65102.57,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 65102.57,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "59982",
+      "box_1_nonemployee_compensation": 60194.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 60194.37,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "27327",
+      "box_1_nonemployee_compensation": 15239.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 15239.82,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "95026",
+      "box_1_nonemployee_compensation": 66783.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 66783.86,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Karen Thornton",
+        "tin": "971-23-5493",
+        "address": "7438 Thompson Landing",
+        "city": "West Robertfort",
+        "state": "MD",
+        "zip": "05402"
+      },
+      "account_number": "31329",
+      "box_1_nonemployee_compensation": 48002.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 48002.84,
+      "_meta": {
+        "client_id": "C0150"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 276746.22
+}

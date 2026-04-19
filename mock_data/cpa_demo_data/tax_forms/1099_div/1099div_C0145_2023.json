@@ -1,0 +1,67 @@
+{
+  "client_id": "C0145",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Peggy Huang",
+        "tin": "99-1228505",
+        "address": "111 Walters Corner",
+        "city": "Davismouth",
+        "state": "FM",
+        "zip": "69158"
+      },
+      "box_1a_total_ordinary_dividends": 11929.42,
+      "box_1b_qualified_dividends": 10542.43,
+      "box_2a_total_capital_gain_distribution": 1915.78,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 596.47,
+      "box_7_foreign_tax_paid": 33.27,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Peggy Huang",
+        "tin": "99-1228505",
+        "address": "111 Walters Corner",
+        "city": "Davismouth",
+        "state": "FM",
+        "zip": "69158"
+      },
+      "box_1a_total_ordinary_dividends": 991.37,
+      "box_1b_qualified_dividends": 731.57,
+      "box_2a_total_capital_gain_distribution": 686.42,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 49.57,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0145"
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "client_id": "C0074",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "998-78-4181",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 11608.42,
+      "box_1b_qualified_dividends": 7827.26,
+      "box_2a_total_capital_gain_distribution": 1927.58,
+      "box_3_nondividend_distributions": 20.98,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 580.42,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "998-78-4181",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 8649.9,
+      "box_1b_qualified_dividends": 4391.59,
+      "box_2a_total_capital_gain_distribution": 1993.74,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 432.5,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "998-78-4181",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 14549.84,
+      "box_1b_qualified_dividends": 12918.85,
+      "box_2a_total_capital_gain_distribution": 255.68,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 727.49,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "998-78-4181",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 11538.65,
+      "box_1b_qualified_dividends": 8847.82,
+      "box_2a_total_capital_gain_distribution": 1420.29,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 576.93,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    }
+  ]
+}

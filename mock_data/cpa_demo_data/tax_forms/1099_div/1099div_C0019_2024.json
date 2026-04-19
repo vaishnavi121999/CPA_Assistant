@@ -1,0 +1,97 @@
+{
+  "client_id": "C0019",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Douglas Heath",
+        "tin": "994-80-7370",
+        "address": "242 Brian Turnpike",
+        "city": "South Danny",
+        "state": "KS",
+        "zip": "40820"
+      },
+      "box_1a_total_ordinary_dividends": 8532.35,
+      "box_1b_qualified_dividends": 6962.33,
+      "box_2a_total_capital_gain_distribution": 1565.02,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 426.62,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0019"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Douglas Heath",
+        "tin": "994-80-7370",
+        "address": "242 Brian Turnpike",
+        "city": "South Danny",
+        "state": "KS",
+        "zip": "40820"
+      },
+      "box_1a_total_ordinary_dividends": 4940.68,
+      "box_1b_qualified_dividends": 3466.17,
+      "box_2a_total_capital_gain_distribution": 594.12,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 247.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0019"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Douglas Heath",
+        "tin": "994-80-7370",
+        "address": "242 Brian Turnpike",
+        "city": "South Danny",
+        "state": "KS",
+        "zip": "40820"
+      },
+      "box_1a_total_ordinary_dividends": 5780.59,
+      "box_1b_qualified_dividends": 4166.13,
+      "box_2a_total_capital_gain_distribution": 1473.72,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 289.03,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0019"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0076",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Anna Bishop",
+        "tin": "99-7622282",
+        "address": "9731 Donald Crossing",
+        "city": "Bellborough",
+        "state": "GA",
+        "zip": "77777"
+      },
+      "box_1_interest_income": 8156.93,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0076"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Anna Bishop",
+        "tin": "99-7622282",
+        "address": "9731 Donald Crossing",
+        "city": "Bellborough",
+        "state": "GA",
+        "zip": "77777"
+      },
+      "box_1_interest_income": 7063.25,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 128.34,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 288.77,
+      "_meta": {
+        "client_id": "C0076"
+      }
+    }
+  ]
+}

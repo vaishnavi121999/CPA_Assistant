@@ -1,0 +1,124 @@
+{
+  "client_id": "C0133",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Nicholas Lopez",
+        "tin": "913-12-8128",
+        "address": "186 Alexandria Parks Apt. 945",
+        "city": "Kimberlybury",
+        "state": "AK",
+        "zip": "54214"
+      },
+      "account_number": "79222",
+      "box_1_nonemployee_compensation": 43237.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 43237.8,
+      "_meta": {
+        "client_id": "C0133"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Nicholas Lopez",
+        "tin": "913-12-8128",
+        "address": "186 Alexandria Parks Apt. 945",
+        "city": "Kimberlybury",
+        "state": "AK",
+        "zip": "54214"
+      },
+      "account_number": "66293",
+      "box_1_nonemployee_compensation": 36575.36,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 36575.36,
+      "_meta": {
+        "client_id": "C0133"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Nicholas Lopez",
+        "tin": "913-12-8128",
+        "address": "186 Alexandria Parks Apt. 945",
+        "city": "Kimberlybury",
+        "state": "AK",
+        "zip": "54214"
+      },
+      "account_number": "13890",
+      "box_1_nonemployee_compensation": 21420.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 21420.21,
+      "_meta": {
+        "client_id": "C0133"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Nicholas Lopez",
+        "tin": "913-12-8128",
+        "address": "186 Alexandria Parks Apt. 945",
+        "city": "Kimberlybury",
+        "state": "AK",
+        "zip": "54214"
+      },
+      "account_number": "10716",
+      "box_1_nonemployee_compensation": 10958.97,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 10958.97,
+      "_meta": {
+        "client_id": "C0133"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 112192.34
+}

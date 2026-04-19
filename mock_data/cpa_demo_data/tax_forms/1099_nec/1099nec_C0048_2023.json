@@ -1,0 +1,182 @@
+{
+  "client_id": "C0048",
+  "tax_year": 2023,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "58773",
+      "box_1_nonemployee_compensation": 47046.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 47046.63,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "48331",
+      "box_1_nonemployee_compensation": 78705.75,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 78705.75,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "74816",
+      "box_1_nonemployee_compensation": 65416.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 65416.86,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "66585",
+      "box_1_nonemployee_compensation": 33514.32,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 33514.32,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "28040",
+      "box_1_nonemployee_compensation": 48768.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 48768.92,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Nicole Pena",
+        "tin": "951-91-6681",
+        "address": "45650 Williams Points Apt. 584",
+        "city": "Amandaville",
+        "state": "NJ",
+        "zip": "10138"
+      },
+      "account_number": "94602",
+      "box_1_nonemployee_compensation": 74090.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 74090.45,
+      "_meta": {
+        "client_id": "C0048"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 347542.93
+}

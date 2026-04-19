@@ -1,79 +1,115 @@
 {
   "form": "1120-S",
   "tax_year": 2023,
-  "filed_date": "2024-03-11",
+  "filed_date": "2024-06-29",
   "corporation": {
-    "name": "Crestwood Property Developers",
-    "ein": "99-9548432",
-    "address": "46247 Hickman Cliffs Apt. 799",
-    "city": "Sarahborough",
-    "state": "TN",
-    "zip": "13605",
-    "date_incorporated": "2011-07-03",
-    "s_election_effective": "2014-05-22",
+    "name": "LANDMARK BANCORP INC",
+    "ein": "99-7880270",
+    "address": "83842 Ibarra Gardens",
+    "city": "Howellshire",
+    "state": "AL",
+    "zip": "48935",
+    "date_incorporated": "2015-08-23",
+    "s_election_effective": "2010-12-06",
     "business_activity_code": "238210",
-    "total_assets": 4677013,
-    "number_of_shareholders": 1
+    "total_assets": 9778346,
+    "number_of_shareholders": 2
   },
   "income": {
-    "gross_receipts_or_sales": 18026342,
-    "returns_and_allowances": 360526,
-    "cost_of_goods_sold": 7757053,
-    "gross_profit": 10269289
+    "gross_receipts_or_sales": 19379139,
+    "returns_and_allowances": 387582,
+    "cost_of_goods_sold": 8353120,
+    "gross_profit": 11026019
   },
   "deductions": {
-    "compensation_of_officers": 1939263,
-    "salaries_and_wages": 3232105,
-    "repairs_and_maintenance": 387852,
-    "rents": 1034273,
-    "taxes_and_licenses": 517136,
-    "interest": 258568,
-    "depreciation": 646421,
-    "advertising": 387852,
-    "other_deductions": 4524948
+    "compensation_of_officers": 2088280,
+    "salaries_and_wages": 3480466,
+    "repairs_and_maintenance": 417656,
+    "rents": 1113749,
+    "taxes_and_licenses": 556874,
+    "interest": 278437,
+    "depreciation": 696093,
+    "advertising": 417656,
+    "other_deductions": 4872653
   },
-  "ordinary_business_income": 5097919,
+  "ordinary_business_income": 5457272,
   "separately_stated_items": {
-    "interest_income": 12378,
-    "dividends": 3826,
-    "net_long_term_capital_gain": 20412,
-    "section_179_deduction": 86066,
-    "charitable_contributions": 6472
+    "interest_income": 5341,
+    "dividends": 1551,
+    "net_long_term_capital_gain": 24423,
+    "section_179_deduction": 402355,
+    "charitable_contributions": 3045
   },
   "shareholders_and_k1s": [
     {
       "form": "Schedule K-1 (1120-S)",
       "tax_year": 2023,
       "corporation": {
-        "name": "Crestwood Property Developers",
-        "ein": "99-9548432"
+        "name": "LANDMARK BANCORP INC",
+        "ein": "99-7880270"
       },
       "shareholder": {
-        "name": "Bernard Miller",
-        "ssn": "980-36-4871",
-        "ownership_pct": 1.0,
-        "shares_held": 1000,
-        "address": "6637 Jason Street, Brianview, WV 15704"
+        "name": "Sarah Walls",
+        "ssn": "913-75-8878",
+        "ownership_pct": 0.7911,
+        "shares_held": 791,
+        "address": "3723 Brown Greens Apt. 027, Alvarezfort, WA 99123"
       },
-      "box_1_ordinary_business_income_loss": 5097919.0,
+      "box_1_ordinary_business_income_loss": 4317247.88,
       "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_interest_income": 12378.0,
-      "box_5a_ordinary_dividends": 3826.0,
-      "box_5b_qualified_dividends": 3443.4,
-      "box_8a_net_long_term_capital_gain": 20412.0,
+      "box_4_interest_income": 4225.27,
+      "box_5a_ordinary_dividends": 1227.0,
+      "box_5b_qualified_dividends": 1104.3,
+      "box_8a_net_long_term_capital_gain": 19321.04,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_11_section_179_deduction": 86066.0,
+      "box_11_section_179_deduction": 318303.04,
       "box_12_other_deductions": {
-        "A_cash_contributions": 6472.0
+        "A_cash_contributions": 2408.9
       },
       "box_16_items_affecting_shareholder_basis": {
-        "D_distributions": 749164.56
+        "D_distributions": 747999.17
       },
       "box_17_other_information": {
         "V_section_199A_info": {
-          "qbi": 5097919.0,
-          "w2_wages": 3232105.75,
-          "uba_of_qualified_property": 5171369.2
+          "qbi": 4317247.88,
+          "w2_wages": 2753397.25,
+          "uba_of_qualified_property": 4405435.59
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "LANDMARK BANCORP INC",
+        "ein": "99-7880270"
+      },
+      "shareholder": {
+        "name": "Cynthia Vega",
+        "ssn": "959-25-1183",
+        "ownership_pct": 0.2089,
+        "shares_held": 209,
+        "address": "4286 Keith Union Suite 658, North Samanthastad, PR 57096"
+      },
+      "box_1_ordinary_business_income_loss": 1140024.12,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1115.73,
+      "box_5a_ordinary_dividends": 324.0,
+      "box_5b_qualified_dividends": 291.6,
+      "box_8a_net_long_term_capital_gain": 5101.96,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 84051.96,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 636.1
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 627425.39
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 1140024.12,
+          "w2_wages": 727069.5,
+          "uba_of_qualified_property": 1163311.21
         }
       }
     }

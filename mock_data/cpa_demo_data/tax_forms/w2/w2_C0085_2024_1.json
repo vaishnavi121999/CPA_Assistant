@@ -1,39 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "317005-31",
+  "control_number": "728357-45",
   "employer": {
-    "name": "Birchwood Capital Partners LLC",
-    "ein": "99-8746753",
-    "address": "2239 Drake Square Suite 905",
-    "city": "Port Wendybury",
-    "state": "WY",
-    "zip": "74904"
+    "name": "Maase Inc.",
+    "ein": "99-6882321",
+    "address": "321 Diane Grove Apt. 396",
+    "city": "Brianfort",
+    "state": "AK",
+    "zip": "47005"
   },
   "employee": {
-    "name": "John Ferguson",
-    "ssn": "991-47-2342",
-    "address": "2239 Drake Square Suite 905",
-    "city": "Port Wendybury",
-    "state": "WY",
-    "zip": "74904"
+    "name": "Anthony Harper",
+    "ssn": "950-56-2730",
+    "address": "321 Diane Grove Apt. 396",
+    "city": "Brianfort",
+    "state": "AK",
+    "zip": "47005"
   },
-  "box_1_wages_tips_other_comp": 187094,
-  "box_2_federal_income_tax_withheld": 27832.63,
+  "box_1_wages_tips_other_comp": 620601,
+  "box_2_federal_income_tax_withheld": 121021.56,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 187094,
-  "box_6_medicare_tax_withheld": 2712.86,
+  "box_5_medicare_wages_tips": 620601,
+  "box_6_medicare_tax_withheld": 8998.71,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 19739
-    },
-    {
-      "code": "W",
-      "label": "HSA contributions",
-      "amount": 1105
+      "amount": 11135
     }
   ],
   "box_13": {
@@ -42,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "WY",
-  "box_15_state_employer_id": "73561576",
-  "box_16_state_wages": 187094,
-  "box_17_state_income_tax": 14861.59,
+  "box_15_state": "AK",
+  "box_15_state_employer_id": "99152055",
+  "box_16_state_wages": 620601,
+  "box_17_state_income_tax": 31726.04,
   "_meta": {
     "client_id": "C0085",
     "source": "synthetic"

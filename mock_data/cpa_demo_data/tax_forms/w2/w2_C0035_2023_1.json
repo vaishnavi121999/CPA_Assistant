@@ -1,39 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "968726-41",
+  "control_number": "699975-13",
   "employer": {
-    "name": "Plum Street Bakery LLC",
-    "ein": "99-1341919",
-    "address": "9359 Mason Circle",
-    "city": "Fordside",
-    "state": "RI",
-    "zip": "59551"
+    "name": "BANK OF AMERICA CORP /DE/",
+    "ein": "99-7441777",
+    "address": "995 Hernandez Cliff Suite 744",
+    "city": "Marshallshire",
+    "state": "WI",
+    "zip": "78019"
   },
   "employee": {
-    "name": "Michelle Wyatt",
-    "ssn": "996-60-9019",
-    "address": "9359 Mason Circle",
-    "city": "Fordside",
-    "state": "RI",
-    "zip": "59551"
+    "name": "Diana Thompson",
+    "ssn": "970-87-8446",
+    "address": "995 Hernandez Cliff Suite 744",
+    "city": "Marshallshire",
+    "state": "WI",
+    "zip": "78019"
   },
-  "box_1_wages_tips_other_comp": 887757,
-  "box_2_federal_income_tax_withheld": 135550.57,
+  "box_1_wages_tips_other_comp": 200497,
+  "box_2_federal_income_tax_withheld": 36055.26,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 887757,
-  "box_6_medicare_tax_withheld": 12872.48,
+  "box_5_medicare_wages_tips": 200497,
+  "box_6_medicare_tax_withheld": 2907.21,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 12181
+      "amount": 12291
     },
     {
       "code": "W",
       "label": "HSA contributions",
-      "amount": 2319
+      "amount": 1234
     }
   ],
   "box_13": {
@@ -42,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "RI",
-  "box_15_state_employer_id": "29081953",
-  "box_16_state_wages": 887757,
-  "box_17_state_income_tax": 72764.76,
+  "box_15_state": "WI",
+  "box_15_state_employer_id": "75807017",
+  "box_16_state_wages": 200497,
+  "box_17_state_income_tax": 17993.46,
   "_meta": {
     "client_id": "C0035",
     "source": "synthetic"

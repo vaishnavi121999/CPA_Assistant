@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "268752-46",
+  "control_number": "128622-27",
   "employer": {
-    "name": "Quarry Hill Aggregates Co",
-    "ein": "99-9315137",
-    "address": "8376 Ann Street",
-    "city": "Shawberg",
-    "state": "CO",
-    "zip": "69215"
+    "name": "Bluewater Holdings LLC",
+    "ein": "99-5886173",
+    "address": "545 Jennifer Skyway Apt. 792",
+    "city": "Port Leahmouth",
+    "state": "CT",
+    "zip": "60215"
   },
   "employee": {
-    "name": "Brandon Ross",
-    "ssn": "997-42-3399",
-    "address": "8376 Ann Street",
-    "city": "Shawberg",
-    "state": "CO",
-    "zip": "69215"
+    "name": "Andrea Guerrero",
+    "ssn": "966-25-7145",
+    "address": "8157 Jacob Parkway",
+    "city": "North Kellyfurt",
+    "state": "MN",
+    "zip": "60530"
   },
-  "box_1_wages_tips_other_comp": 113096,
-  "box_2_federal_income_tax_withheld": 16433.58,
-  "box_3_social_security_wages": 113096,
-  "box_4_social_security_tax_withheld": 7011.95,
-  "box_5_medicare_wages_tips": 113096,
-  "box_6_medicare_tax_withheld": 1639.89,
+  "box_1_wages_tips_other_comp": 317446,
+  "box_2_federal_income_tax_withheld": 75901.45,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 317446,
+  "box_6_medicare_tax_withheld": 4602.97,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 12748
+      "amount": 11118
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "CO",
-  "box_15_state_employer_id": "18325904",
-  "box_16_state_wages": 113096,
-  "box_17_state_income_tax": 3776.99,
+  "box_15_state": "MN",
+  "box_15_state_employer_id": "13412336",
+  "box_16_state_wages": 317446,
+  "box_17_state_income_tax": 13960.87,
   "_meta": {
     "client_id": "C0140",
     "source": "synthetic"

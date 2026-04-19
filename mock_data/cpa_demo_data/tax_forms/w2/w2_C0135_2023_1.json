@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "628689-27",
+  "control_number": "591202-88",
   "employer": {
-    "name": "Willowbrook Senior Living LLC",
-    "ein": "99-1532422",
-    "address": "17310 Barrett Pine",
-    "city": "Port Sharonburgh",
-    "state": "CA",
-    "zip": "82286"
+    "name": "Ironbridge Engineering LLC",
+    "ein": "99-1288778",
+    "address": "84781 John Roads",
+    "city": "Lake Cynthiashire",
+    "state": "ME",
+    "zip": "80853"
   },
   "employee": {
-    "name": "Daniel Mills",
-    "ssn": "973-10-9689",
-    "address": "17310 Barrett Pine",
-    "city": "Port Sharonburgh",
-    "state": "CA",
-    "zip": "82286"
+    "name": "Laura Meza",
+    "ssn": "993-34-2197",
+    "address": "612 Andrea Parkways Suite 289",
+    "city": "Port Daniellestad",
+    "state": "WA",
+    "zip": "58567"
   },
-  "box_1_wages_tips_other_comp": 229353,
-  "box_2_federal_income_tax_withheld": 34935.49,
-  "box_3_social_security_wages": 160200,
-  "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 229353,
-  "box_6_medicare_tax_withheld": 3325.62,
+  "box_1_wages_tips_other_comp": 153895,
+  "box_2_federal_income_tax_withheld": 29728.86,
+  "box_3_social_security_wages": 153895,
+  "box_4_social_security_tax_withheld": 9541.49,
+  "box_5_medicare_wages_tips": 153895,
+  "box_6_medicare_tax_withheld": 2231.48,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 18987
+      "amount": 6874
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "CA",
-  "box_15_state_employer_id": "16519170",
-  "box_16_state_wages": 229353,
-  "box_17_state_income_tax": 19152.18,
+  "box_15_state": "WA",
+  "box_15_state_employer_id": "67840690",
+  "box_16_state_wages": 153895,
+  "box_17_state_income_tax": 11990.8,
   "_meta": {
     "client_id": "C0135",
     "source": "synthetic"

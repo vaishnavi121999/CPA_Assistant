@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "377877-21",
+  "control_number": "618870-69",
   "employer": {
-    "name": "Peak Performance Training Inc",
-    "ein": "99-6394323",
-    "address": "02921 Yu Landing Suite 915",
-    "city": "West Jennifer",
-    "state": "ID",
-    "zip": "40053"
+    "name": "Subversive Bitcoin Acquisition Corp.",
+    "ein": "99-3573211",
+    "address": "2500 Brenda Divide",
+    "city": "Smithborough",
+    "state": "AK",
+    "zip": "15039"
   },
   "employee": {
-    "name": "Aaron Hardin",
-    "ssn": "992-79-7349",
-    "address": "02921 Yu Landing Suite 915",
-    "city": "West Jennifer",
-    "state": "ID",
-    "zip": "40053"
+    "name": "Brian Guzman",
+    "ssn": "946-67-3571",
+    "address": "2500 Brenda Divide",
+    "city": "Smithborough",
+    "state": "AK",
+    "zip": "15039"
   },
-  "box_1_wages_tips_other_comp": 105279,
-  "box_2_federal_income_tax_withheld": 17985.37,
-  "box_3_social_security_wages": 105279,
-  "box_4_social_security_tax_withheld": 6527.3,
-  "box_5_medicare_wages_tips": 105279,
-  "box_6_medicare_tax_withheld": 1526.55,
+  "box_1_wages_tips_other_comp": 158302,
+  "box_2_federal_income_tax_withheld": 30113.86,
+  "box_3_social_security_wages": 158302,
+  "box_4_social_security_tax_withheld": 9814.72,
+  "box_5_medicare_wages_tips": 158302,
+  "box_6_medicare_tax_withheld": 2295.38,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 20026
+      "amount": 11376
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "ID",
-  "box_15_state_employer_id": "34814337",
-  "box_16_state_wages": 105279,
-  "box_17_state_income_tax": 5669.07,
+  "box_15_state": "AK",
+  "box_15_state_employer_id": "33840642",
+  "box_16_state_wages": 158302,
+  "box_17_state_income_tax": 9806.89,
   "_meta": {
     "client_id": "C0086",
     "source": "synthetic"

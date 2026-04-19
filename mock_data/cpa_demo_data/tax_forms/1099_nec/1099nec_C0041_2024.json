@@ -1,0 +1,124 @@
+{
+  "client_id": "C0041",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "917-70-5040",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "91350",
+      "box_1_nonemployee_compensation": 27186.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 27186.33,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "917-70-5040",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "45750",
+      "box_1_nonemployee_compensation": 45607.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 45607.42,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "917-70-5040",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "51178",
+      "box_1_nonemployee_compensation": 39548.77,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 39548.77,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Alicia Romero",
+        "tin": "917-70-5040",
+        "address": "4051 Allen Shoals Apt. 952",
+        "city": "South Morganton",
+        "state": "NY",
+        "zip": "06312"
+      },
+      "account_number": "36222",
+      "box_1_nonemployee_compensation": 70832.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 70832.26,
+      "_meta": {
+        "client_id": "C0041"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 183174.78
+}

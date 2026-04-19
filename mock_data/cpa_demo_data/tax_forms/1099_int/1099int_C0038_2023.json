@@ -1,0 +1,35 @@
+{
+  "client_id": "C0038",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Christine Harper",
+        "tin": "99-8481497",
+        "address": "706 Rhodes Freeway",
+        "city": "East Marie",
+        "state": "FL",
+        "zip": "58723"
+      },
+      "box_1_interest_income": 5019.77,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0038"
+      }
+    }
+  ]
+}

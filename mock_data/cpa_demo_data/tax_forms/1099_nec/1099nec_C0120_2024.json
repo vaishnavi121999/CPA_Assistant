@@ -1,0 +1,95 @@
+{
+  "client_id": "C0120",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "992-20-6254",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "31365",
+      "box_1_nonemployee_compensation": 6713.06,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 6713.06,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "992-20-6254",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "84778",
+      "box_1_nonemployee_compensation": 69952.52,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 69952.52,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Jennifer Harper",
+        "tin": "992-20-6254",
+        "address": "84309 Christina Spring",
+        "city": "Lake Troy",
+        "state": "WI",
+        "zip": "05227"
+      },
+      "account_number": "29557",
+      "box_1_nonemployee_compensation": 3292.99,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 3292.99,
+      "_meta": {
+        "client_id": "C0120"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 79958.57
+}

@@ -1,0 +1,63 @@
+{
+  "client_id": "C0138",
+  "tax_year": 2024,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Christopher Duncan",
+        "tin": "99-3098120",
+        "address": "227 Tony Run Apt. 898",
+        "city": "Bakerfurt",
+        "state": "AR",
+        "zip": "32776"
+      },
+      "box_1_interest_income": 4567.56,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Christopher Duncan",
+        "tin": "99-3098120",
+        "address": "227 Tony Run Apt. 898",
+        "city": "Bakerfurt",
+        "state": "AR",
+        "zip": "32776"
+      },
+      "box_1_interest_income": 397.19,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0138"
+      }
+    }
+  ]
+}

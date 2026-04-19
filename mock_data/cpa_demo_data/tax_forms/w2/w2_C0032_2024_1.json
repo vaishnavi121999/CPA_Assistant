@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "324164-88",
+  "employer": {
+    "name": "Grupo Supervielle S.A.",
+    "ein": "99-8676121",
+    "address": "7525 Griffith Trail Apt. 022",
+    "city": "North Julieborough",
+    "state": "FL",
+    "zip": "99386"
+  },
+  "employee": {
+    "name": "Ashley Morales",
+    "ssn": "981-34-7266",
+    "address": "7525 Griffith Trail Apt. 022",
+    "city": "North Julieborough",
+    "state": "FL",
+    "zip": "99386"
+  },
+  "box_1_wages_tips_other_comp": 583450,
+  "box_2_federal_income_tax_withheld": 131589.7,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 583450,
+  "box_6_medicare_tax_withheld": 8460.02,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 15337
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "FL",
+  "box_15_state_employer_id": "60225060",
+  "box_16_state_wages": 583450,
+  "box_17_state_income_tax": 44484.96,
+  "_meta": {
+    "client_id": "C0032",
+    "source": "synthetic"
+  }
+}

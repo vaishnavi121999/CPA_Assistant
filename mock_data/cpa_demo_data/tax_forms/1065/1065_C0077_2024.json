@@ -1,0 +1,244 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-03-01",
+  "partnership": {
+    "name": "KFORCE INC",
+    "ein": "99-1133260",
+    "address": "1379 Allison Bridge Suite 526",
+    "city": "Debbiebury",
+    "state": "MO",
+    "zip": "74999",
+    "date_business_started": "2022-10-07",
+    "business_activity_code": "722410",
+    "total_assets": 3463520,
+    "number_of_partners": 4
+  },
+  "income": {
+    "gross_receipts_or_sales": 17958839,
+    "returns_and_allowances": 269382,
+    "cost_of_goods_sold": 8974804,
+    "gross_profit": 8984035
+  },
+  "deductions": {
+    "salaries_and_wages": 3589921,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 489534,
+    "rent": 1468604,
+    "taxes_and_licenses": 652713,
+    "interest": 407945,
+    "depreciation": 815891,
+    "other_deductions": 6527130
+  },
+  "ordinary_business_income": 1641012,
+  "separately_stated_items": {
+    "interest_income": 4030,
+    "dividends": 76,
+    "net_long_term_capital_gain": 8932,
+    "net_rental_real_estate_income": 10819,
+    "section_179_deduction": 105191,
+    "charitable_contributions": 9398
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "KFORCE INC",
+        "ein": "99-1133260"
+      },
+      "partner": {
+        "name": "Catherine Lopez",
+        "tin": "928-82-5597",
+        "partner_type": "individual",
+        "address": "1118 Justin Falls Suite 124, Gregoryton, RI 43137",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3139,
+        "loss_sharing_pct": 0.3139,
+        "capital_ownership_pct": 0.3139
+      },
+      "box_1_ordinary_business_income_loss": 515113.67,
+      "box_2_net_rental_real_estate_income_loss": 3396.08,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1265.02,
+      "box_6a_ordinary_dividends": 23.86,
+      "box_6b_qualified_dividends": 21.47,
+      "box_9a_net_long_term_capital_gain_loss": 2803.75,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 33019.45,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2950.03
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 515113.67
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 157099
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 515113.67,
+          "w2_wages": 1126876.5
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 122997,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 515113.67,
+        "withdrawals_and_distributions": -157099,
+        "ending_capital": 481011
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "KFORCE INC",
+        "ein": "99-1133260"
+      },
+      "partner": {
+        "name": "Johnson Inc",
+        "tin": "99-1840925",
+        "partner_type": "entity",
+        "address": "1526 Scott Views Apt. 033, South William, NY 50970",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.3305,
+        "loss_sharing_pct": 0.3305,
+        "capital_ownership_pct": 0.3305
+      },
+      "box_1_ordinary_business_income_loss": 542354.47,
+      "box_2_net_rental_real_estate_income_loss": 3575.68,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1331.91,
+      "box_6a_ordinary_dividends": 25.12,
+      "box_6b_qualified_dividends": 22.61,
+      "box_9a_net_long_term_capital_gain_loss": 2952.03,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 34765.63,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3106.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 0.0
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 231487
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 542354.47,
+          "w2_wages": 1186469.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 21516,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 542354.47,
+        "withdrawals_and_distributions": -231487,
+        "ending_capital": 332383
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "KFORCE INC",
+        "ein": "99-1133260"
+      },
+      "partner": {
+        "name": "Adams LLC",
+        "tin": "99-2504422",
+        "partner_type": "entity",
+        "address": "617 Rick Fort Apt. 489, East Kathrynberg, ME 74982",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1092,
+        "loss_sharing_pct": 0.1092,
+        "capital_ownership_pct": 0.1092
+      },
+      "box_1_ordinary_business_income_loss": 179198.51,
+      "box_2_net_rental_real_estate_income_loss": 1181.43,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 440.08,
+      "box_6a_ordinary_dividends": 8.3,
+      "box_6b_qualified_dividends": 7.47,
+      "box_9a_net_long_term_capital_gain_loss": 975.37,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 11486.86,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1026.26
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 0.0
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 119531
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 179198.51,
+          "w2_wages": 392019.48
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 255600,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 179198.51,
+        "withdrawals_and_distributions": -119531,
+        "ending_capital": 315267
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "KFORCE INC",
+        "ein": "99-1133260"
+      },
+      "partner": {
+        "name": "Bradley Fields",
+        "tin": "972-66-5686",
+        "partner_type": "individual",
+        "address": "58238 Ali Point, Williamsmouth, MP 81861",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2464,
+        "loss_sharing_pct": 0.2464,
+        "capital_ownership_pct": 0.2464
+      },
+      "box_1_ordinary_business_income_loss": 404345.36,
+      "box_2_net_rental_real_estate_income_loss": 2665.8,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 992.99,
+      "box_6a_ordinary_dividends": 18.73,
+      "box_6b_qualified_dividends": 16.85,
+      "box_9a_net_long_term_capital_gain_loss": 2200.84,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 25919.06,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2315.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 404345.36
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 207788
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 404345.36,
+          "w2_wages": 884556.77
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 74411,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 404345.36,
+        "withdrawals_and_distributions": -207788,
+        "ending_capital": 270968
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0077",
+    "source": "synthetic"
+  }
+}

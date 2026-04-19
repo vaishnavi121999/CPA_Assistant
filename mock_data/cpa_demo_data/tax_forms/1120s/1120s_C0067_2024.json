@@ -1,0 +1,121 @@
+{
+  "form": "1120-S",
+  "tax_year": 2024,
+  "filed_date": "2025-07-18",
+  "corporation": {
+    "name": "Corebridge Financial, Inc.",
+    "ein": "99-7080036",
+    "address": "724 Johnny Drives Suite 617",
+    "city": "Marieland",
+    "state": "NV",
+    "zip": "78873",
+    "date_incorporated": "2017-11-12",
+    "s_election_effective": "2019-03-26",
+    "business_activity_code": "541990",
+    "total_assets": 1095954,
+    "number_of_shareholders": 2
+  },
+  "income": {
+    "gross_receipts_or_sales": 5739586,
+    "returns_and_allowances": 114791,
+    "cost_of_goods_sold": 3151132,
+    "gross_profit": 2588454
+  },
+  "deductions": {
+    "compensation_of_officers": 787783,
+    "salaries_and_wages": 1312971,
+    "repairs_and_maintenance": 157556,
+    "rents": 420150,
+    "taxes_and_licenses": 210075,
+    "interest": 105037,
+    "depreciation": 262594,
+    "advertising": 157556,
+    "other_deductions": 1838160
+  },
+  "ordinary_business_income": 487699,
+  "separately_stated_items": {
+    "interest_income": 3812,
+    "dividends": 6592,
+    "net_long_term_capital_gain": 20372,
+    "section_179_deduction": 35285,
+    "charitable_contributions": 2708
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Corebridge Financial, Inc.",
+        "ein": "99-7080036"
+      },
+      "shareholder": {
+        "name": "Steven Erickson",
+        "ssn": "992-28-9550",
+        "ownership_pct": 0.5276,
+        "shares_held": 528,
+        "address": "57016 Schmidt Hill Suite 498, Port Gail, RI 44501"
+      },
+      "box_1_ordinary_business_income_loss": 257309.99,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 2011.21,
+      "box_5a_ordinary_dividends": 3477.94,
+      "box_5b_qualified_dividends": 3130.15,
+      "box_8a_net_long_term_capital_gain": 10748.27,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 18616.37,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1428.74
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 32917.78
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 257309.99,
+          "w2_wages": 692723.9,
+          "uba_of_qualified_property": 1108358.23
+        }
+      }
+    },
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2024,
+      "corporation": {
+        "name": "Corebridge Financial, Inc.",
+        "ein": "99-7080036"
+      },
+      "shareholder": {
+        "name": "Amy Dougherty",
+        "ssn": "969-62-4495",
+        "ownership_pct": 0.4724,
+        "shares_held": 472,
+        "address": "16579 Michael Extensions Apt. 832, Johnville, SD 63218"
+      },
+      "box_1_ordinary_business_income_loss": 230389.01,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 1800.79,
+      "box_5a_ordinary_dividends": 3114.06,
+      "box_5b_qualified_dividends": 2802.65,
+      "box_8a_net_long_term_capital_gain": 9623.73,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 16668.63,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1279.26
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 106510.54
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 230389.01,
+          "w2_wages": 620247.85,
+          "uba_of_qualified_property": 992396.57
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0067",
+    "source": "synthetic"
+  }
+}

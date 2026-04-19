@@ -1,0 +1,182 @@
+{
+  "client_id": "C0107",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "96078",
+      "box_1_nonemployee_compensation": 16885.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 16885.12,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "90685",
+      "box_1_nonemployee_compensation": 3558.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 3558.1,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "20222",
+      "box_1_nonemployee_compensation": 23079.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 23079.65,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "92289",
+      "box_1_nonemployee_compensation": 6483.27,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 6483.27,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "79756",
+      "box_1_nonemployee_compensation": 40349.51,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 40349.51,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Curtis Parrish",
+        "tin": "99-8509132",
+        "address": "84066 Frye Spur Suite 800",
+        "city": "Lake Deborah",
+        "state": "WA",
+        "zip": "97975"
+      },
+      "account_number": "29649",
+      "box_1_nonemployee_compensation": 31681.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 31681.24,
+      "_meta": {
+        "client_id": "C0107"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 122036.89
+}

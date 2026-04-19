@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-05-31",
+  "partnership": {
+    "name": "So-Young International Inc.",
+    "ein": "99-4480664",
+    "address": "51820 Jasmine Mill Apt. 554",
+    "city": "Masonton",
+    "state": "MD",
+    "zip": "51280",
+    "date_business_started": "2019-05-18",
+    "business_activity_code": "531110",
+    "total_assets": 2528662,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 6636602,
+    "returns_and_allowances": 99549,
+    "cost_of_goods_sold": 3074870,
+    "gross_profit": 3561732
+  },
+  "deductions": {
+    "salaries_and_wages": 1229948,
+    "guaranteed_payments_to_partners": 52508,
+    "repairs_and_maintenance": 167720,
+    "rent": 503160,
+    "taxes_and_licenses": 223626,
+    "interest": 139766,
+    "depreciation": 279533,
+    "other_deductions": 2236269
+  },
+  "ordinary_business_income": 1045929,
+  "separately_stated_items": {
+    "interest_income": 8277,
+    "dividends": 3561,
+    "net_long_term_capital_gain": 17179,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 33852,
+    "charitable_contributions": 12768
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "So-Young International Inc.",
+        "ein": "99-4480664"
+      },
+      "partner": {
+        "name": "Lisa Pearson",
+        "tin": "998-66-4716",
+        "partner_type": "individual",
+        "address": "923 Laurie Haven Suite 018, Davisview, HI 31968",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3125,
+        "loss_sharing_pct": 0.3125,
+        "capital_ownership_pct": 0.3125
+      },
+      "box_1_ordinary_business_income_loss": 326852.81,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 52508,
+      "box_5_interest_income": 2586.56,
+      "box_6a_ordinary_dividends": 1112.81,
+      "box_6b_qualified_dividends": 1001.53,
+      "box_9a_net_long_term_capital_gain_loss": 5368.44,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 10578.75,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3990.0
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 343261.56
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 140980
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 326852.81,
+          "w2_wages": 384358.77
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 180032,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 326852.81,
+        "withdrawals_and_distributions": -140980,
+        "ending_capital": 365904
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "So-Young International Inc.",
+        "ein": "99-4480664"
+      },
+      "partner": {
+        "name": "Sharon Davis",
+        "tin": "976-87-3855",
+        "partner_type": "individual",
+        "address": "66421 Henry Meadows, Rebeccaberg, MI 87732",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2482,
+        "loss_sharing_pct": 0.2482,
+        "capital_ownership_pct": 0.2482
+      },
+      "box_1_ordinary_business_income_loss": 259599.58,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2054.35,
+      "box_6a_ordinary_dividends": 883.84,
+      "box_6b_qualified_dividends": 795.46,
+      "box_9a_net_long_term_capital_gain_loss": 4263.83,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 8402.07,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3169.02
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 259599.58
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 203768
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 259599.58,
+          "w2_wages": 305273.11
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 86099,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 259599.58,
+        "withdrawals_and_distributions": -203768,
+        "ending_capital": 141930
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "So-Young International Inc.",
+        "ein": "99-4480664"
+      },
+      "partner": {
+        "name": "Jacob Gonzalez",
+        "tin": "970-98-4638",
+        "partner_type": "individual",
+        "address": "7499 Davis Manors Suite 926, Davishaven, MA 61256",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.3306,
+        "loss_sharing_pct": 0.3306,
+        "capital_ownership_pct": 0.3306
+      },
+      "box_1_ordinary_business_income_loss": 345784.13,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2736.38,
+      "box_6a_ordinary_dividends": 1177.27,
+      "box_6b_qualified_dividends": 1059.54,
+      "box_9a_net_long_term_capital_gain_loss": 5679.38,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 11191.47,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 4221.1
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 345784.13
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 273596
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 345784.13,
+          "w2_wages": 406620.83
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 123608,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 345784.13,
+        "withdrawals_and_distributions": -273596,
+        "ending_capital": 195796
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "So-Young International Inc.",
+        "ein": "99-4480664"
+      },
+      "partner": {
+        "name": "Maria Reeves",
+        "tin": "939-64-7993",
+        "partner_type": "individual",
+        "address": "814 Kim Unions Suite 422, Mckenziehaven, NE 39230",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0539,
+        "loss_sharing_pct": 0.0539,
+        "capital_ownership_pct": 0.0539
+      },
+      "box_1_ordinary_business_income_loss": 56375.57,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 446.13,
+      "box_6a_ordinary_dividends": 191.94,
+      "box_6b_qualified_dividends": 172.74,
+      "box_9a_net_long_term_capital_gain_loss": 925.95,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1824.62,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 688.2
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 56375.57
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 42835
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 56375.57,
+          "w2_wages": 66294.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 84257,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 56375.57,
+        "withdrawals_and_distributions": -42835,
+        "ending_capital": 97797
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "So-Young International Inc.",
+        "ein": "99-4480664"
+      },
+      "partner": {
+        "name": "Kristen Lowery",
+        "tin": "914-70-7506",
+        "partner_type": "individual",
+        "address": "661 Guerrero Port, Michaelshire, CO 66488",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0548,
+        "loss_sharing_pct": 0.0548,
+        "capital_ownership_pct": 0.0548
+      },
+      "box_1_ordinary_business_income_loss": 57316.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 453.58,
+      "box_6a_ordinary_dividends": 195.14,
+      "box_6b_qualified_dividends": 175.63,
+      "box_9a_net_long_term_capital_gain_loss": 941.41,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1855.09,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 699.69
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 57316.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 38814
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 57316.91,
+          "w2_wages": 67401.15
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 276526,
+        "capital_contributed": 6955,
+        "current_year_net_income_loss": 57316.91,
+        "withdrawals_and_distributions": -38814,
+        "ending_capital": 301983
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0036",
+    "source": "synthetic"
+  }
+}

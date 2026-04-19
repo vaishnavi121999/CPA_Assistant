@@ -1,0 +1,85 @@
+{
+  "form": "1120-S",
+  "tax_year": 2023,
+  "filed_date": "2024-08-17",
+  "corporation": {
+    "name": "EDP ENERGIAS DE PORTUGAL SA",
+    "ein": "99-4045291",
+    "address": "69378 Scott View Suite 772",
+    "city": "Phillipsborough",
+    "state": "OR",
+    "zip": "96546",
+    "date_incorporated": "2017-09-26",
+    "s_election_effective": "2006-09-17",
+    "business_activity_code": "561320",
+    "total_assets": 5766537,
+    "number_of_shareholders": 1
+  },
+  "income": {
+    "gross_receipts_or_sales": 15783710,
+    "returns_and_allowances": 315674,
+    "cost_of_goods_sold": 6740080,
+    "gross_profit": 9043630
+  },
+  "deductions": {
+    "compensation_of_officers": 1685020,
+    "salaries_and_wages": 2808367,
+    "repairs_and_maintenance": 337004,
+    "rents": 898677,
+    "taxes_and_licenses": 449338,
+    "interest": 224669,
+    "depreciation": 561673,
+    "advertising": 337004,
+    "other_deductions": 3931713
+  },
+  "ordinary_business_income": 4550242,
+  "separately_stated_items": {
+    "interest_income": 9830,
+    "dividends": 1115,
+    "net_long_term_capital_gain": 13081,
+    "section_179_deduction": 22990,
+    "charitable_contributions": 1075
+  },
+  "shareholders_and_k1s": [
+    {
+      "form": "Schedule K-1 (1120-S)",
+      "tax_year": 2023,
+      "corporation": {
+        "name": "EDP ENERGIAS DE PORTUGAL SA",
+        "ein": "99-4045291"
+      },
+      "shareholder": {
+        "name": "Allen Tran",
+        "ssn": "915-56-4725",
+        "ownership_pct": 1.0,
+        "shares_held": 1000,
+        "address": "3180 Dodson Curve Suite 431, South Elizabethburgh, VT 60700"
+      },
+      "box_1_ordinary_business_income_loss": 4550242.0,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_interest_income": 9830.0,
+      "box_5a_ordinary_dividends": 1115.0,
+      "box_5b_qualified_dividends": 1003.5,
+      "box_8a_net_long_term_capital_gain": 13081.0,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_11_section_179_deduction": 22990.0,
+      "box_12_other_deductions": {
+        "A_cash_contributions": 1075.0
+      },
+      "box_16_items_affecting_shareholder_basis": {
+        "D_distributions": 1262352.13
+      },
+      "box_17_other_information": {
+        "V_section_199A_info": {
+          "qbi": 4550242.0,
+          "w2_wages": 2808367.0,
+          "uba_of_qualified_property": 4493387.2
+        }
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0060",
+    "source": "synthetic"
+  }
+}

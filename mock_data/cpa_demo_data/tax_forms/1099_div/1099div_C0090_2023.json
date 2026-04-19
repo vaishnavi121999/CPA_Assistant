@@ -1,0 +1,37 @@
+{
+  "client_id": "C0090",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Deborah May",
+        "tin": "923-57-4955",
+        "address": "7434 Edward Square Apt. 158",
+        "city": "Jacobton",
+        "state": "MS",
+        "zip": "54763"
+      },
+      "box_1a_total_ordinary_dividends": 3734.49,
+      "box_1b_qualified_dividends": 3407.42,
+      "box_2a_total_capital_gain_distribution": 626.81,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 186.72,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0090"
+      }
+    }
+  ]
+}

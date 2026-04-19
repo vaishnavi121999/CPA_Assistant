@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "409898-92",
+  "control_number": "927050-11",
   "employer": {
-    "name": "Juniper Tech Ventures",
-    "ein": "99-3123709",
-    "address": "4739 Benson Overpass",
-    "city": "South April",
-    "state": "AK",
-    "zip": "26738"
+    "name": "Meridian Financial Services LLC",
+    "ein": "99-5433714",
+    "address": "4857 Joseph Estate",
+    "city": "Dannyside",
+    "state": "NY",
+    "zip": "13919"
   },
   "employee": {
-    "name": "Joshua Horne",
-    "ssn": "916-40-9108",
-    "address": "4739 Benson Overpass",
-    "city": "South April",
-    "state": "AK",
-    "zip": "26738"
+    "name": "Jeremy Robbins",
+    "ssn": "937-91-7136",
+    "address": "0165 Stephanie Divide Suite 021",
+    "city": "Lake Mollystad",
+    "state": "NV",
+    "zip": "31433"
   },
-  "box_1_wages_tips_other_comp": 516302,
-  "box_2_federal_income_tax_withheld": 82889.48,
+  "box_1_wages_tips_other_comp": 190683,
+  "box_2_federal_income_tax_withheld": 40606.91,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 516302,
-  "box_6_medicare_tax_withheld": 7486.38,
+  "box_5_medicare_wages_tips": 190683,
+  "box_6_medicare_tax_withheld": 2764.9,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 10181
+      "amount": 4658
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "AK",
-  "box_15_state_employer_id": "61792685",
-  "box_16_state_wages": 516302,
-  "box_17_state_income_tax": 34290.51,
+  "box_15_state": "NV",
+  "box_15_state_employer_id": "71787010",
+  "box_16_state_wages": 190683,
+  "box_17_state_income_tax": 7844.61,
   "_meta": {
     "client_id": "C0043",
     "source": "synthetic"

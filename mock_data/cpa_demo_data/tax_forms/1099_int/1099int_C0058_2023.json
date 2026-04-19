@@ -1,0 +1,63 @@
+{
+  "client_id": "C0058",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "941-36-6527",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1_interest_income": 3218.74,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "941-36-6527",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1_interest_income": 3929.22,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    }
+  ]
+}

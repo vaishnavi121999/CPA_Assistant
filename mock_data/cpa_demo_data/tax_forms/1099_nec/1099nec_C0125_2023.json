@@ -1,0 +1,95 @@
+{
+  "client_id": "C0125",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Patricia Mccoy",
+        "tin": "956-54-7234",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "ND",
+        "zip": "59464"
+      },
+      "account_number": "38130",
+      "box_1_nonemployee_compensation": 64720.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 64720.93,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Patricia Mccoy",
+        "tin": "956-54-7234",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "ND",
+        "zip": "59464"
+      },
+      "account_number": "26803",
+      "box_1_nonemployee_compensation": 48301.92,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 48301.92,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Patricia Mccoy",
+        "tin": "956-54-7234",
+        "address": "906 Hannah Circle Apt. 471",
+        "city": "Kristenport",
+        "state": "ND",
+        "zip": "59464"
+      },
+      "account_number": "12239",
+      "box_1_nonemployee_compensation": 40479.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 40479.81,
+      "_meta": {
+        "client_id": "C0125"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 153502.66
+}

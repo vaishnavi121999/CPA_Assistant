@@ -1,0 +1,119 @@
+{
+  "client_id": "C0118",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bradley Moreno",
+        "tin": "99-6555099",
+        "address": "916 Jonathan Trafficway Apt. 149",
+        "city": "Clarkefurt",
+        "state": "IN",
+        "zip": "71768"
+      },
+      "box_1_interest_income": 7745.11,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1415.84,
+      "_meta": {
+        "client_id": "C0118"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Bradley Moreno",
+        "tin": "99-6555099",
+        "address": "916 Jonathan Trafficway Apt. 149",
+        "city": "Clarkefurt",
+        "state": "IN",
+        "zip": "71768"
+      },
+      "box_1_interest_income": 1218.43,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0118"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bradley Moreno",
+        "tin": "99-6555099",
+        "address": "916 Jonathan Trafficway Apt. 149",
+        "city": "Clarkefurt",
+        "state": "IN",
+        "zip": "71768"
+      },
+      "box_1_interest_income": 2103.58,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 974.78,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0118"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Bradley Moreno",
+        "tin": "99-6555099",
+        "address": "916 Jonathan Trafficway Apt. 149",
+        "city": "Clarkefurt",
+        "state": "IN",
+        "zip": "71768"
+      },
+      "box_1_interest_income": 1188.35,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0118"
+      }
+    }
+  ]
+}

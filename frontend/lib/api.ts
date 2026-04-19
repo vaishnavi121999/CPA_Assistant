@@ -268,6 +268,420 @@ export type SkillsDocCreate = {
   content: string;
 };
 
+// ── JSON cache layer types ──────────────────────────────────────────────────────
+
+export type FdeDep = {
+  dep_id: string;
+  client_id: string;
+  tax_year: number;
+  for_form: string;
+  document_type: string;
+  status: "pending" | "received" | "overdue" | "waived";
+  due_date: string | null;
+  registered_at: string;
+  updated_at: string;
+  reminder_frequency_days: number | null;
+  last_reminder_sent_at: string | null;
+  notes: string | null;
+};
+
+export type BootstrapResult = {
+  client_id: string;
+  form: string;
+  total_in_checklist: number;
+  created: number;
+  already_existed: number;
+  pending_new: number;
+  received_on_bootstrap: number;
+};
+
+export type FdeReminder = {
+  reminder_id: string;
+  client_id: string;
+  dep_id: string;
+  document_type: string;
+  reminder_type: "one_time" | "recurring";
+  channel: string;
+  scheduled_for: string | null;
+  status: "pending" | "sent" | "cancelled";
+  created_at: string;
+  sent_at: string | null;
+};
+
+export type CronSchedule = {
+  schedule_id: string;
+  client_id: string;
+  dep_id: string;
+  document_type: string;
+  frequency_days: number;
+  active: boolean;
+  created_at: string;
+  last_fired_at: string | null;
+  next_fire_at: string;
+};
+
+export type ClientReminders = {
+  client_id: string;
+  one_time: FdeReminder[];
+  recurring: CronSchedule[];
+};
+
+export type MarginClient = {
+  client_id: string;
+  client_name: string;
+  entity_type: string;
+  preparer: string;
+  annual_fee: number;
+  budget_hours_proxy: number;
+  total_hours: number;
+  productive_hours: number;
+  chasing_hours: number;
+  chasing_pct_of_total: number;
+  chasing_cost: number;
+  realization_gap_hours: number;
+  net_margin_after_chasing: number;
+  margin_at_risk: "HIGH" | "MEDIUM" | "LOW";
+};
+
+export type MarginReport = {
+  firm_summary: {
+    total_chasing_hours: number;
+    total_chasing_cost: number;
+    total_productive_hours: number;
+    total_annual_fees: number;
+    total_billed: number;
+    clients_analyzed: number;
+    chasing_cost_as_pct_of_fees: number;
+    estimated_recoverable_revenue: number;
+  };
+  high_risk_clients: MarginClient[];
+  all_clients: MarginClient[];
+};
+
+export type ClientIntelligence = {
+  client_id: string;
+  communication_preferences: string;
+  recent_firm_changes: string[];
+  red_flags: string[];
+  flight_risk_score: number;
+  flight_risk_rationale: string;
+  key_relationships: string;
+  recommended_actions: { priority: string; action: string }[];
+  quirks_and_sensitivities: string;
+  generated_at: string;
+  cached: boolean;
+};
+
+export type FdeReport = {
+  report_id: string;
+  client_id: string;
+  tax_year: number;
+  generated_at: string;
+  status: "pending_review" | "approved" | "rejected";
+  reviewed_by: string | null;
+  reviewed_at: string | null;
+  review_notes: string | null;
+  content: {
+    executive_summary: string;
+    engagement_status: {
+      pbc_narrative: string;
+      readiness_to_prepare: "READY" | "PARTIAL" | "BLOCKED";
+      blocking_items: string[];
+    };
+    client_relationship: {
+      responsiveness_assessment: string;
+      open_questions: string[];
+    };
+    margin_insight: {
+      narrative: string;
+      flag_for_partner: boolean;
+    };
+    recommended_actions: { priority: string; action: string }[];
+    flags_for_review: string[];
+  };
+};
+
+export type StaffMember = {
+  staff_id: string;
+  name: string;
+  email: string;
+  role: string;
+  specialty: string;
+  annual_hours_target: number;
+  billable_rate: number;
+  hire_date: string;
+  ytd_hours: number;
+  ytd_chasing_hours: number;
+  utilization_pct: number;
+  burnout_risk: "HIGH" | "MEDIUM" | "LOW";
+  client_count: number;
+};
+
+export type KanbanCard = {
+  client_id: string;
+  name: string;
+  entity_type: string;
+  primary_form: string;
+  annual_fee: number;
+  deadline: string;
+  original_deadline: string;
+  on_extension: boolean;
+  days_to_deadline: number;
+  pbc_completion_pct: number;
+  pbc_received: number;
+  pbc_total: number;
+  preparer_id: string;
+  preparer?: string;
+  column: string;
+  actual_hours?: number;
+  budgeted_hours?: number;
+  realization_gap?: number | null;
+  chasing_hours?: number;
+  my_role?: string;
+};
+
+export type ClientDetail = KanbanCard & {
+  ein: string;
+  email: string;
+  phone: string;
+  primary_contact_name: string;
+  primary_contact_title: string;
+  industry: string;
+  services: string[];
+  annual_revenue: number;
+  client_since: string;
+  fye: string;
+  state: string;
+  city: string;
+  preferred_comm: string;
+  portal_access: boolean;
+  engagement_billing_rate: number;
+  budgeted_hours: number;
+  ytd_revenue: number;
+  ytd_expenses: number;
+  preparer_name: string;
+  manager_name: string;
+  partner_name: string;
+  dependencies: FdeDep[];
+};
+
+export type LegislativeClient = {
+  client_id: string;
+  name: string;
+  state: string;
+  entity_type: string;
+  industry: string;
+  primary_form: string;
+  billing_rate: number;
+  advisory_hours: number;
+  advisory_opportunity: number;
+};
+
+export type LegislativeRule = {
+  update_id: string;
+  title: string;
+  summary: string;
+  source: string;
+  date: string;
+  url: string;
+  affects_forms: string[];
+  affects_industries: string[];
+  affects_states: string[];
+  complexity: "low" | "medium" | "high";
+  advisory_hours_estimate: number;
+  scope: "federal" | "state";
+  state: string | null;
+  affected_clients_count: number;
+  rule_advisory_total: number;
+  affected_clients: LegislativeClient[];
+};
+
+export type LegislativeScanResult = {
+  fetched_at: string;
+  total_rules: number;
+  total_affected_clients: number;
+  total_advisory_potential: number;
+  rules: LegislativeRule[];
+  from_cache?: boolean;
+  _cached_at_ts?: number;
+};
+
+export type IntelligenceSummary = {
+  client_id: string;
+  name: string;
+  flight_risk_score: number;
+  generated_at: string;
+  red_flag_count: number;
+};
+
+export type FrequencySuggestion = {
+  client_id: string;
+  suggested_frequency_days: number;
+  cadence_label: string;
+  rationale: string;
+  responsiveness_ratio: number;
+  inbound_emails: number;
+  outbound_emails: number;
+  flight_risk_score: number;
+};
+
+export type StaffWorkload = {
+  staff_id: string;
+  total_clients: number;
+  ready_to_file_pct: number;
+  columns: {
+    awaiting_docs: KanbanCard[];
+    docs_partial: KanbanCard[];
+    in_prep: KanbanCard[];
+    ready_to_file: KanbanCard[];
+    overdue_risk: KanbanCard[];
+  };
+};
+
+export type ExecKanban = {
+  stats: {
+    total_clients: number;
+    fee_at_risk: number;
+    filed_pct: number;
+    overdue_count: number;
+    by_column: Record<string, number>;
+  };
+  columns: {
+    awaiting_docs: KanbanCard[];
+    docs_partial: KanbanCard[];
+    in_prep: KanbanCard[];
+    ready_to_file: KanbanCard[];
+    overdue_risk: KanbanCard[];
+  };
+};
+
+// ── JSON cache layer endpoints ─────────────────────────────────────────────────
+
+const FDE = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000";
+
+async function fdeRequest<T>(method: string, path: string, body?: unknown): Promise<T> {
+  const res = await fetch(`${FDE}${path}`, {
+    method,
+    headers: body ? { "content-type": "application/json" } : {},
+    body: body !== undefined ? JSON.stringify(body) : undefined,
+  });
+  if (!res.ok) {
+    const msg = await res.text().catch(() => res.statusText);
+    throw new Error(msg || `http ${res.status}`);
+  }
+  if (res.status === 204) return undefined as T;
+  return res.json() as Promise<T>;
+}
+
+export const fde = {
+  // Dependencies
+  bootstrap: (clientId: string, taxYear = 2024) =>
+    fdeRequest<BootstrapResult>("POST", `/api/dependencies/bootstrap/${clientId}?tax_year=${taxYear}`),
+
+  getDeps: (clientId: string, taxYear?: number) =>
+    fdeRequest<FdeDep[]>("GET", `/api/dependencies/${clientId}${taxYear ? `?tax_year=${taxYear}` : ""}`),
+
+  addDep: (clientId: string, body: { document_type: string; for_form: string; tax_year: number; due_date?: string; notes?: string }) =>
+    fdeRequest<{ dep_id: string; status: string }>("POST", `/api/dependencies/${clientId}`, body),
+
+  markReceived: (depId: string) =>
+    fdeRequest<{ dep_id: string; status: string }>("PATCH", `/api/dependencies/${depId}/received`),
+
+  setFrequency: (depId: string, frequencyDays: number) =>
+    fdeRequest<{ dep_id: string; reminder_frequency_days: number }>("PATCH", `/api/dependencies/${depId}/reminder-frequency`, { frequency_days: frequencyDays }),
+
+  firmPending: (taxYear = 2024) =>
+    fdeRequest<FdeDep[]>("GET", `/api/dependencies/firm/pending?tax_year=${taxYear}`),
+
+  // Reminders
+  getReminders: (clientId: string) =>
+    fdeRequest<ClientReminders>("GET", `/api/reminders/${clientId}`),
+
+  cancelCron: (depId: string) =>
+    fdeRequest<{ status: string }>("DELETE", `/api/reminders/cron/${depId}`),
+
+  // Email
+  sendSmartFollowup: (clientId: string) =>
+    fdeRequest<{ draft: { email_subject: string; email_body: string; ai_reasoning: string }; send_result: { status: string } }>("POST", `/api/pbc-followup/${clientId}/send`),
+
+  getAuditLog: (clientId: string) =>
+    fdeRequest<{ client_id: string; recipient_domain: string; status: string; logged_at: string }[]>("GET", `/api/comms/audit/${clientId}`),
+
+  // Margin (cached daily; refresh=true forces recompute)
+  getMarginFirm: (refresh = false) =>
+    fdeRequest<MarginReport & { from_cache: boolean; cached_at?: string }>("GET", `/api/executive/doc-chasing-margin${refresh ? "?refresh=true" : ""}`),
+
+  getMarginClient: (clientId: string) =>
+    fdeRequest<MarginClient>("GET", `/api/margin/client/${clientId}`),
+
+  // Client Intelligence list (all cached summaries)
+  listClientIntelligence: () =>
+    fdeRequest<IntelligenceSummary[]>("GET", `/api/client-intelligence/list`),
+
+  // Client Intelligence (unified ghost wiki + flight risk; cached)
+  getClientIntelligence: (clientId: string, refresh = false) =>
+    fdeRequest<ClientIntelligence>("GET", `/api/client-intelligence/${clientId}${refresh ? "?refresh=true" : ""}`),
+
+  // Action items (cached report per client; generate on demand)
+  getActionItems: (clientId: string) =>
+    fdeRequest<{ client_id: string; status: string; generated_at: string | null; report: FdeReport["content"] | null }>("GET", `/api/action-items/${clientId}`),
+
+  generateActionItems: (clientId: string, taxYear = 2025) =>
+    fdeRequest<{ report_id: string; client_id: string; tax_year: number; status: string; generated_at: string }>("POST", `/api/action-items/${clientId}/generate?tax_year=${taxYear}`),
+
+  // Reports
+  generateReport: (clientId: string, taxYear = 2024) =>
+    fdeRequest<{ report_id: string; client_id: string; tax_year: number; status: string; generated_at: string; report: FdeReport["content"] }>("POST", `/api/reports/generate/${clientId}?tax_year=${taxYear}`),
+
+  listReports: (clientId: string) =>
+    fdeRequest<FdeReport[]>("GET", `/api/reports/${clientId}`),
+
+  approveReport: (reportId: string, reviewedBy: string, notes?: string) =>
+    fdeRequest<{ report_id: string; status: string }>("PATCH", `/api/reports/${reportId}/approve`, { reviewed_by: reviewedBy, notes }),
+
+  rejectReport: (reportId: string, reviewedBy: string, notes: string) =>
+    fdeRequest<{ report_id: string; status: string }>("PATCH", `/api/reports/${reportId}/reject`, { reviewed_by: reviewedBy, notes }),
+
+  // Clients
+  listClients: () =>
+    fdeRequest<(KanbanCard & { column: string })[]>("GET", `/api/clients`),
+
+  getClientDetail: (clientId: string) =>
+    fdeRequest<ClientDetail>("GET", `/api/clients/${clientId}`),
+
+  // Staff operations
+  getStaffRoster: () =>
+    fdeRequest<StaffMember[]>("GET", `/api/staff/roster`),
+
+  getStaffWorkload: (staffId: string) =>
+    fdeRequest<StaffWorkload>("GET", `/api/staff/workload/${staffId}`),
+
+  getExecKanban: () =>
+    fdeRequest<ExecKanban>("GET", `/api/executive/kanban`),
+
+  // Frequency suggestion
+  suggestFrequency: (clientId: string) =>
+    fdeRequest<FrequencySuggestion>("GET", `/api/reminders/suggest-frequency/${clientId}`),
+
+  // BOI radar (exec only — legacy)
+  getBOIRadar: () =>
+    fdeRequest<{ impacted_clients: number; total_advisory_revenue_potential: number; forensic_agent_results: unknown[] }>("GET", `/api/legislative-radar/boi`),
+
+  // Full Legislative Radar scan (IRS + state + client matching)
+  getLegislativeScan: (refresh = false) =>
+    fdeRequest<LegislativeScanResult>("GET", `/api/legislative-radar/scan${refresh ? "?refresh=true" : ""}`),
+
+  // Legacy macro (BOI radar, etc.)
+  getMacro: () =>
+    fdeRequest<{ boi_radar: { impacted_clients: number; total_advisory_revenue_potential: number; forensic_agent_results: unknown[] }; advisory_insights: unknown[]; scope_creeps: unknown[]; burnout_risks: unknown[] }>("GET", `/api/executive/macro-firm-view`),
+
+  getDispatch: (staffId: string) =>
+    fdeRequest<{ client_id: string; name: string; entity_type: string; pbc_percent: number; action: string; priority_score: number }>("GET", `/api/dispatcher/${staffId}`),
+
+  getPbcDraft: (clientId: string) =>
+    fdeRequest<{ smart_draft: { email_subject: string; email_body: string; ai_reasoning: string } }>("GET", `/api/pbc-followup/${clientId}`),
+};
+
 export const clients = {
   list: () => api.get<Client[]>("/clients"),
 
@@ -384,3 +798,85 @@ export const documents = {
     create: (data: TimeEntryCreate) => api.post<TimeEntry>(`/time-entries`, data),
   },
 };
+
+// ── W-2 OCR ──────────────────────────────────────────────────────────────────
+
+export interface W2FieldRegion {
+  x: number; // normalized 0-1 relative to page_image_dims
+  y: number;
+  w: number;
+  h: number;
+}
+
+export interface W2OcrMeta {
+  source: string;
+  ocr_engine: string;
+  page_parsed: number;
+  confidence_avg: number;
+  field_confidences: Record<string, number>;
+  field_regions: Record<string, W2FieldRegion>;
+  page_image_b64: string;
+  page_image_dims: { width: number; height: number };
+}
+
+export interface W2Box12Code {
+  code: string;
+  label: string;
+  amount: number;
+}
+
+export interface W2Box14Item {
+  description: string;
+  amount: number;
+}
+
+export interface W2OcrResult {
+  form: string;
+  tax_year: number | null;
+  control_number: string | null;
+  employer: {
+    name: string | null;
+    ein: string | null;
+    address: string | null;
+    city: string | null;
+    state: string | null;
+    zip: string | null;
+  };
+  employee: {
+    name: string | null;
+    ssn: string | null;
+    address: string | null;
+    city: string | null;
+    state: string | null;
+    zip: string | null;
+  };
+  box_1_wages_tips_other_comp: number | null;
+  box_2_federal_income_tax_withheld: number | null;
+  box_3_social_security_wages: number | null;
+  box_4_social_security_tax_withheld: number | null;
+  box_5_medicare_wages_tips: number | null;
+  box_6_medicare_tax_withheld: number | null;
+  box_12_codes: W2Box12Code[];
+  box_13: {
+    statutory_employee: boolean;
+    retirement_plan: boolean;
+    third_party_sick_pay: boolean;
+  };
+  box_14_other: W2Box14Item[];
+  box_15_state: string | null;
+  box_15_state_employer_id: string | null;
+  box_16_state_wages: number | null;
+  box_17_state_income_tax: number | null;
+  _meta: W2OcrMeta;
+}
+
+export async function ocrW2(file: File): Promise<W2OcrResult> {
+  const form = new FormData();
+  form.append("file", file);
+  const res = await fetch(`${BASE}/api/ocr/w2`, { method: "POST", body: form });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({ detail: res.statusText }));
+    throw new Error(err.detail ?? "OCR request failed");
+  }
+  return res.json();
+}

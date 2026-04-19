@@ -1,0 +1,391 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-05-24",
+  "partnership": {
+    "name": "Nuveen Churchill Direct Lending Corp.",
+    "ein": "99-9152539",
+    "address": "63689 Salas Street Apt. 283",
+    "city": "East Andrewmouth",
+    "state": "UT",
+    "zip": "74017",
+    "date_business_started": "2010-10-10",
+    "business_activity_code": "531110",
+    "total_assets": 6722655,
+    "number_of_partners": 7
+  },
+  "income": {
+    "gross_receipts_or_sales": 13255949,
+    "returns_and_allowances": 198839,
+    "cost_of_goods_sold": 5331232,
+    "gross_profit": 7924717
+  },
+  "deductions": {
+    "salaries_and_wages": 2132493,
+    "guaranteed_payments_to_partners": 28867,
+    "repairs_and_maintenance": 290794,
+    "rent": 872383,
+    "taxes_and_licenses": 387726,
+    "interest": 242328,
+    "depreciation": 484657,
+    "other_deductions": 3877260
+  },
+  "ordinary_business_income": 3562799,
+  "separately_stated_items": {
+    "interest_income": 3573,
+    "dividends": 405,
+    "net_long_term_capital_gain": 24311,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 4171,
+    "charitable_contributions": 2936
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "John Armstrong",
+        "tin": "975-96-6486",
+        "partner_type": "individual",
+        "address": "75482 Joseph Stravenue, Wardbury, FL 99225",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2432,
+        "loss_sharing_pct": 0.2432,
+        "capital_ownership_pct": 0.2432
+      },
+      "box_1_ordinary_business_income_loss": 866472.72,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 28867,
+      "box_5_interest_income": 868.95,
+      "box_6a_ordinary_dividends": 98.5,
+      "box_6b_qualified_dividends": 88.65,
+      "box_9a_net_long_term_capital_gain_loss": 5912.44,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1014.39,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 714.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 873493.17
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 460388
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 866472.72,
+          "w2_wages": 518622.3
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 94678,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 866472.72,
+        "withdrawals_and_distributions": -460388,
+        "ending_capital": 500762
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Jennifer Perez",
+        "tin": "928-15-3597",
+        "partner_type": "individual",
+        "address": "6785 Scott Trail Apt. 811, Leroyburgh, NE 08557",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.0712,
+        "loss_sharing_pct": 0.0712,
+        "capital_ownership_pct": 0.0712
+      },
+      "box_1_ordinary_business_income_loss": 253671.29,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 254.4,
+      "box_6a_ordinary_dividends": 28.84,
+      "box_6b_qualified_dividends": 25.95,
+      "box_9a_net_long_term_capital_gain_loss": 1730.94,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 296.98,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 209.04
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 253671.29
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 114115
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 253671.29,
+          "w2_wages": 151833.5
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 363590,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 253671.29,
+        "withdrawals_and_distributions": -114115,
+        "ending_capital": 503146
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Andrew Nielsen",
+        "tin": "955-13-6719",
+        "partner_type": "individual",
+        "address": "084 Morales Springs, Jennifermouth, PW 45610",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2114,
+        "loss_sharing_pct": 0.2114,
+        "capital_ownership_pct": 0.2114
+      },
+      "box_1_ordinary_business_income_loss": 753175.71,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 755.33,
+      "box_6a_ordinary_dividends": 85.62,
+      "box_6b_qualified_dividends": 77.06,
+      "box_9a_net_long_term_capital_gain_loss": 5139.35,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 881.75,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 620.67
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 753175.71
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 457208
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 753175.71,
+          "w2_wages": 450809.02
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 51084,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 753175.71,
+        "withdrawals_and_distributions": -457208,
+        "ending_capital": 347051
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Wilcox PLC",
+        "tin": "944-46-8472",
+        "partner_type": "individual",
+        "address": "673 Terry Valleys, Roweport, CO 05346",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.221,
+        "loss_sharing_pct": 0.221,
+        "capital_ownership_pct": 0.221
+      },
+      "box_1_ordinary_business_income_loss": 787378.58,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 789.63,
+      "box_6a_ordinary_dividends": 89.5,
+      "box_6b_qualified_dividends": 80.55,
+      "box_9a_net_long_term_capital_gain_loss": 5372.73,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 921.79,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 648.86
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 787378.58
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 570825
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 787378.58,
+          "w2_wages": 471280.95
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 490334,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 787378.58,
+        "withdrawals_and_distributions": -570825,
+        "ending_capital": 706887
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Jean Higgins",
+        "tin": "916-10-3298",
+        "partner_type": "individual",
+        "address": "843 William Inlet, Katherineburgh, AK 04156",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1341,
+        "loss_sharing_pct": 0.1341,
+        "capital_ownership_pct": 0.1341
+      },
+      "box_1_ordinary_business_income_loss": 477771.35,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 479.14,
+      "box_6a_ordinary_dividends": 54.31,
+      "box_6b_qualified_dividends": 48.88,
+      "box_9a_net_long_term_capital_gain_loss": 3260.11,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 559.33,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 393.72
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 477771.35
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 223453
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 477771.35,
+          "w2_wages": 285967.31
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 450661,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 477771.35,
+        "withdrawals_and_distributions": -223453,
+        "ending_capital": 704979
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Vargas, Allen and Schroeder",
+        "tin": "969-60-6016",
+        "partner_type": "individual",
+        "address": "105 Sims Knoll Apt. 017, Ashleytown, NH 44931",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1083,
+        "loss_sharing_pct": 0.1083,
+        "capital_ownership_pct": 0.1083
+      },
+      "box_1_ordinary_business_income_loss": 385851.13,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 386.96,
+      "box_6a_ordinary_dividends": 43.86,
+      "box_6b_qualified_dividends": 39.48,
+      "box_9a_net_long_term_capital_gain_loss": 2632.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 451.72,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 317.97
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 385851.13
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 170101
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 385851.13,
+          "w2_wages": 230948.99
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 216292,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 385851.13,
+        "withdrawals_and_distributions": -170101,
+        "ending_capital": 432042
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Nuveen Churchill Direct Lending Corp.",
+        "ein": "99-9152539"
+      },
+      "partner": {
+        "name": "Dr. Virginia Cunningham",
+        "tin": "965-73-7568",
+        "partner_type": "individual",
+        "address": "4492 Stone Gateway, West Zacharyborough, GU 47853",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0108,
+        "loss_sharing_pct": 0.0108,
+        "capital_ownership_pct": 0.0108
+      },
+      "box_1_ordinary_business_income_loss": 38478.23,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 38.59,
+      "box_6a_ordinary_dividends": 4.37,
+      "box_6b_qualified_dividends": 3.94,
+      "box_9a_net_long_term_capital_gain_loss": 262.56,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 45.05,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 31.71
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 38478.23
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 17287
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 38478.23,
+          "w2_wages": 23030.92
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 354697,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 38478.23,
+        "withdrawals_and_distributions": -17287,
+        "ending_capital": 375888
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0050",
+    "source": "synthetic"
+  }
+}

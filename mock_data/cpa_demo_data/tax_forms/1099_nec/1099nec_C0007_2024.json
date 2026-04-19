@@ -1,0 +1,182 @@
+{
+  "client_id": "C0007",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "72461",
+      "box_1_nonemployee_compensation": 77802.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 77802.7,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "49320",
+      "box_1_nonemployee_compensation": 26770.82,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 26770.82,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "82844",
+      "box_1_nonemployee_compensation": 7377.33,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 7377.33,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "90362",
+      "box_1_nonemployee_compensation": 17887.25,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 17887.25,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "17762",
+      "box_1_nonemployee_compensation": 76803.15,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 76803.15,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Meghan Davis",
+        "tin": "916-61-5857",
+        "address": "427 Hoffman Creek",
+        "city": "Bradleymouth",
+        "state": "NE",
+        "zip": "10363"
+      },
+      "account_number": "73036",
+      "box_1_nonemployee_compensation": 12513.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 12513.81,
+      "_meta": {
+        "client_id": "C0007"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 219155.06
+}

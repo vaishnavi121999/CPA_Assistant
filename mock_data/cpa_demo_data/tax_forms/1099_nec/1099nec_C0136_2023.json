@@ -1,0 +1,240 @@
+{
+  "client_id": "C0136",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "86397",
+      "box_1_nonemployee_compensation": 48217.03,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 48217.03,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "90025",
+      "box_1_nonemployee_compensation": 73089.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 73089.62,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "18781",
+      "box_1_nonemployee_compensation": 64850.55,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 64850.55,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "66464",
+      "box_1_nonemployee_compensation": 14463.7,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 14463.7,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "71245",
+      "box_1_nonemployee_compensation": 3565.1,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 3565.1,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "80851",
+      "box_1_nonemployee_compensation": 41972.34,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 41972.34,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "63836",
+      "box_1_nonemployee_compensation": 9796.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 9796.76,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Randy Barber",
+        "tin": "99-9646777",
+        "address": "3350 Ellison Pass",
+        "city": "New Derekport",
+        "state": "LA",
+        "zip": "73419"
+      },
+      "account_number": "96606",
+      "box_1_nonemployee_compensation": 67520.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 67520.65,
+      "_meta": {
+        "client_id": "C0136"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 323475.75
+}

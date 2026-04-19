@@ -1,0 +1,11 @@
+{
+  "firm_name": "Henderson & Associates",
+  "smtp_from_name": "Henderson & Associates Tax Team",
+  "smtp_from_email": "tax@hendersonassociates.com",
+  "default_tax_year": 2025,
+  "fiscal_year_end_month": 12,
+  "timezone": "America/New_York",
+  "portal_url": "https://portal.hendersonassociates.com",
+  "default_billing_rate": 250,
+  "standard_extension_deadline": "2026-10-15"
+}

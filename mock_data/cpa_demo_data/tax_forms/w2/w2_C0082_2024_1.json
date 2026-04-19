@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "938016-14",
+  "control_number": "887331-50",
   "employer": {
-    "name": "Fieldstone Investment Group",
-    "ein": "99-7718433",
-    "address": "2135 Palmer Springs",
-    "city": "Margaretton",
+    "name": "VanEck Ethereum ETF",
+    "ein": "99-2634873",
+    "address": "4313 Kimberly Prairie Apt. 212",
+    "city": "Haynesmouth",
     "state": "AS",
-    "zip": "39670"
+    "zip": "59426"
   },
   "employee": {
-    "name": "Melissa Davis",
-    "ssn": "947-12-6221",
-    "address": "2135 Palmer Springs",
-    "city": "Margaretton",
+    "name": "Jose Edwards",
+    "ssn": "967-96-8657",
+    "address": "4313 Kimberly Prairie Apt. 212",
+    "city": "Haynesmouth",
     "state": "AS",
-    "zip": "39670"
+    "zip": "59426"
   },
-  "box_1_wages_tips_other_comp": 806135,
-  "box_2_federal_income_tax_withheld": 165335.83,
-  "box_3_social_security_wages": 168600,
-  "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 806135,
-  "box_6_medicare_tax_withheld": 11688.96,
+  "box_1_wages_tips_other_comp": 165518,
+  "box_2_federal_income_tax_withheld": 24547.84,
+  "box_3_social_security_wages": 165518,
+  "box_4_social_security_tax_withheld": 10262.12,
+  "box_5_medicare_wages_tips": 165518,
+  "box_6_medicare_tax_withheld": 2400.01,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 9329
+      "amount": 21353
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 2195
     }
   ],
   "box_13": {
@@ -38,9 +43,9 @@
   },
   "box_14_other": [],
   "box_15_state": "AS",
-  "box_15_state_employer_id": "45047967",
-  "box_16_state_wages": 806135,
-  "box_17_state_income_tax": 57420.69,
+  "box_15_state_employer_id": "13968089",
+  "box_16_state_wages": 165518,
+  "box_17_state_income_tax": 12394.1,
   "_meta": {
     "client_id": "C0082",
     "source": "synthetic"

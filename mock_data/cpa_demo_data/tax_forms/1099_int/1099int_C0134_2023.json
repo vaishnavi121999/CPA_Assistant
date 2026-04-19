@@ -1,0 +1,63 @@
+{
+  "client_id": "C0134",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Jacqueline Scott",
+        "tin": "99-6599609",
+        "address": "71705 Short Underpass",
+        "city": "New Jennifer",
+        "state": "MN",
+        "zip": "93356"
+      },
+      "box_1_interest_income": 3451.8,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0134"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jacqueline Scott",
+        "tin": "99-6599609",
+        "address": "71705 Short Underpass",
+        "city": "New Jennifer",
+        "state": "MN",
+        "zip": "93356"
+      },
+      "box_1_interest_income": 7840.64,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0134"
+      }
+    }
+  ]
+}

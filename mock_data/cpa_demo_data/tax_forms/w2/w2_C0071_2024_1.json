@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "724719-24",
+  "employer": {
+    "name": "PLAYSTUDIOS, Inc.",
+    "ein": "99-7383228",
+    "address": "25790 Crane Oval Apt. 368",
+    "city": "New Garrett",
+    "state": "NM",
+    "zip": "66749"
+  },
+  "employee": {
+    "name": "Bailey Henderson",
+    "ssn": "955-14-9704",
+    "address": "25790 Crane Oval Apt. 368",
+    "city": "New Garrett",
+    "state": "NM",
+    "zip": "66749"
+  },
+  "box_1_wages_tips_other_comp": 151871,
+  "box_2_federal_income_tax_withheld": 26681.99,
+  "box_3_social_security_wages": 151871,
+  "box_4_social_security_tax_withheld": 9416.0,
+  "box_5_medicare_wages_tips": 151871,
+  "box_6_medicare_tax_withheld": 2202.13,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 14637
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1145
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "NM",
+  "box_15_state_employer_id": "63179019",
+  "box_16_state_wages": 151871,
+  "box_17_state_income_tax": 4715.77,
+  "_meta": {
+    "client_id": "C0071",
+    "source": "synthetic"
+  }
+}

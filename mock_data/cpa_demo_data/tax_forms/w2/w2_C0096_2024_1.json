@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "894758-84",
+  "employer": {
+    "name": "WELLS FARGO & COMPANY/MN",
+    "ein": "99-1077963",
+    "address": "825 Jeffrey Fork Suite 655",
+    "city": "Connorberg",
+    "state": "HI",
+    "zip": "34653"
+  },
+  "employee": {
+    "name": "Mary Walter",
+    "ssn": "924-31-7004",
+    "address": "825 Jeffrey Fork Suite 655",
+    "city": "Connorberg",
+    "state": "HI",
+    "zip": "34653"
+  },
+  "box_1_wages_tips_other_comp": 190355,
+  "box_2_federal_income_tax_withheld": 34808.1,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 190355,
+  "box_6_medicare_tax_withheld": 2760.15,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 8783
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "HI",
+  "box_15_state_employer_id": "65417567",
+  "box_16_state_wages": 190355,
+  "box_17_state_income_tax": 7127.54,
+  "_meta": {
+    "client_id": "C0096",
+    "source": "synthetic"
+  }
+}

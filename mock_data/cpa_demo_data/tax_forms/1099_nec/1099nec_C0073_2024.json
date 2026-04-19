@@ -1,0 +1,211 @@
+{
+  "client_id": "C0073",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "90526",
+      "box_1_nonemployee_compensation": 39277.49,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 39277.49,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "56695",
+      "box_1_nonemployee_compensation": 63161.51,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GA",
+      "box_7_state_income": 63161.51,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "60840",
+      "box_1_nonemployee_compensation": 29229.35,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 29229.35,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "42804",
+      "box_1_nonemployee_compensation": 44306.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 44306.4,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "91309",
+      "box_1_nonemployee_compensation": 73007.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 73007.21,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "31271",
+      "box_1_nonemployee_compensation": 79381.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NY",
+      "box_7_state_income": 79381.65,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-8806392",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "78430",
+      "box_1_nonemployee_compensation": 28354.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 28354.94,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 356718.55
+}

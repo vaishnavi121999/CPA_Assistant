@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "415917-49",
+  "employer": {
+    "name": "EDP ENERGIAS DE PORTUGAL SA",
+    "ein": "99-4045291",
+    "address": "69378 Scott View Suite 772",
+    "city": "Phillipsborough",
+    "state": "OR",
+    "zip": "96546"
+  },
+  "employee": {
+    "name": "Allen Tran",
+    "ssn": "920-33-4869",
+    "address": "69378 Scott View Suite 772",
+    "city": "Phillipsborough",
+    "state": "OR",
+    "zip": "96546"
+  },
+  "box_1_wages_tips_other_comp": 195248,
+  "box_2_federal_income_tax_withheld": 35066.42,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 195248,
+  "box_6_medicare_tax_withheld": 2831.1,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 8832
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1704
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "OR",
+  "box_15_state_employer_id": "37289414",
+  "box_16_state_wages": 195248,
+  "box_17_state_income_tax": 11253.17,
+  "_meta": {
+    "client_id": "C0060",
+    "source": "synthetic"
+  }
+}

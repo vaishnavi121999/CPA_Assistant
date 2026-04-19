@@ -1,0 +1,195 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-05-21",
+  "partnership": {
+    "name": "NATIONAL PRESTO INDUSTRIES INC",
+    "ein": "99-9324443",
+    "address": "5880 Wright Course Suite 518",
+    "city": "Lake Jacqueline",
+    "state": "WY",
+    "zip": "23895",
+    "date_business_started": "2005-02-01",
+    "business_activity_code": "541330",
+    "total_assets": 3280887,
+    "number_of_partners": 3
+  },
+  "income": {
+    "gross_receipts_or_sales": 1058221,
+    "returns_and_allowances": 15873,
+    "cost_of_goods_sold": 528391,
+    "gross_profit": 529830
+  },
+  "deductions": {
+    "salaries_and_wages": 211356,
+    "guaranteed_payments_to_partners": 44778,
+    "repairs_and_maintenance": 28821,
+    "rent": 86463,
+    "taxes_and_licenses": 38428,
+    "interest": 24017,
+    "depreciation": 48035,
+    "other_deductions": 384284
+  },
+  "ordinary_business_income": 97510,
+  "separately_stated_items": {
+    "interest_income": 2668,
+    "dividends": 3201,
+    "net_long_term_capital_gain": 24698,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 6541,
+    "charitable_contributions": 8746
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "NATIONAL PRESTO INDUSTRIES INC",
+        "ein": "99-9324443"
+      },
+      "partner": {
+        "name": "Jonathan Reyes",
+        "tin": "924-55-7864",
+        "partner_type": "individual",
+        "address": "387 Harris Divide Suite 169, New Mark, OK 64851",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2983,
+        "loss_sharing_pct": 0.2983,
+        "capital_ownership_pct": 0.2983
+      },
+      "box_1_ordinary_business_income_loss": 29087.23,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 44778,
+      "box_5_interest_income": 795.86,
+      "box_6a_ordinary_dividends": 954.86,
+      "box_6b_qualified_dividends": 859.37,
+      "box_9a_net_long_term_capital_gain_loss": 7367.41,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1951.18,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2608.93
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 42444.51
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 17085
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 29087.23,
+          "w2_wages": 63047.62
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 330673,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 29087.23,
+        "withdrawals_and_distributions": -17085,
+        "ending_capital": 342675
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "NATIONAL PRESTO INDUSTRIES INC",
+        "ein": "99-9324443"
+      },
+      "partner": {
+        "name": "Ford-Williams",
+        "tin": "992-41-9864",
+        "partner_type": "individual",
+        "address": "7546 Robert Fall, Ellisburgh, UT 75030",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3354,
+        "loss_sharing_pct": 0.3354,
+        "capital_ownership_pct": 0.3354
+      },
+      "box_1_ordinary_business_income_loss": 32704.85,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 894.85,
+      "box_6a_ordinary_dividends": 1073.62,
+      "box_6b_qualified_dividends": 966.25,
+      "box_9a_net_long_term_capital_gain_loss": 8283.71,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2193.85,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2933.41
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 32704.85
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 13149
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 32704.85,
+          "w2_wages": 70888.94
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 59388,
+        "capital_contributed": 29374,
+        "current_year_net_income_loss": 32704.85,
+        "withdrawals_and_distributions": -13149,
+        "ending_capital": 108317
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "NATIONAL PRESTO INDUSTRIES INC",
+        "ein": "99-9324443"
+      },
+      "partner": {
+        "name": "Michael Williams",
+        "tin": "994-73-3919",
+        "partner_type": "individual",
+        "address": "8413 Jenkins Track, West Charlesville, NY 43232",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.3663,
+        "loss_sharing_pct": 0.3663,
+        "capital_ownership_pct": 0.3663
+      },
+      "box_1_ordinary_business_income_loss": 35717.91,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 977.29,
+      "box_6a_ordinary_dividends": 1172.53,
+      "box_6b_qualified_dividends": 1055.27,
+      "box_9a_net_long_term_capital_gain_loss": 9046.88,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2395.97,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 3203.66
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 35717.91
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 20814
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 35717.91,
+          "w2_wages": 77419.86
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 333350,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 35717.91,
+        "withdrawals_and_distributions": -20814,
+        "ending_capital": 348253
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0122",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "918941-70",
+  "employer": {
+    "name": "Top End Energy Ltd/ADR",
+    "ein": "99-7332741",
+    "address": "14388 Sean Lock",
+    "city": "Tammychester",
+    "state": "WV",
+    "zip": "61195"
+  },
+  "employee": {
+    "name": "Deanna Lucas",
+    "ssn": "952-78-6977",
+    "address": "14388 Sean Lock",
+    "city": "Tammychester",
+    "state": "WV",
+    "zip": "61195"
+  },
+  "box_1_wages_tips_other_comp": 471213,
+  "box_2_federal_income_tax_withheld": 100936.89,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 471213,
+  "box_6_medicare_tax_withheld": 6832.59,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18754
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "WV",
+  "box_15_state_employer_id": "24988380",
+  "box_16_state_wages": 471213,
+  "box_17_state_income_tax": 17414.86,
+  "_meta": {
+    "client_id": "C0068",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "client_id": "C0074",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1_interest_income": 2686.89,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1_interest_income": 514.01,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1_interest_income": 5930.41,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    }
+  ]
+}

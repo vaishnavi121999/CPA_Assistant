@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2024,
+  "filed_date": "2025-04-26",
+  "partnership": {
+    "name": "NATIONAL GRID PLC",
+    "ein": "99-5141290",
+    "address": "80132 Tucker Forest",
+    "city": "Mortonside",
+    "state": "CA",
+    "zip": "53066",
+    "date_business_started": "2004-12-27",
+    "business_activity_code": "531110",
+    "total_assets": 7456820,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 5839226,
+    "returns_and_allowances": 87588,
+    "cost_of_goods_sold": 2613801,
+    "gross_profit": 3225425
+  },
+  "deductions": {
+    "salaries_and_wages": 1045520,
+    "guaranteed_payments_to_partners": 194477,
+    "repairs_and_maintenance": 142570,
+    "rent": 427712,
+    "taxes_and_licenses": 190094,
+    "interest": 118809,
+    "depreciation": 237618,
+    "other_deductions": 1900946
+  },
+  "ordinary_business_income": 1086860,
+  "separately_stated_items": {
+    "interest_income": 8898,
+    "dividends": 1787,
+    "net_long_term_capital_gain": 7820,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 3823,
+    "charitable_contributions": 4319
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "NATIONAL GRID PLC",
+        "ein": "99-5141290"
+      },
+      "partner": {
+        "name": "Steven Baxter",
+        "tin": "916-45-3445",
+        "partner_type": "individual",
+        "address": "698 Adams Square Suite 905, Hudsonmouth, OK 13310",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2318,
+        "loss_sharing_pct": 0.2318,
+        "capital_ownership_pct": 0.2318
+      },
+      "box_1_ordinary_business_income_loss": 251934.15,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 194477,
+      "box_5_interest_income": 2062.56,
+      "box_6a_ordinary_dividends": 414.23,
+      "box_6b_qualified_dividends": 372.8,
+      "box_9a_net_long_term_capital_gain_loss": 1812.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 886.17,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1001.14
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 297013.92
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 84005
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 251934.15,
+          "w2_wages": 242351.66
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 293751,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 251934.15,
+        "withdrawals_and_distributions": -84005,
+        "ending_capital": 461680
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "NATIONAL GRID PLC",
+        "ein": "99-5141290"
+      },
+      "partner": {
+        "name": "Garcia-Leonard",
+        "tin": "926-66-9159",
+        "partner_type": "individual",
+        "address": "8529 Cox Mews Apt. 718, West Joseph, ME 75673",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2532,
+        "loss_sharing_pct": 0.2532,
+        "capital_ownership_pct": 0.2532
+      },
+      "box_1_ordinary_business_income_loss": 275192.95,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2252.97,
+      "box_6a_ordinary_dividends": 452.47,
+      "box_6b_qualified_dividends": 407.22,
+      "box_9a_net_long_term_capital_gain_loss": 1980.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 967.98,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1093.57
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 275192.95
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 103312
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 275192.95,
+          "w2_wages": 264725.8
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 212951,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 275192.95,
+        "withdrawals_and_distributions": -103312,
+        "ending_capital": 384831
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "NATIONAL GRID PLC",
+        "ein": "99-5141290"
+      },
+      "partner": {
+        "name": "Ballard-Weber",
+        "tin": "926-99-2691",
+        "partner_type": "individual",
+        "address": "919 Nelson Port, Simmonsstad, WY 10549",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2529,
+        "loss_sharing_pct": 0.2529,
+        "capital_ownership_pct": 0.2529
+      },
+      "box_1_ordinary_business_income_loss": 274866.89,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 2250.3,
+      "box_6a_ordinary_dividends": 451.93,
+      "box_6b_qualified_dividends": 406.74,
+      "box_9a_net_long_term_capital_gain_loss": 1977.68,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 966.84,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1092.28
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 274866.89
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 110362
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 274866.89,
+          "w2_wages": 264412.14
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 52551,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 274866.89,
+        "withdrawals_and_distributions": -110362,
+        "ending_capital": 217055
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "NATIONAL GRID PLC",
+        "ein": "99-5141290"
+      },
+      "partner": {
+        "name": "Elizabeth Brock",
+        "tin": "934-15-3140",
+        "partner_type": "individual",
+        "address": "853 Morales Road Suite 820, New Victor, TN 97783",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.0439,
+        "loss_sharing_pct": 0.0439,
+        "capital_ownership_pct": 0.0439
+      },
+      "box_1_ordinary_business_income_loss": 47713.15,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 390.62,
+      "box_6a_ordinary_dividends": 78.45,
+      "box_6b_qualified_dividends": 70.6,
+      "box_9a_net_long_term_capital_gain_loss": 343.3,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 167.83,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 189.6
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 47713.15
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 14647
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 47713.15,
+          "w2_wages": 45898.35
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 72136,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 47713.15,
+        "withdrawals_and_distributions": -14647,
+        "ending_capital": 105202
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "NATIONAL GRID PLC",
+        "ein": "99-5141290"
+      },
+      "partner": {
+        "name": "Debra Little",
+        "tin": "952-16-7670",
+        "partner_type": "individual",
+        "address": "083 Ford Garden Apt. 466, Michelleland, SC 27181",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2182,
+        "loss_sharing_pct": 0.2182,
+        "capital_ownership_pct": 0.2182
+      },
+      "box_1_ordinary_business_income_loss": 237152.85,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1941.54,
+      "box_6a_ordinary_dividends": 389.92,
+      "box_6b_qualified_dividends": 350.93,
+      "box_9a_net_long_term_capital_gain_loss": 1706.32,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 834.18,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 942.41
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 237152.85
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 137214
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 237152.85,
+          "w2_wages": 228132.58
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 39295,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 237152.85,
+        "withdrawals_and_distributions": -137214,
+        "ending_capital": 139233
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0004",
+    "source": "synthetic"
+  }
+}

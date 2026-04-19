@@ -1,0 +1,211 @@
+{
+  "client_id": "C0021",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "21689",
+      "box_1_nonemployee_compensation": 16264.19,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 16264.19,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "84878",
+      "box_1_nonemployee_compensation": 71529.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 71529.26,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "51111",
+      "box_1_nonemployee_compensation": 15108.66,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 15108.66,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "16187",
+      "box_1_nonemployee_compensation": 43441.93,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 43441.93,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "56106",
+      "box_1_nonemployee_compensation": 31714.76,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OH",
+      "box_7_state_income": 31714.76,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "99674",
+      "box_1_nonemployee_compensation": 5616.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 5616.17,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Chelsea Allen",
+        "tin": "997-99-1903",
+        "address": "31712 Cantu Highway Suite 677",
+        "city": "Andreaside",
+        "state": "GA",
+        "zip": "32447"
+      },
+      "account_number": "78679",
+      "box_1_nonemployee_compensation": 59475.4,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 59475.4,
+      "_meta": {
+        "client_id": "C0021"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 243150.37
+}

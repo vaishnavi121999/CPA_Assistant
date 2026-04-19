@@ -1,0 +1,37 @@
+{
+  "client_id": "C0058",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Megan Floyd",
+        "tin": "941-36-6527",
+        "address": "34270 Faulkner Point Apt. 634",
+        "city": "Nicholasside",
+        "state": "FL",
+        "zip": "27152"
+      },
+      "box_1a_total_ordinary_dividends": 2041.55,
+      "box_1b_qualified_dividends": 1366.72,
+      "box_2a_total_capital_gain_distribution": 1652.05,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 102.08,
+      "box_7_foreign_tax_paid": 243.6,
+      "_meta": {
+        "client_id": "C0058"
+      }
+    }
+  ]
+}

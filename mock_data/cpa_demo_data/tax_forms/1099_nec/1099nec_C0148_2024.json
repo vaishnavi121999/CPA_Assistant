@@ -1,0 +1,182 @@
+{
+  "client_id": "C0148",
+  "tax_year": 2024,
+  "count": 6,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "95859",
+      "box_1_nonemployee_compensation": 57566.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 57566.02,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "18817",
+      "box_1_nonemployee_compensation": 6271.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "ME",
+      "box_7_state_income": 6271.09,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "42366",
+      "box_1_nonemployee_compensation": 63047.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 63047.0,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "93275",
+      "box_1_nonemployee_compensation": 21512.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 21512.0,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "89807",
+      "box_1_nonemployee_compensation": 4106.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 4106.21,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Tiffany Rice",
+        "tin": "99-2220978",
+        "address": "548 Ho Ridges Suite 877",
+        "city": "Ramseyport",
+        "state": "CO",
+        "zip": "24081"
+      },
+      "account_number": "81476",
+      "box_1_nonemployee_compensation": 27012.48,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 27012.48,
+      "_meta": {
+        "client_id": "C0148"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 179514.8
+}

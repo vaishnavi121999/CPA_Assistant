@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "176603-35",
+  "employer": {
+    "name": "Copperfield Retail Holdings",
+    "ein": "99-9338861",
+    "address": "8077 Berry Isle",
+    "city": "Gomezport",
+    "state": "LA",
+    "zip": "22456"
+  },
+  "employee": {
+    "name": "Cheyenne White",
+    "ssn": "971-24-8240",
+    "address": "141 Jessica Oval Suite 523",
+    "city": "Newmanland",
+    "state": "PR",
+    "zip": "13614"
+  },
+  "box_1_wages_tips_other_comp": 399753,
+  "box_2_federal_income_tax_withheld": 75044.92,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 399753,
+  "box_6_medicare_tax_withheld": 5796.42,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 5673
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3596
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "PR",
+  "box_15_state_employer_id": "21191907",
+  "box_16_state_wages": 399753,
+  "box_17_state_income_tax": 14349.62,
+  "_meta": {
+    "client_id": "C0112",
+    "source": "synthetic"
+  }
+}

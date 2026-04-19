@@ -1,0 +1,95 @@
+{
+  "client_id": "C0031",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-5184066",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "22723",
+      "box_1_nonemployee_compensation": 72871.01,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 72871.01,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-5184066",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "59931",
+      "box_1_nonemployee_compensation": 12144.5,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 12144.5,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-5184066",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "32342",
+      "box_1_nonemployee_compensation": 31280.53,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 31280.53,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 116296.04
+}

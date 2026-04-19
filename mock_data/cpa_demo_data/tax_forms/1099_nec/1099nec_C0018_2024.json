@@ -1,0 +1,153 @@
+{
+  "client_id": "C0018",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-7455092",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "84459",
+      "box_1_nonemployee_compensation": 64303.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "TX",
+      "box_7_state_income": 64303.0,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-7455092",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "19094",
+      "box_1_nonemployee_compensation": 30924.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 30924.63,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-7455092",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "91378",
+      "box_1_nonemployee_compensation": 16295.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 16295.84,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-7455092",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "38622",
+      "box_1_nonemployee_compensation": 15770.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 15770.26,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Cameron Vasquez",
+        "tin": "99-7455092",
+        "address": "31869 Kimberly Light Suite 749",
+        "city": "East Edwardshire",
+        "state": "OK",
+        "zip": "56708"
+      },
+      "account_number": "99545",
+      "box_1_nonemployee_compensation": 9111.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 9111.81,
+      "_meta": {
+        "client_id": "C0018"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 136405.54
+}

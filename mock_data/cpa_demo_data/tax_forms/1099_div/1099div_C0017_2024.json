@@ -1,0 +1,127 @@
+{
+  "client_id": "C0017",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "985-50-1111",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 11041.83,
+      "box_1b_qualified_dividends": 6757.16,
+      "box_2a_total_capital_gain_distribution": 1804.58,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 552.09,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "985-50-1111",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 636.42,
+      "box_1b_qualified_dividends": 584.22,
+      "box_2a_total_capital_gain_distribution": 2186.0,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 31.82,
+      "box_7_foreign_tax_paid": 121.07,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "985-50-1111",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 12112.73,
+      "box_1b_qualified_dividends": 8134.68,
+      "box_2a_total_capital_gain_distribution": 1423.22,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 605.64,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Bryan Lee",
+        "tin": "985-50-1111",
+        "address": "9894 Marissa Hill Apt. 524",
+        "city": "East Javier",
+        "state": "WV",
+        "zip": "02355"
+      },
+      "box_1a_total_ordinary_dividends": 5456.32,
+      "box_1b_qualified_dividends": 4464.73,
+      "box_2a_total_capital_gain_distribution": 2637.19,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 272.82,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0017"
+      }
+    }
+  ]
+}

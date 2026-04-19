@@ -1,0 +1,65 @@
+{
+  "client_id": "C0043",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 3573.71,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_rents": 0.0,
+      "box_2_royalties": 9050.2,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    }
+  ]
+}

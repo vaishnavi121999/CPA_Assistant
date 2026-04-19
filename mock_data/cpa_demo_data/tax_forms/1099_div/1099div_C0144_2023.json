@@ -1,0 +1,127 @@
+{
+  "client_id": "C0144",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 7563.05,
+      "box_1b_qualified_dividends": 3951.7,
+      "box_2a_total_capital_gain_distribution": 2367.53,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 378.15,
+      "box_7_foreign_tax_paid": 237.15,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 4858.26,
+      "box_1b_qualified_dividends": 4320.6,
+      "box_2a_total_capital_gain_distribution": 1470.09,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 242.91,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 8653.91,
+      "box_1b_qualified_dividends": 7374.28,
+      "box_2a_total_capital_gain_distribution": 925.56,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 432.7,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "948-77-5099",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 12117.92,
+      "box_1b_qualified_dividends": 6216.51,
+      "box_2a_total_capital_gain_distribution": 392.57,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 605.9,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    }
+  ]
+}

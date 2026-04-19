@@ -1,0 +1,240 @@
+{
+  "client_id": "C0064",
+  "tax_year": 2023,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "38717",
+      "box_1_nonemployee_compensation": 63280.45,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 63280.45,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "31706",
+      "box_1_nonemployee_compensation": 73338.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 73338.02,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "97741",
+      "box_1_nonemployee_compensation": 10467.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 10467.61,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "54923",
+      "box_1_nonemployee_compensation": 65217.65,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 65217.65,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "58774",
+      "box_1_nonemployee_compensation": 58641.87,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 58641.87,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "43827",
+      "box_1_nonemployee_compensation": 76519.97,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 76519.97,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "53332",
+      "box_1_nonemployee_compensation": 45347.63,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 45347.63,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Erin Guerrero",
+        "tin": "930-14-5350",
+        "address": "2626 Ward Course",
+        "city": "Laurenland",
+        "state": "CO",
+        "zip": "01181"
+      },
+      "account_number": "97523",
+      "box_1_nonemployee_compensation": 42846.67,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 42846.67,
+      "_meta": {
+        "client_id": "C0064"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 435659.87
+}

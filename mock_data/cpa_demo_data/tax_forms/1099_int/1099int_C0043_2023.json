@@ -1,0 +1,63 @@
+{
+  "client_id": "C0043",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_interest_income": 914.04,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 856.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 720.63,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1_interest_income": 2907.44,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    }
+  ]
+}

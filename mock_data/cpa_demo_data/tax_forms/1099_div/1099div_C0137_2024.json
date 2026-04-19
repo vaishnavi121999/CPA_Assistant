@@ -1,0 +1,157 @@
+{
+  "client_id": "C0137",
+  "tax_year": 2024,
+  "count": 5,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "916-44-1706",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 3517.13,
+      "box_1b_qualified_dividends": 2902.65,
+      "box_2a_total_capital_gain_distribution": 1062.13,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 175.86,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "916-44-1706",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 2889.53,
+      "box_1b_qualified_dividends": 2276.95,
+      "box_2a_total_capital_gain_distribution": 2654.3,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 144.48,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "916-44-1706",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 12559.28,
+      "box_1b_qualified_dividends": 8406.45,
+      "box_2a_total_capital_gain_distribution": 1640.4,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 627.96,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "916-44-1706",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 579.19,
+      "box_1b_qualified_dividends": 407.68,
+      "box_2a_total_capital_gain_distribution": 937.18,
+      "box_3_nondividend_distributions": 5.81,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 28.96,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Billy Nguyen",
+        "tin": "916-44-1706",
+        "address": "05566 Molly Forks Apt. 604",
+        "city": "New Dawnton",
+        "state": "MH",
+        "zip": "69232"
+      },
+      "box_1a_total_ordinary_dividends": 5911.84,
+      "box_1b_qualified_dividends": 3381.06,
+      "box_2a_total_capital_gain_distribution": 2800.25,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 295.59,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0137"
+      }
+    }
+  ]
+}

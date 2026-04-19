@@ -1,0 +1,91 @@
+{
+  "client_id": "C0081",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Robert Hall",
+        "tin": "99-1336009",
+        "address": "38367 Teresa Divide Suite 103",
+        "city": "West Aaronfurt",
+        "state": "MI",
+        "zip": "68626"
+      },
+      "box_1_interest_income": 6578.12,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 1162.81,
+      "_meta": {
+        "client_id": "C0081"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Robert Hall",
+        "tin": "99-1336009",
+        "address": "38367 Teresa Divide Suite 103",
+        "city": "West Aaronfurt",
+        "state": "MI",
+        "zip": "68626"
+      },
+      "box_1_interest_income": 7662.02,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 840.32,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0081"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Robert Hall",
+        "tin": "99-1336009",
+        "address": "38367 Teresa Divide Suite 103",
+        "city": "West Aaronfurt",
+        "state": "MI",
+        "zip": "68626"
+      },
+      "box_1_interest_income": 4782.55,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0081"
+      }
+    }
+  ]
+}

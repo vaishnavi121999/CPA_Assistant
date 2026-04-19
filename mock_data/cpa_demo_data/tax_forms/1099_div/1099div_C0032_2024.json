@@ -1,0 +1,127 @@
+{
+  "client_id": "C0032",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Ashley Morales",
+        "tin": "99-2393728",
+        "address": "7525 Griffith Trail Apt. 022",
+        "city": "North Julieborough",
+        "state": "FL",
+        "zip": "99386"
+      },
+      "box_1a_total_ordinary_dividends": 5127.2,
+      "box_1b_qualified_dividends": 2635.99,
+      "box_2a_total_capital_gain_distribution": 2616.12,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 256.36,
+      "box_7_foreign_tax_paid": 172.1,
+      "_meta": {
+        "client_id": "C0032"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Ashley Morales",
+        "tin": "99-2393728",
+        "address": "7525 Griffith Trail Apt. 022",
+        "city": "North Julieborough",
+        "state": "FL",
+        "zip": "99386"
+      },
+      "box_1a_total_ordinary_dividends": 5833.93,
+      "box_1b_qualified_dividends": 5291.61,
+      "box_2a_total_capital_gain_distribution": 1140.05,
+      "box_3_nondividend_distributions": 335.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 291.7,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0032"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Ashley Morales",
+        "tin": "99-2393728",
+        "address": "7525 Griffith Trail Apt. 022",
+        "city": "North Julieborough",
+        "state": "FL",
+        "zip": "99386"
+      },
+      "box_1a_total_ordinary_dividends": 5628.55,
+      "box_1b_qualified_dividends": 4112.57,
+      "box_2a_total_capital_gain_distribution": 2980.96,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 281.43,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0032"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Ashley Morales",
+        "tin": "99-2393728",
+        "address": "7525 Griffith Trail Apt. 022",
+        "city": "North Julieborough",
+        "state": "FL",
+        "zip": "99386"
+      },
+      "box_1a_total_ordinary_dividends": 14155.01,
+      "box_1b_qualified_dividends": 11658.1,
+      "box_2a_total_capital_gain_distribution": 1657.15,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 707.75,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0032"
+      }
+    }
+  ]
+}

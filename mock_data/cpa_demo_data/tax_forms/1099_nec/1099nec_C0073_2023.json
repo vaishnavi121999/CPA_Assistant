@@ -1,0 +1,124 @@
+{
+  "client_id": "C0073",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-2278856",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "10436",
+      "box_1_nonemployee_compensation": 68462.88,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CA",
+      "box_7_state_income": 68462.88,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-2278856",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "45396",
+      "box_1_nonemployee_compensation": 6679.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 6679.61,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-2278856",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "69151",
+      "box_1_nonemployee_compensation": 10399.6,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 10399.6,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Amanda Carlson",
+        "tin": "99-2278856",
+        "address": "481 Sydney Turnpike Suite 042",
+        "city": "Tiffanyport",
+        "state": "GA",
+        "zip": "92438"
+      },
+      "account_number": "80070",
+      "box_1_nonemployee_compensation": 11032.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 11032.96,
+      "_meta": {
+        "client_id": "C0073"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 96575.05
+}

@@ -1,0 +1,36 @@
+{
+  "client_id": "C0019",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-MISC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Douglas Heath",
+        "tin": "929-86-7130",
+        "address": "242 Brian Turnpike",
+        "city": "South Danny",
+        "state": "KS",
+        "zip": "40820"
+      },
+      "box_1_rents": 59828.95,
+      "box_2_royalties": 0.0,
+      "box_3_other_income": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_substitute_payments_in_lieu_of_dividends": 0.0,
+      "box_10_gross_proceeds_to_attorney": 0.0,
+      "_meta": {
+        "client_id": "C0019"
+      }
+    }
+  ]
+}

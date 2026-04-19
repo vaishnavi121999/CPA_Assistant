@@ -1,0 +1,119 @@
+{
+  "client_id": "C0011",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "984-73-4627",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1_interest_income": 928.51,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Ironbridge Engineering LLC",
+        "ein": "99-1288778",
+        "address": "84781 John Roads",
+        "city": "Lake Cynthiashire",
+        "state": "ME",
+        "zip": "80853"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "984-73-4627",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1_interest_income": 5176.11,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "984-73-4627",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1_interest_income": 405.76,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 1005.85,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    },
+    {
+      "form": "1099-INT",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "James Hernandez",
+        "tin": "984-73-4627",
+        "address": "83172 Contreras Points Suite 798",
+        "city": "Port Ronaldburgh",
+        "state": "VI",
+        "zip": "56434"
+      },
+      "box_1_interest_income": 4914.04,
+      "box_2_early_withdrawal_penalty": 0.0,
+      "box_3_interest_on_us_treasury": 916.84,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_8_tax_exempt_interest": 0.0,
+      "_meta": {
+        "client_id": "C0011"
+      }
+    }
+  ]
+}

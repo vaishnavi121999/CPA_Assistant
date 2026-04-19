@@ -1,0 +1,127 @@
+{
+  "client_id": "C0144",
+  "tax_year": 2024,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "958-26-4019",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 6138.29,
+      "box_1b_qualified_dividends": 5178.96,
+      "box_2a_total_capital_gain_distribution": 1839.82,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 306.91,
+      "box_7_foreign_tax_paid": 53.06,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "958-26-4019",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 1566.04,
+      "box_1b_qualified_dividends": 1424.82,
+      "box_2a_total_capital_gain_distribution": 2555.36,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 78.3,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "958-26-4019",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 9663.38,
+      "box_1b_qualified_dividends": 9151.4,
+      "box_2a_total_capital_gain_distribution": 18.36,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 483.17,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Northwind Logistics Corp",
+        "ein": "99-8908785",
+        "address": "585 Thomas Squares",
+        "city": "Audreyburgh",
+        "state": "CA",
+        "zip": "41313"
+      },
+      "recipient": {
+        "name": "Bobby Forbes",
+        "tin": "958-26-4019",
+        "address": "034 Sanders Hollow Suite 726",
+        "city": "Terrellton",
+        "state": "NC",
+        "zip": "39091"
+      },
+      "box_1a_total_ordinary_dividends": 7223.86,
+      "box_1b_qualified_dividends": 5290.19,
+      "box_2a_total_capital_gain_distribution": 1188.24,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 361.19,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0144"
+      }
+    }
+  ]
+}

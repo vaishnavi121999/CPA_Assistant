@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-07-28",
+  "partnership": {
+    "name": "AQUA POWER SYSTEMS INC.",
+    "ein": "99-7696015",
+    "address": "6072 Derek Lock Suite 245",
+    "city": "Catherineport",
+    "state": "TX",
+    "zip": "01962",
+    "date_business_started": "2018-11-03",
+    "business_activity_code": "541512",
+    "total_assets": 1833748,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 6140214,
+    "returns_and_allowances": 92103,
+    "cost_of_goods_sold": 2844994,
+    "gross_profit": 3295220
+  },
+  "deductions": {
+    "salaries_and_wages": 1137997,
+    "guaranteed_payments_to_partners": 142598,
+    "repairs_and_maintenance": 155181,
+    "rent": 465544,
+    "taxes_and_licenses": 206908,
+    "interest": 129317,
+    "depreciation": 258635,
+    "other_deductions": 2069087
+  },
+  "ordinary_business_income": 967496,
+  "separately_stated_items": {
+    "interest_income": 1222,
+    "dividends": 44,
+    "net_long_term_capital_gain": 22795,
+    "net_rental_real_estate_income": 0,
+    "section_179_deduction": 21141,
+    "charitable_contributions": 8834
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "AQUA POWER SYSTEMS INC.",
+        "ein": "99-7696015"
+      },
+      "partner": {
+        "name": "Wesley Roberts",
+        "tin": "921-70-8315",
+        "partner_type": "individual",
+        "address": "7853 Steven Road, Ronaldmouth, NE 54103",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.226,
+        "loss_sharing_pct": 0.226,
+        "capital_ownership_pct": 0.226
+      },
+      "box_1_ordinary_business_income_loss": 218654.1,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 142598,
+      "box_5_interest_income": 276.17,
+      "box_6a_ordinary_dividends": 9.94,
+      "box_6b_qualified_dividends": 8.95,
+      "box_9a_net_long_term_capital_gain_loss": 5151.67,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4777.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1996.48
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 250881.24
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 66017
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 218654.1,
+          "w2_wages": 257187.54
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 217633,
+        "capital_contributed": 6315,
+        "current_year_net_income_loss": 218654.1,
+        "withdrawals_and_distributions": -66017,
+        "ending_capital": 376585
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "AQUA POWER SYSTEMS INC.",
+        "ein": "99-7696015"
+      },
+      "partner": {
+        "name": "Ballard-Stewart",
+        "tin": "962-85-5549",
+        "partner_type": "individual",
+        "address": "27341 Valenzuela Hill Apt. 431, North Michaelside, ID 44247",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2209,
+        "loss_sharing_pct": 0.2209,
+        "capital_ownership_pct": 0.2209
+      },
+      "box_1_ordinary_business_income_loss": 213719.87,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 269.94,
+      "box_6a_ordinary_dividends": 9.72,
+      "box_6b_qualified_dividends": 8.75,
+      "box_9a_net_long_term_capital_gain_loss": 5035.42,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4670.05,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1951.43
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 213719.87
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 92984
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 213719.87,
+          "w2_wages": 251383.75
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 341249,
+        "capital_contributed": 11761,
+        "current_year_net_income_loss": 213719.87,
+        "withdrawals_and_distributions": -92984,
+        "ending_capital": 473745
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "AQUA POWER SYSTEMS INC.",
+        "ein": "99-7696015"
+      },
+      "partner": {
+        "name": "Gary Turner",
+        "tin": "922-93-3635",
+        "partner_type": "individual",
+        "address": "92840 Campbell Key Suite 690, Valdezberg, VI 52602",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.1369,
+        "loss_sharing_pct": 0.1369,
+        "capital_ownership_pct": 0.1369
+      },
+      "box_1_ordinary_business_income_loss": 132450.2,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 167.29,
+      "box_6a_ordinary_dividends": 6.02,
+      "box_6b_qualified_dividends": 5.42,
+      "box_9a_net_long_term_capital_gain_loss": 3120.64,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 2894.2,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1209.37
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 132450.2
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 55294
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 132450.2,
+          "w2_wages": 155791.92
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 474674,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 132450.2,
+        "withdrawals_and_distributions": -55294,
+        "ending_capital": 551830
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "AQUA POWER SYSTEMS INC.",
+        "ein": "99-7696015"
+      },
+      "partner": {
+        "name": "Nathaniel Clark",
+        "tin": "924-80-1326",
+        "partner_type": "individual",
+        "address": "987 Peterson Corner, Meganchester, WI 91981",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2076,
+        "loss_sharing_pct": 0.2076,
+        "capital_ownership_pct": 0.2076
+      },
+      "box_1_ordinary_business_income_loss": 200852.17,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 253.69,
+      "box_6a_ordinary_dividends": 9.13,
+      "box_6b_qualified_dividends": 8.22,
+      "box_9a_net_long_term_capital_gain_loss": 4732.24,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4388.87,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1833.94
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 200852.17
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 115806
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 200852.17,
+          "w2_wages": 236248.38
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 382131,
+        "capital_contributed": 23283,
+        "current_year_net_income_loss": 200852.17,
+        "withdrawals_and_distributions": -115806,
+        "ending_capital": 490460
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "AQUA POWER SYSTEMS INC.",
+        "ein": "99-7696015"
+      },
+      "partner": {
+        "name": "Jeffrey Farrell",
+        "tin": "965-64-7714",
+        "partner_type": "individual",
+        "address": "2924 Vincent Shoals, Matthewchester, NE 90385",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.2086,
+        "loss_sharing_pct": 0.2086,
+        "capital_ownership_pct": 0.2086
+      },
+      "box_1_ordinary_business_income_loss": 201819.67,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 254.91,
+      "box_6a_ordinary_dividends": 9.18,
+      "box_6b_qualified_dividends": 8.26,
+      "box_9a_net_long_term_capital_gain_loss": 4755.04,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 4410.01,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 1842.77
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 201819.67
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 145557
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 201819.67,
+          "w2_wages": 237386.37
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 94850,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 201819.67,
+        "withdrawals_and_distributions": -145557,
+        "ending_capital": 151112
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0111",
+    "source": "synthetic"
+  }
+}

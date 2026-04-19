@@ -1,0 +1,240 @@
+{
+  "client_id": "C0003",
+  "tax_year": 2024,
+  "count": 8,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "14485",
+      "box_1_nonemployee_compensation": 46980.43,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 46980.43,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "35938",
+      "box_1_nonemployee_compensation": 51102.6,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 51102.6,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "93182",
+      "box_1_nonemployee_compensation": 2624.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 2624.26,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "41172",
+      "box_1_nonemployee_compensation": 67077.26,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 67077.26,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "11535",
+      "box_1_nonemployee_compensation": 32645.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CT",
+      "box_7_state_income": 32645.94,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "55075",
+      "box_1_nonemployee_compensation": 39240.95,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 39240.95,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Redstone Industries Inc",
+        "ein": "99-8206394",
+        "address": "773 Douglas Ridges Suite 562",
+        "city": "Kristinamouth",
+        "state": "NH",
+        "zip": "64399"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "85654",
+      "box_1_nonemployee_compensation": 50853.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NH",
+      "box_7_state_income": 50853.96,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Jeremy Whitehead",
+        "tin": "951-64-7140",
+        "address": "738 Jennifer Ports Suite 376",
+        "city": "Chadbury",
+        "state": "VI",
+        "zip": "25458"
+      },
+      "account_number": "38159",
+      "box_1_nonemployee_compensation": 36990.17,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MO",
+      "box_7_state_income": 36990.17,
+      "_meta": {
+        "client_id": "C0003"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 327515.57
+}

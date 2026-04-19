@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "122143-58",
+  "employer": {
+    "name": "Adeia Inc.",
+    "ein": "99-3980239",
+    "address": "718 David Mountains",
+    "city": "New Stacey",
+    "state": "AR",
+    "zip": "72564"
+  },
+  "employee": {
+    "name": "Marie Parker",
+    "ssn": "921-52-6778",
+    "address": "718 David Mountains",
+    "city": "New Stacey",
+    "state": "AR",
+    "zip": "72564"
+  },
+  "box_1_wages_tips_other_comp": 235773,
+  "box_2_federal_income_tax_withheld": 47408.09,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 235773,
+  "box_6_medicare_tax_withheld": 3418.71,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 21687
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3958
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "AR",
+  "box_15_state_employer_id": "84208202",
+  "box_16_state_wages": 235773,
+  "box_17_state_income_tax": 8901.12,
+  "_meta": {
+    "client_id": "C0002",
+    "source": "synthetic"
+  }
+}

@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "354533-83",
+  "control_number": "359322-14",
   "employer": {
-    "name": "Hillside Homes Inc",
-    "ein": "99-4567281",
-    "address": "8723 Robinson Centers Apt. 500",
-    "city": "Saramouth",
-    "state": "MS",
-    "zip": "77070"
+    "name": "Nightingale Health Plc",
+    "ein": "99-8681081",
+    "address": "19136 Shelly Port",
+    "city": "North Susan",
+    "state": "PR",
+    "zip": "32772"
   },
   "employee": {
-    "name": "Franklin Smith",
-    "ssn": "976-31-7237",
-    "address": "8723 Robinson Centers Apt. 500",
-    "city": "Saramouth",
-    "state": "MS",
-    "zip": "77070"
+    "name": "Breanna Shaw",
+    "ssn": "944-25-7190",
+    "address": "19136 Shelly Port",
+    "city": "North Susan",
+    "state": "PR",
+    "zip": "32772"
   },
-  "box_1_wages_tips_other_comp": 506024,
-  "box_2_federal_income_tax_withheld": 91783.14,
+  "box_1_wages_tips_other_comp": 708454,
+  "box_2_federal_income_tax_withheld": 102179.27,
   "box_3_social_security_wages": 168600,
   "box_4_social_security_tax_withheld": 10453.2,
-  "box_5_medicare_wages_tips": 506024,
-  "box_6_medicare_tax_withheld": 7337.35,
+  "box_5_medicare_wages_tips": 708454,
+  "box_6_medicare_tax_withheld": 10272.58,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 22334
+      "amount": 4794
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3818
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "MS",
-  "box_15_state_employer_id": "32750139",
-  "box_16_state_wages": 506024,
-  "box_17_state_income_tax": 38837.42,
+  "box_15_state": "PR",
+  "box_15_state_employer_id": "97949650",
+  "box_16_state_wages": 708454,
+  "box_17_state_income_tax": 33286.98,
   "_meta": {
     "client_id": "C0005",
     "source": "synthetic"

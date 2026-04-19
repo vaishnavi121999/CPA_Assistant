@@ -1,190 +1,190 @@
 {
   "form": "1065",
   "tax_year": 2024,
-  "filed_date": "2025-09-03",
+  "filed_date": "2025-07-10",
   "partnership": {
-    "name": "Ember & Oak Brewing Co",
-    "ein": "99-4422938",
-    "address": "2314 Rachel Island Suite 759",
-    "city": "East Jessicafort",
-    "state": "KS",
-    "zip": "86932",
-    "date_business_started": "2014-06-20",
-    "business_activity_code": "541330",
-    "total_assets": 5184610,
+    "name": "Calidi Biotherapeutics, Inc.",
+    "ein": "99-9593404",
+    "address": "7754 Arnold Extensions Apt. 428",
+    "city": "Maryberg",
+    "state": "NE",
+    "zip": "26247",
+    "date_business_started": "2004-12-12",
+    "business_activity_code": "722410",
+    "total_assets": 5489358,
     "number_of_partners": 3
   },
   "income": {
-    "gross_receipts_or_sales": 1313461,
-    "returns_and_allowances": 19701,
-    "cost_of_goods_sold": 595763,
-    "gross_profit": 717698
+    "gross_receipts_or_sales": 16682580,
+    "returns_and_allowances": 250238,
+    "cost_of_goods_sold": 7279703,
+    "gross_profit": 9402877
   },
   "deductions": {
-    "salaries_and_wages": 238305,
+    "salaries_and_wages": 2911881,
     "guaranteed_payments_to_partners": 0,
-    "repairs_and_maintenance": 32496,
-    "rent": 97488,
-    "taxes_and_licenses": 43328,
-    "interest": 27080,
-    "depreciation": 54160,
-    "other_deductions": 433282
+    "repairs_and_maintenance": 397074,
+    "rent": 1191224,
+    "taxes_and_licenses": 529432,
+    "interest": 330895,
+    "depreciation": 661791,
+    "other_deductions": 5294329
   },
-  "ordinary_business_income": 230255,
+  "ordinary_business_income": 3446756,
   "separately_stated_items": {
-    "interest_income": 1776,
-    "dividends": 1667,
-    "net_long_term_capital_gain": 2178,
+    "interest_income": 1756,
+    "dividends": 355,
+    "net_long_term_capital_gain": 27688,
     "net_rental_real_estate_income": 0,
-    "section_179_deduction": 171,
-    "charitable_contributions": 5891
+    "section_179_deduction": 194109,
+    "charitable_contributions": 13525
   },
   "partners_and_k1s": [
     {
       "form": "Schedule K-1 (1065)",
       "tax_year": 2024,
       "partnership": {
-        "name": "Ember & Oak Brewing Co",
-        "ein": "99-4422938"
+        "name": "Calidi Biotherapeutics, Inc.",
+        "ein": "99-9593404"
       },
       "partner": {
-        "name": "Charles Powers",
-        "tin": "940-23-3850",
+        "name": "Jeffrey Singh",
+        "tin": "961-32-7515",
         "partner_type": "individual",
-        "address": "71487 Peggy Crescent, Batesbury, IA 28241",
-        "partner_classification": "LLC member",
-        "profit_sharing_pct": 0.298,
-        "loss_sharing_pct": 0.298,
-        "capital_ownership_pct": 0.298
-      },
-      "box_1_ordinary_business_income_loss": 68615.99,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 529.25,
-      "box_6a_ordinary_dividends": 496.77,
-      "box_6b_qualified_dividends": 447.09,
-      "box_9a_net_long_term_capital_gain_loss": 649.04,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 50.96,
-      "box_13_other_deductions": {
-        "A_cash_contributions": 1755.52
-      },
-      "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 68615.99
-      },
-      "box_19_distributions": {
-        "A_cash_and_marketable_securities": 23053
-      },
-      "box_20_other_information": {
-        "Z_section_199A_info": {
-          "qbi": 68615.99,
-          "w2_wages": 71014.99
-        }
-      },
-      "capital_account_analysis": {
-        "beginning_capital": 307950,
-        "capital_contributed": 0,
-        "current_year_net_income_loss": 68615.99,
-        "withdrawals_and_distributions": -23053,
-        "ending_capital": 353512
-      }
-    },
-    {
-      "form": "Schedule K-1 (1065)",
-      "tax_year": 2024,
-      "partnership": {
-        "name": "Ember & Oak Brewing Co",
-        "ein": "99-4422938"
-      },
-      "partner": {
-        "name": "Mullins Ltd",
-        "tin": "963-18-2014",
-        "partner_type": "individual",
-        "address": "60256 Robinson Glens, Lynnville, TN 18294",
-        "partner_classification": "LLC member",
-        "profit_sharing_pct": 0.3849,
-        "loss_sharing_pct": 0.3849,
-        "capital_ownership_pct": 0.3849
-      },
-      "box_1_ordinary_business_income_loss": 88625.15,
-      "box_2_net_rental_real_estate_income_loss": 0.0,
-      "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 683.58,
-      "box_6a_ordinary_dividends": 641.63,
-      "box_6b_qualified_dividends": 577.47,
-      "box_9a_net_long_term_capital_gain_loss": 838.31,
-      "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 65.82,
-      "box_13_other_deductions": {
-        "A_cash_contributions": 2267.45
-      },
-      "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 88625.15
-      },
-      "box_19_distributions": {
-        "A_cash_and_marketable_securities": 69027
-      },
-      "box_20_other_information": {
-        "Z_section_199A_info": {
-          "qbi": 88625.15,
-          "w2_wages": 91723.72
-        }
-      },
-      "capital_account_analysis": {
-        "beginning_capital": 107152,
-        "capital_contributed": 0,
-        "current_year_net_income_loss": 88625.15,
-        "withdrawals_and_distributions": -69027,
-        "ending_capital": 126750
-      }
-    },
-    {
-      "form": "Schedule K-1 (1065)",
-      "tax_year": 2024,
-      "partnership": {
-        "name": "Ember & Oak Brewing Co",
-        "ein": "99-4422938"
-      },
-      "partner": {
-        "name": "Madeline Vasquez",
-        "tin": "914-19-8234",
-        "partner_type": "individual",
-        "address": "99156 Valdez Tunnel Suite 334, West Christopherland, MA 97570",
+        "address": "022 Carroll Union, Bairdborough, MO 08851",
         "partner_classification": "limited",
-        "profit_sharing_pct": 0.3171,
-        "loss_sharing_pct": 0.3171,
-        "capital_ownership_pct": 0.3171
+        "profit_sharing_pct": 0.0886,
+        "loss_sharing_pct": 0.0886,
+        "capital_ownership_pct": 0.0886
       },
-      "box_1_ordinary_business_income_loss": 73013.86,
+      "box_1_ordinary_business_income_loss": 305382.58,
       "box_2_net_rental_real_estate_income_loss": 0.0,
       "box_4_guaranteed_payments_for_services": 0,
-      "box_5_interest_income": 563.17,
-      "box_6a_ordinary_dividends": 528.61,
-      "box_6b_qualified_dividends": 475.75,
-      "box_9a_net_long_term_capital_gain_loss": 690.64,
+      "box_5_interest_income": 155.58,
+      "box_6a_ordinary_dividends": 31.45,
+      "box_6b_qualified_dividends": 28.31,
+      "box_9a_net_long_term_capital_gain_loss": 2453.16,
       "box_10_net_section_1231_gain_loss": 0.0,
-      "box_12_section_179_deduction": 54.22,
+      "box_12_section_179_deduction": 17198.06,
       "box_13_other_deductions": {
-        "A_cash_contributions": 1868.04
+        "A_cash_contributions": 1198.32
       },
       "box_14_self_employment_earnings_loss": {
-        "A_net_earnings_from_self_employment": 73013.86
+        "A_net_earnings_from_self_employment": 305382.58
       },
       "box_19_distributions": {
-        "A_cash_and_marketable_securities": 40018
+        "A_cash_and_marketable_securities": 234279
       },
       "box_20_other_information": {
         "Z_section_199A_info": {
-          "qbi": 73013.86,
-          "w2_wages": 75566.62
+          "qbi": 305382.58,
+          "w2_wages": 257992.68
         }
       },
       "capital_account_analysis": {
-        "beginning_capital": 391830,
+        "beginning_capital": 13289,
         "capital_contributed": 0,
-        "current_year_net_income_loss": 73013.86,
-        "withdrawals_and_distributions": -40018,
-        "ending_capital": 424825
+        "current_year_net_income_loss": 305382.58,
+        "withdrawals_and_distributions": -234279,
+        "ending_capital": 84392
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Calidi Biotherapeutics, Inc.",
+        "ein": "99-9593404"
+      },
+      "partner": {
+        "name": "Chelsea Rodriguez",
+        "tin": "965-80-5992",
+        "partner_type": "individual",
+        "address": "412 Emily Fall Apt. 970, East Chad, MS 37701",
+        "partner_classification": "general",
+        "profit_sharing_pct": 0.4902,
+        "loss_sharing_pct": 0.4902,
+        "capital_ownership_pct": 0.4902
+      },
+      "box_1_ordinary_business_income_loss": 1689599.79,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 860.79,
+      "box_6a_ordinary_dividends": 174.02,
+      "box_6b_qualified_dividends": 156.62,
+      "box_9a_net_long_term_capital_gain_loss": 13572.66,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 95152.23,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 6629.95
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1689599.79
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 1193886
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1689599.79,
+          "w2_wages": 1427404.2
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 284017,
+        "capital_contributed": 42872,
+        "current_year_net_income_loss": 1689599.79,
+        "withdrawals_and_distributions": -1193886,
+        "ending_capital": 822602
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2024,
+      "partnership": {
+        "name": "Calidi Biotherapeutics, Inc.",
+        "ein": "99-9593404"
+      },
+      "partner": {
+        "name": "Eddie Warren",
+        "tin": "919-34-3540",
+        "partner_type": "individual",
+        "address": "58025 Myers Creek Apt. 867, South Stephanieborough, DC 27459",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.4212,
+        "loss_sharing_pct": 0.4212,
+        "capital_ownership_pct": 0.4212
+      },
+      "box_1_ordinary_business_income_loss": 1451773.63,
+      "box_2_net_rental_real_estate_income_loss": 0.0,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 739.63,
+      "box_6a_ordinary_dividends": 149.53,
+      "box_6b_qualified_dividends": 134.57,
+      "box_9a_net_long_term_capital_gain_loss": 11662.19,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 81758.71,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 5696.73
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 1451773.63
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 886431
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 1451773.63,
+          "w2_wages": 1226484.4
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 139689,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 1451773.63,
+        "withdrawals_and_distributions": -886431,
+        "ending_capital": 705031
       }
     }
   ],

@@ -1,0 +1,37 @@
+{
+  "client_id": "C0104",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Peter Walker",
+        "tin": "931-83-9947",
+        "address": "27261 Carr Field",
+        "city": "Amystad",
+        "state": "AS",
+        "zip": "16327"
+      },
+      "box_1a_total_ordinary_dividends": 3587.84,
+      "box_1b_qualified_dividends": 3005.25,
+      "box_2a_total_capital_gain_distribution": 2879.3,
+      "box_3_nondividend_distributions": 392.8,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 179.39,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0104"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2023,
+  "control_number": "938641-74",
+  "employer": {
+    "name": "Alphabet Inc.",
+    "ein": "99-8455879",
+    "address": "111 Walters Corner",
+    "city": "Davismouth",
+    "state": "FM",
+    "zip": "69158"
+  },
+  "employee": {
+    "name": "Peggy Huang",
+    "ssn": "956-71-5182",
+    "address": "111 Walters Corner",
+    "city": "Davismouth",
+    "state": "FM",
+    "zip": "69158"
+  },
+  "box_1_wages_tips_other_comp": 575799,
+  "box_2_federal_income_tax_withheld": 123778.51,
+  "box_3_social_security_wages": 160200,
+  "box_4_social_security_tax_withheld": 9932.4,
+  "box_5_medicare_wages_tips": 575799,
+  "box_6_medicare_tax_withheld": 8349.09,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 10258
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 1371
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "FM",
+  "box_15_state_employer_id": "78281290",
+  "box_16_state_wages": 575799,
+  "box_17_state_income_tax": 28221.51,
+  "_meta": {
+    "client_id": "C0145",
+    "source": "synthetic"
+  }
+}

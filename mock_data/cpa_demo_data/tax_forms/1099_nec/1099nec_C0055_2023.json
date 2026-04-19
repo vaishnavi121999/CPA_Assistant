@@ -1,0 +1,211 @@
+{
+  "client_id": "C0055",
+  "tax_year": 2023,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "18912",
+      "box_1_nonemployee_compensation": 69103.06,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 69103.06,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "19514",
+      "box_1_nonemployee_compensation": 41800.69,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 41800.69,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "92174",
+      "box_1_nonemployee_compensation": 14431.52,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 14431.52,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Heritage Manufacturing Co",
+        "ein": "99-9945677",
+        "address": "666 Gardner Shore Apt. 723",
+        "city": "Bridgesstad",
+        "state": "MP",
+        "zip": "55188"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "57411",
+      "box_1_nonemployee_compensation": 67422.02,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MP",
+      "box_7_state_income": 67422.02,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "63266",
+      "box_1_nonemployee_compensation": 66496.09,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "GU",
+      "box_7_state_income": 66496.09,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Pinnacle Technologies Inc",
+        "ein": "99-2672339",
+        "address": "7018 Johnson Trace",
+        "city": "Danielleborough",
+        "state": "MD",
+        "zip": "26788"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "15624",
+      "box_1_nonemployee_compensation": 60561.12,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "MD",
+      "box_7_state_income": 60561.12,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Sean Brown",
+        "tin": "928-95-3080",
+        "address": "406 Velasquez Summit Apt. 910",
+        "city": "Bryantton",
+        "state": "DC",
+        "zip": "56035"
+      },
+      "account_number": "13626",
+      "box_1_nonemployee_compensation": 62779.61,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 62779.61,
+      "_meta": {
+        "client_id": "C0055"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 382594.11
+}

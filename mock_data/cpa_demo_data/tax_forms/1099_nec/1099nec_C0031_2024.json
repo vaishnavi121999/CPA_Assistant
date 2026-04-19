@@ -1,0 +1,211 @@
+{
+  "client_id": "C0031",
+  "tax_year": 2024,
+  "count": 7,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "86662",
+      "box_1_nonemployee_compensation": 74578.96,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 74578.96,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "12602",
+      "box_1_nonemployee_compensation": 15773.94,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 15773.94,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "84289",
+      "box_1_nonemployee_compensation": 75808.42,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OK",
+      "box_7_state_income": 75808.42,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "21142",
+      "box_1_nonemployee_compensation": 71019.9,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 71019.9,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Greenfield Ventures Inc",
+        "ein": "99-9109259",
+        "address": "9973 Erin Island Suite 946",
+        "city": "Veronicashire",
+        "state": "AL",
+        "zip": "80650"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "27687",
+      "box_1_nonemployee_compensation": 6907.86,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "AL",
+      "box_7_state_income": 6907.86,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "61592",
+      "box_1_nonemployee_compensation": 25058.21,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 25058.21,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Cascade Medical Systems Inc",
+        "ein": "99-7317976",
+        "address": "702 Thomas Spring Apt. 160",
+        "city": "South Philipshire",
+        "state": "SC",
+        "zip": "90957"
+      },
+      "recipient": {
+        "name": "Robert Russo",
+        "tin": "99-1334774",
+        "address": "451 Eric Orchard Apt. 158",
+        "city": "Parrishton",
+        "state": "WV",
+        "zip": "48677"
+      },
+      "account_number": "97674",
+      "box_1_nonemployee_compensation": 10211.29,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "SC",
+      "box_7_state_income": 10211.29,
+      "_meta": {
+        "client_id": "C0031"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 279358.58
+}

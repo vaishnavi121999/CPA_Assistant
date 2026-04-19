@@ -1,39 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2023,
-  "control_number": "837945-18",
+  "control_number": "941811-88",
   "employer": {
-    "name": "Shieldwall Security LLC",
-    "ein": "99-2936571",
-    "address": "34123 Andrea Estate",
-    "city": "Ashleyton",
-    "state": "NE",
-    "zip": "00851"
+    "name": "Greenfield Ventures Inc",
+    "ein": "99-9109259",
+    "address": "9973 Erin Island Suite 946",
+    "city": "Veronicashire",
+    "state": "AL",
+    "zip": "80650"
   },
   "employee": {
-    "name": "Kenneth Chapman",
-    "ssn": "983-23-9796",
-    "address": "34123 Andrea Estate",
-    "city": "Ashleyton",
-    "state": "NE",
-    "zip": "00851"
+    "name": "Douglas Heath",
+    "ssn": "957-76-5116",
+    "address": "242 Brian Turnpike",
+    "city": "South Danny",
+    "state": "KS",
+    "zip": "40820"
   },
-  "box_1_wages_tips_other_comp": 192853,
-  "box_2_federal_income_tax_withheld": 38420.24,
+  "box_1_wages_tips_other_comp": 390599,
+  "box_2_federal_income_tax_withheld": 80081.42,
   "box_3_social_security_wages": 160200,
   "box_4_social_security_tax_withheld": 9932.4,
-  "box_5_medicare_wages_tips": 192853,
-  "box_6_medicare_tax_withheld": 2796.37,
+  "box_5_medicare_wages_tips": 390599,
+  "box_6_medicare_tax_withheld": 5663.69,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 11038
-    },
-    {
-      "code": "W",
-      "label": "HSA contributions",
-      "amount": 4081
+      "amount": 21145
     }
   ],
   "box_13": {
@@ -42,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "NE",
-  "box_15_state_employer_id": "35093324",
-  "box_16_state_wages": 192853,
-  "box_17_state_income_tax": 10284.88,
+  "box_15_state": "KS",
+  "box_15_state_employer_id": "73365536",
+  "box_16_state_wages": 390599,
+  "box_17_state_income_tax": 15034.57,
   "_meta": {
     "client_id": "C0019",
     "source": "synthetic"

@@ -1,34 +1,39 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "305047-68",
+  "control_number": "427354-51",
   "employer": {
-    "name": "Crestwood Property Developers",
-    "ein": "99-9548432",
-    "address": "46247 Hickman Cliffs Apt. 799",
-    "city": "Sarahborough",
-    "state": "TN",
-    "zip": "13605"
+    "name": "LANDMARK BANCORP INC",
+    "ein": "99-7880270",
+    "address": "83842 Ibarra Gardens",
+    "city": "Howellshire",
+    "state": "AL",
+    "zip": "48935"
   },
   "employee": {
-    "name": "Bernard Miller",
-    "ssn": "923-27-5991",
-    "address": "46247 Hickman Cliffs Apt. 799",
-    "city": "Sarahborough",
-    "state": "TN",
-    "zip": "13605"
+    "name": "Sarah Walls",
+    "ssn": "964-75-1383",
+    "address": "83842 Ibarra Gardens",
+    "city": "Howellshire",
+    "state": "AL",
+    "zip": "48935"
   },
-  "box_1_wages_tips_other_comp": 140981,
-  "box_2_federal_income_tax_withheld": 33049.08,
-  "box_3_social_security_wages": 140981,
-  "box_4_social_security_tax_withheld": 8740.82,
-  "box_5_medicare_wages_tips": 140981,
-  "box_6_medicare_tax_withheld": 2044.22,
+  "box_1_wages_tips_other_comp": 217002,
+  "box_2_federal_income_tax_withheld": 43506.12,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 217002,
+  "box_6_medicare_tax_withheld": 3146.53,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 20246
+      "amount": 16816
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3480
     }
   ],
   "box_13": {
@@ -37,10 +42,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "TN",
-  "box_15_state_employer_id": "10908300",
-  "box_16_state_wages": 140981,
-  "box_17_state_income_tax": 10327.42,
+  "box_15_state": "AL",
+  "box_15_state_employer_id": "50554420",
+  "box_16_state_wages": 217002,
+  "box_17_state_income_tax": 8487.13,
   "_meta": {
     "client_id": "C0006",
     "source": "synthetic"

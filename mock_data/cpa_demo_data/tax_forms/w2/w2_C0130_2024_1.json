@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "749137-91",
+  "control_number": "443767-83",
   "employer": {
-    "name": "Heritage Manufacturing Co",
-    "ein": "99-2425760",
-    "address": "965 Newman Circle",
-    "city": "East Lisashire",
-    "state": "MH",
-    "zip": "99458"
+    "name": "Anghami Inc",
+    "ein": "99-5534857",
+    "address": "56475 Terry Bypass Suite 120",
+    "city": "North Edward",
+    "state": "AL",
+    "zip": "35432"
   },
   "employee": {
-    "name": "Adam Weeks",
-    "ssn": "948-75-4389",
-    "address": "536 Foster Estates",
-    "city": "Yatesbury",
+    "name": "David Gonzales",
+    "ssn": "979-94-5271",
+    "address": "56475 Terry Bypass Suite 120",
+    "city": "North Edward",
     "state": "AL",
-    "zip": "94209"
+    "zip": "35432"
   },
-  "box_1_wages_tips_other_comp": 129393,
-  "box_2_federal_income_tax_withheld": 25323.91,
-  "box_3_social_security_wages": 129393,
-  "box_4_social_security_tax_withheld": 8022.37,
-  "box_5_medicare_wages_tips": 129393,
-  "box_6_medicare_tax_withheld": 1876.2,
+  "box_1_wages_tips_other_comp": 229614,
+  "box_2_federal_income_tax_withheld": 39008.1,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 229614,
+  "box_6_medicare_tax_withheld": 3329.4,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 6978
+      "amount": 6883
     }
   ],
   "box_13": {
@@ -36,16 +36,11 @@
     "retirement_plan": true,
     "third_party_sick_pay": false
   },
-  "box_14_other": [
-    {
-      "label": "Foreign Assignment Allowance",
-      "amount": 19408.95
-    }
-  ],
+  "box_14_other": [],
   "box_15_state": "AL",
-  "box_15_state_employer_id": "97858385",
-  "box_16_state_wages": 129393,
-  "box_17_state_income_tax": 3883.11,
+  "box_15_state_employer_id": "84715577",
+  "box_16_state_wages": 229614,
+  "box_17_state_income_tax": 9643.71,
   "_meta": {
     "client_id": "C0130",
     "source": "synthetic"

@@ -1,0 +1,124 @@
+{
+  "client_id": "C0009",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-3547556",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "46106",
+      "box_1_nonemployee_compensation": 12679.06,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "CO",
+      "box_7_state_income": 12679.06,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-3547556",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "25373",
+      "box_1_nonemployee_compensation": 2345.37,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "NV",
+      "box_7_state_income": 2345.37,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-3547556",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "23449",
+      "box_1_nonemployee_compensation": 25926.11,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "OR",
+      "box_7_state_income": 25926.11,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    },
+    {
+      "form": "1099-NEC",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Tammy Ramirez",
+        "tin": "99-3547556",
+        "address": "14294 Daniel Mews Suite 569",
+        "city": "Frazierside",
+        "state": "SD",
+        "zip": "67534"
+      },
+      "account_number": "96562",
+      "box_1_nonemployee_compensation": 38482.08,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_state_tax_withheld": 0.0,
+      "box_6_state": "LA",
+      "box_7_state_income": 38482.08,
+      "_meta": {
+        "client_id": "C0009"
+      }
+    }
+  ],
+  "total_nonemployee_compensation": 79432.62
+}

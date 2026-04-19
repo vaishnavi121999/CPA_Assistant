@@ -1,0 +1,67 @@
+{
+  "client_id": "C0072",
+  "tax_year": 2023,
+  "count": 2,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Brian Hampton",
+        "tin": "968-15-5661",
+        "address": "1340 Baker Wall",
+        "city": "Port Jenniferside",
+        "state": "GU",
+        "zip": "11902"
+      },
+      "box_1a_total_ordinary_dividends": 4117.57,
+      "box_1b_qualified_dividends": 3710.68,
+      "box_2a_total_capital_gain_distribution": 2556.49,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 205.88,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0072"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Copperfield Retail Holdings",
+        "ein": "99-9338861",
+        "address": "8077 Berry Isle",
+        "city": "Gomezport",
+        "state": "LA",
+        "zip": "22456"
+      },
+      "recipient": {
+        "name": "Brian Hampton",
+        "tin": "968-15-5661",
+        "address": "1340 Baker Wall",
+        "city": "Port Jenniferside",
+        "state": "GU",
+        "zip": "11902"
+      },
+      "box_1a_total_ordinary_dividends": 3961.3,
+      "box_1b_qualified_dividends": 2453.69,
+      "box_2a_total_capital_gain_distribution": 1592.23,
+      "box_3_nondividend_distributions": 476.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 198.07,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0072"
+      }
+    }
+  ]
+}

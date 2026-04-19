@@ -1,0 +1,37 @@
+{
+  "client_id": "C0083",
+  "tax_year": 2023,
+  "count": 1,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Evergreen Pharmaceuticals Inc",
+        "ein": "99-9499228",
+        "address": "2201 Douglas Oval",
+        "city": "Proctorberg",
+        "state": "CO",
+        "zip": "18486"
+      },
+      "recipient": {
+        "name": "Jennifer Williams",
+        "tin": "979-20-6273",
+        "address": "71210 Maria Forges",
+        "city": "South Melissaside",
+        "state": "HI",
+        "zip": "17634"
+      },
+      "box_1a_total_ordinary_dividends": 11798.02,
+      "box_1b_qualified_dividends": 8760.79,
+      "box_2a_total_capital_gain_distribution": 1114.62,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 589.9,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0083"
+      }
+    }
+  ]
+}

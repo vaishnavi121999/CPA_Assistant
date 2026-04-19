@@ -1,0 +1,53 @@
+{
+  "form": "W-2",
+  "tax_year": 2024,
+  "control_number": "916116-33",
+  "employer": {
+    "name": "Lakeside Publishing Co",
+    "ein": "99-2561327",
+    "address": "71577 Justin Keys",
+    "city": "New Dakota",
+    "state": "GU",
+    "zip": "94122"
+  },
+  "employee": {
+    "name": "Melissa Wiley",
+    "ssn": "945-74-1749",
+    "address": "518 Robinson Meadow Apt. 745",
+    "city": "Port Kimland",
+    "state": "OR",
+    "zip": "37672"
+  },
+  "box_1_wages_tips_other_comp": 120601,
+  "box_2_federal_income_tax_withheld": 21397.47,
+  "box_3_social_security_wages": 120601,
+  "box_4_social_security_tax_withheld": 7477.26,
+  "box_5_medicare_wages_tips": 120601,
+  "box_6_medicare_tax_withheld": 1748.71,
+  "box_12_codes": [
+    {
+      "code": "D",
+      "label": "401(k) elective deferral",
+      "amount": 18317
+    },
+    {
+      "code": "W",
+      "label": "HSA contributions",
+      "amount": 3821
+    }
+  ],
+  "box_13": {
+    "statutory_employee": false,
+    "retirement_plan": true,
+    "third_party_sick_pay": false
+  },
+  "box_14_other": [],
+  "box_15_state": "OR",
+  "box_15_state_employer_id": "91151067",
+  "box_16_state_wages": 120601,
+  "box_17_state_income_tax": 7040.1,
+  "_meta": {
+    "client_id": "C0074",
+    "source": "synthetic"
+  }
+}

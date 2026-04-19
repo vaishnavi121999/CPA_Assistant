@@ -1,34 +1,34 @@
 {
   "form": "W-2",
   "tax_year": 2024,
-  "control_number": "101533-94",
+  "control_number": "746564-68",
   "employer": {
-    "name": "Amber Ridge Natural Resources",
-    "ein": "99-6276722",
-    "address": "5240 Moses Common Suite 747",
-    "city": "Davidside",
-    "state": "KY",
-    "zip": "28548"
+    "name": "LQR House Inc.",
+    "ein": "99-3495209",
+    "address": "5844 Ashley Plains Suite 652",
+    "city": "Lake Janet",
+    "state": "VT",
+    "zip": "38571"
   },
   "employee": {
-    "name": "Sarah Pope",
-    "ssn": "958-49-2703",
-    "address": "5240 Moses Common Suite 747",
-    "city": "Davidside",
-    "state": "KY",
-    "zip": "28548"
+    "name": "Toni Wise",
+    "ssn": "985-83-8126",
+    "address": "5844 Ashley Plains Suite 652",
+    "city": "Lake Janet",
+    "state": "VT",
+    "zip": "38571"
   },
-  "box_1_wages_tips_other_comp": 136078,
-  "box_2_federal_income_tax_withheld": 26420.16,
-  "box_3_social_security_wages": 136078,
-  "box_4_social_security_tax_withheld": 8436.84,
-  "box_5_medicare_wages_tips": 136078,
-  "box_6_medicare_tax_withheld": 1973.13,
+  "box_1_wages_tips_other_comp": 521153,
+  "box_2_federal_income_tax_withheld": 81442.96,
+  "box_3_social_security_wages": 168600,
+  "box_4_social_security_tax_withheld": 10453.2,
+  "box_5_medicare_wages_tips": 521153,
+  "box_6_medicare_tax_withheld": 7556.72,
   "box_12_codes": [
     {
       "code": "D",
       "label": "401(k) elective deferral",
-      "amount": 4314
+      "amount": 4712
     }
   ],
   "box_13": {
@@ -37,10 +37,10 @@
     "third_party_sick_pay": false
   },
   "box_14_other": [],
-  "box_15_state": "KY",
-  "box_15_state_employer_id": "37540722",
-  "box_16_state_wages": 136078,
-  "box_17_state_income_tax": 9274.6,
+  "box_15_state": "VT",
+  "box_15_state_employer_id": "63597632",
+  "box_16_state_wages": 521153,
+  "box_17_state_income_tax": 32731.89,
   "_meta": {
     "client_id": "C0051",
     "source": "synthetic"

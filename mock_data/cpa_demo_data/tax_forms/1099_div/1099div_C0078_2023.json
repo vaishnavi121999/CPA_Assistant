@@ -1,0 +1,97 @@
+{
+  "client_id": "C0078",
+  "tax_year": 2023,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1a_total_ordinary_dividends": 6612.74,
+      "box_1b_qualified_dividends": 3778.34,
+      "box_2a_total_capital_gain_distribution": 2344.18,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 330.64,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Silverline Communications Inc",
+        "ein": "99-7415747",
+        "address": "846 Johnson Camp",
+        "city": "Bushville",
+        "state": "OR",
+        "zip": "63616"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1a_total_ordinary_dividends": 4478.28,
+      "box_1b_qualified_dividends": 3072.24,
+      "box_2a_total_capital_gain_distribution": 2643.92,
+      "box_3_nondividend_distributions": 139.66,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 223.91,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Amanda Jensen",
+        "tin": "997-45-8264",
+        "address": "569 Kyle Mews",
+        "city": "West Christianborough",
+        "state": "KY",
+        "zip": "96178"
+      },
+      "box_1a_total_ordinary_dividends": 7203.86,
+      "box_1b_qualified_dividends": 6074.19,
+      "box_2a_total_capital_gain_distribution": 195.89,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 360.19,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0078"
+      }
+    }
+  ]
+}

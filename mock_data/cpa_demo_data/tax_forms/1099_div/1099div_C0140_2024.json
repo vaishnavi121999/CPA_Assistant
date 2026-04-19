@@ -1,0 +1,97 @@
+{
+  "client_id": "C0140",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Bluewater Holdings LLC",
+        "ein": "99-5886173",
+        "address": "545 Jennifer Skyway Apt. 792",
+        "city": "Port Leahmouth",
+        "state": "CT",
+        "zip": "60215"
+      },
+      "recipient": {
+        "name": "Andrea Guerrero",
+        "tin": "930-36-7674",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
+      },
+      "box_1a_total_ordinary_dividends": 14718.99,
+      "box_1b_qualified_dividends": 7649.55,
+      "box_2a_total_capital_gain_distribution": 763.54,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 735.95,
+      "box_7_foreign_tax_paid": 99.74,
+      "_meta": {
+        "client_id": "C0140"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Atlas Consulting Group Inc",
+        "ein": "99-4400182",
+        "address": "230 Hughes Way",
+        "city": "North Larryton",
+        "state": "TX",
+        "zip": "78395"
+      },
+      "recipient": {
+        "name": "Andrea Guerrero",
+        "tin": "930-36-7674",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
+      },
+      "box_1a_total_ordinary_dividends": 13668.14,
+      "box_1b_qualified_dividends": 9050.25,
+      "box_2a_total_capital_gain_distribution": 2868.44,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 683.41,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0140"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Summit Research Laboratories",
+        "ein": "99-4728785",
+        "address": "8148 Morales Loop",
+        "city": "New John",
+        "state": "GA",
+        "zip": "63726"
+      },
+      "recipient": {
+        "name": "Andrea Guerrero",
+        "tin": "930-36-7674",
+        "address": "8157 Jacob Parkway",
+        "city": "North Kellyfurt",
+        "state": "MN",
+        "zip": "60530"
+      },
+      "box_1a_total_ordinary_dividends": 2043.63,
+      "box_1b_qualified_dividends": 1111.35,
+      "box_2a_total_capital_gain_distribution": 953.65,
+      "box_3_nondividend_distributions": 96.62,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 102.18,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0140"
+      }
+    }
+  ]
+}

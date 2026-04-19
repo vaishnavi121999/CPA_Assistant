@@ -1,0 +1,127 @@
+{
+  "client_id": "C0043",
+  "tax_year": 2023,
+  "count": 4,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Crossroads Media Group",
+        "ein": "99-5771825",
+        "address": "40580 Jacqueline View Suite 140",
+        "city": "South Jacqueline",
+        "state": "MO",
+        "zip": "82449"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1a_total_ordinary_dividends": 8267.65,
+      "box_1b_qualified_dividends": 6085.86,
+      "box_2a_total_capital_gain_distribution": 1925.46,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 413.38,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Meridian Financial Services LLC",
+        "ein": "99-5433714",
+        "address": "4857 Joseph Estate",
+        "city": "Dannyside",
+        "state": "NY",
+        "zip": "13919"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1a_total_ordinary_dividends": 12252.59,
+      "box_1b_qualified_dividends": 8599.16,
+      "box_2a_total_capital_gain_distribution": 345.75,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 612.63,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Lakeside Publishing Co",
+        "ein": "99-2561327",
+        "address": "71577 Justin Keys",
+        "city": "New Dakota",
+        "state": "GU",
+        "zip": "94122"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1a_total_ordinary_dividends": 1036.41,
+      "box_1b_qualified_dividends": 836.99,
+      "box_2a_total_capital_gain_distribution": 72.68,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 51.82,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2023,
+      "payer": {
+        "name": "Mapletree Automotive Group",
+        "ein": "99-5103942",
+        "address": "9692 Hicks Plaza Suite 653",
+        "city": "South Cassandra",
+        "state": "OK",
+        "zip": "65795"
+      },
+      "recipient": {
+        "name": "Jeremy Robbins",
+        "tin": "973-18-2112",
+        "address": "0165 Stephanie Divide Suite 021",
+        "city": "Lake Mollystad",
+        "state": "NV",
+        "zip": "31433"
+      },
+      "box_1a_total_ordinary_dividends": 827.44,
+      "box_1b_qualified_dividends": 495.26,
+      "box_2a_total_capital_gain_distribution": 698.0,
+      "box_3_nondividend_distributions": 435.24,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 41.37,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0043"
+      }
+    }
+  ]
+}

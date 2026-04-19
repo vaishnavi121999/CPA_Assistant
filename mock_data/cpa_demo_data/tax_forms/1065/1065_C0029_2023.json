@@ -1,0 +1,293 @@
+{
+  "form": "1065",
+  "tax_year": 2023,
+  "filed_date": "2024-03-02",
+  "partnership": {
+    "name": "HUNTINGTON BANCSHARES INC /MD/",
+    "ein": "99-9719981",
+    "address": "390 Ellis Burgs Apt. 766",
+    "city": "Williamville",
+    "state": "WI",
+    "zip": "90429",
+    "date_business_started": "2023-08-08",
+    "business_activity_code": "236220",
+    "total_assets": 6852847,
+    "number_of_partners": 5
+  },
+  "income": {
+    "gross_receipts_or_sales": 12482620,
+    "returns_and_allowances": 187239,
+    "cost_of_goods_sold": 5955886,
+    "gross_profit": 6526734
+  },
+  "deductions": {
+    "salaries_and_wages": 2382354,
+    "guaranteed_payments_to_partners": 0,
+    "repairs_and_maintenance": 324866,
+    "rent": 974599,
+    "taxes_and_licenses": 433155,
+    "interest": 270722,
+    "depreciation": 541444,
+    "other_deductions": 4331553
+  },
+  "ordinary_business_income": 1653736,
+  "separately_stated_items": {
+    "interest_income": 7397,
+    "dividends": 4399,
+    "net_long_term_capital_gain": 4121,
+    "net_rental_real_estate_income": 12041,
+    "section_179_deduction": 85323,
+    "charitable_contributions": 10634
+  },
+  "partners_and_k1s": [
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "HUNTINGTON BANCSHARES INC /MD/",
+        "ein": "99-9719981"
+      },
+      "partner": {
+        "name": "Julie Alvarez",
+        "tin": "930-92-1414",
+        "partner_type": "individual",
+        "address": "757 Christopher Station, Thomasville, MD 06289",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2583,
+        "loss_sharing_pct": 0.2583,
+        "capital_ownership_pct": 0.2583
+      },
+      "box_1_ordinary_business_income_loss": 427160.01,
+      "box_2_net_rental_real_estate_income_loss": 3110.19,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1910.65,
+      "box_6a_ordinary_dividends": 1136.26,
+      "box_6b_qualified_dividends": 1022.64,
+      "box_9a_net_long_term_capital_gain_loss": 1064.45,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 22038.93,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2746.76
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 427160.01
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 231487
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 427160.01,
+          "w2_wages": 615362.16
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 33923,
+        "capital_contributed": 9960,
+        "current_year_net_income_loss": 427160.01,
+        "withdrawals_and_distributions": -231487,
+        "ending_capital": 239556
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "HUNTINGTON BANCSHARES INC /MD/",
+        "ein": "99-9719981"
+      },
+      "partner": {
+        "name": "Kathryn Mcpherson",
+        "tin": "953-28-4646",
+        "partner_type": "individual",
+        "address": "564 Austin Trace Suite 856, West Jillian, NM 20327",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.2696,
+        "loss_sharing_pct": 0.2696,
+        "capital_ownership_pct": 0.2696
+      },
+      "box_1_ordinary_business_income_loss": 445847.23,
+      "box_2_net_rental_real_estate_income_loss": 3246.25,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1994.23,
+      "box_6a_ordinary_dividends": 1185.97,
+      "box_6b_qualified_dividends": 1067.37,
+      "box_9a_net_long_term_capital_gain_loss": 1111.02,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 23003.08,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2866.93
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 445847.23
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 148403
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 445847.23,
+          "w2_wages": 642282.77
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 367783,
+        "capital_contributed": 8390,
+        "current_year_net_income_loss": 445847.23,
+        "withdrawals_and_distributions": -148403,
+        "ending_capital": 673617
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "HUNTINGTON BANCSHARES INC /MD/",
+        "ein": "99-9719981"
+      },
+      "partner": {
+        "name": "Tammy Fields",
+        "tin": "926-83-8044",
+        "partner_type": "individual",
+        "address": "32032 Thomas Estates Suite 617, South Michaelside, NM 60500",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.0193,
+        "loss_sharing_pct": 0.0193,
+        "capital_ownership_pct": 0.0193
+      },
+      "box_1_ordinary_business_income_loss": 31917.1,
+      "box_2_net_rental_real_estate_income_loss": 232.39,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 142.76,
+      "box_6a_ordinary_dividends": 84.9,
+      "box_6b_qualified_dividends": 76.41,
+      "box_9a_net_long_term_capital_gain_loss": 79.54,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 1646.73,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 205.24
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 31917.1
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 20148
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 31917.1,
+          "w2_wages": 45979.44
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 107679,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 31917.1,
+        "withdrawals_and_distributions": -20148,
+        "ending_capital": 119448
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "HUNTINGTON BANCSHARES INC /MD/",
+        "ein": "99-9719981"
+      },
+      "partner": {
+        "name": "Ryan Camacho Jr.",
+        "tin": "962-34-4194",
+        "partner_type": "individual",
+        "address": "42284 Brandy Avenue, South Samantha, IA 65789",
+        "partner_classification": "limited",
+        "profit_sharing_pct": 0.1975,
+        "loss_sharing_pct": 0.1975,
+        "capital_ownership_pct": 0.1975
+      },
+      "box_1_ordinary_business_income_loss": 326612.86,
+      "box_2_net_rental_real_estate_income_loss": 2378.1,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1460.91,
+      "box_6a_ordinary_dividends": 868.8,
+      "box_6b_qualified_dividends": 781.92,
+      "box_9a_net_long_term_capital_gain_loss": 813.9,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 16851.29,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2100.22
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 326612.86
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 196656
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 326612.86,
+          "w2_wages": 470515.01
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 112166,
+        "capital_contributed": 1734,
+        "current_year_net_income_loss": 326612.86,
+        "withdrawals_and_distributions": -196656,
+        "ending_capital": 243856
+      }
+    },
+    {
+      "form": "Schedule K-1 (1065)",
+      "tax_year": 2023,
+      "partnership": {
+        "name": "HUNTINGTON BANCSHARES INC /MD/",
+        "ein": "99-9719981"
+      },
+      "partner": {
+        "name": "Stacy Johnson",
+        "tin": "945-17-1764",
+        "partner_type": "individual",
+        "address": "5915 Anthony Mount, Gibsonview, PA 86747",
+        "partner_classification": "LLC member",
+        "profit_sharing_pct": 0.2553,
+        "loss_sharing_pct": 0.2553,
+        "capital_ownership_pct": 0.2553
+      },
+      "box_1_ordinary_business_income_loss": 422198.8,
+      "box_2_net_rental_real_estate_income_loss": 3074.07,
+      "box_4_guaranteed_payments_for_services": 0,
+      "box_5_interest_income": 1888.45,
+      "box_6a_ordinary_dividends": 1123.06,
+      "box_6b_qualified_dividends": 1010.76,
+      "box_9a_net_long_term_capital_gain_loss": 1052.09,
+      "box_10_net_section_1231_gain_loss": 0.0,
+      "box_12_section_179_deduction": 21782.96,
+      "box_13_other_deductions": {
+        "A_cash_contributions": 2714.86
+      },
+      "box_14_self_employment_earnings_loss": {
+        "A_net_earnings_from_self_employment": 422198.8
+      },
+      "box_19_distributions": {
+        "A_cash_and_marketable_securities": 272803
+      },
+      "box_20_other_information": {
+        "Z_section_199A_info": {
+          "qbi": 422198.8,
+          "w2_wages": 608215.1
+        }
+      },
+      "capital_account_analysis": {
+        "beginning_capital": 128860,
+        "capital_contributed": 0,
+        "current_year_net_income_loss": 422198.8,
+        "withdrawals_and_distributions": -272803,
+        "ending_capital": 278255
+      }
+    }
+  ],
+  "_meta": {
+    "client_id": "C0029",
+    "source": "synthetic"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "client_id": "C0074",
+  "tax_year": 2024,
+  "count": 3,
+  "forms": [
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Sterling & Main Capital LLC",
+        "ein": "99-5673426",
+        "address": "46191 Murphy Rue Apt. 132",
+        "city": "Port Dwayneberg",
+        "state": "NV",
+        "zip": "70133"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 12776.11,
+      "box_1b_qualified_dividends": 12029.85,
+      "box_2a_total_capital_gain_distribution": 2925.39,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 638.81,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Horizon Software Group Inc",
+        "ein": "99-7817098",
+        "address": "53966 Stephens Freeway Apt. 197",
+        "city": "New Caitlinmouth",
+        "state": "OH",
+        "zip": "13300"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 6221.69,
+      "box_1b_qualified_dividends": 3184.05,
+      "box_2a_total_capital_gain_distribution": 855.47,
+      "box_3_nondividend_distributions": 46.54,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 311.08,
+      "box_7_foreign_tax_paid": 157.49,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    },
+    {
+      "form": "1099-DIV",
+      "tax_year": 2024,
+      "payer": {
+        "name": "Westwind Aviation Services",
+        "ein": "99-7604270",
+        "address": "949 Brown Mountains",
+        "city": "New Brett",
+        "state": "LA",
+        "zip": "97150"
+      },
+      "recipient": {
+        "name": "Melissa Wiley",
+        "tin": "925-89-1532",
+        "address": "518 Robinson Meadow Apt. 745",
+        "city": "Port Kimland",
+        "state": "OR",
+        "zip": "37672"
+      },
+      "box_1a_total_ordinary_dividends": 12803.23,
+      "box_1b_qualified_dividends": 8490.33,
+      "box_2a_total_capital_gain_distribution": 285.47,
+      "box_3_nondividend_distributions": 0.0,
+      "box_4_federal_income_tax_withheld": 0.0,
+      "box_5_section_199A_dividends": 640.16,
+      "box_7_foreign_tax_paid": 0.0,
+      "_meta": {
+        "client_id": "C0074"
+      }
+    }
+  ]
+}
